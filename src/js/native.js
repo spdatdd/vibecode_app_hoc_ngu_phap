@@ -1,9 +1,11 @@
 const PUSH_TOKEN_KEY = 'english_grammar_push_token_v1';
+const LOCAL_NOTIF_KEY = 'english_grammar_local_notif_v1';
 
 export const nativeState = {
   isNative: false,
   platform: 'web',
-  pushStatus: 'unsupported', // 'unsupported' | 'prompt' | 'granted' | 'denied' | 'registered' | 'error'
+  hasFirebase: false,
+  pushStatus: 'unsupported', // 'unsupported' | 'prompt' | 'local' | 'granted' | 'denied' | 'registered' | 'error'
   pushToken: loadSavedToken(),
   lastError: '',
   voices: [], // [{ id, name, lang, nativeIndex }]
@@ -26,6 +28,20 @@ function saveToken(token) {
   } catch (e) {}
 }
 
+function loadLocalNotifEnabled() {
+  try {
+    return localStorage.getItem(LOCAL_NOTIF_KEY) === '1';
+  } catch (e) {
+    return false;
+  }
+}
+
+function saveLocalNotifEnabled(val) {
+  try {
+    localStorage.setItem(LOCAL_NOTIF_KEY, val ? '1' : '0');
+  } catch (e) {}
+}
+
 function getCapacitor() {
   return typeof window !== 'undefined' ? window.Capacitor : null;
 }
@@ -33,6 +49,14 @@ function getCapacitor() {
 export function isNativePlatform() {
   const cap = getCapacitor();
   return !!(cap && typeof cap.isNativePlatform === 'function' && cap.isNativePlatform());
+}
+
+export function hasFirebaseConfig() {
+  try {
+    return !!(window.__AndroidBridge && typeof window.__AndroidBridge.hasFirebase === 'function' && window.__AndroidBridge.hasFirebase());
+  } catch (e) {
+    return false;
+  }
 }
 
 export async function loadTtsVoices(onUpdate) {
@@ -187,6 +211,41 @@ function bindPushListeners(pushPlugin, { onNavigate, onStatusChange } = {}) {
   });
 }
 
+async function scheduleDailyStudyReminder(localNotif, sendImmediateTest = false) {
+  try {
+    await localNotif.cancel({ notifications: [{ id: 1001 }, { id: 1002 }] }).catch(() => {});
+
+    const notifications = [
+      {
+        id: 1001,
+        title: '📚 English Grammar Studio',
+        body: 'Đã đến giờ ôn Ngữ pháp Tiếng Anh! Hãy dành 5 phút học 1 Unit mới hôm nay.',
+        schedule: {
+          on: { hour: 20, minute: 0 },
+          repeats: true,
+          allowWhileIdle: true
+        }
+      }
+    ];
+
+    if (sendImmediateTest) {
+      notifications.push({
+        id: 1002,
+        title: '🔔 Đã bật thông báo học tập',
+        body: 'Ứng dụng sẽ nhắc bạn ôn ngữ pháp lúc 20:00 mỗi ngày.',
+        schedule: { at: new Date(Date.now() + 1500) }
+      });
+    }
+
+    await localNotif.schedule({ notifications });
+    saveLocalNotifEnabled(true);
+    return true;
+  } catch (err) {
+    console.warn('Schedule local notification failed:', err);
+    return false;
+  }
+}
+
 function handleBackgroundState(paused) {
   if (nativeState.isPaused === paused) return;
   nativeState.isPaused = paused;
@@ -219,30 +278,46 @@ function bindLifecyclePause() {
 
 export async function requestPushPermission(handlers = {}) {
   const cap = getCapacitor();
+  const localNotif = cap?.Plugins?.LocalNotifications;
   const pushPlugin = cap?.Plugins?.PushNotifications;
 
-  if (!isNativePlatform() || !pushPlugin) {
+  if (!isNativePlatform() || (!localNotif && !pushPlugin)) {
     nativeState.pushStatus = 'unsupported';
     if (handlers.onStatusChange) handlers.onStatusChange();
     return false;
   }
 
-  bindPushListeners(pushPlugin, handlers);
-
   try {
-    let perm = await pushPlugin.checkPermissions();
-    if (perm.receive === 'prompt' || perm.receive === 'prompt-with-rationale') {
-      perm = await pushPlugin.requestPermissions();
+    // 1. Always prefer LocalNotifications for permission + offline daily reminder (never crashes without Firebase)
+    if (localNotif) {
+      let perm = await localNotif.checkPermissions();
+      if (perm.display === 'prompt' || perm.display === 'prompt-with-rationale') {
+        perm = await localNotif.requestPermissions();
+      }
+      if (perm.display !== 'granted') {
+        nativeState.pushStatus = 'denied';
+        if (handlers.onStatusChange) handlers.onStatusChange();
+        return false;
+      }
+
+      await scheduleDailyStudyReminder(localNotif, true);
+      nativeState.pushStatus = 'local';
+      nativeState.lastError = '';
     }
 
-    if (perm.receive !== 'granted') {
-      nativeState.pushStatus = 'denied';
-      if (handlers.onStatusChange) handlers.onStatusChange();
-      return false;
+    // 2. Only register FCM PushNotifications when google-services.json is configured
+    if (pushPlugin && hasFirebaseConfig()) {
+      bindPushListeners(pushPlugin, handlers);
+      let perm = await pushPlugin.checkPermissions();
+      if (perm.receive === 'prompt' || perm.receive === 'prompt-with-rationale') {
+        perm = await pushPlugin.requestPermissions();
+      }
+      if (perm.receive === 'granted') {
+        nativeState.pushStatus = 'granted';
+        await pushPlugin.register();
+      }
     }
 
-    nativeState.pushStatus = 'granted';
-    await pushPlugin.register();
     if (handlers.onStatusChange) handlers.onStatusChange();
     return true;
   } catch (err) {
@@ -257,27 +332,38 @@ export async function initNativeBridge(handlers = {}) {
   const cap = getCapacitor();
   nativeState.isNative = isNativePlatform();
   nativeState.platform = cap?.getPlatform ? cap.getPlatform() : 'web';
+  nativeState.hasFirebase = hasFirebaseConfig();
 
   bindLifecyclePause();
   loadTtsVoices(handlers.onStatusChange);
 
-  const pushPlugin = cap?.Plugins?.PushNotifications;
-  if (!nativeState.isNative || !pushPlugin) {
+  if (!nativeState.isNative) {
     nativeState.pushStatus = 'unsupported';
     return;
   }
 
-  bindPushListeners(pushPlugin, handlers);
+  const localNotif = cap?.Plugins?.LocalNotifications;
+  const pushPlugin = cap?.Plugins?.PushNotifications;
 
   try {
-    const perm = await pushPlugin.checkPermissions();
-    if (perm.receive === 'granted') {
-      nativeState.pushStatus = nativeState.pushToken ? 'registered' : 'granted';
-      await pushPlugin.register();
-    } else if (perm.receive === 'denied') {
-      nativeState.pushStatus = 'denied';
-    } else {
-      nativeState.pushStatus = 'prompt';
+    if (localNotif) {
+      const perm = await localNotif.checkPermissions();
+      if (perm.display === 'granted' && loadLocalNotifEnabled()) {
+        nativeState.pushStatus = 'local';
+      } else if (perm.display === 'denied') {
+        nativeState.pushStatus = 'denied';
+      } else {
+        nativeState.pushStatus = 'prompt';
+      }
+    }
+
+    if (pushPlugin && nativeState.hasFirebase) {
+      bindPushListeners(pushPlugin, handlers);
+      const perm = await pushPlugin.checkPermissions();
+      if (perm.receive === 'granted') {
+        nativeState.pushStatus = nativeState.pushToken ? 'registered' : 'granted';
+        await pushPlugin.register();
+      }
     }
   } catch (err) {
     nativeState.pushStatus = 'error';

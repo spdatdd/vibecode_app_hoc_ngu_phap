@@ -7,8 +7,8 @@ import {
   getBook,
   unitKey
 } from './state.js';
-import { speakText } from './utils.js?v=3';
-import { initNativeBridge, requestPushPermission } from './native.js?v=2';
+import { speakText } from './utils.js?v=4';
+import { initNativeBridge, requestPushPermission } from './native.js?v=3';
 import { initThreeSpatial } from './three-spatial.js?v=3';
 import {
   UNITS_BATCH_SIZE,
@@ -27,7 +27,7 @@ import {
   submitQuiz as quizSubmit
 } from './views/quiz.js?v=3';
 import { renderSubmenu, renderReview, renderProgressView } from './views/submenu.js?v=3';
-import { renderSettings } from './views/settings.js?v=5';
+import { renderSettings } from './views/settings.js?v=6';
 
 function updateWrongBadge() {
   const count = Object.keys(state.progress.wrong).length;

@@ -1,6 +1,6 @@
 import { state } from '../state.js';
 import { escapeHtml } from '../utils.js?v=3';
-import { nativeState, loadTtsVoices } from '../native.js?v=2';
+import { nativeState, loadTtsVoices } from '../native.js?v=3';
 
 function renderPushStatusLabel() {
   if (!nativeState.isNative) {
@@ -8,15 +8,17 @@ function renderPushStatusLabel() {
   }
   switch (nativeState.pushStatus) {
     case 'registered':
-      return 'Đã bật & đăng ký thiết bị thành công';
+      return 'Đã bật thông báo & đăng ký FCM thành công';
+    case 'local':
+      return 'Đã bật nhắc học hằng ngày (20:00)';
     case 'granted':
       return 'Đã cấp quyền (đang chờ token FCM...)';
     case 'denied':
       return 'Đã từ chối quyền thông báo (bật lại trong Cài đặt Android)';
     case 'error':
-      return `Lỗi: ${nativeState.lastError || 'Chưa cấu hình google-services.json'}`;
+      return `Lỗi: ${nativeState.lastError || 'Không thể bật thông báo'}`;
     default:
-      return 'Chưa bật thông báo';
+      return 'Chưa bật thông báo nhắc học';
   }
 }
 
@@ -94,8 +96,8 @@ export function renderSettings() {
           <div class="settings-sub">${renderPushStatusLabel()}</div>
         </div>
         ${nativeState.isNative
-          ? `<button type="button" class="btn btn-sm ${nativeState.pushStatus === 'registered' ? 'btn-success' : 'btn-primary'}" onclick="enablePushNotifications()">
-              ${nativeState.pushStatus === 'registered' ? '✓ Đã bật' : '🔔 Bật thông báo'}
+          ? `<button type="button" class="btn btn-sm ${nativeState.pushStatus === 'registered' || nativeState.pushStatus === 'local' ? 'btn-success' : 'btn-primary'}" onclick="enablePushNotifications()">
+              ${nativeState.pushStatus === 'registered' || nativeState.pushStatus === 'local' ? '✓ Đã bật' : '🔔 Bật thông báo'}
             </button>`
           : '<span class="badge badge-indigo">Web Mode</span>'
         }
