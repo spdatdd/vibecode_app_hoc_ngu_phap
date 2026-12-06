@@ -1,0 +1,390 @@
+/**
+ * Zero-cost Multi-Object Semantic Flat Editorial SVG Scene Engine
+ * Detects ALL objects/items mentioned in each example (EN + VI) and renders them together
+ * in non-overlapping slots with setting, character(s)/pet, tense pill, and speech bubble.
+ */
+
+const SHIRT_PALETTES = ['#3b82f6', '#fb7185', '#10b981', '#8b5cf6', '#f59e0b', '#0ea5e9', '#ec4899'];
+const SKIN_TONES = ['#fed7aa', '#fde68a', '#f5d0a9', '#e5b887'];
+const HAIR_COLORS = ['#1e293b', '#7c2d12', '#334155', '#451a03'];
+
+function hashStr(s) {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0;
+  return Math.abs(h);
+}
+
+function escapeXml(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function speechBubble(text, x = 118, y = 10, w = 112) {
+  const safe = escapeXml(text);
+  return `
+    <g>
+      <rect x="${x}" y="${y}" width="${w}" height="26" rx="13" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+      <path d="M${x + 14} ${y + 25}l-7 8 12-8" fill="#ffffff" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+      <rect x="${x + 10}" y="${y + 22}" width="14" height="4" fill="#ffffff"/>
+      <text x="${x + w / 2}" y="${y + 16.5}" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">${safe}</text>
+    </g>
+  `;
+}
+
+function timelinePill(label) {
+  const w = Math.max(44, label.length * 6.1 + 12);
+  return `
+    <g>
+      <rect x="10" y="10" width="${w}" height="18" rx="9" fill="rgba(255,255,255,0.9)" stroke="rgba(15,23,42,0.14)" stroke-width="1"/>
+      <text x="${10 + w / 2}" y="22" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8.2" font-weight="800" fill="#1e293b">${escapeXml(label)}</text>
+    </g>
+  `;
+}
+
+function extractBubbleText(example) {
+  const raw = String(example?.en || '');
+  const clean = raw.replace(/\*\*/g, '').replace(/\([^)]*\)/g, '').split('—')[0].trim();
+  if (clean.length <= 21) return clean;
+  const isQ = clean.includes('?');
+  const focusMatch = raw.match(/\*\*([^*]+)\*\*/);
+  if (focusMatch && focusMatch[1]) {
+    let phrase = focusMatch[1].trim();
+    if (phrase.length > 18) phrase = phrase.split(/\s+/).slice(0, 3).join(' ');
+    return phrase + (isQ ? '?' : '');
+  }
+  const words = clean.split(/\s+/).slice(0, 3).join(' ');
+  return words.length > 18 ? words.slice(0, 17) + '…' : words;
+}
+
+function detectTenseBadge(unit, cleanLower) {
+  const topic = String(unit?.nhom_chu_diem || '').toLowerCase();
+  if (topic.includes('past') || /\b(yesterday|ago|last\s+(?:week|month|year|night|friday|summer)|was|were|had\s+to)\b/.test(cleanLower)) {
+    return '◀ PAST';
+  }
+  if (topic.includes('future') || /\b(will|won't|going\s+to|tomorrow|next\s+(?:week|month|year))\b/.test(cleanLower)) {
+    return 'FUTURE ▶';
+  }
+  if (/\b(have|has|'ve)\s+(?:been|never|already|just|ever|[a-z]+ed)\b/.test(cleanLower)) {
+    return '◀──●';
+  }
+  return '● NOW';
+}
+
+function drawPerson(cx, cy, { shirt, skin, hair, female = false, scale = 1, sad = false }) {
+  return `
+    <g transform="translate(${cx},${cy}) scale(${scale})">
+      <path d="M-24 44c0-18 10-28 24-28s24 10 24 28Z" fill="${shirt}"/>
+      <circle cx="0" cy="-4" r="13.5" fill="${skin}"/>
+      ${female
+        ? `<path d="M-14 -6c0-14 10-18 19-15 8 2 11 10 10 24-4-10-8-15-15-15s-10 5-14 6Z" fill="${hair}"/>`
+        : `<path d="M-13.5 -6c2-11 25-11 27 0-4-4-23-4-27 0Z" fill="${hair}"/>`
+      }
+      <circle cx="-4.2" cy="-3" r="1.4" fill="#0f172a"/>
+      <circle cx="4.2" cy="-3" r="1.4" fill="#0f172a"/>
+      <path d="${sad ? 'M-3 4c2-2 4-2 6 0' : 'M-3 3c2 2 4 2 6 0'}" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+    </g>
+  `;
+}
+
+// Reusable centered object icons (local coords roughly [-24..24, -22..22])
+const PROP_CATALOG = [
+  {
+    id: 'sun_weather',
+    re: /\b(sun|sunny|sunshine|hot|warm|summer|nắng|mặt trời|nóng|mùa hè)\b/,
+    draw: () => `<circle cx="0" cy="0" r="11" fill="#facc15"/><path d="M0 -18v4M0 14v4M-18 0h4M14 0h4M-13 -13l3 3M10 10l3 3M13 -13l-3 3M-10 10l-3 3" stroke="#eab308" stroke-width="2.4" stroke-linecap="round"/>`
+  },
+  {
+    id: 'rain_cloud',
+    re: /\b(rain|raining|rainy|cloud|cloudy|storm|weather|mưa|mây|bão|thời tiết)\b/,
+    draw: () => `<path d="M-14 2a9 9 0 0 1 2-17.5 11 11 0 0 1 21 2A7.5 7.5 0 0 1 16 2H-14Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.4"/><path d="M-9 7l-2 7M0 7l-2 7M9 7l-2 7" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>`
+  },
+  {
+    id: 'snow_weather',
+    re: /\b(snow|snowing|snowy|cold|freeze|freezing|winter|ice|tuyết|lạnh|đóng băng|mùa đông)\b/,
+    draw: () => `<path d="M0 -14v28M-14 0h28M-10 -10l20 20M10 -10l-20 20" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/><circle cx="0" cy="0" r="3" fill="#0284c7"/>`
+  },
+  {
+    id: 'wind_weather',
+    re: /\b(wind|windy|blow|blowing|gió|thổi)\b/,
+    draw: () => `<path d="M-18 -6h26a5 5 0 1 0-5-5M-18 3h30a5 5 0 1 1-5 5M-18 11h18" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" fill="none"/>`
+  },
+  {
+    id: 'umbrella',
+    re: /\b(umbrella|ô|dù)\b/,
+    draw: () => `<path d="M0 -8v26a3 3 0 0 1-6 0" stroke="#1e293b" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M-24 -6a24 20 0 0 1 48 0H-24Z" fill="#0f172a"/>`
+  },
+  {
+    id: 'shoes',
+    re: /\b(shoe|shoes|sneaker|boot|boots|giày|dép)\b/,
+    draw: () => `<path d="M-22 8h18c3 0 4 4 2 6h-22v-6c0-4 3-8 6-8l5 5 5-2 4 5Z" fill="#2563eb"/><path d="M-24 14h24v3h-24Z" fill="#ffffff"/><path d="M4 8h18c3 0 4 4 2 6H2v-6c0-4 3-8 6-8l5 5 5-2 4 5Z" fill="#1d4ed8"/><path d="M2 14h24v3H2Z" fill="#ffffff"/>`
+  },
+  {
+    id: 'coffee',
+    re: /\b(coffee|tea|cup|mug|cafe|cà phê|trà|tách|cốc)\b/,
+    draw: () => `<path d="M-14 -4h24v15a10 10 0 0 1-20 0V-4Z" fill="#78350f"/><path d="M10 -1h5a4.5 4.5 0 0 1 0 9h-5" stroke="#78350f" stroke-width="2.6" fill="none"/><path d="M-6 -14c0 3 3 3 3 6M2 -15c0 3 3 3 3 6" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round" fill="none"/>`
+  },
+  {
+    id: 'water',
+    re: /\b(water|milk|juice|drink|bottle|glass|nước|sữa|chai|ly)\b/,
+    draw: () => `<path d="M-10 -14h20l-3 30h-14l-3-30Z" fill="#ffffff" fill-opacity="0.7" stroke="#64748b" stroke-width="1.8"/><path d="M-8 0h16l-2 15h-12l-2-15Z" fill="#38bdf8" fill-opacity="0.7"/>`
+  },
+  {
+    id: 'food',
+    re: /\b(eat|eating|food|dinner|lunch|breakfast|hungry|soup|cake|pizza|bread|meal|apple|pasta|ăn|đói|bánh|cơm|phở|súp)\b/,
+    draw: () => `<ellipse cx="0" cy="8" rx="22" ry="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/><path d="M-13 6c5-7 10-6 14-2 5-5 10-4 13 2" stroke="#f97316" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="-6" cy="2" r="2.5" fill="#ef4444"/><circle cx="7" cy="2" r="2.5" fill="#22c55e"/>`
+  },
+  {
+    id: 'ferry',
+    re: /\b(ferry|boat|ship|yacht|phà|thuyền|tàu thủy)\b/,
+    draw: () => `<path d="M-24 6h48l-7 12h-34l-7-12Z" fill="#0284c7"/><rect x="-14" y="-6" width="28" height="12" rx="3" fill="#ffffff" stroke="#cbd5e1"/><rect x="-8" y="-12" width="12" height="6" rx="2" fill="#f59e0b"/><rect x="-9" y="-2" width="6" height="5" fill="#38bdf8"/><rect x="3" y="-2" width="6" height="5" fill="#38bdf8"/>`
+  },
+  {
+    id: 'train',
+    re: /\b(train|subway|metro|railway|station|tàu hỏa|ga tàu)\b/,
+    draw: () => `<rect x="-24" y="-10" width="48" height="22" rx="6" fill="#0ea5e9"/><rect x="-18" y="-5" width="12" height="8" rx="2" fill="#bae6fd"/><rect x="-2" y="-5" width="12" height="8" rx="2" fill="#bae6fd"/><rect x="14" y="-5" width="6" height="8" rx="2" fill="#bae6fd"/><circle cx="-14" cy="14" r="4" fill="#1e293b"/><circle cx="14" cy="14" r="4" fill="#1e293b"/>`
+  },
+  {
+    id: 'bus_car',
+    re: /\b(bus|car|taxi|drive|driving|traffic|xe buýt|ô tô|xe hơi|lái xe)\b/,
+    draw: () => `<path d="M-22 2l5-12h30l6 12v10h-41V2Z" fill="#ef4444"/><rect x="-14" y="-7" width="12" height="8" rx="1.5" fill="#bae6fd"/><rect x="2" y="-7" width="12" height="8" rx="1.5" fill="#bae6fd"/><circle cx="-12" cy="13" r="5" fill="#1e293b"/><circle cx="12" cy="13" r="5" fill="#1e293b"/>`
+  },
+  {
+    id: 'bike',
+    re: /\b(bike|bicycle|cycle|cycling|xe đạp)\b/,
+    draw: () => `<circle cx="-14" cy="10" r="9" fill="none" stroke="#1e293b" stroke-width="2.5"/><circle cx="14" cy="10" r="9" fill="none" stroke="#1e293b" stroke-width="2.5"/><path d="M-14 10l10-12h12l6 12M-4 -2l-4-6" stroke="#3b82f6" stroke-width="2.4" fill="none" stroke-linecap="round"/>`
+  },
+  {
+    id: 'plane',
+    re: /\b(plane|airplane|flight|airport|fly|flying|máy bay|sân bay|chuyến bay)\b/,
+    draw: () => `<path d="M-24 2l44-12-8 10 14 6-46 6-4-10Z" fill="#38bdf8"/><path d="M-8 -2l10-12 6 2-6 10" fill="#0284c7"/>`
+  },
+  {
+    id: 'suitcase_passport',
+    re: /\b(passport|suitcase|luggage|bag|backpack|ticket|hộ chiếu|vali|hành lý|túi|vé)\b/,
+    draw: () => `<rect x="-16" y="-10" width="32" height="26" rx="5" fill="#0284c7"/><path d="M-7 -10v-6h14v6" stroke="#0369a1" stroke-width="2.5" fill="none"/><rect x="-8" y="-2" width="16" height="12" rx="2" fill="#fde047"/>`
+  },
+  {
+    id: 'clock',
+    re: /\b(clock|watch|time|late|early|hour|minute|o'clock|a\.m\.|p\.m\.|đồng hồ|giờ|muộn|trễ)\b/,
+    draw: () => `<circle cx="0" cy="0" r="18" fill="#ffffff" stroke="#3b82f6" stroke-width="2.6"/><path d="M0 0V-10M0 0l8 5" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>`
+  },
+  {
+    id: 'book',
+    re: /\b(book|books|notebook|novel|story|library|read|reading|sách|truyện|thư viện|đọc)\b/,
+    draw: () => `<rect x="-18" y="-12" width="18" height="24" rx="2" fill="#3b82f6"/><rect x="0" y="-12" width="18" height="24" rx="2" fill="#60a5fa"/><rect x="-15" y="-9" width="12" height="18" fill="#ffffff"/><rect x="3" y="-9" width="12" height="18" fill="#ffffff"/><path d="M-12 -4h7M-12 1h7M6 -4h7M6 1h7" stroke="#94a3b8" stroke-width="1.6"/>`
+  },
+  {
+    id: 'laptop',
+    re: /\b(laptop|computer|software|developer|email|website|internet|máy tính|lập trình)\b/,
+    draw: () => `<rect x="-20" y="-14" width="40" height="24" rx="3" fill="#1e293b"/><rect x="-16" y="-10" width="32" height="16" rx="1.5" fill="#38bdf8" fill-opacity="0.35"/><path d="M-24 10h48l-3 5h-42l-3-5Z" fill="#94a3b8"/>`
+  },
+  {
+    id: 'phone',
+    re: /\b(phone|mobile|smartphone|call|calling|điện thoại|gọi)\b/,
+    draw: () => `<rect x="-11" y="-18" width="22" height="36" rx="4" fill="#1e293b"/><rect x="-8" y="-13" width="16" height="25" rx="2" fill="#38bdf8"/><circle cx="0" cy="14.5" r="1.5" fill="#94a3b8"/>`
+  },
+  {
+    id: 'camera',
+    re: /\b(camera|photo|picture|máy ảnh|ảnh|chụp)\b/,
+    draw: () => `<rect x="-20" y="-10" width="40" height="26" rx="6" fill="#334155"/><rect x="-8" y="-15" width="14" height="5" rx="2" fill="#475569"/><circle cx="0" cy="3" r="8" fill="#38bdf8" stroke="#ffffff" stroke-width="2.2"/>`
+  },
+  {
+    id: 'tv',
+    re: /\b(tv|television|movie|film|cinema|tivi|phim)\b/,
+    draw: () => `<rect x="-22" y="-14" width="44" height="28" rx="4" fill="#1e293b"/><rect x="-18" y="-10" width="36" height="20" rx="2" fill="#38bdf8" fill-opacity="0.35"/><path d="M-8 14l-3 5h22l-3-5" fill="#475569"/>`
+  },
+  {
+    id: 'music',
+    re: /\b(guitar|piano|music|song|sing|concert|nhạc|đàn|hát)\b/,
+    draw: () => `<path d="M-6 -14v22a6 6 0 1 1-4-5.6V-10l20-5v20a6 6 0 1 1-4-5.6V-18l-12 4Z" fill="#a855f7"/>`
+  },
+  {
+    id: 'sport',
+    re: /\b(badminton|tennis|football|soccer|ball|sport|swim|swimming|pool|cầu lông|bóng|bơi)\b/,
+    draw: () => `<circle cx="-8" cy="-4" r="12" fill="none" stroke="#16a34a" stroke-width="2.6"/><path d="M-8 8v12" stroke="#15803d" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="4" r="7" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>`
+  },
+  {
+    id: 'window',
+    re: /\b(window|cold|snow|cửa sổ|lạnh|tuyết)\b/,
+    draw: () => `<rect x="-18" y="-18" width="36" height="36" rx="4" fill="#bae6fd" stroke="#64748b" stroke-width="2.2"/><path d="M0 -18v36M-18 0h36" stroke="#ffffff" stroke-width="2.4"/>`
+  },
+  {
+    id: 'door',
+    re: /\b(door|gate|cửa|cổng)\b/,
+    draw: () => `<rect x="-13" y="-18" width="26" height="38" rx="3" fill="#9a3412" stroke="#78350f" stroke-width="2"/><circle cx="7" cy="2" r="2.2" fill="#fbbf24"/>`
+  },
+  {
+    id: 'sofa_bed',
+    re: /\b(sofa|couch|chair|bed|sleep|room|hotel|ghế|giường|ngủ|phòng|khách sạn)\b/,
+    draw: () => `<rect x="-22" y="-4" width="44" height="18" rx="5" fill="#6366f1"/><rect x="-18" y="-12" width="36" height="10" rx="4" fill="#818cf8"/><rect x="-24" y="0" width="6" height="16" rx="2" fill="#4f46e5"/><rect x="18" y="0" width="6" height="16" rx="2" fill="#4f46e5"/>`
+  },
+  {
+    id: 'kitchen',
+    re: /\b(kitchen|cook|cooking|stove|pan|pot|bếp|nấu ăn|nồi|chảo)\b/,
+    draw: () => `<rect x="-18" y="-2" width="36" height="18" rx="4" fill="#64748b"/><path d="M-22 2h44" stroke="#334155" stroke-width="3" stroke-linecap="round"/><path d="M-7 -12c0 3 3 3 3 6M2 -14c0 3 3 3 3 6M10 -11c0 3 3 3 3 6" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round" fill="none"/>`
+  },
+  {
+    id: 'shop_cafe',
+    re: /\b(shop|store|cafe|coffee shop|restaurant|market|bakery|cửa hàng|quán|nhà hàng|chợ|siêu thị)\b/,
+    draw: () => `<rect x="-18" y="-6" width="36" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/><path d="M-20 -6h40l-3 9h-34l-3-9Z" fill="#ea580c"/><rect x="-12" y="6" width="12" height="9" rx="1.5" fill="#bae6fd"/><rect x="4" y="6" width="8" height="12" rx="1" fill="#9a3412"/>`
+  },
+  {
+    id: 'bridge_river',
+    re: /\b(bridge|river|lake|beach|sea|ocean|coast|coastal|cầu|sông|hồ|biển|bờ biển)\b/,
+    draw: () => `<path d="M-22 10c8-4 14 4 22 0s14 4 22 0v8h-44Z" fill="#38bdf8"/><path d="M-20 8a20 16 0 0 1 40 0" stroke="#64748b" stroke-width="3.5" fill="none"/><path d="M-22 -2h44" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>`
+  },
+  {
+    id: 'clothes',
+    re: /\b(coat|jacket|shirt|dress|hat|cap|wear|wearing|clothes|áo|váy|mũ|nón|mặc)\b/,
+    draw: () => `<path d="M-16 -10l7-4h18l7 4-4 10-5-2v18h-18V-2l-5 2-4-10Z" fill="#6366f1"/><path d="M-6 -14a6 5 0 0 0 12 0" stroke="#ffffff" stroke-width="1.8" fill="none"/>`
+  },
+  {
+    id: 'pen_paper',
+    re: /\b(pen|pencil|write|writing|homework|exam|test|paper|bút|viết|bài tập|kiểm tra|giấy)\b/,
+    draw: () => `<rect x="-16" y="-14" width="24" height="30" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/><path d="M-10 -6h12M-10 0h12M-10 6h8" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/><path d="M8 10l12-20 4 3-12 20-5 2 1-5Z" fill="#f59e0b"/>`
+  },
+  {
+    id: 'house',
+    re: /\b(home|house|apartment|flat|nhà|căn hộ)\b/,
+    draw: () => `<path d="M-18 -2l18-14 18 14v20h-36V-2Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/><path d="M-21 0L0-17 21 0" stroke="#ef4444" stroke-width="3.6" stroke-linecap="round" fill="none"/><rect x="-5" y="4" width="10" height="14" rx="1.5" fill="#9a3412"/>`
+  },
+  {
+    id: 'office_bldg',
+    re: /\b(office|company|building|museum|school|university|văn phòng|công ty|bảo tàng|trường)\b/,
+    draw: () => `<rect x="-18" y="-18" width="36" height="36" rx="4" fill="#475569"/><rect x="-11" y="-11" width="8" height="8" rx="1" fill="#bae6fd"/><rect x="3" y="-11" width="8" height="8" rx="1" fill="#fde68a"/><rect x="-11" y="1" width="8" height="8" rx="1" fill="#bae6fd"/><rect x="3" y="1" width="8" height="8" rx="1" fill="#bae6fd"/>`
+  },
+  {
+    id: 'tree_mountain',
+    re: /\b(tree|park|garden|forest|mountain|hill|flower|cây|công viên|vườn|núi|hoa)\b/,
+    draw: () => `<path d="M-22 16L-6 -14 10 16Z" fill="#64748b"/><path d="M-6 16L10 -8 24 16Z" fill="#94a3b8"/><circle cx="14" cy="2" r="10" fill="#22c55e"/><rect x="12" y="10" width="4" height="8" fill="#78350f"/>`
+  },
+  {
+    id: 'money',
+    re: /\b(money|pay|price|dollar|euro|coin|expensive|cheap|shop|store|buy|tiền|mua|giá|cửa hàng)\b/,
+    draw: () => `<rect x="-20" y="-10" width="40" height="22" rx="4" fill="#22c55e"/><circle cx="0" cy="1" r="6" fill="#dcfce7"/><text x="0" y="4.5" text-anchor="middle" font-size="10" font-weight="800" fill="#15803d">$</text>`
+  },
+  {
+    id: 'key',
+    re: /\b(key|keys|lock|chìa khóa|khóa)\b/,
+    draw: () => `<circle cx="-10" cy="0" r="8" fill="none" stroke="#eab308" stroke-width="3.5"/><path d="M-2 0h22v6M12 0v5" stroke="#eab308" stroke-width="3" stroke-linecap="round" fill="none"/>`
+  },
+  {
+    id: 'letter_gift',
+    re: /\b(letter|card|envelope|mail|gift|present|birthday|thư|quà|sinh nhật)\b/,
+    draw: () => `<rect x="-18" y="-12" width="36" height="24" rx="4" fill="#ffffff" stroke="#ef4444" stroke-width="2"/><path d="M-18 -10L0 3 18-10" stroke="#ef4444" stroke-width="2" fill="none"/>`
+  },
+  {
+    id: 'medical',
+    re: /\b(hospital|doctor|nurse|medicine|sick|ill|toothache|headache|pain|bệnh viện|bác sĩ|y tá|ốm|đau|thuốc)\b/,
+    draw: () => `<rect x="-16" y="-16" width="32" height="32" rx="8" fill="#ffffff" stroke="#fecaca" stroke-width="2"/><path d="M0 -8v16M-8 0h16" stroke="#ef4444" stroke-width="4.5" stroke-linecap="round"/>`
+  },
+  {
+    id: 'cat',
+    re: /\b(cat|kitten|mèo)\b/,
+    draw: () => `<ellipse cx="2" cy="8" rx="15" ry="9" fill="#f97316"/><circle cx="-10" cy="-1" r="8" fill="#f97316"/><path d="M-16 -6l2-7 5 5M-8 -6l4-5 2 7" fill="#f97316"/><circle cx="-13" cy="-2" r="1.2" fill="#0f172a"/><circle cx="-7" cy="-2" r="1.2" fill="#0f172a"/>`
+  },
+  {
+    id: 'dog',
+    re: /\b(dog|puppy|chó)\b/,
+    draw: () => `<ellipse cx="2" cy="8" rx="16" ry="9" fill="#b45309"/><circle cx="-10" cy="-2" r="8.5" fill="#b45309"/><ellipse cx="-17" cy="0" rx="3" ry="6" fill="#78350f"/><circle cx="-12" cy="-3" r="1.2" fill="#0f172a"/>`
+  }
+];
+
+function detectAllProps(ctx) {
+  const matched = [];
+  for (const item of PROP_CATALOG) {
+    if (item.re.test(ctx)) {
+      matched.push(item);
+      if (matched.length >= 3) break;
+    }
+  }
+  return matched;
+}
+
+export function hasExampleVisual(bookId, unit) {
+  return Boolean(bookId && unit);
+}
+
+export function renderExampleVisual(bookId, unit, example) {
+  if (!example) return '';
+  const rawEn = String(example.en || '');
+  const cleanEn = rawEn.replace(/\*\*/g, '');
+  const enLow = cleanEn.toLowerCase();
+  const viLow = String(example.vi || '').toLowerCase();
+  const ctx = `${enLow} ${viLow}`;
+
+  const h = hashStr(cleanEn);
+  const shirt = SHIRT_PALETTES[h % SHIRT_PALETTES.length];
+  const shirt2 = SHIRT_PALETTES[(h + 2) % SHIRT_PALETTES.length];
+  const skin = SKIN_TONES[h % SKIN_TONES.length];
+  const hair = HAIR_COLORS[h % HAIR_COLORS.length];
+
+  const isPlural = /\b(we|they|our|friends|parents|visitors|students|people|children|kids|drivers|us|them|bạn bè|chúng tôi|họ|bố mẹ|trẻ em)\b/.test(ctx);
+  const isFemale = /\b(she|her|sister|mother|mom|girl|woman|nurse|lan|mai|mary|anna|lisa|sarah|chị|cô ấy|mẹ)\b/.test(ctx);
+  const isNeg = /\b(isn't|aren't|wasn't|weren't|don't|doesn't|didn't|never|no\s|not\s|không)\b/.test(ctx);
+
+  const bubble = extractBubbleText(example);
+  const bubbleW = Math.min(134, Math.max(72, bubble.length * 6.0 + 18));
+  const bubbleX = 240 - bubbleW - 10;
+  const tenseLabel = detectTenseBadge(unit, enLow);
+
+  const props = detectAllProps(ctx);
+
+  // Choose fitting atmospheric backdrop
+  let bg = '#f8fafc';
+  let decor = '';
+  if (/\b(rain|raining|umbrella|storm|mưa)\b/.test(ctx)) {
+    bg = '#64748b';
+    decor = `<path d="M24 22l-7 18M62 16l-7 18M104 24l-7 18M152 16l-7 18M198 26l-7 18M42 78l-7 18" stroke="#cbd5e1" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="round"/>`;
+  } else if (/\b(night|moon|star|evening|dark|tonight|tối|đêm)\b/.test(ctx)) {
+    bg = '#1e293b';
+    decor = `<circle cx="196" cy="44" r="11" fill="#fef08a"/><circle cx="144" cy="46" r="1.8" fill="#fff"/><circle cx="172" cy="30" r="1.5" fill="#fff"/>`;
+  } else if (/\b(ferry|boat|ship|swim|swimming|pool|beach|sea|water|phà|biển|bể bơi)\b/.test(ctx)) {
+    bg = '#e0f2fe';
+    decor = `<path d="M0 124c30-6 60 6 90 0s60 6 90 0 40 5 60 0v41H0Z" fill="#7dd3fc"/>`;
+  } else if (/\b(train|bus|car|street|road|traffic|drive|bike|đường|phố|tàu|xe)\b/.test(ctx)) {
+    bg = '#f1f5f9';
+    decor = `<rect x="0" y="128" width="240" height="37" fill="#94a3b8"/><path d="M16 146h28M64 146h28M112 146h28M160 146h28M208 146h20" stroke="#f8fafc" stroke-width="2.5" stroke-linecap="round"/>`;
+  } else if (/\b(few|little|many|much|plenty|lot|more|most|less|than|ít|nhiều|hơn)\b/.test(ctx) && !props.length) {
+    bg = '#faf5ff';
+    decor = `<rect x="146" y="114" width="16" height="30" rx="4" fill="#c4b5fd"/><rect x="168" y="96" width="16" height="48" rx="4" fill="#8b5cf6"/><rect x="190" y="78" width="16" height="66" rx="4" fill="#6366f1"/>`;
+  } else {
+    const bgs = ['#eff6ff', '#f5f3ff', '#ecfeff', '#fff7ed'];
+    bg = bgs[h % bgs.length];
+    decor = `<rect x="0" y="132" width="240" height="33" fill="rgba(148,163,184,0.14)"/>`;
+  }
+
+  // Render up to 3 detected objects in dedicated non-overlapping slots
+  const slots = [
+    { x: 158, y: 108, s: 1.0 },
+    { x: 204, y: 112, s: 0.85 },
+    { x: 118, y: 116, s: 0.78 }
+  ];
+  const propsSvg = props.map((p, idx) => {
+    const sl = slots[idx];
+    return `<g transform="translate(${sl.x},${sl.y}) scale(${sl.s})">${p.draw()}</g>`;
+  }).join('');
+
+  // Position character(s) cleanly on the left so they never collide with props
+  const charX = props.length >= 3 ? 42 : 60;
+  const chars = isPlural
+    ? drawPerson(charX - 14, 108, { shirt, skin, hair, female: isFemale, scale: 0.86, sad: isNeg }) +
+      drawPerson(charX + 20, 112, { shirt: shirt2, skin: SKIN_TONES[(h + 1) % SKIN_TONES.length], hair: HAIR_COLORS[(h + 1) % HAIR_COLORS.length], female: !isFemale, scale: 0.82, sad: isNeg })
+    : drawPerson(charX, 104, { shirt, skin, hair, female: isFemale, scale: 0.96, sad: isNeg });
+
+  return `
+    <div class="example-scene-wrap" aria-hidden="true">
+      <svg class="example-scene-svg" viewBox="0 0 240 165" xmlns="http://www.w3.org/2000/svg">
+        <rect width="240" height="165" rx="14" fill="${bg}"/>
+        ${decor}
+        ${chars}
+        ${propsSvg}
+        ${timelinePill(tenseLabel)}
+        ${speechBubble(bubble, bubbleX, 10, bubbleW)}
+      </svg>
+    </div>
+  `;
+}

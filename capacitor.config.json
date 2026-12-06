@@ -1,0 +1,13 @@
+{
+  "appId": "com.grammarstudio.app",
+  "appName": "English Grammar Studio",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "PushNotifications": {
+      "presentationOptions": ["badge", "sound", "alert"]
+    }
+  }
+}

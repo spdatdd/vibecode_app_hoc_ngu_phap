@@ -1,0 +1,363 @@
+import {
+  STORAGE_KEY,
+  THEME_KEY,
+  state,
+  setDB,
+  saveSettings,
+  getBook,
+  unitKey
+} from './state.js';
+import { speakText } from './utils.js?v=3';
+import { initNativeBridge, requestPushPermission } from './native.js?v=2';
+import { initThreeSpatial } from './three-spatial.js?v=3';
+import {
+  UNITS_BATCH_SIZE,
+  renderHome,
+  renderBookUnits,
+  renderUnitGridOnly,
+  appendMoreUnits,
+  setupUnitInfiniteScroll,
+  disconnectUnitInfiniteScroll
+} from './views/home.js?v=5';
+import { renderLesson } from './views/lesson.js?v=9';
+import {
+  renderQuiz,
+  setQuizOption as quizSetOption,
+  setQuizBlank,
+  submitQuiz as quizSubmit
+} from './views/quiz.js?v=3';
+import { renderSubmenu, renderReview, renderProgressView } from './views/submenu.js?v=3';
+import { renderSettings } from './views/settings.js?v=5';
+
+function updateWrongBadge() {
+  const count = Object.keys(state.progress.wrong).length;
+  const el = document.getElementById('navWrongCount');
+  if (el) {
+    el.textContent = count;
+    el.classList.toggle('zero', count === 0);
+  }
+  const tabEl = document.getElementById('tabWrongCount');
+  if (tabEl) {
+    tabEl.textContent = count;
+    tabEl.classList.toggle('zero', count === 0);
+  }
+}
+
+function saveProgress() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+  updateWrongBadge();
+}
+
+function applyTheme(theme) {
+  state.theme = theme;
+  document.documentElement.setAttribute('data-theme', theme);
+  const btn = document.getElementById('themeToggleBtn');
+  if (btn) btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+  try {
+    localStorage.setItem(THEME_KEY, theme);
+  } catch (e) {}
+  if (window.ThreeSpatial) window.ThreeSpatial.setTheme(theme);
+}
+
+function toggleTheme() {
+  applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+}
+
+function updateActiveNav() {
+  const isHome = state.view === 'home' || state.view === 'book' || state.view === 'lesson' || state.view === 'quiz';
+  const isSubmenu = state.view === 'submenu' || state.view === 'review' || state.view === 'progress';
+  const isSettings = state.view === 'settings';
+
+  const navHome = document.getElementById('navBtnHome');
+  const navSubmenu = document.getElementById('navBtnSubmenu');
+  const navSettings = document.getElementById('navBtnSettings');
+  if (navHome) navHome.classList.toggle('btn-active-pill', isHome);
+  if (navSubmenu) navSubmenu.classList.toggle('btn-active-pill', isSubmenu);
+  if (navSettings) navSettings.classList.toggle('btn-active-pill', isSettings);
+
+  const tabHome = document.getElementById('tabHome');
+  const tabSubmenu = document.getElementById('tabSubmenu');
+  const tabSettings = document.getElementById('tabSettings');
+  if (tabHome) tabHome.classList.toggle('active', isHome);
+  if (tabSubmenu) tabSubmenu.classList.toggle('active', isSubmenu);
+  if (tabSettings) tabSettings.classList.toggle('active', isSettings);
+}
+
+function render() {
+  disconnectUnitInfiniteScroll();
+  updateWrongBadge();
+  updateActiveNav();
+  const app = document.getElementById('app');
+  if (!app) return;
+
+  if (state.view === 'home') app.innerHTML = renderHome();
+  else if (state.view === 'book') app.innerHTML = renderBookUnits();
+  else if (state.view === 'lesson') app.innerHTML = renderLesson() || renderBookUnits();
+  else if (state.view === 'quiz') app.innerHTML = renderQuiz() || renderLesson() || renderHome();
+  else if (state.view === 'submenu') app.innerHTML = renderSubmenu();
+  else if (state.view === 'review') app.innerHTML = renderReview();
+  else if (state.view === 'progress') app.innerHTML = renderProgressView();
+  else if (state.view === 'settings') app.innerHTML = renderSettings();
+
+  if (state.view === 'book') {
+    setupUnitInfiniteScroll();
+  }
+  if (state.view === 'home' && state.settings.enable3d && window.ThreeSpatial) {
+    window.ThreeSpatial.mountHeroOrb();
+  }
+}
+
+function goHome() {
+  state.view = 'home';
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function goSubmenu() {
+  state.view = 'submenu';
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function goSettings() {
+  state.view = 'settings';
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function goReview() {
+  state.view = 'review';
+  state.reviewAnswers = {};
+  state.reviewChecked = {};
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function openProgressModal() {
+  state.view = 'progress';
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function openLesson(bookId, unitNum) {
+  state.bookId = bookId;
+  state.activeUnitNum = unitNum;
+  state.view = 'lesson';
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function openQuiz(bookId, unitNum) {
+  state.bookId = bookId;
+  state.activeUnitNum = unitNum;
+  state.view = 'quiz';
+  state.quizAnswers = {};
+  state.quizSubmitted = false;
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function startRandomQuiz() {
+  const book = getBook();
+  if (!book) return;
+  const quizUnits = book.units.filter(u => Array.isArray(u.bai_tap) && u.bai_tap.length > 0);
+  if (!quizUnits.length) {
+    alert('Bộ sách hiện tại chưa có bài tập trắc nghiệm.');
+    return;
+  }
+  const picked = quizUnits[Math.floor(Math.random() * quizUnits.length)];
+  openQuiz(book.id, picked.unit_number);
+}
+
+function openBook(id) {
+  state.bookId = id;
+  state.topicFilter = 'all';
+  state.unitLimit = UNITS_BATCH_SIZE;
+  state.view = 'book';
+  render();
+  if (window.ThreeSpatial) window.ThreeSpatial.setBook(id);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function switchBook(id) {
+  openBook(id);
+}
+
+function toggleLearned(bookId, unitNum) {
+  const k = unitKey(bookId, unitNum);
+  const cur = state.progress.units[k] || {};
+  state.progress.units[k] = { ...cur, learned: !cur.learned, updatedAt: Date.now() };
+  saveProgress();
+  render();
+}
+
+let searchTimer = null;
+function debouncedSearch(val) {
+  state.search = val;
+  if (searchTimer) clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => {
+    renderUnitGridOnly(true);
+  }, 110);
+}
+
+function setQuizOption(key, val, btnEl) {
+  quizSetOption(key, val, btnEl, render);
+}
+
+function submitQuiz() {
+  quizSubmit(() => {
+    saveProgress();
+    render();
+  });
+}
+
+function setReviewOption(key, val, btnEl) {
+  state.reviewAnswers[key] = val;
+  if (btnEl && btnEl.parentElement) {
+    const siblings = btnEl.parentElement.querySelectorAll('.option-btn');
+    for (let i = 0; i < siblings.length; i++) siblings[i].classList.remove('selected');
+    btnEl.classList.add('selected');
+    return;
+  }
+  render();
+}
+
+function setReviewBlank(key, idx, val, total) {
+  const arr = Array.isArray(state.reviewAnswers[key]) ? [...state.reviewAnswers[key]] : Array(total).fill('');
+  arr[idx] = val;
+  state.reviewAnswers[key] = total === 1 ? arr[0] : arr;
+}
+
+function checkReviewItem(key) {
+  state.reviewChecked[key] = true;
+  render();
+}
+
+function removeWrongItem(key) {
+  delete state.progress.wrong[key];
+  delete state.reviewAnswers[key];
+  delete state.reviewChecked[key];
+  saveProgress();
+  render();
+}
+
+function exportProgress() {
+  const blob = new Blob([JSON.stringify(state.progress, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'grammar-progress.json';
+  a.click();
+}
+
+function resetProgress() {
+  if (!confirm('Bạn có chắc muốn xóa toàn bộ tiến độ học tập và danh sách câu sai?')) return;
+  state.progress = { units: {}, wrong: {}, history: [] };
+  saveProgress();
+  render();
+}
+
+function toggle3dEnabled() {
+  state.settings.enable3d = !state.settings.enable3d;
+  saveSettings();
+  const bgCanvas = document.getElementById('three-bg');
+  if (bgCanvas) bgCanvas.style.display = state.settings.enable3d ? 'block' : 'none';
+  if (window.ThreeSpatial) window.ThreeSpatial.setEnabled(state.settings.enable3d);
+  render();
+}
+
+function setSpeechRate(rate) {
+  state.settings.speechRate = Number(rate) || 0.95;
+  saveSettings();
+  render();
+}
+
+function setSpeechVoice(voiceId) {
+  state.settings.speechVoice = voiceId || '';
+  saveSettings();
+  render();
+}
+
+function handlePushNavigate(bookId, unitNum, mode) {
+  if (mode === 'quiz') openQuiz(bookId, unitNum);
+  else openLesson(bookId, unitNum);
+}
+
+async function enablePushNotifications() {
+  await requestPushPermission({
+    onNavigate: handlePushNavigate,
+    onStatusChange: () => {
+      if (state.view === 'settings') render();
+    }
+  });
+}
+
+// Expose actions for inline event handlers and easy console debugging
+Object.assign(window, {
+  state,
+  render,
+  goHome,
+  goSubmenu,
+  goSettings,
+  goReview,
+  openProgressModal,
+  openLesson,
+  openQuiz,
+  openBook,
+  startRandomQuiz,
+  switchBook,
+  toggleLearned,
+  toggleTheme,
+  debouncedSearch,
+  renderUnitGridOnly,
+  appendMoreUnits,
+  setQuizOption,
+  setQuizBlank,
+  submitQuiz,
+  setReviewOption,
+  setReviewBlank,
+  checkReviewItem,
+  removeWrongItem,
+  exportProgress,
+  resetProgress,
+  toggle3dEnabled,
+  setSpeechRate,
+  setSpeechVoice,
+  enablePushNotifications,
+  speakText
+});
+
+async function bootstrap() {
+  applyTheme(state.theme);
+  const app = document.getElementById('app');
+  if (app) {
+    app.innerHTML = '<div class="empty-state glass">Đang tải dữ liệu ngữ pháp...</div>';
+  }
+
+  try {
+    const res = await fetch('./src/data/grammar-db.json');
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const db = await res.json();
+    setDB(db);
+    initThreeSpatial();
+    initNativeBridge({
+      onNavigate: handlePushNavigate,
+      onStatusChange: () => {
+        if (state.view === 'settings') render();
+      }
+    });
+    render();
+  } catch (err) {
+    if (app) {
+      app.innerHTML = `
+        <div class="empty-state glass">
+          <div style="font-size:2rem;margin-bottom:8px;">⚠️</div>
+          <div style="font-weight:700;color:var(--text);">Không thể tải dữ liệu ngữ pháp</div>
+          <p>Vui lòng mở ứng dụng thông qua local server (chạy <code>start-server.bat</code> và truy cập <code>http://localhost:8765/grammar-app.html</code>).</p>
+          <div style="font-size:0.82rem;opacity:0.8;">Chi tiết: ${err.message}</div>
+        </div>
+      `;
+    }
+  }
+}
+
+bootstrap();

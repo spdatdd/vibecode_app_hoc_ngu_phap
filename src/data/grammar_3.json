@@ -1,0 +1,1223 @@
+[
+  {
+    "unit_number": 1,
+    "title": "Present continuous and present simple: state verbs and performatives",
+    "nhom_chu_diem": "Tenses",
+    "cac_diem_ngu_phap_chinh": [
+      "Một số động từ chỉ trạng thái (`attract`, `like`, `look`, `love`, `sound`) có thể dùng ở thì hiện tại tiếp diễn để nhấn mạnh tình huống mang tính tạm thời hoặc diễn ra quanh hiện tại; tuy nhiên các động từ như `believe`, `consist of`, `doubt`, `own` hiếm khi dùng ở dạng tiếp diễn.",
+      "Nhiều động từ (`appear`, `expect`, `feel`, `fit`, `have`, `imagine`, `look`, `measure`, `see`, `think`, `weigh`) mang nghĩa trạng thái thì dùng thì đơn, còn khi mang nghĩa hành động thì dùng thì đơn hoặc tiếp diễn tùy ngữ cảnh (ví dụ `doesn't appear` = có vẻ vs `is appearing` = đang tham gia biểu diễn).",
+      "Với động từ chỉ trạng thái tinh thần (`find`, `realise`, `regret`, `think`, `understand`), thì hiện tại tiếp diễn nhấn mạnh suy nghĩ mới hình thành hoặc chưa chắc chắn; riêng `consider` nghĩa là 'cân nhắc kỹ' thường dùng ở dạng tiếp diễn, còn `agree`, `believe`, `conclude`, `know`, `prefer` hiếm khi chia tiếp diễn.",
+      "Động từ thực hiện hành động ngay khi nói — performatives (`suggest`, `request`, `apologise`, `admit`, `promise`, `warn`, v.v.) thường dùng ở thì hiện tại đơn trong câu khẳng định.",
+      "Trong câu phủ định, các động từ như `apologise`, `deny`, `guarantee`, `promise`, `suggest` có thể dùng hiện tại đơn hoặc hiện tại tiếp diễn với nghĩa tương đương; có thể thêm động từ khuyết thiếu (`would advise`, `must beg`) để câu nói lịch sự hoặc dè dặt hơn."
+    ]
+  },
+  {
+    "unit_number": 2,
+    "title": "Using present continuous and present simple",
+    "nhom_chu_diem": "Tenses",
+    "cac_diem_ngu_phap_chinh": [
+      "Khi kể chuyện hoặc kể chuyện cười trong văn nói thân mật, hiện tại đơn dùng cho chuỗi sự kiện chính còn hiện tại tiếp diễn dùng cho sự kiện nền kéo dài để tạo cảm giác sống động như đang xảy ra; hiện tại đơn cũng dùng sau các thì quá khứ cùng `suddenly` hoặc `all of a sudden` để làm nổi bật biến cố.",
+      "Trong bình luận trực tiếp (ví dụ thể thao), dùng hiện tại đơn cho hành động diễn ra tức thời và hiện tại tiếp diễn cho hành động kéo dài song song với lời tường thuật.",
+      "Dùng hiện tại đơn với các cụm dẫn nguồn tin đã nghe, đọc hoặc thấy như `It says here`, `I hear`, `I gather`, `I see`, `I understand`, `They say`, `(Someone) tells me` (cũng có thể dùng thì quá khứ).",
+      "Tiêu đề báo chí thường dùng hiện tại đơn cho sự kiện vừa xảy ra; ngoài ra hiện tại đơn cũng dùng để tóm tắt nội dung sách, phim, báo chí.",
+      "Dùng hiện tại tiếp diễn (hoặc quá khứ tiếp diễn) với `always`, `constantly`, `continually`, `forever` để nhấn mạnh hành động lặp đi lặp lại mang tính đặc trưng, thường kèm thái độ phàn nàn hoặc khen ngợi.",
+      "Hiện tại tiếp diễn cũng diễn tả một hoạt động thường xuyên xảy ra vào một thời điểm xác định (ví dụ `At eight o'clock I'm usually driving to work`)."
+    ]
+  },
+  {
+    "unit_number": 3,
+    "title": "Past simple and present perfect",
+    "nhom_chu_diem": "Tenses",
+    "cac_diem_ngu_phap_chinh": [
+      "Với các cụm thời gian chỉ hiện tại như `this morning / week / month`, `today`: dùng quá khứ đơn nếu xem khoảng thời gian đó đã kết thúc, và dùng hiện tại hoàn thành nếu khoảng thời gian đó vẫn còn tiếp diễn tới lúc nói.",
+      "Trong câu có mệnh đề thời gian với `since`, thường dùng quá khứ đơn trong mệnh đề `since` (chỉ mốc quá khứ) và hiện tại hoàn thành ở mệnh đề chính; nhưng nếu cả hai tình huống đều kéo dài đến hiện tại thì dùng hiện tại hoàn thành ở cả mệnh đề `since`.",
+      "Trong mệnh đề thời gian mở đầu bằng `after`, `when`, `until`, `as soon as`, `once`, `by the time`, `the minute / second / moment`: dùng quá khứ đơn (hoặc quá khứ hoàn thành) cho sự kiện quá khứ, và dùng hiện tại hoàn thành (hoặc hiện tại đơn) để nói về sự kiện tương lai.",
+      "Trong bản tin thời sự, sự kiện mới thường được giới thiệu bằng hiện tại hoàn thành, sau đó chuyển sang quá khứ đơn hoặc các thì quá khứ khác để cung cấp chi tiết.",
+      "Sau cấu trúc `It / This / That is / will be the first time ...` dùng hiện tại hoàn thành ở mệnh đề theo sau; còn sau `It / This / That was the first time ...` thì dùng quá khứ hoàn thành."
+    ]
+  },
+  {
+    "unit_number": 4,
+    "title": "Past continuous and past simple",
+    "nhom_chu_diem": "Tenses",
+    "cac_diem_ngu_phap_chinh": [
+      "Với hai hành động diễn ra trong cùng một khoảng thời gian quá khứ, có thể dùng quá khứ tiếp diễn hoặc quá khứ đơn cho cả hai; quá khứ tiếp diễn nhấn mạnh tính chất đang diễn ra, còn quá khứ đơn nhấn mạnh tính hoàn thành. Hai hành động nối tiếp nhau đã hoàn tất phải dùng quá khứ đơn cho cả hai.",
+      "Hành động lặp lại trong quá khứ thường dùng quá khứ đơn; tuy nhiên có thể dùng quá khứ tiếp diễn (nhất là trong văn nói) để nhấn mạnh chuỗi hành động lặp lại mang tính tạm thời hoặc xảy ra nhiều một cách đáng ngạc nhiên.",
+      "Trong tường thuật, dùng quá khứ tiếp diễn cho bối cảnh/tình huống đang diễn ra và quá khứ đơn cho sự kiện đơn lẻ hoàn chỉnh xảy ra chen vào hoặc cắt ngang.",
+      "Dùng quá khứ tiếp diễn hoặc quá khứ đơn (cũng có thể dùng quá khứ hoàn thành) với các động từ chỉ dự định (`mean`, `consider`, `expect`, `hope`, `intend`, `plan`, `think`, `want`) để nói về việc từng định làm nhưng đã không làm.",
+      "Các động từ chỉ dự định trên (trừ `mean`) cùng `wonder about` dùng ở quá khứ tiếp diễn để nói về dự định tương lai với mức độ chắc chắn thấp hơn so với hiện tại tiếp diễn."
+    ]
+  },
+  {
+    "unit_number": 5,
+    "title": "Past perfect and past simple",
+    "nhom_chu_diem": "Tenses",
+    "cac_diem_ngu_phap_chinh": [
+      "Khi kể chuỗi sự kiện quá khứ theo đúng trình tự thời gian thì dùng quá khứ đơn; khi nhắc lại một sự kiện xảy ra trước mốc sự kiện vừa đề cập (đảo trình tự) thì dùng quá khứ hoàn thành.",
+      "Khi ngữ cảnh đã xác lập rõ là đang nói về thời điểm trước một mốc quá khứ khác, không nhất thiết phải tiếp tục chia quá khứ hoàn thành cho mọi động từ tiếp theo mà có thể chuyển về quá khứ đơn.",
+      "Nếu thứ tự trước-sau giữa các sự kiện quá khứ đã rõ ràng nhờ liên từ hay từ chỉ thời gian (như `after`, `earlier`), có thể dùng quá khứ hoàn thành hoặc quá khứ đơn tương đương nhau.",
+      "Khi tường thuật lại lời nói hoặc suy nghĩ ban đầu ở thì hiện tại hoàn thành thì bắt buộc lùi về quá khứ hoàn thành; nếu lời nói ban đầu ở thì quá khứ đơn thì có thể giữ quá khứ đơn hoặc lùi về quá khứ hoàn thành.",
+      "Với các động từ chỉ dự định không thành trong quá khứ hoặc hiện tại/tương lai (như `hope`, `plan`), có thể dùng quá khứ hoàn thành, quá khứ đơn, quá khứ tiếp diễn hoặc quá khứ hoàn thành tiếp diễn."
+    ]
+  },
+  {
+    "unit_number": 6,
+    "title": "Present perfect continuous and present perfect",
+    "nhom_chu_diem": "Tenses",
+    "cac_diem_ngu_phap_chinh": [
+      "Hiện tại hoàn thành tiếp diễn diễn tả hoạt động diễn ra liên tục đến gần đây hoặc đến hiện tại (và có thể tiếp tục), thường đi kèm cụm từ chỉ thời lượng; không dùng thì này với động từ chỉ trạng thái bất biến (`belong`, `know`, `like`, `understand`). Với tình huống chung kéo dài đến hiện tại, có thể dùng cả hai thì.",
+      "Khi nói về hành động vừa kết thúc còn thấy rõ kết quả, dùng hiện tại hoàn thành tiếp diễn cho hoạt động kéo dài hoặc lặp lại, và dùng hiện tại hoàn thành cho hành động tức thời; thì tiếp diễn cũng dùng để suy luận từ dấu hiệu quan sát được (thường để phàn nàn, phê bình).",
+      "Khi nhấn mạnh *kết quả* (con số, số lượng cụ thể) bắt buộc dùng hiện tại hoàn thành; khi nhấn mạnh *quá trình* có thể dùng cả hai thì.",
+      "Hiện tại hoàn thành tiếp diễn nhấn mạnh hành động đang tiếp diễn hoặc lặp đi lặp lại nhiều lần, trong khi hiện tại hoàn thành gợi ý hành động chỉ xảy ra một lần hoặc số lần xác định."
+    ]
+  },
+  {
+    "unit_number": 7,
+    "title": "Past perfect continuous, past perfect and past continuous",
+    "nhom_chu_diem": "Tenses",
+    "cac_diem_ngu_phap_chinh": [
+      "Quá khứ hoàn thành tiếp diễn diễn tả hành động đang diễn ra ngay trước hoặc cho tới một mốc quá khứ, còn quá khứ hoàn thành diễn tả hành động đã hoàn tất trước mốc quá khứ đó; đôi khi cả hai có nghĩa tương đương.",
+      "Khi nói rõ *bao nhiêu lần* một sự kiện xảy ra trong khoảng thời gian trước một mốc quá khứ, bắt buộc dùng quá khứ hoàn thành, không dùng quá khứ hoàn thành tiếp diễn.",
+      "Quá khứ hoàn thành tiếp diễn dùng cho hoạt động diễn ra trước một mốc quá khứ và: (i) dừng tại mốc đó, (ii) tiếp tục vượt qua mốc đó, hoặc (iii) vừa dứt ngay trước mốc đó; nếu không quan tâm đến thời lượng kéo dài thì dùng quá khứ tiếp diễn.",
+      "Không dùng thì tiếp diễn cho động từ chỉ trạng thái (`own`, v.v.): dù nhấn mạnh độ dài thời gian tính đến một mốc quá khứ, vẫn phải dùng quá khứ hoàn thành.",
+      "Quá khứ hoàn thành tiếp diễn chủ yếu xuất hiện trong văn viết (như báo chí) và ít phổ biến hơn trong văn nói."
+    ]
+  },
+  {
+    "unit_number": 8,
+    "title": "Present and past time: review",
+    "nhom_chu_diem": "Tenses",
+    "cac_diem_ngu_phap_chinh": [
+      "Các thì tiếp diễn (`present/past continuous`) tập trung vào bản thân hoạt động đang diễn ra trước và tại một mốc thời gian, còn các thì đơn (`present/past simple`) dùng cho tình huống chung, thói quen, chân lý và sự kiện hoàn tất trong quá khứ.",
+      "Động từ chỉ trạng thái thường chia ở thì đơn, nhưng vẫn có thể chia ở thì tiếp diễn khi mô tả sự thay đổi hoặc diễn tiến (`was intending`, `am understanding`).",
+      "Các thì hoàn thành (`present/past perfect`) nhìn một sự kiện từ góc độ của một thời điểm sau đó: hiện tại hoàn thành gắn kết quá khứ với hiện tại (không nhất thiết hành động phải kéo dài tới hiện tại), còn quá khứ hoàn thành định vị một sự kiện trước một mốc quá khứ khác.",
+      "Kết hợp hoàn thành và tiếp diễn (`present/past perfect continuous`) diễn tả hoạt động đang tiến triển hoặc vừa kết thúc để lại dấu hiệu quan sát được tại thời điểm hiện tại (với hiện tại hoàn thành tiếp diễn) hoặc tại một mốc quá khứ (với quá khứ hoàn thành tiếp diễn)."
+    ]
+  },
+  {
+    "unit_number": 9,
+    "title": "Will and be going to",
+    "nhom_chu_diem": "The future",
+    "cac_diem_ngu_phap_chinh": [
+      "Cả `will` và `be going to` đều dùng để nói về kế hoạch hoặc điều có khả năng xảy ra trong tương lai, trong đó `be going to` thường được ưa dùng hơn trong ngữ cảnh thân mật.",
+      "Về dự đoán: dùng `will` cho dự đoán dựa trên quan điểm hoặc kinh nghiệm cá nhân; dùng `be going to` khi có bằng chứng rõ ràng ở hiện tại.",
+      "Dùng `will` kèm các động từ/cụm dự đoán (`I bet`, `I expect`, `I hope`, `I imagine`, `I reckon`, `I think`, `I wonder`, `I'm sure`) và trong câu hỏi với `think`/`reckon`; trong văn nói thân mật cũng có thể dùng `be going to`.",
+      "Dùng `will` cho quyết định tại thời điểm nói và `be going to` cho quyết định đã có từ trước; tuy nhiên trong văn phong trang trọng, `will` được dùng cho các sự kiện đã lên lịch trình chi tiết.",
+      "Trong câu điều kiện `if`: dùng `be going to` nếu hành động ở mệnh đề chính không phụ thuộc vào mệnh đề `if`; còn nếu mệnh đề chính diễn tả lời đề nghị, yêu cầu, lời hứa, khả năng hoặc hệ quả logic thì dùng `will`, không dùng `be going to`."
+    ]
+  },
+  {
+    "unit_number": 10,
+    "title": "Present simple and present continuous for the future",
+    "nhom_chu_diem": "The future",
+    "cac_diem_ngu_phap_chinh": [
+      "Hiện tại đơn dùng cho sự kiện tương lai thuộc lịch trình, thời gian biểu cố định khó thay đổi; tránh dùng hiện tại đơn cho kế hoạch ít trang trọng hoặc dự đoán (thay bằng `will`, `be going to` hoặc hiện tại tiếp diễn).",
+      "Dùng hiện tại đơn (không dùng `will`) mang nghĩa tương lai trong: mệnh đề thời gian (`after`, `as soon as`, `before`, `by the time`, `when`, `while`, `until`), mệnh đề điều kiện có thật (`if`, `in case`, `provided`, `unless`), và câu hỏi giả định tương lai mở đầu bằng `suppose`, `supposing`, `what if`.",
+      "Hiện tại tiếp diễn dùng tương tự `be going to` cho dự định tương lai chắc chắn (dù chưa cần sắp xếp xong); nhưng không dùng cho dự đoán nằm ngoài tầm kiểm soát hay tình huống tương lai lâu dài, cố định.",
+      "Người nói thường tránh cụm `be going to + go / come` và thay bằng hiện tại tiếp diễn `am going` / `are coming`."
+    ]
+  },
+  {
+    "unit_number": 11,
+    "title": "Future continuous, future perfect and future perfect continuous",
+    "nhom_chu_diem": "The future",
+    "cac_diem_ngu_phap_chinh": [
+      "Tương lai tiếp diễn (`will be + -ing`) diễn tả: (i) hành động dự đoán bắt đầu trước và tiếp tục qua một mốc tương lai, hoặc (ii) hành động thuộc lịch trình/chuỗi sự kiện thường lệ; có thể thay cho hiện tại tiếp diễn khi nói về lịch trình nhưng không thay thế được khi nói về sự việc không nằm trong lịch trình.",
+      "Dùng tương lai tiếp diễn thay cho `will` khi muốn hỏi thăm kế hoạch một cách lịch sự mà không hàm ý mời mọc hay yêu cầu (ví dụ `Will you be staying...?` vs `Will you stay...?`).",
+      "Tương lai hoàn thành (`will have + P2`) diễn tả hành động hoàn tất trước một mốc tương lai (đôi khi dùng để nói lịch sự trong ngữ cảnh trang trọng); tương lai hoàn thành tiếp diễn (`will have been + -ing`) nhấn mạnh thời lượng của hành động đang diễn ra tính đến một mốc tương lai, cả hai thường đi kèm mốc thời gian tương lai.",
+      "Cả ba thì (`will be doing`, `will have done`, `will have been doing`) còn dùng để suy đoán điều đang diễn ra hoặc đã xảy ra ở hiện tại; riêng `will have been doing` có thể suy đoán điều từng diễn ra ở một mốc quá khứ."
+    ]
+  },
+  {
+    "unit_number": 12,
+    "title": "Be to + infinitive; be about to + infinitive",
+    "nhom_chu_diem": "The future",
+    "cac_diem_ngu_phap_chinh": [
+      "`Be to + infinitive` phổ biến trong bản tin để nói về sự kiện sắp xảy ra, hoặc diễn đạt lịch trình chính thức, chỉ thị, mệnh lệnh (dạng bị động giúp mệnh lệnh khách quan hơn); chỉ dùng cho sự kiện tương lai mà con người kiểm soát được.",
+      "Khi nói về tương lai nhìn từ quá khứ (`was / were to + infinitive`), cấu trúc này dùng để kể điều đã xảy ra với ai đó bất kể họ có kiểm soát được sự việc hay không.",
+      "Trong mệnh đề `if`, `be to + infinitive` diễn tả điều phải làm trước ở mệnh đề chính để kết quả ở mệnh đề `if` xảy ra (đảo ngược quan hệ nhân-quả so với khi dùng hiện tại đơn trong mệnh đề `if`).",
+      "`Be about to + infinitive` dùng chủ yếu trong hội thoại để nói một việc sắp sửa xảy ra ngay tức thì (hoặc `was/were about to` khi nhìn từ quá khứ)."
+    ]
+  },
+  {
+    "unit_number": 13,
+    "title": "Other ways of talking about the future",
+    "nhom_chu_diem": "The future",
+    "cac_diem_ngu_phap_chinh": [
+      "Các cụm `be on the verge of / brink of / point of (+ -ing / noun)` mang nghĩa tương tự `be about to` (sắp xảy ra); trong đó `on the brink of` thường chỉ sự việc quan trọng, gay cấn hoặc rất tệ.",
+      "`Be due to (+ V)` chỉ việc dự kiến xảy ra theo lịch; `be sure / bound to (+ V)` chỉ điều chắc chắn/có khả năng cao sẽ xảy ra (có thể đi với `There is/are`); `be set to (+ V)` chỉ điều đã sẵn sàng xảy ra. Lưu ý `due to + noun` dùng để chỉ nguyên nhân, không chỉ tương lai.",
+      "Nhiều động từ đi với `to-infinitive` diễn tả ý định tương lai (`aim`, `agree`, `expect`, `hope`, `intend`, `mean`, `plan`, `promise`, `propose`, `resolve`, `undertake`, `want`), một số có thể chia cả hiện tại đơn lẫn hiện tại tiếp diễn; riêng `be looking + to-infinitive` phổ biến trong văn nói và báo chí.",
+      "Khi các cụm và động từ ở mục trên chia ở thì quá khứ, chúng diễn tả tương lai nhìn từ một thời điểm trong quá khứ.",
+      "`Shall` / `shan't` đôi khi thay cho `will` / `won't` với chủ ngữ `I` và `we` (nhưng `will`/'ll phổ biến hơn); `shall` với các chủ ngữ khác chỉ xuất hiện trong quy định trang trọng hoặc văn phong cổ."
+    ]
+  },
+  {
+    "unit_number": 14,
+    "title": "The future seen from the past",
+    "nhom_chu_diem": "The future",
+    "cac_diem_ngu_phap_chinh": [
+      "Để diễn đạt một sự kiện từng là tương lai tại một thời điểm trong quá khứ (thường gặp trong câu tường thuật), ta chuyển các dạng tương lai về dạng quá khứ tương ứng: `will` → `would`, `am/is/are going to` → `was/were going to`, hiện tại tiếp diễn → quá khứ tiếp diễn, `will be + -ing` → `would be + -ing`, `will have + P2` → `would have + P2`, `is/are to` → `was/were to`, `is/are about to` → `was/were about to`.",
+      "Nếu sự kiện nhìn từ quá khứ đó vẫn còn nằm ở tương lai đối với người nói hiện tại thì có thể dùng cả dạng hiện tại lẫn dạng quá khứ.",
+      "Đôi khi từ bản thân dạng quá khứ tiếp diễn không thể biết chắc hành động đã thực sự diễn ra hay chưa mà phải dựa vào ngữ cảnh đi kèm.",
+      "Dùng `was / were to + infinitive` cho sự việc thực tế đã xảy ra, còn `was / were to have + past participle` cho sự việc từng được kỳ vọng nhưng đã không xảy ra; trong ngữ cảnh thân mật hơn, thường dùng `be supposed to`."
+    ]
+  },
+  {
+    "unit_number": 15,
+    "title": "Can, could, be able to and be allowed to",
+    "nhom_chu_diem": "Modals and semi-modals",
+    "cac_diem_ngu_phap_chinh": [
+      "Tránh dùng `be able to` thay cho `can/could` khi: nói về việc đang làm ngay lúc nói, đứng trước động từ bị động, hoặc mang nghĩa 'biết cách làm gì' (`Can you cook?`).",
+      "Với năng lực trong quá khứ: dùng `was/were able to` (không dùng `could`) cho một thành tựu đơn lẻ; dùng `could` hoặc `was/were able to` cho năng lực chung. Tuy nhiên, `could` tự nhiên hơn trong câu phủ định, với động từ giác quan/tư duy, sau `the only thing/place/time`, `all`, và cùng `almost`, `hardly`, `just`, `nearly`.",
+      "Về khả năng xảy ra: dùng `could` (không dùng `can`) cho khả năng lý thuyết, dùng `can` cho điều có thể và thực tế vẫn xảy ra; dạng phủ định dùng `can't` (không dùng `couldn't`) cho điều bất khả thi về mặt lý thuyết hoặc thực tế.",
+      "Với sự việc tương lai: `can` chỉ khả năng rất thực tế, còn `could` gợi ý ít chắc chắn hơn hoặc còn nghi ngờ.",
+      "Về sự cho phép trong quá khứ: dùng `could` hoặc `was/were allowed to` cho sự cho phép chung; chỉ dùng `was/were allowed to` (không dùng `could`) cho sự cho phép ở một tình huống cụ thể; trong câu phủ định có thể dùng cả `couldn't` và `wasn't/weren't allowed to`."
+    ]
+  },
+  {
+    "unit_number": 16,
+    "title": "Will, would and used to",
+    "nhom_chu_diem": "Modals and semi-modals",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `will` (hiện tại) và `would` (quá khứ) cho hành vi đặc trưng, thói quen hoặc sự thật luôn đúng (không dùng cho một dịp đơn lẻ); nhưng `will not (won't)` và `would not (wouldn't)` dùng được cho cả thói quen lẫn từ chối trong tình huống cụ thể.",
+      "Trong văn nói, nhấn mạnh trọng âm vào `will` hoặc `would` để phê bình thói quen của người khác, hoặc dùng `will` để tỏ ý không đồng tình với việc họ đã làm.",
+      "Dùng `will` để đưa ra kết luận hoặc giả định về tình huống đang diễn ra ở hiện tại (ví dụ `Martina will be at home by now`).",
+      "`Used to` và `would + V` đều diễn tả hành động lặp lại trong quá khứ nay không còn, nhưng `would` chỉ dùng khi có mốc thời gian rõ ràng và không dùng cho trạng thái quá khứ (`used to` dùng được cho trạng thái; phủ định và nghi vấn của `used to` dùng trợ động từ `did/didn't + use to`). Cả hai đều không dùng khi nêu rõ tổng số lần, thời lượng hoặc sự kiện đơn lẻ.",
+      "Dùng `would have + past participle` cho tình huống quá khứ không có thật (đã không xảy ra), và dùng `will have + past participle` để suy đoán điều mình nghĩ thực tế đã xảy ra trong quá khứ."
+    ]
+  },
+  {
+    "unit_number": 17,
+    "title": "May and might",
+    "nhom_chu_diem": "Modals and semi-modals",
+    "cac_diem_ngu_phap_chinh": [
+      "`May` và `might` có nghĩa khả năng tương đồng, nhưng `may` được ưu tiên trong văn học thuật/trang trọng để chỉ đặc tính, còn `might` phổ biến hơn trong văn nói khi nói về dự định tương lai; có thể dùng `may well` (ít gặp hơn là `might well`) để nhấn mạnh điều bất ngờ.",
+      "Không dùng `may` trong câu hỏi về khả năng xảy ra (thay bằng `could(n't)`, `be likely` hoặc `might` ở văn phong trang trọng); `may` trong câu hỏi dùng để xin phép hoặc đề nghị giúp đỡ một cách lịch sự.",
+      "`Might + bare infinitive` (không dùng `may`) có thể diễn tả điều thường xảy ra trong quá khứ (mang sắc thái trang trọng hoặc văn chương), còn `could` diễn tả năng lực/quyền hạn hợp pháp trong quá khứ.",
+      "Dùng cấu trúc nhượng bộ `may / might not + bare infinitive ... but ...` hoặc `may / might not have + P2 ... but ...` để thừa nhận một hạn chế nhưng bù lại bằng một điểm mạnh khác.",
+      "Dùng `may / might (not 'can') + have + P2` hoặc `be + -ing` (cũng có thể dùng `could`) để nói về khả năng xảy ra ở quá khứ, hiện tại hoặc tương lai; dùng `may / might have been + -ing` cho hoạt động kéo dài trong một khoảng thời gian quá khứ."
+    ]
+  },
+  {
+    "unit_number": 18,
+    "title": "Must and have (got) to",
+    "nhom_chu_diem": "Modals and semi-modals",
+    "cac_diem_ngu_phap_chinh": [
+      "`Must` và `must not` dùng trong quy định, nội quy trang trọng và lời cảnh báo; trong văn nói, `must`/`mustn't` dùng để đề xuất lịch hẹn chung chung hoặc tự nhắc nhở bản thân.",
+      "Dùng `must` để suy luận chắc chắn: `must + have + P2` (quá khứ), `must be + -ing` (đang diễn ra), `must be going to / must be + -ing` (tương lai), `must be` hoặc `have (got) to be` (hiện tại); dùng `must have to` (hiện tại) và `must have had to` (quá khứ) cho sự cần thiết suy ra từ dữ kiện (lưu ý không nói `must've (got) to`).",
+      "Trong câu hỏi mong đợi câu trả lời phủ định hoặc câu hỏi hàm ý chỉ trích, ưu tiên dùng `have (got) to` (nhấn mạnh vào `have` hoặc `must` khi chỉ trích), còn `must` mang sắc thái trang trọng hoặc hơi cổ.",
+      "Dùng `have to` (không dùng `have got to`) khi: đi cùng trạng từ tần suất (`often`, `always`, `never`, v.v.), chia ở quá khứ đơn (đặc biệt câu hỏi và phủ định), hoặc đi sau động từ khuyết thiếu khác (`will have to`); ngược lại, nếu rút gọn `have` (`I've`, `He's`) thì bắt buộc phải có `got` (`have got to` cũng phổ biến hơn trong văn nói)."
+    ]
+  },
+  {
+    "unit_number": 19,
+    "title": "Need(n't), don't need to and don't have to",
+    "nhom_chu_diem": "Modals and semi-modals",
+    "cac_diem_ngu_phap_chinh": [
+      "`Need` vừa có thể là động từ thường (`needed`, `needs`), vừa có thể là động từ khuyết thiếu (`need + bare infinitive`, không chia thì hay thêm `-s`). Ở dạng khuyết thiếu, `need` chủ yếu dùng trong câu phủ định (`needn't`, `needn't have + P2`), ít dùng trong câu hỏi và rất hiếm trong câu khẳng định (trừ văn viết trang trọng có các từ phủ định như `hardly`, `never`, `nobody`, `only`).",
+      "Cấu trúc `needn't bother` có thể đi với `to-infinitive` hoặc `(about) + -ing` với nghĩa tương đương.",
+      "Để nói không cần thiết phải làm gì, có thể dùng `needn't` hoặc `don't need to`; tuy nhiên khi nói về sự cần thiết mang tính quy định chung thì ưu tiên `don't need to`.",
+      "Có thể dùng `needn't` hoặc `don't have to` với nghĩa gần giống nhau, nhưng `needn't` thường dùng khi chính người nói quyết định việc đó không cần thiết, còn `don't have to` dùng khi quy định bên ngoài hoặc người khác quyết định.",
+      "Dùng `needn't` (hoặc `don't have to`) để nói điều gì đó không nhất thiết phải đúng (không dùng `mustn't` theo nghĩa này)."
+    ]
+  },
+  {
+    "unit_number": 20,
+    "title": "Should, ought to and had better",
+    "nhom_chu_diem": "Modals and semi-modals",
+    "cac_diem_ngu_phap_chinh": [
+      "`Should` và `ought to` đều dùng cho nghĩa vụ, lời khuyên và xác suất (`should` phổ biến hơn; `ought to` hay gặp trong văn nói về nghĩa vụ); nhưng khi suy luận chắc chắn dựa trên bằng chứng thì dùng `must`, không dùng `should`/`ought to`. Lưu ý ưu tiên `should` khi trích dẫn quy định bên ngoài, khi khuyên với ngôi `I ...` (`if I were you`), và trong câu hỏi (nhất là câu hỏi có từ để hỏi).",
+      "Dùng `should / ought to + have + past participle` để diễn tả điều đã không xảy ra trong quá khứ gây hối tiếc hoặc chỉ trích (`shouldn't / oughtn't to have`), hoặc nói về kỳ vọng rằng một việc đã/đang/sẽ hoàn thành đúng dự kiến.",
+      "Dùng `should` (tương tự `shall`) trong câu hỏi đề nghị giúp đỡ, xin xác nhận hoặc xin lời khuyên; phân biệt `I shall` (tôi dự định sẽ) với `I should` (tôi nên).",
+      "`Had better` (văn nói) thay cho `should / ought to` để khuyên làm gì đó (nhất là khi có tính khẩn cấp, yêu cầu hoặc đe dọa), nhưng không dùng cho quá khứ hoặc nhận xét chung chung; dạng phủ định là `had better not`, câu hỏi đảo `Had` lên trước chủ ngữ."
+    ]
+  },
+  {
+    "unit_number": 21,
+    "title": "Linking verbs: be, appear, seem; become, get, etc.",
+    "nhom_chu_diem": "Linking verbs, passives, questions",
+    "cac_diem_ngu_phap_chinh": [
+      "Động từ nối (`linking verbs`) kết nối chủ ngữ với bổ ngữ là tính từ hoặc cụm danh từ, gồm 3 nhóm: chỉ trạng thái (`be`, `keep`, `prove`, `remain`, `stay`), chỉ sự biến đổi (`become`, `come`, `end up`, `get`, `grow`, `turn out`), và chỉ vẻ bề ngoài (`appear`, `look`, `seem`, `sound`). Lưu ý `come` và `grow` (khi làm động từ nối) không đi với cụm danh từ; `keep` chỉ đi với danh từ nếu có tính từ theo sau (`kept him awake`).",
+      "Sau `appear`, `look`, `prove`, `seem`, `turn out` có thể giữ hoặc lược bỏ `to be`, nhưng thường phải giữ `to be` trước các tính từ `alive`, `alone`, `asleep`, `awake` và dạng `-ing`; trước danh từ phải giữ `to be` khi định danh chủ ngữ, nhưng có thể bỏ khi nêu ý kiến đánh giá (và thường bỏ trong văn phong trang trọng).",
+      "Phân biệt `get` và `become`: dùng `get` trong văn nói thân mật trước một số tính từ (`difficult`, `ill`, `interested`, `pregnant`, `worried`), trong câu mệnh lệnh và các cụm cố định (`get dressed`, `get married`); dùng `become` cho quá trình biến đổi trừu tượng/kỹ thuật hoặc khi theo sau là cụm danh từ.",
+      "Dùng `go` hoặc `turn` (thường không dùng `get`/`become`) khi nói về sự thay đổi màu sắc; `go` còn dùng cho các biến đổi tiêu cực, không mong muốn (`go deaf`, `go bad`, `go bust`, `go wrong`, ngoại trừ `get ill`, `get old`, `get tired`).",
+      "Sau `come`, `get`, `grow` (không dùng sau `become`) có thể dùng `to-infinitive`; trong đó `come` và `grow` diễn tả sự thay đổi diễn ra dần dần."
+    ]
+  },
+  {
+    "unit_number": 22,
+    "title": "Using passives",
+    "nhom_chu_diem": "Linking verbs, passives, questions",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng câu bị động để lược bỏ tác nhân (`by ...`) khi tác nhân không rõ, chỉ người nói chung, không quan trọng, hoặc quá hiển nhiên (ví dụ: `She is being treated in hospital`).",
+      "Trong văn phong khoa học/kỹ thuật (mô tả quy trình), thường dùng bị động để bỏ qua tác nhân; trong hội thoại thân mật lại hay dùng chủ động với chủ ngữ chung chung (`they`, `people`, `someone`...) thay vì bị động trang trọng.",
+      "Có thể dùng danh từ đồng nghĩa của động từ làm chủ ngữ trong câu bị động kết hợp với một động từ bị động mới (ví dụ: `The installation of the new computer system will be completed...`).",
+      "Câu bị động giúp đưa chủ đề (topic) đang nói tới lên đầu câu và đẩy phần bình luận hoặc cụm chủ ngữ quá dài xuống cuối câu để câu tự nhiên hơn (ví dụ: `I was surprised by Dev's decision to give up his job...`).",
+      "Thay vì đưa cả mệnh đề `that` làm chủ ngữ câu bị động, tiếng Anh thường dùng chủ ngữ giả `it` (ví dụ: `It was believed that the plan would fail`)."
+    ]
+  },
+  {
+    "unit_number": 23,
+    "title": "Forming passive sentences: objects, complements and multi-word verbs",
+    "nhom_chu_diem": "Linking verbs, passives, questions",
+    "cac_diem_ngu_phap_chinh": [
+      "Động từ có hai tân ngữ như `give`, `award`, `offer`, `teach` có hai dạng bị động (lấy tân ngữ gián tiếp hoặc trực tiếp làm chủ ngữ); riêng nhóm động từ tường thuật như `explain`, `announce`, `describe`, `suggest` chỉ dùng được một dạng bị động với `to + IO` (không nói `I was explained the problem`).",
+      "Động từ theo sau bởi `object + complement` (như `elect`, `appoint`, `call`, `name`) chỉ có một dạng bị động (ví dụ: `She was elected president`).",
+      "Động từ theo sau bởi `object + bare infinitive` ở câu chủ động (như `make`, `feel`, `hear`, `see`, `help`) phải chuyển thành `to-infinitive` ở câu bị động (ví dụ: `He has been made to return the money`).",
+      "Với ngoại động từ nhiều từ (multi-word verbs): một số có dạng bị động (`look after`, `carry out`, `phase out`), một số không dùng bị động (`come up against`, `take after`, `brush up on`), và một số chỉ dùng bị động ở nghĩa nhất định (ví dụ `put out the fire` dùng bị động được, còn `put out a hand` thì không)."
+    ]
+  },
+  {
+    "unit_number": 24,
+    "title": "Forming passive sentences: verb + -ing or to-infinitive",
+    "nhom_chu_diem": "Linking verbs, passives, questions",
+    "cac_diem_ngu_phap_chinh": [
+      "Mẫu chủ động `verb + object + -ing` (như `see`, `hear`, `catch`, `find`, `keep`) chuyển sang bị động thành `be + V3/ed + -ing` (ví dụ: `The monkey was seen climbing...`).",
+      "Một số động từ đi với `-ing` (như `love`, `enjoy`, `avoid`, `deny`, `resent`) có thể dùng dạng bị động `being + V3/ed` (ví dụ: `I really love being given presents`); tuy nhiên động từ đi với `noun phrase + -ing` (như `dread`, `dislike`, `mind`, `recall`) thường không có dạng bị động.",
+      "Mẫu chủ động `verb + object + to-infinitive` (như `advise`, `allow`, `expect`, `teach`, `order`) chuyển sang bị động thành `be + V3/ed + to-infinitive`, và đôi khi có thể chuyển cả hai động từ sang bị động (`Changes... are expected to be proposed`).",
+      "Nhóm động từ chỉ sự yêu thích/mong muốn (`like`, `want`, `wish`, `need`, `prefer`, `hate`, `bear`) theo sau bởi `object + to-infinitive` không có dạng bị động.",
+      "Mẫu `verb + to-infinitive + object` chuyển sang bị động thành `verb + to be + V3/ed`: với `appear`, `begin`, `seem`, `start`, `tend` thì nghĩa chủ động và bị động tương đương nhau, còn với `agree`, `aim`, `hope`, `refuse` thì nghĩa không tương đương."
+    ]
+  },
+  {
+    "unit_number": 25,
+    "title": "Reporting with passives; It is said that ...",
+    "nhom_chu_diem": "Linking verbs, passives, questions",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng câu bị động để tường thuật lời nói, suy nghĩ của mọi người khi không cần nêu rõ ai là người nói (ví dụ: `People... have been told that...`).",
+      "Dùng cấu trúc `it + passive verb + that-clause` (với `report`, `allege`, `believe`, `know`, `suggest`...) để đưa thông tin quan trọng ra cuối câu; lưu ý các động từ đòi hỏi tân ngữ chỉ người ở câu chủ động như `inform`, `persuade`, `remind`, `tell`, `warn` không dùng được mẫu `It is informed that...`.",
+      "Có thể dùng mẫu `subject + passive verb + to-infinitive` để đưa đối tượng được nói tới làm chủ đề câu, ngoại trừ các động từ `announce`, `decide`, `mention`, `propose`, `recommend`, `suggest`; riêng `tell` trong mẫu này chỉ mang nghĩa ra lệnh (`I was told to go...`).",
+      "Dùng `it + passive verb + wh-clause` (với `discover`, `explain`, `find`, `know`, `reveal`, `show`, `understand`) để tường thuật thông tin được phát hiện hoặc làm rõ.",
+      "Khi mệnh đề `that` bắt đầu bằng `there`, có thể chuyển thành `there + passive verb + to be / to have been` (ví dụ: `There are thought to be / to have been too many obstacles`)."
+    ]
+  },
+  {
+    "unit_number": 26,
+    "title": "Wh-questions with who, whom, which, how and whose",
+    "nhom_chu_diem": "Linking verbs, passives, questions",
+    "cac_diem_ngu_phap_chinh": [
+      "`Who` hỏi về người (làm chủ ngữ, tân ngữ, bổ ngữ); `whom` là dạng trang trọng thay `who` khi làm tân ngữ hoặc đứng ngay sau giới từ (`To whom...?`); `which` dùng để chọn một đối tượng trong một nhóm xác định hoặc nói về các tầng lớp người.",
+      "Thường dùng `which` thay vì `who` hay `what` trước `one(s)` và `of` khi hỏi về sự lựa chọn (`Which of you...?`).",
+      "Khi `who` hoặc `what` làm chủ ngữ, động từ theo sau thường chia số ít dù câu trả lời có thể là số nhiều; tuy nhiên động từ chia số nhiều trong câu hỏi vọng lại (echo questions) theo sau chủ ngữ số nhiều hoặc khi `who`/`what` làm bổ ngữ (`Who are those people?`).",
+      "Phân biệt `How` và `What`: `How` hỏi cảm nhận chung, sức khỏe, sở thích đồ ăn/uống (`How was the journey?`), còn `What ... like?` hỏi nhận xét chung, `What` hỏi chi tiết/tên gọi/hệ quả (`What if...?`, `What's it called?`); cả `How about` và `What about` đều dùng để gợi ý hoặc hỏi thêm thông tin.",
+      "`Whose` dùng để hỏi quyền sở hữu/trách nhiệm (đứng trước động từ như đại từ hoặc trước danh từ như từ hạn định); trong văn phong trang trọng có thể đặt giới từ trước `whose` (`In whose desk...?`), và bắt buộc đặt trước `whose` nếu câu hỏi không có động từ (`In whose house?`)."
+    ]
+  },
+  {
+    "unit_number": 27,
+    "title": "Negative questions; echo questions; questions with that-clauses",
+    "nhom_chu_diem": "Linking verbs, passives, questions",
+    "cac_diem_ngu_phap_chinh": [
+      "Câu hỏi phủ định thường dùng `trợ động từ + -n't` để gợi ý, thuyết phục hoặc phê bình; trong ngữ cảnh trang trọng hoặc muốn nhấn mạnh sự tức giận/ngạc nhiên, đặt `not` sau chủ ngữ (`Did she not realise...?`), chủ yếu ở câu hỏi `yes/no`.",
+      "Có thể dùng từ phủ định như `never`, `no`, `nobody`, `nothing`, `nowhere` thay cho `-n't` để tăng mức độ nhấn mạnh hoặc trang trọng.",
+      "Dùng `Why not + V(bare)` hoặc `Why don't/doesn't + S + V(bare)` để đưa ra gợi ý; ngược lại, `Why didn't...?` không dùng để gợi ý mà thường thể hiện sự phàn nàn, chỉ trích.",
+      "Câu hỏi phủ định đi kèm ngữ điệu xuống giọng (falling intonation) dùng để cảm thán khi người nói mong chờ sự đồng tình (`Haven't you grown!`).",
+      "Câu hỏi vọng lại (echo questions) dùng ngữ điệu lên giọng để xác nhận hoặc bày tỏ ngạc nhiên bằng cách lặp lại cả câu, nhấn mạnh từ hỏi `wh-word`/`how`, hoặc dùng `what`/`do + what` cho phần động từ (`You did what?`).",
+      "Trong câu hỏi `wh-` đi kèm mệnh đề `that` (sau `expect`, `hope`, `reckon`, `say`, `think`...), có thể lược bỏ `that`; nhưng bắt buộc không dùng `that` nếu từ hỏi `wh-` đóng vai trò chủ ngữ, tân ngữ hoặc bổ ngữ của mệnh đề phụ (`What did you think was in the box?`)."
+    ]
+  },
+  {
+    "unit_number": 28,
+    "title": "Verbs, objects and complements",
+    "nhom_chu_diem": "Verb complementation: what follows verbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Nhiều động từ chỉ sự thay đổi (như `begin`, `break`, `change`, `close`, `increase`, `open`, `shut`) vừa có thể là ngoại động từ (nhấn mạnh người gây ra) vừa có thể là nội động từ (nhấn mạnh vật bị tác động).",
+      "Một số ngoại động từ (như `sing`, `play`, `cook`, `eat`, `read`, `study`) có thể lược bỏ tân ngữ khi nghĩa đã rõ theo ngữ cảnh.",
+      "Một số động từ bắt buộc phải có bổ ngữ (trạng ngữ hoặc cụm giới từ) để hoàn chỉnh nghĩa (`The disease originated in Britain`), trong khi các động từ khác có thể có hoặc không (`He paused`).",
+      "Nhiều động từ luôn đi kèm giới từ cố định rồi mới đến tân ngữ (như `deal with`, `belong to`, `adhere to`, `specialise in`).",
+      "Một số động từ đòi hỏi cấu trúc `object + prepositional phrase` (như `associate ... with`, `put ... on`, `attribute ... to`, `remind ... of`).",
+      "Một số động từ (như `hold`, `assume`, `believe`, `consider`, `declare`, `find`, `prove`) đi với `object + adjective`; dạng này khá trang trọng và có thể làm mềm hơn bằng cách thêm `to be` hoặc dùng mệnh đề `that`."
+    ]
+  },
+  {
+    "unit_number": 29,
+    "title": "Verb + two objects",
+    "nhom_chu_diem": "Verb complementation: what follows verbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Nhiều động từ có hai tân ngữ (`IO` chỉ người + `DO` chỉ vật) có thể đảo trật tự thành `DO + for/to + IO` (dùng `for` với `buy`, `cook`, `make`, `book`...; dùng `to` với `give`, `award`, `lend`, `teach`, `tell`...); bắt buộc đảo khi muốn nhấn mạnh `IO`, khi `IO` quá dài, hoặc khi `DO` là đại từ (`I gave them to Isa`).",
+      "Một số động từ (`bring`, `leave`, `pay`, `play`, `post`, `read`, `sell`, `send`, `sing`, `take`) dùng được cả `to` (chỉ sự chuyển giao tới ai) và `for` (chỉ sự làm giúp/mang lại lợi ích cho ai); khi dùng dạng `IO + DO` không giới từ thì nghĩa thường tương đương với `to`.",
+      "Các động từ `envy`, `allow`, `ask`, `cost`, `deny`, `forgive`, `guarantee`, `permit`, `refuse` khi có hai tân ngữ thì không thể đảo trật tự bằng `for` hoặc `to`.",
+      "Các động từ như `describe`, `explain`, `admit`, `announce`, `mention`, `suggest` (đi với `to`) và `fix`, `collect`, `mend`, `repair` (đi với `for`) chỉ có thể nhận tân ngữ thứ hai thông qua cụm giới từ (`She described the situation to me`, không nói `She described me the situation`)."
+    ]
+  },
+  {
+    "unit_number": 30,
+    "title": "Verb + -ing forms and infinitives 1",
+    "nhom_chu_diem": "Verb complementation: what follows verbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Sau các động từ như `detest`, `resent`, `imagine`, `remember`, `(dis)like`..., có thể dùng `object + -ing` hoặc trang trọng hơn là `possessive + -ing` (`Tom's winning` / `his buying`), nhưng dạng sở hữu chỉ dùng cho người hoặc nhóm người.",
+      "Một số động từ đi với `to + -ing` trong đó `to` là giới từ (như `confess to`, `object to`, `adapt to`, `admit to`, `look forward to`, `resort to`), và cũng có thể theo sau bởi `to + cụm danh từ`.",
+      "Nhiều động từ kết hợp với các giới từ khác + `-ing`: `by + -ing` (`begin`, `finish`), `on + (object) + -ing` (`insist`, `depend`, `rely`), `of + (object) + -ing` (`approve`, `hear`), và `object + from + -ing` (`prevent`, `stop`, `deter`, trong đó `prevent` và `stop` có thể bỏ `from`).",
+      "Với động từ tri giác (`feel`, `hear`, `notice`, `observe`, `overhear`, `see`, `watch`), `object + -ing` diễn tả hành động đang diễn ra (hoặc chỉ chứng kiến một phần), còn `object + V(bare)` diễn tả hành động đã hoàn tất từ đầu đến cuối.",
+      "`Dare` và `help` có thể đi với `V(bare)` hoặc `to-infinitive`, nhưng khi `dare` có tân ngữ thì bắt buộc dùng `to-infinitive` (`I dared him to cross`), còn khi `dare` làm động từ khuyết thiếu trong câu hỏi thì dùng `V(bare)`; sau `have`, `let`, `make` luôn dùng `object + V(bare)`."
+    ]
+  },
+  {
+    "unit_number": 31,
+    "title": "Verb + -ing forms and infinitives 2",
+    "nhom_chu_diem": "Verb complementation: what follows verbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong câu chủ động, một số động từ bắt buộc phải có tân ngữ trước `to-infinitive` (`warn`, `advise`, `allow`, `encourage`, `force`, `persuade`, `remind`), trong khi nhóm khác (`decide`, `agree`, `fail`, `hope`, `manage`, `offer`, `refuse`) tuyệt đối không có tân ngữ trước `to-infinitive`.",
+      "Một số động từ cần giới từ `for` xen giữa động từ và `object + to-infinitive` (`arrange for`, `apply for`, `advertise for`, `long for`, `plan for`, `wait for`); các động từ khác dùng giới từ riêng như `at` (`shout at`), `on` (`depend on`, `rely on`), hoặc `to` (`signal to`, `appeal to`).",
+      "Dùng dạng phủ định `not to-infinitive` hoặc `not + -ing` khi muốn phủ định chính hành động theo sau, khác nghĩa với việc phủ định động từ chính (ví dụ: `decided not to go` khác với `didn't decide to go`).",
+      "Dùng `verb + to have + V3/ed` sau `seem`, `appear` (để nêu nhận định) hoặc sau bị động của `allege`, `believe`, `say`, `think` (để tường thuật) về một sự việc xảy ra trong quá khứ.",
+      "Dùng `verb + having + V3/ed` (hoặc `verb + -ing` với nghĩa tương đương) sau các động từ như `admit`, `deny`, `forget`, `recall`, `regret`, `remember` để nhấn mạnh hành động đã xảy ra trước đó."
+    ]
+  },
+  {
+    "unit_number": 32,
+    "title": "Reporting people's words and thoughts",
+    "nhom_chu_diem": "Reporting",
+    "cac_diem_ngu_phap_chinh": [
+      "Khi tường thuật lời nói hoặc suy nghĩ bằng ngôn từ của mình, câu gồm mệnh đề tường thuật (`reporting clause`) và mệnh đề được tường thuật (`reported clause`).",
+      "Khi trích dẫn nguyên văn (`quotation`), mệnh đề tường thuật có thể đứng trước, giữa hoặc cuối câu trích; trong văn chương, nếu mệnh đề tường thuật đứng cuối, động từ thường đảo lên trước chủ ngữ (`asked Jimin`), trừ khi chủ ngữ là đại từ (`she continued`).",
+      "Để tường thuật điều ai đó đã không nói/nghĩ, phủ định động từ tường thuật (`He didn't tell me...`). Nếu tường thuật một câu phủ định, thường phủ định ở mệnh đề được tường thuật; nhưng với nhóm động từ `expect`, `believe`, `feel`, `intend`, `plan`, `propose`, `suppose`, `think`, `want`, ta thường phủ định ngay ở động từ tường thuật (`She didn't expect him to come`).",
+      "Tường thuật câu hỏi `wh-` dùng từ hỏi `wh-`, còn câu hỏi `yes/no` dùng `if` hoặc `whether` (lưu ý không dùng `if + to-infinitive`), với trật tự từ như câu trần thuật và không dùng trợ động từ `do` khẳng định (chỉ dùng `didn't`/`don't` khi tường thuật câu hỏi phủ định).",
+      "Nếu câu hỏi gốc bắt đầu bằng `what`, `which`, `who` + `be + complement`, trong câu tường thuật có thể đặt bổ ngữ trước hoặc sau `be` (`I asked who the winner was` hoặc `... who was the winner`)."
+    ]
+  },
+  {
+    "unit_number": 33,
+    "title": "Reporting statements: that-clauses",
+    "nhom_chu_diem": "Reporting",
+    "cac_diem_ngu_phap_chinh": [
+      "Sau các động từ tường thuật phổ biến như `say`, `think`, `agree`, `promise` trong văn nói thân mật, có thể lược bỏ `that`; nhưng không nên bỏ `that` trong văn viết trang trọng, sau các động từ ít phổ biến hơn (`complain`, `confide`, `deny`, `grumble`, `speculate`, `warn`, `answer`, `argue`, `reply`), hoặc khi `that-clause` không đứng ngay sau động từ.",
+      "Một số động từ đi với `that-clause` (như `acknowledge`, `assume`, `believe`, `consider`, `declare`, `expect`, `find`, `report`, `think`) có thể chuyển sang cấu trúc trang trọng `object + to-infinitive` (thường là `to be`).",
+      "Các động từ `notify`, `assure`, `convince`, `inform`, `persuade`, `reassure`, `remind`, `tell` bắt buộc có tân ngữ trực tiếp (không có giới từ) trước `that-clause`; trong khi `promise`, `advise`, `show`, `teach`, `warn` có thể có hoặc không.",
+      "Với một số động từ, nếu muốn thêm tân ngữ chỉ người trước `that-clause` thì phải dùng giới từ: dùng `to` sau `admit`, `announce`, `complain`, `explain`, `mention`, `propose`, `say`, `suggest`; dùng `with` sau `agree`, `argue`, `check`, `disagree`, `joke`.",
+      "Sau `ask`, `demand`, `require`, có thể dùng `of + tân ngữ` trước `that-clause` trong văn phong trang trọng; ít trang trọng hơn có thể dùng `to-infinitive` sau `ask` và `require`, nhưng không được dùng `to-infinitive` sau `demand`."
+    ]
+  },
+  {
+    "unit_number": 34,
+    "title": "Verb + wh-clause",
+    "nhom_chu_diem": "Reporting",
+    "cac_diem_ngu_phap_chinh": [
+      "Nhiều động từ (`explain`, `decide`, `consider`, `find out`, `know`, `wonder`...) có thể đi với mệnh đề `wh-`; đa số cũng dùng được với `that-clause` hoặc `wh-word (trừ why) + to-infinitive`, nhưng nếu có chủ ngữ trong mệnh đề `wh-` thì không dùng `to-infinitive`.",
+      "Các động từ `remind`, `tell`, `advise`, `inform`, `instruct`, `teach`, `warn` bắt buộc phải có tân ngữ trước mệnh đề `wh-` (hoặc trước `wh-word + to-infinitive`); `ask` và `show` thường có tân ngữ nhưng không bắt buộc.",
+      "Có thể dùng `the way (that / by which / in which)` thay cho `how` để chỉ đường đi hoặc cách thức, nhưng tuyệt đối không ghép `the way how`.",
+      "`Whether` dùng tương tự `if` để diễn tả các lựa chọn khả dĩ trong mệnh đề `wh-`; tuy nhiên chỉ được dùng `whether + to-infinitive` (với `choose`, `consider`, `debate`, `decide`, `discuss`, `wonder`...), không bao giờ dùng `if + to-infinitive` và không dùng mẫu này với `conclude`, `explain`, `imagine`, `realise`, `speculate`, `think`.",
+      "Phân biệt `whether` và `that`: `I didn't know whether the shop was shut` mang nghĩa không biết cửa hàng đóng hay mở, còn `I didn't know that the shop was shut` ngụ ý cửa hàng thực sự đã đóng.",
+      "Trong văn phong trang trọng, có thể dùng `as to` (nghĩa là 'về việc') trước mệnh đề `wh-`, phổ biến nhất là `as to whether`."
+    ]
+  },
+  {
+    "unit_number": 35,
+    "title": "Tense choice in reporting",
+    "nhom_chu_diem": "Reporting",
+    "cac_diem_ngu_phap_chinh": [
+      "Khi sự việc được tường thuật đã nằm trong quá khứ tại thời điểm tường thuật, thường lùi thì về quá khứ (`past simple`, `past continuous`); nếu sự việc vốn đã xảy ra trước thời điểm nói gốc thì dùng quá khứ hoàn thành (`past perfect`), trừ khi trình tự thời gian đã quá rõ ràng thì có thể giữ quá khứ đơn.",
+      "Nếu động từ tường thuật ở thì hiện tại và sự việc được tường thuật là chân lý/thói quen lâu dài hoặc vẫn còn đúng/liên quan ở hiện tại, ta dùng thì hiện tại (hoặc hiện tại hoàn thành để nhấn mạnh kết quả).",
+      "Khi động từ tường thuật ở thì quá khứ mà sự việc vẫn còn đúng, có thể giữ thì hiện tại hoặc lùi về quá khứ; tuy nhiên nếu người nói không chắc điều tường thuật có thật hay không, hoặc tình huống không còn tồn tại nữa, thì ưu tiên dùng thì quá khứ.",
+      "Động từ ở mệnh đề tường thuật thường ở thì quá khứ khi kể lại lời nói/suy nghĩ đã qua, nhưng ưu tiên dùng thì hiện tại khi tường thuật tin tức, quan điểm hiện hành, thông tin nghe được chưa kiểm chứng (`I hear...`), quy định pháp luật (`The law says...`), hoặc điều nhiều người nói."
+    ]
+  },
+  {
+    "unit_number": 36,
+    "title": "Reporting offers, suggestions, orders, intentions, etc.",
+    "nhom_chu_diem": "Reporting",
+    "cac_diem_ngu_phap_chinh": [
+      "Để tường thuật lời đề nghị, gợi ý, mệnh lệnh, ý định, lời hứa: dùng `verb + to-infinitive` (`propose`, `agree`, `demand`, `offer`, `promise`, `threaten`...) hoặc `verb + object + to-infinitive` (`encourage`, `advise`, `order`, `persuade`, `remind`, `warn`, `tell`...); riêng `ask` dùng được cả hai mẫu với sự khác biệt về người muốn thực hiện hành động.",
+      "Sau `promise`, `agree`, `demand`, `expect`, `guarantee`, `hope`, `propose`, `request`, `vow`, có thể dùng `that-clause` thay cho `to-infinitive`, đặc biệt khi chủ ngữ của hai mệnh đề có thể là hai người khác nhau.",
+      "Sau `insist`, `order`, `say`, `suggest`, chỉ dùng `that-clause` (không dùng `to-infinitive` trực tiếp sau động từ); riêng `advise` và `order` có thể dùng `object + to-infinitive` hoặc `that-clause`.",
+      "Ngược lại, sau `intend`, `long`, `offer`, `refuse`, `volunteer`, `want`, chỉ dùng `to-infinitive`, không dùng `that-clause`.",
+      "Khi tường thuật một lời gợi ý với `advise`, `propose`, `recommend`, `suggest`, có thể dùng cấu trúc `verb + -ing` thay cho `that-clause` (`recommended reading...`)."
+    ]
+  },
+  {
+    "unit_number": 37,
+    "title": "Modal verbs in reporting",
+    "nhom_chu_diem": "Reporting",
+    "cac_diem_ngu_phap_chinh": [
+      "Các động từ khuyết thiếu `could`, `would`, `should`, `might`, `needn't`, `ought to`, `used to`, `could have`, `should have` giữ nguyên không đổi khi tường thuật.",
+      "`Will`, `can`, `may` thường lùi thành `would`, `could`, `might`; nhưng nếu sự việc vẫn còn tồn tại hoặc ở tương lai: giữ nguyên `will`/`can`/`may` khi động từ tường thuật ở hiện tại, và có thể dùng cả hai dạng (`will`/`would`, `can`/`could`, `may`/`might`) khi động từ tường thuật ở quá khứ.",
+      "`Shall` chuyển thành `would` khi nói về tương lai, và chuyển thành `should` khi tường thuật lời đề nghị hoặc xin lời khuyên (`He asked where he should put the box`).",
+      "`Must` mang nghĩa bắt buộc có thể giữ `must` hoặc đổi thành `had to` (tự nhiên hơn trong văn nói); `must` mang nghĩa suy luận và `mustn't` luôn giữ nguyên.",
+      "Đôi khi có thể dùng động từ khuyết thiếu (`mustn't`, `should`) trong câu tường thuật dù câu gốc không hề chứa động từ khuyết thiếu."
+    ]
+  },
+  {
+    "unit_number": 38,
+    "title": "Reporting what people say using nouns and adjectives",
+    "nhom_chu_diem": "Reporting",
+    "cac_diem_ngu_phap_chinh": [
+      "Có thể dùng danh từ tường thuật (thường liên quan đến động từ như `claim`, `conclusion`, `advice`, `decision`, `invitation`, `threat`, `question`...) kết hợp với mệnh đề `that` (thường không bỏ `that`), cụm `to-infinitive`, hoặc `of + wh-clause` (sau `question`, `issue`, `explanation`, `discussion`, `problem`).",
+      "Lưu ý các danh từ đi với `to-infinitive` (như `decision`, `instruction`, `order`, `promise`, `threat`, `warning`) đều có thể đi với `that-clause`, ngoại trừ `refusal`.",
+      "Sau nhiều danh từ tường thuật, có thể dùng `as to + wh-clause` hoặc `as to + wh-word + to-infinitive` để giới thiệu chủ đề (hoặc dùng giới từ thay thế như `on`, `of`, `about`).",
+      "Có thể dùng tính từ để tường thuật cảm xúc/quan điểm: tính từ chỉ sự chắc chắn/tức giận (`certain`, `sure`, `adamant`, `angry`, `insistent`...) đi với `that-clause`; tính từ chỉ sự không chắc chắn (`unsure`, `uncertain`, `doubtful`...) đi với `wh-clause`; một số tính từ khác đi với `giới từ + cụm danh từ` (`critical of`, `apologetic about`, `sympathetic to/towards`)."
+    ]
+  },
+  {
+    "unit_number": 39,
+    "title": "Should in that-clauses; the present subjunctive",
+    "nhom_chu_diem": "Reporting",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `should + V(bare)` (thường gặp `should be + V3/ed` hoặc `should be + adj`) trong mệnh đề `that` để tường thuật lời khuyên, mệnh lệnh, yêu cầu, gợi ý về điều cần làm.",
+      "Trong văn phong trang trọng (đặc biệt là văn viết), có thể lược bỏ `should` và chỉ dùng `V(bare)` gọi là thức giả định hiện tại (`present subjunctive`) sau các động từ như `advise`, `command`, `demand`, `insist`, `propose`, `recommend`, `request`, `suggest`, `urge`; dạng phủ định đặt `not` trực tiếp trước động từ (`not raise`, không dùng `do`).",
+      "Trong ngữ cảnh ít trang trọng hơn, dùng các thì động từ thông thường thay cho thức giả định (`I suggested that he gives up golf`).",
+      "Cấu trúc `should` hoặc thức giả định trong mệnh đề `that` cũng dùng được sau các danh từ tương ứng (`advice`, `order`, `proposal`, `warning`) và sau `it + be + tính từ` (`advisable`, `crucial`, `essential`, `imperative`, `inappropriate`, `vital`...).",
+      "Dùng `should` trong mệnh đề `that` sau `be + tính từ chỉ cảm xúc/phản ứng` (`amazed`, `concerned`, `disappointed`, `surprised`, `upset`...) để nêu phản ứng cá nhân, hoặc nói về tình huống hiện tại/tương lai; nếu bỏ `should` ở đây thì phải chia thì bình thường chứ không dùng thức giả định."
+    ]
+  },
+  {
+    "unit_number": 40,
+    "title": "Agreement between subject and verb 1",
+    "nhom_chu_diem": "Nouns",
+    "cac_diem_ngu_phap_chinh": [
+      "Với chủ ngữ phức tạp, động từ phải hòa hợp với danh từ chính trong cụm chủ ngữ chứ không phải danh từ đứng ngay trước động từ; nếu chủ ngữ bị đảo ra sau động từ (`Displayed on the board were the exam results`), động từ vẫn phải hòa hợp với chủ ngữ đó.",
+      "Khi chủ ngữ là một mệnh đề (`to-infinitive`, `V-ing`, `whoever...`), thường dùng động từ số ít; riêng chủ ngữ là `what-clause` thì chia theo danh từ chính theo sau (số ít nếu danh từ sau số ít; nếu danh từ sau số nhiều thì dùng động từ số nhiều trong văn phong trang trọng, hoặc số ít/nhiều đều được trong văn nói).",
+      "Danh từ tập hợp (`collective nouns` như `council`, `committee`, `government`, `team`, `BBC`, `United Nations`) chia số ít khi xem tổ chức là một khối thống nhất (phổ biến trong văn viết trang trọng) và chia số nhiều khi nhấn mạnh các cá nhân bên trong; một số ngữ cảnh bắt buộc chọn một dạng (ví dụ `raise their hands` phải chia số nhiều, `is to close` phải chia số ít).",
+      "Tên riêng hoặc nhan đề có đuôi `-s` nhưng chỉ một đơn vị duy nhất (tên quốc gia như `the Netherlands`, tên báo, sách, phim, hoặc từ số nhiều được trích dẫn như `'Daps'`) luôn đi với động từ số ít."
+    ]
+  },
+  {
+    "unit_number": 41,
+    "title": "Agreement between subject and verb 2",
+    "nhom_chu_diem": "Nouns",
+    "cac_diem_ngu_phap_chinh": [
+      "Với `any of`, `each of`, `either of`, `neither of`, `none of` + danh từ/đại từ số nhiều: dùng được động từ số ít hoặc số nhiều (văn viết trang trọng ưu tiên số ít).",
+      "Với `a/the majority of`, `a number of`, `a lot of`, `plenty of`, `all (of)`, `some (of)` + danh từ số nhiều: dùng động từ số nhiều (nhưng phân biệt `the number of` luôn đi với động từ số ít). Nếu các cụm từ chỉ lượng này đi với danh từ không đếm được thì động từ chia số ít.",
+      "Sau `one of + danh từ số nhiều` dùng động từ số ít; nhưng với mẫu `one of + danh từ số nhiều + who...` có thể dùng động từ số ít hoặc số nhiều (số nhiều trang trọng hơn). `Every`/`each` + danh từ số ít, và đại từ bất định (`everyone`, `everything`, `nobody`...) luôn chia số ít.",
+      "Chủ ngữ nối bằng `and` thường chia số nhiều, trừ khi các thành phần được xem là một khối/món duy nhất (`The lorry, its cargo and passengers weighs...`).",
+      "Chủ ngữ nối bằng `(either)... or...` hoặc `(neither)... nor...`: động từ hòa hợp với danh từ đứng sau cùng (dù văn nói thân mật đôi khi chia số nhiều); nếu phần trước số nhiều và phần sau số ít thì dùng được cả số ít lẫn số nhiều.",
+      "Trong cấu trúc `there + be / have`, động từ chia theo danh từ đứng sau, nhưng trong văn nói thân mật thường dùng dạng rút gọn số ít `There's` / `There's been` trước danh từ số nhiều."
+    ]
+  },
+  {
+    "unit_number": 42,
+    "title": "Agreement between subject and verb 3",
+    "nhom_chu_diem": "Nouns",
+    "cac_diem_ngu_phap_chinh": [
+      "Một số danh từ luôn ở dạng số nhiều và đi với động từ số nhiều (`earnings`, `belongings`, `clothes`, `goods`, `outskirts`, `premises`, `savings`, `stairs`, `surroundings`, `thanks`); `police` và `people` luôn chia số nhiều, `staff` thường chia số nhiều, còn `whereabouts` dùng được cả hai.",
+      "Các danh từ số nhiều gốc Hy Lạp/Latin như `data` và `media` thường dùng với động từ số ít trong giao tiếp hàng ngày nhưng ưu tiên số nhiều trong văn viết học thuật; riêng `criteria` và `phenomena` luôn đi với động từ số nhiều.",
+      "Danh từ không đếm được kết thúc bằng `-s` (`news`, `means`, môn học như `politics`, `statistics`, `economics`, `physics`, môn thể thao `athletics`, tên bệnh `diabetes`, `measles`) chia động từ số ít; tuy nhiên khi `politics`, `statistics`, `economics` dùng theo nghĩa thông thường (quan điểm chính trị, số liệu thống kê, hệ thống tài chính) thì chia động từ số nhiều.",
+      "Cụm từ chỉ đo lường, số lượng, thời gian, tiền bạc thường đi với động từ số ít (bắt buộc số ít nếu bổ ngữ là cụm danh từ số ít như `Three hours seems a long time`).",
+      "Khi chủ ngữ bắt đầu bằng phần trăm hoặc phân số, động từ hòa hợp với danh từ gần động từ nhất (`About 50% of the houses need...`), hoặc dùng cả số ít/số nhiều nếu danh từ đó là danh từ tập hợp (`electorate`)."
+    ]
+  },
+  {
+    "unit_number": 43,
+    "title": "Compound nouns and noun phrases",
+    "nhom_chu_diem": "Nouns",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong danh từ ghép `noun + noun`, danh từ thứ hai chỉ loại chung còn danh từ thứ nhất chỉ phân loại cụ thể và thường ở dạng số ít (ví dụ `an address book`); dạng số nhiều thường thêm `-s` vào danh từ sau (`coal mines`, `tea leaves`).",
+      "Ngoại lệ khi danh từ đứng trước vẫn ở dạng số nhiều: danh từ chỉ có hình thức số nhiều (`a savings account`, `a clothes shop`, `a glasses case`, `an arts festival`) hoặc chỉ cơ quan/ngành nghề liên quan đến nhiều loại (`the building materials industry`, `the publications department`).",
+      "Dùng sở hữu cách `noun + -'s + noun` khi danh từ đầu là người/động vật sử dụng vật đó (`a baby's bedroom`, `girls' school`), sản phẩm do động vật tạo ra (`goat's cheese`, ngoại trừ `lamb chops`, `chicken drumsticks`), hoặc bộ phận của người/động vật (`a woman's face`, khác với bộ phận đồ vật dùng `noun + noun` như `a pen top`).",
+      "Dùng `noun + preposition + noun` để chỉ vật chứa cùng thứ bên trong (`a cup of tea` khác với `a tea cup` chỉ chiếc tách) hoặc khi cụm danh từ không tạo thành một nhóm vật dụng quen thuộc (`a tax on children's clothes`).",
+      "Danh từ ghép từ động từ + giới từ/trạng từ (như `break-out`) thường thêm `-s` ở cuối khi chuyển sang số nhiều (`printouts`, `outcomes`), nhưng một số trường hợp thêm `-s` vào thành tố đầu (`lookers-on`, `runners-up`, `passers-by`).",
+      "Có thể dùng cụm từ có dấu gạch nối đứng trước danh từ để mô tả chính xác hơn (`a state-of-the-art tablet PC`, `up-to-date information`)."
+    ]
+  },
+  {
+    "unit_number": 44,
+    "title": "A / an and one",
+    "nhom_chu_diem": "Articles, determiners and quantifiers",
+    "cac_diem_ngu_phap_chinh": [
+      "Chọn `a` hay `an` dựa vào âm đầu tiên chứ không phải chữ cái đầu: dùng `a` trước âm phụ âm (kể cả `a university`, `a European`, `a one-parent family`, `a NATO general`) và `an` trước âm nguyên âm, gồm cả `h` câm (`an hour`, `an honour`) và chữ viết tắt đọc từng chữ bắt đầu bằng âm nguyên âm (`an MP`, `an FBI agent`, `an OPEC meeting`). Lưu ý dùng `a history` nhưng `an/a historical`.",
+      "Dùng `a / an` (không dùng `one`) khi nói về một người/vật cụ thể nhưng chưa xác định (`I really need a cup of coffee`), trong cấu trúc sở hữu `a ... of ...` (`a colleague of mine`), và trong nhiều cụm chỉ số lượng/tần suất (`three times a year`, `half an hour`, `a day or so`, `50 cents a litre`, `a few`, `a little`).",
+      "Trước danh từ đếm được số ít, `one` và `a / an` đều chỉ số lượng một, nhưng `one` nhấn mạnh hơn vào độ dài thời gian, số lượng hoặc khối lượng (`That panda weighs one hundred and twenty kilos!`).",
+      "Bắt buộc dùng `one` thay cho `a / an` khi muốn nhấn mạnh chỉ một chứ không phải hai hay nhiều hơn (`only one night`, `one sandwich or two`), trong cặp `one ... other / another`, và trong các cụm chỉ thời điểm không xác định (`one day`, `one evening`)."
+    ]
+  },
+  {
+    "unit_number": 45,
+    "title": "A / an, the and zero article 1",
+    "nhom_chu_diem": "Articles, determiners and quantifiers",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `the` với những sự vật duy nhất (`the world`, `the sun`, `the internet`, `the environment`), các khu vực địa lý chung (`the beach`, `the countryside`, `the sea`) và `the past / present / future`; tuy nhiên có thể bỏ mạo từ (zero article) khi nói đến khái niệm chung (`Climate`, `land and sea`), hoặc dùng `a / an` khi miêu tả một trạng thái/khía cạnh cụ thể (`a bright blue sky`, `a future where...`).",
+      "Để khái quát hóa cả một nhóm sự vật bằng danh từ đếm được số ít, có thể dùng `the + singular countable noun` (`The computer has revolutionised publishing`) hoặc dùng danh từ số nhiều không mạo từ (`Computers are...`); khi định nghĩa hoặc nêu đặc trưng điển hình của một loại, thường dùng `a / an` (`A corkscrew is a gadget...`).",
+      "Khi dùng `the` với danh từ số nhiều hoặc không đếm được, người nói đang đề cập đến nhóm sự vật hoặc đối tượng cụ thể đã xác định (`The computers have arrived`, `The music was wonderful`).",
+      "Nhiều danh từ vừa có thể dùng không đếm được (chỉ chất liệu/ý niệm chung, không có `a / an`) vừa có thể dùng đếm được (chỉ một đơn vị/trường hợp cụ thể, có `a / an` và số nhiều), ví dụ `coffee` vs `a coffee`, `fear` vs `a fear of heights`, và một số từ đổi nghĩa như `iron`, `paper`."
+    ]
+  },
+  {
+    "unit_number": 46,
+    "title": "A / an, the and zero article 2",
+    "nhom_chu_diem": "Articles, determiners and quantifiers",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `a / an` để chỉ nghề nghiệp nói chung (`She was a company director`), nhưng dùng `the` hoặc không mạo từ (zero article) cho chức danh duy nhất (`appointed (the) head of the company`), và bắt buộc dùng zero article sau `the position of`, `the post of`, `the role of`.",
+      "Trước tên riêng người/địa điểm thường dùng zero article, nhưng dùng `the` khi phân biệt hai người trùng tên (`the Stephen Fraser I went to school with`), nhấn mạnh người nổi tiếng nhất (đọc là `/ðiː/`), đi kèm tính từ/danh từ mô tả (`the late Stephen Hawking`), hoặc chỉ cả gia đình (`The Robinsons`).",
+      "Dùng `a / an` (đôi khi zero article) trước tên riêng để ví von phẩm chất xuất sắc (`a Roger Federer`), chỉ một tác phẩm/sản phẩm của ai đó (`a Mercedes`, `a Van Gogh`), hoặc chỉ một người lạ mà người nói chưa từng biết (`a Dr Amy Lee`).",
+      "Trong kể chuyện hoặc chuyện cười thân mật, `this` thường thay cho `a / an` để giới thiệu nhân vật/sự vật mới và nhấn mạnh chủ đề sắp kể (`this spider landed on my head`).",
+      "Dùng `the` trước tính từ so sánh nhất khi theo sau có danh từ hoặc cụm xác định (`the finest young player`); trong văn phong thân mật có thể lược bỏ `the` nếu không có danh từ hay cụm bổ nghĩa phía sau (`It was (the) cheapest`)."
+    ]
+  },
+  {
+    "unit_number": 47,
+    "title": "A / an, the and zero article 3",
+    "nhom_chu_diem": "Articles, determiners and quantifiers",
+    "cac_diem_ngu_phap_chinh": [
+      "Với danh từ số nhiều và không đếm được, dùng zero article khi nói chung chung (`books`, `Music`) và dùng `the` khi chỉ đối tượng cụ thể đã xác định (`The books have arrived`, `the music used in the film`).",
+      "Thường dùng zero article trước tên ngày lễ, tháng, ngày trong tuần (`Easter`, `on Saturday`), nhưng dùng `a` khi chỉ một ngày bất kỳ trong tuần (`on a Saturday`) và `the` khi chỉ một ngày cụ thể (`the Saturday after our party`).",
+      "Với các mùa (`winter`, `summer`...) và `New Year`, có thể dùng zero article hoặc `the`, nhưng bắt buộc dùng `the` khi mùa đã được xác định (`in the spring of 2002`) hoặc trong cụm `in the New Year`; dùng `It / That was + a / an + noun + cụm bổ nghĩa` để nhấn mạnh tính chất đặc biệt (`a winter I'll never forget`).",
+      "Dùng zero article với `midnight`, `midday`, `noon` (riêng `dawn` có thể có `the` hoặc không); dùng `the + morning / afternoon / evening` cho buổi cụ thể, nhưng `Morning` (chung chung), `all morning`, `by (the) morning / evening` (nhưng bắt buộc `by the afternoon`), và `a terrible morning` khi có tính từ miêu tả.",
+      "Dùng `by + zero article` để chỉ phương tiện đi lại và liên lạc (`by bus`, `by car`, `by email`, `by phone`), phân biệt với cấu trúc dùng động từ khác (`take the bus`)."
+    ]
+  },
+  {
+    "unit_number": 48,
+    "title": "Some and any",
+    "nhom_chu_diem": "Articles, determiners and quantifiers",
+    "cac_diem_ngu_phap_chinh": [
+      "Trước danh từ số nhiều và không đếm được, `some` (thường đọc `/səm/`) và zero article có thể thay thế nhau để chỉ số lượng không xác định, nhưng không dùng `some` khi khái quát hóa toàn bộ nhóm/loại (`Babies need a lot of attention`).",
+      "Đứng trước con số, `some` (đọc `/sʌm/`) mang nghĩa 'khoảng chừng, xấp xỉ' (`Some eighty per cent`).",
+      "Với danh từ đếm được số ít, `some` (đọc `/sʌm/`) có thể thay cho `a / an` khi không biết rõ hoặc không quan trọng đó là ai/cái gì (`some troublemaker`), tương tự trong cụm `some (thing) or other`.",
+      "Thường dùng `any` (và `anyone`, `anything`...) trong ngữ cảnh phủ định hoặc chứa từ mang nghĩa phủ định (`hardly`, `barely`, `never`, `seldom`, `prevent`, `deny`, `impossible`, `without`, `reluctant`, `unable`).",
+      "Tuy nhiên vẫn dùng `some` trong câu có từ phủ định khi mang hàm ý 'không phải tất cả' (`before I make some decisions`), khi ý nghĩa cơ bản là khẳng định (`Somebody isn't telling the truth`), hoặc khi nói về một đối tượng cụ thể nhưng chưa nêu rõ (`reluctant to repeat something so critical`).",
+      "Thường dùng `any` trong mệnh đề bắt đầu bằng `before` và trong cấu trúc so sánh (`softer than anything`); `anything` cũng đứng đầu mệnh đề rút gọn mang nghĩa 'bất cứ thứ gì bạn cần...' (`Anything you need, just ask`)."
+    ]
+  },
+  {
+    "unit_number": 49,
+    "title": "No, none (of) and not any",
+    "nhom_chu_diem": "Articles, determiners and quantifiers",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `no` và `none (of)` thay cho `not a` hoặc `not any` để nhấn mạnh hơn (`There's no train`, `there's none left`), tương tự với các cặp `no one / not anyone`, `nowhere / not anywhere`, `never / not ever`.",
+      "Không dùng `not a / any`, `not anyone`... ở đầu câu/mệnh đề hoặc ngay sau `and`, `but`, `that`; thay vào đó phải dùng `no`, `none of`, `no one`, `nothing`... (`No force was needed`, `and none of them...`). Ngoại lệ trong văn phong trang trọng/văn chương có thể dùng `not a` ở các vị trí này (`Not a sound came from the room`).",
+      "Sau `no`, danh từ số ít hay số nhiều thường ít khác biệt nghĩa (số ít trang trọng hơn), nhưng phải chọn số ít khi chỉ kỳ vọng một (`there was no answer`) và số nhiều khi kỳ vọng nhiều hơn một (`has no friends`).",
+      "Để nhấn mạnh mạnh hơn cho `no` hoặc `none of`, dùng `no amount of` (+ danh từ không đếm được), `not one / not a single` (+ danh từ đếm được số ít), `not one of` (+ danh từ số nhiều), hoặc thêm `whatsoever` sau cụm phủ định.",
+      "Nhiều cụm cố định với `no` dùng phổ biến trong giao tiếp thân mật: `No wonder`, `No idea`, `No comment`, `No way / No chance`, `No problem / No bother`."
+    ]
+  },
+  {
+    "unit_number": 50,
+    "title": "Much (of), many (of), a lot of, lots (of), etc.",
+    "nhom_chu_diem": "Articles, determiners and quantifiers",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong câu khẳng định thân mật thường dùng `a lot of` và `lots (of)` hơn `much (of)` và `many (of)`; tuy nhiên `much (of)` và `many (of)` lại được ưa chuộng trong văn viết trang trọng/học thuật (cùng với `a large/considerable/substantial amount/number of`), khi làm đại từ (`Much depends on...`, `Many have argued...`), và với cụm thời gian hoặc `number + of` (`many hours`, `many millions of pounds`).",
+      "Có thể dùng `many` sau `the`, `my`, `its`, `his`, `her`... + danh từ đếm được số nhiều (`the many unknowns`), và dùng cụm `many a + singular noun` để chỉ sự việc lặp lại hoặc số lượng lớn (`Many a pupil`).",
+      "Để nhấn mạnh số lượng/khối lượng lớn, dùng `a good / great many + plural noun` và `a good / great deal of + singular / uncountable noun`.",
+      "Dùng `far` (không dùng `much` hay `many`) trước `too many` và `too much` (`Far too many students`, `Far too much time`).",
+      "`Plenty of` mang nghĩa 'đủ hoặc hơn mức cần thiết', nên không phải lúc nào cũng thay thế được cho `a lot of / lots of` (không dùng trong `lost a lot of weight`).",
+      "Trong văn nói thân mật, dùng `millions of`, `loads of`, `tons of` để nói quá nhằm nhấn mạnh số lượng rất lớn."
+    ]
+  },
+  {
+    "unit_number": 51,
+    "title": "All (of), whole, every, each",
+    "nhom_chu_diem": "Articles, determiners and quantifiers",
+    "cac_diem_ngu_phap_chinh": [
+      "`All` có thể đứng sau danh từ/đại từ mà nó bổ nghĩa (`His songs all sound...`, `We all think...`), và thường đứng sau động từ `be` hoặc sau trợ động từ đầu tiên (`They are all going`, `You should all have...`).",
+      "Câu phủ định thường dùng `not all (of)` thay vì `all ... not` (`Not all (of) the seats were taken`); phân biệt `not all (of)` (= một số, không phải tất cả) với `none of` (= không có cái nào/ai).",
+      "Trước danh từ đếm được số ít thường dùng `the whole` (hoặc `entire`) thay cho `all the` (`the whole concert`), nhưng vẫn dùng `all + day / week / night / month / winter` (ít dùng trước tên tháng/năm/ngày cụ thể) và `all the` với sự vật có nhiều phần (`all the world / city`). Trước danh từ số nhiều, `all (of) the towns` nghĩa là mọi thị trấn trong vùng, còn `whole towns` nghĩa là một số thị trấn bị ảnh hưởng hoàn toàn.",
+      "`Every` và `each` thường dùng thay thế nhau, nhưng bắt buộc dùng `every` sau `almost`, `virtually`... (`Almost every visitor`), trước `số đếm + danh từ số nhiều` (`every six months`), với danh từ trừu tượng không đếm được (`every chance / hope / confidence`), và trong cụm chỉ tần suất (`every other`, `every single`, `every now and again`).",
+      "Dùng `each` (không dùng `every`) khi nói về từng đối tượng trong một cặp (`each one`) hoặc khi đứng độc lập làm đại từ (`each gave the same answer`)."
+    ]
+  },
+  {
+    "unit_number": 52,
+    "title": "Few, little, less, fewer",
+    "nhom_chu_diem": "Articles, determiners and quantifiers",
+    "cac_diem_ngu_phap_chinh": [
+      "`(A) few` và `(a) little` có thể dùng làm đại từ thay cho danh từ (`visited by few`, `Little is known`); lưu ý `quite a few` mang nghĩa 'khá nhiều'.",
+      "`The few` và `the little` + danh từ mang nghĩa 'số ít ỏi / không đủ'; có thể thay bằng `what few / little` (`what little money she had`), hoặc rút gọn thành `the little` / `the few` khi ngữ cảnh đã rõ. `Few` (ít khi `little`) cũng đứng được sau từ hạn định sở hữu và `these / those` (`my few days off`, `These few miles`).",
+      "Trong văn nói và viết thân mật, thường thay `few / little` bằng `not many / much`, `only / just ... a few / little`, hoặc `a bit (of)` thay cho `a little`; còn `few` và `little` đứng riêng phổ biến hơn trong văn phong trang trọng.",
+      "Dùng `less (than)` với danh từ không đếm được, khoảng cách và tiền bạc (`less pasta`, `less than a mile`), và `fewer (than)` với danh từ đếm được số nhiều (`fewer cars`, `fewer than 20 students`, dù trong văn nói đôi khi dùng `less` nhưng bị coi là không chuẩn).",
+      "Để nhấn mạnh một con số lớn đáng ngạc nhiên, dùng `no less than` hoặc `no fewer than` (`no fewer than ten managers`), nhưng ưu tiên `no less than` với phần trăm, khoảng thời gian và đại lượng (`no less than 95%`)."
+    ]
+  },
+  {
+    "unit_number": 53,
+    "title": "Relative pronouns",
+    "nhom_chu_diem": "Relative clauses and other types of clause",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong mệnh đề quan hệ xác định (defining), có thể lược bỏ đại từ quan hệ khi nó đóng vai trò tân ngữ (`a beach (which / that) Ali had recommended`), nhưng không thể bỏ khi nó là chủ ngữ (`a man who / that ran...`).",
+      "Khi bổ nghĩa cho vật trong mệnh đề xác định, `that` (hoặc lược bỏ khi là tân ngữ) dùng phổ biến trong ngữ cảnh thân mật, còn `which` trang trọng hơn; khi bổ nghĩa cho người, `that` (hoặc lược bỏ) dùng thân mật, `who / whom` trang trọng hơn (`whom` rất trang trọng và ít dùng trong văn nói).",
+      "Bắt buộc dùng `that` làm chủ ngữ (và `that` hoặc lược bỏ khi làm tân ngữ) sau `something`, `anything`, các đại từ `all`, `little`, `much`, `none`, và cụm danh từ có so sánh nhất (`all that remain`, `one of the kindest people (that) I know`).",
+      "Trong mệnh đề quan hệ không xác định (non-defining), không bao giờ được lược bỏ đại từ quan hệ: dùng `which` cho vật (một số người coi dùng `that` ở đây là sai) và `who` cho người (hoặc `whom` rất trang trọng khi làm tân ngữ)."
+    ]
+  },
+  {
+    "unit_number": 54,
+    "title": "Other relative words: whose, when, whereby, etc.",
+    "nhom_chu_diem": "Relative clauses and other types of clause",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `whose + noun` trong cả mệnh đề xác định và không xác định để chỉ sự sở hữu/liên hệ của người, động vật, thực vật (`whose designs`), địa danh, tổ chức (`Botswana, whose wildlife parks`), hoặc trong văn viết học thuật (`problems whose solutions...`); với đồ vật thông thường nên tránh `whose` mà tách câu hoặc dùng cấu trúc khác.",
+      "Có thể mở đầu mệnh đề quan hệ bằng `when` (thời gian), `whereby` (phương thức/cách thức, chủ yếu trong văn trang trọng) và `where` (nơi chốn), hoặc thay bằng `preposition + which` trong văn phong trang trọng (`the time at which`, `the system in / by which`).",
+      "Trong tiếng Anh học thuật, `where` còn dùng sau các từ không chỉ địa điểm như `case`, `condition`, `example`, `situation`, `system` (`cases where...`); với `reason`, có thể dùng `the reason why`, `the reason that` hoặc chỉ `the reason`.",
+      "Mệnh đề quan hệ danh từ (nominal relative clauses) dùng `who` hoặc `what` như một cụm danh từ (`who's been invited`, `what I should do next`), nhưng không được dùng `what` ngay sau một danh từ (`all the books that you asked for`, không dùng `what`).",
+      "Dùng `whatever` (= bất cứ thứ gì), `whoever` (= bất cứ ai) và `whichever` (= bất kỳ cái/người nào trong một nhóm giới hạn) để nói về đối tượng không xác định."
+    ]
+  },
+  {
+    "unit_number": 55,
+    "title": "Prepositions in relative clauses",
+    "nhom_chu_diem": "Relative clauses and other types of clause",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong văn phong trang trọng, thường dùng `noun + of which` thay cho `whose + noun` với vật (`the effects of which`) hoặc thay cho `that / which ... of` (`The school of which she is head`). Sau các từ chỉ lượng như `both`, `all`, `each`, `many`, `most`, `neither`, `none`, `some`, số đếm và so sánh nhất, phải dùng `of which / of whose` (`both of which`, không dùng `both which`).",
+      "Trong văn trang trọng, giới từ có thể đứng trước `whose` (`from whose work`), còn trong văn thân mật giới từ đặt ở cuối mệnh đề (`whose work ... from`).",
+      "Khi dùng giới từ với `which` hoặc `whom`, văn trang trọng đặt giới từ trước đại từ quan hệ (bắt buộc dùng `whom`, không dùng `who`, `that` hay lược bỏ: `among whom`, `in which`); văn ít trang trọng đưa giới từ ra cuối mệnh đề và ưu tiên dùng `who` hoặc `that` (`who it was built for`).",
+      "Với cụm động từ hai từ (`come across`, `look after`), không tách giới từ/trạng từ lên trước đại từ quan hệ (`which a local farmer came across`); với cụm động từ ba từ (`look up to`), chỉ đưa giới từ lên trước `whom / which` trong văn phong rất trang trọng (`to whom I look up`), thường thì vẫn để ở cuối."
+    ]
+  },
+  {
+    "unit_number": 56,
+    "title": "Other ways of adding information to noun phrases: additional noun phrases, etc.",
+    "nhom_chu_diem": "Relative clauses and other types of clause",
+    "cac_diem_ngu_phap_chinh": [
+      "Có thể bổ sung thông tin cho một cụm danh từ bằng một cụm danh từ đồng vị theo sau, thường ngăn cách bằng dấu phẩy khi viết và quãng ngắt khi nói (`A hooded cobra, one of the world's most dangerous snakes, ...`); nếu cụm sau đóng vai trò xác định như tên riêng (`My friend Mia`), thường không dùng dấu phẩy.",
+      "Có thể nối thêm thông tin cho cụm danh từ bằng liên từ `and` hoặc `or` (`her teacher and well-known concert pianist`, `Phonetics or the study of speech sounds`), hoặc dùng `namely` / `that is` để giải thích chi tiết (`namely weight gain`).",
+      "Dùng mệnh đề phân từ bắt đầu bằng `-ing` (tương ứng mệnh đề quan hệ xác định chủ động: `The people living next door`), `-ed` hoặc `being + -ed` (tương ứng bị động: `The weapon used in the murder`, `The prisoners being released`) để rút gọn mệnh đề quan hệ xác định.",
+      "Có thể dùng mệnh đề `to-infinitive` sau danh từ để bổ sung thông tin (`a book to read`, `My decision to resign`).",
+      "Trong văn viết (đặc biệt là báo chí), mệnh đề `-ing` và `-ed` đặt giữa hai dấu phẩy hoặc dấu gạch ngang còn thay thế cho mệnh đề quan hệ không xác định (`The men, wearing anoraks and hats, ...`)."
+    ]
+  },
+  {
+    "unit_number": 57,
+    "title": "Other ways of adding information to noun phrases: prepositional phrases, etc.",
+    "nhom_chu_diem": "Relative clauses and other types of clause",
+    "cac_diem_ngu_phap_chinh": [
+      "Thường dùng cụm giới từ sau danh từ để bổ nghĩa với ý nghĩa tương đương mệnh đề quan hệ xác định (`the man by the window`, `the house with the red door`), dù một số cụm giới từ không có mệnh đề quan hệ tương ứng (`record of`, `increase in`).",
+      "Với mệnh đề quan hệ không xác định chứa `be + preposition` hoặc động từ chính `have`, thường ưu tiên dùng đầy đủ mệnh đề quan hệ hơn là cụm giới từ (`Mr Chen, who was in the store...`, `Davide Gallo, who has a farm...`).",
+      "Trong văn viết học thuật, có thể xếp chuỗi nhiều cụm giới từ, mệnh đề quan hệ, mệnh đề phân từ hoặc cụm danh từ liên tiếp để bổ nghĩa cho cùng một danh từ đứng trước (`patients [with diabetes] [who have taken the drug...]`, `the only bird [found in Britain] [with yellow and red tail feathers]`).",
+      "Chuỗi nhiều cụm giới từ dễ gây mơ hồ về nghĩa (như `mistreatment of animals on farms`); để làm rõ nghĩa, cần đổi trật tự từ hoặc thay bằng mệnh đề phân từ (`animals kept on farms`)."
+    ]
+  },
+  {
+    "unit_number": 58,
+    "title": "Participle clauses with adverbial meaning 1",
+    "nhom_chu_diem": "Relative clauses and other types of clause",
+    "cac_diem_ngu_phap_chinh": [
+      "Mệnh đề phân từ hiện tại (`-ing`), phân từ quá khứ (`-ed`), `having + -ed` (hoàn thành), `being + -ed` (bị động đơn) và `having been + -ed` (bị động hoàn thành) có thể mang nghĩa trạng ngữ chỉ thời gian, nguyên nhân, điều kiện hoặc kết quả.",
+      "Chủ ngữ ngầm của mệnh đề phân từ thường phải trùng với chủ ngữ của mệnh đề chính (`Arriving at the party, we saw...`); cần tránh lỗi lệch chủ ngữ như `Turning round quickly, the door hit me...` (trừ một số cấu trúc cố định ít gặp).",
+      "Trong văn phong trang trọng, mệnh đề phân từ có thể có chủ ngữ riêng (thường là đại từ hoặc cụm danh từ đi kèm) đặt trước phân từ (`some being over 2000 years old`, `Her voice breaking with emotion`).",
+      "Từ phủ định `not` thường đứng trước phân từ (`Not understanding the rules`), nhưng có thể đứng sau phân từ tùy theo nghĩa muốn phủ định động từ nào (`Hoping not to be recognised`).",
+      "Dùng `having + past participle` (không dùng `-ing` đơn) khi hành động ở mệnh đề chính là hệ quả của sự việc đã xảy ra trước đó (`Having broken her leg...`); nếu hành động xảy ra ngay trước khi hành động chính bắt đầu, có thể dùng cả `-ing` lẫn `having + -ed` (`Taking off / Having taken off his shoes...`), nhưng nếu hai hành động xảy ra đồng thời thì chỉ dùng `-ing` (`Running across the field, I fell...`)."
+    ]
+  },
+  {
+    "unit_number": 59,
+    "title": "Participle clauses with adverbial meaning 2",
+    "nhom_chu_diem": "Relative clauses and other types of clause",
+    "cac_diem_ngu_phap_chinh": [
+      "Có thể dùng các giới từ `after`, `before`, `besides`, `by`, `in`, `on`, `since`, `through`, `while`, `with`, `without` trước mệnh đề `-ing` mang nghĩa trạng ngữ (kể cả dạng bị động `Before being changed`), trang trọng hơn so với dùng mệnh đề có chủ ngữ và động từ chia thì (`Since moving` vs `Since we moved`).",
+      "Phân biệt sắc thái nghĩa: `by + -ing` chỉ phương thức/cách thức (`By working hard`), `on + -ing` chỉ thời điểm ngay khi (`On returning from Beijing`), và `in + -ing` chỉ nguyên nhân/hệ quả (`In criticising the painting`); `by + -ing` phổ biến hơn trong ngữ cảnh thân mật và bắt buộc dùng khi nhấn mạnh phương pháp (`By telephoning every hour`).",
+      "`With + (subject) + -ing` (hoặc `with / what with + noun phrase`) dùng khá thân mật để nêu lý do (`With Louise living in Spain`, `What with the traffic...`).",
+      "`Without + -ing` diễn tả hành động thứ hai không xảy ra (`without eating breakfast`), hoặc mang nghĩa tương đương `although ... not` hay `unless` (`Without meaning to`, `Without using the app`).",
+      "Trong văn phong trang trọng, có thể lược bỏ `subject + be` trong mệnh đề trạng ngữ mở đầu bằng liên từ (`While in Poland`, `Although just two feet apart`, `whenever possible`) hoặc mở đầu trực tiếp bằng tính từ (`Unhappy with the decision`)."
+    ]
+  },
+  {
+    "unit_number": 60,
+    "title": "Reflexive pronouns: herself, himself, themselves, etc.",
+    "nhom_chu_diem": "Pronouns, substitution and leaving out words",
+    "cac_diem_ngu_phap_chinh": [
+      "Ngoài các đại từ phản thân quen thuộc, `themselves` có thể dùng thay cho `himself/herself` khi chủ ngữ là người nói chung không xác định giới tính (`The author... describes themselves`); `oneself` (trang trọng) hoặc `yourself` (thân mật) dùng để chỉ con người nói chung.",
+      "Đại từ phản thân dùng để nhấn mạnh rằng chủ ngữ tự mình thực hiện hoặc đạt được điều gì (`got herself promoted`), hoặc nhấn mạnh chính người đó chứ không phải ai khác (`she got promoted herself`).",
+      "Khi tân ngữ của ngoại động từ trùng với chủ ngữ, phải dùng đại từ phản thân (`familiarise himself with`); một số động từ chỉ dùng được với tân ngữ phản thân (`absent ... from`, `avail ... of`, `busy ... with`, `pride ... on`), trong khi một số động từ khác có thể lược bỏ đại từ phản thân mà ít đổi nghĩa (`behave (themselves)`, `adapt`, `prepare`, `shave`, `wash`), trừ khi muốn nhấn mạnh sự tác động lên chính chủ ngữ.",
+      "Sau giới từ, dùng đại từ phản thân nếu đối tượng trùng với chủ ngữ (`pleased with himself`); tuy nhiên nếu động từ đã có tân ngữ trực tiếp thì thường dùng đại từ nhân xưng (`closing the door behind me`), trừ khi cần làm rõ ý hướng về chính chủ ngữ (`bought the bracelet for herself`).",
+      "Trong giao tiếp, `myself` đôi khi được dùng sau `and` hoặc `or` thay cho `I / me` để giảm sự tập trung vào bản thân và nghe lịch sự hơn (`Lizi and myself`, `Mrs Petrov or myself`), dù một số người coi cách dùng này không chuẩn."
+    ]
+  },
+  {
+    "unit_number": 61,
+    "title": "One and ones",
+    "nhom_chu_diem": "Pronouns, substitution and leaving out words",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `one` thay cho danh từ đếm được số ít và `ones` thay cho danh từ số nhiều để tránh lặp lại khi ngữ cảnh đã rõ; không dùng `one / ones` cho danh từ không đếm được (dùng `some` hoặc bỏ luôn), và không dùng `ones` đứng trơ trọi mà không có từ bổ nghĩa xác định nhóm (`let's buy some`, không nói `let's buy ones`).",
+      "Không dùng `one / ones` sau danh từ đóng vai trò tính từ (`my coat pocket`, không nói `my coat one`), và thường ưu tiên đại từ sở hữu (`yours`, `mine`) thay cho `your one` (chỉ gặp trong văn nói thân mật).",
+      "`Ones` thường dùng cho vật hơn là người (không nói `those ones` để chỉ người mà dùng `those men`), ngoại trừ trong câu so sánh nhóm người (`younger ones`) và các cụm cố định (`the little ones`, `loved ones`, `the lucky ones`).",
+      "Có thể lược bỏ `one / ones` sau `which`, sau so sánh nhất (`the biggest (one)`), sau `this / that / these / those` (`those / these ones` ít dùng trong văn viết học thuật), và sau `either`, `neither`, `another`, `each`, `the first / second / last`.",
+      "Không được lược bỏ `one / ones` sau `the`, `the only`, `the main`, `every` (`the ones that...`, `every one`), và sau tính từ (`some new ones`), ngoại trừ trường hợp tính từ chỉ màu sắc trong câu trả lời ngắn (`I'll take the blue (one)`)."
+    ]
+  },
+  {
+    "unit_number": 62,
+    "title": "So and not as substitutes for clauses, etc.",
+    "nhom_chu_diem": "Pronouns, substitution and leaving out words",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `so` để thay thế cho một tính từ, trạng từ hoặc cả một mệnh đề đã nhắc đến (`to be so`, `even more so`, `I presume so`), đặc biệt sau các động từ chỉ suy nghĩ và lời nói như `think`, `believe`, `expect`, `guess`, `hope`, `imagine`, `suppose`, `suspect`, `say`, `tell` (+ tân ngữ gián tiếp), `be afraid`, `it appears/seems`.",
+      "Không dùng `so` sau một số động từ như `doubt`, `accept`, `admit`, `agree`, `be certain`, `hear`, `know`, `promise`, `suggest`, `be sure` (`I doubt it`, không nói `I doubt so`); tuy nhiên trong văn nói thân mật khi tranh luận có thể dùng `I know so`.",
+      "Ở dạng phủ định, có thể dùng `not` hoặc `not ... so`: `appear`, `seem`, `suppose` dùng được cả hai; `believe`, `expect`, `imagine`, `think` ưu tiên `not ... so` (`I don't think so`); còn `be afraid`, `assume`, `guess`, `hope`, `presume`, `suspect` chỉ dùng `not` (`I guess not`, không nói `I don't guess so`). Phân biệt `said not (to)` (bảo không cần/không nên) với `didn't say so` (không nói như vậy).",
+      "Dùng `so + pronoun + auxiliary verb` (`So they are.`, `So it has.`) thay cho `Yes, ...` khi người nói vừa mới nhận ra hoặc bất ngờ trước điều vừa được nghe; nếu đã biết từ trước thì phải dùng `Yes, it has`.",
+      "Cũng dùng cấu trúc `So + pronoun + verb` với `appear/seem` (sau `it`), `believe`, `gather`, `hear`, `say`, `tell`, `understand` (`So I gather`), nhưng ở đây lại mang hàm ý 'tôi đã biết điều đó từ trước khi bạn nói'."
+    ]
+  },
+  {
+    "unit_number": 63,
+    "title": "Do so; such",
+    "nhom_chu_diem": "Pronouns, substitution and leaving out words",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `do so` (chia theo thì/dạng như `does so`, `did so`, `doing so`, `done so`; văn rất trang trọng có thể dùng `so doing`) để thay cho cả một cụm động từ (động từ + tân ngữ/bổ ngữ) nhằm tránh lặp lại.",
+      "`Do so` mang sắc thái trang trọng; trong văn phong thân mật thường thay bằng `do it`, `do that`, hoặc chỉ dùng `do` đứng một mình sau động từ khiếm khuyết hay thì hoàn thành (`It should do`, `I have done`).",
+      "Chỉ dùng `do so` để thay cho các động từ chỉ hành động (`voted`, `confessed`), tránh dùng với động từ chỉ trạng thái hoặc thói quen lặp lại (thay bằng trợ động từ `do/does/did`: `Emma does`, `than I did`, `I usually do`).",
+      "Trong văn phong trang trọng, dùng `such + (a / an) + noun` để quy chiếu lại điều đã nêu trước đó với nghĩa 'loại như thế / như vậy': dùng `such + noun` với danh từ không đếm được hoặc số nhiều (`Such behaviour`, `no such plans`) và `such + a / an + noun` với danh từ đếm được số ít (`Such a person`, `such a scheme`), thay cho cách nói thân mật `like this / of this kind`."
+    ]
+  },
+  {
+    "unit_number": 64,
+    "title": "More on ellipsis after auxiliary verbs",
+    "nhom_chu_diem": "Pronouns, substitution and leaving out words",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng trợ động từ (`be`, `have`, `can`, `will`, `would`, ...) để thay cho cả cụm động từ nhằm tránh lặp lại từ ở mệnh đề trước; nếu có nhiều trợ động từ, có thể chỉ giữ lại trợ động từ đầu tiên hoặc giữ từ hai trợ động từ trở lên (ví dụ: `Yes, they could` hoặc `could have (been)`).",
+      "Khi mệnh đề trước không có trợ động từ hoặc dùng `do`, ta dùng dạng phù hợp của `do` (`do`, `did`) để thay thế; nếu động từ chính là `be` thì lặp lại `be`; nếu là `have` / `have got` thì có thể dùng `do` hoặc `have`, nhưng với cụm `have + noun` chỉ hành động (như `have a shower`, `have a good time`) thì ưu tiên dùng `do`.",
+      "Trong văn nói, sau trợ động từ `have` có thể thêm `done` để thay cho động từ chính (trừ nội động từ như `go`: không nói `has done` thay cho `has gone`); sau động từ khuyết thiếu (`can`, `might`, `will`, ...) cũng có thể thêm `do` hoặc `be` (nếu mệnh đề trước có `be` là trợ động từ).",
+      "Nếu `be` là động từ chính hoặc trợ động từ trong câu bị động ở mệnh đề trước, ta thường chỉ lược bỏ `be` sau động từ khuyết thiếu trong ngữ cảnh thân mật (ví dụ: `I thought she might (be)`), còn trong văn phong trang trọng vẫn giữ lại `be`."
+    ]
+  },
+  {
+    "unit_number": 65,
+    "title": "Ellipsis of to-infinitives",
+    "nhom_chu_diem": "Pronouns, substitution and leaving out words",
+    "cac_diem_ngu_phap_chinh": [
+      "Có thể dùng `to` thay cho cả mệnh đề bắt đầu bằng `to-infinitive` khi ngữ cảnh đã rõ (ví dụ: `I won't be able to`, `she chose not to`); tuy nhiên, nếu mệnh đề trước dùng động từ `be` thì phải giữ lại `to be` thay vì chỉ dùng `to`.",
+      "Sau đa số danh từ (`plans`, `chance`, `idea`, ...) và tính từ (`willing`, `afraid`, `determined`, ...) đi kèm `to-infinitive`, cũng như một số động từ (`promise`, `forget`, `agree`, `try`, ...), ta có thể lược bỏ cả cụm `to-infinitive` hoặc chỉ giữ `to`; nhưng với các động từ bắt buộc có bổ ngữ (`mean`, `advise`, `afford`, `expect`, `want`, ...) thì không được bỏ `to`.",
+      "Sau `would like` và `want` trong mệnh đề `if` và mệnh đề `wh-`, có thể lược bỏ cụm `to-infinitive` hoặc chỉ giữ `to` (ví dụ: `if you'd like (to)`, `when you want (to)`); nhưng ở các loại mệnh đề khác thì bắt buộc giữ `to`.",
+      "Trong mệnh đề `if` và `wh-`, thường bỏ luôn `to` sau `like` (ví dụ: `if you like`, `whenever you like`); tuy nhiên ở dạng phủ định của `want`, `like`, `would like` (kể cả trong mệnh đề `if` và `wh-`), luôn phải giữ lại `to` (ví dụ: `I don't really want to`, `I wouldn't like to`)."
+    ]
+  },
+  {
+    "unit_number": 66,
+    "title": "Position of adjectives",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Đa số tính từ có thể đứng trước danh từ hoặc đứng sau động từ nối (`appear`, `be`, `become`, `feel`, `get`, `seem`).",
+      "Một số tính từ hầu như không đứng trước danh từ mà chỉ đứng sau động từ nối: nhóm tính từ bắt đầu bằng `a-` (`alone`, `afraid`, `alive`, `asleep`, `awake`, `aware` — thay vào đó dùng các từ tương ứng như `lone`, `frightened`, `living`, `sleeping` khi đứng trước danh từ) và một số tính từ chỉ sức khỏe, cảm xúc (`unwell`, `ill`, `glad`, `sorry`, `upset`, `well`, ... trừ một vài cụm cố định như `ill health`, `an upset stomach`).",
+      "Tính từ nhấn mạnh (`complete`, `absolute`, `entire`, `mere`, `sheer`, `total`, `utter`) và tính từ phân loại (`nuclear`, `chemical`, `digital`, `domestic`, `environmental`, ...) hiếm khi đứng sau động từ nối (trừ khi muốn nhấn mạnh sự tương phản); tuy nhiên một số tính từ phân loại có thể đứng sau động từ nối khi mang nghĩa mô tả tính chất khác đi (như `economic` = có lợi về kinh tế).",
+      "Nhiều tính từ có thể đứng ngay sau danh từ ở dạng mệnh đề quan hệ rút gọn: tính từ đi với `to-infinitive` hoặc cụm giới từ (`a speech likely to appeal...`, `a manager capable of...`), một số tính từ đuôi `-ible`/`-able` (`available`, `imaginable`, `possible`, `suitable`) sau `the` hoặc danh từ xác định, và các tính từ như `concerned`, `involved`, `opposite`, `present`, `proper`, `responsible` (nghĩa sẽ khác nhau tùy vào việc đứng trước hay ngay sau danh từ)."
+    ]
+  },
+  {
+    "unit_number": 67,
+    "title": "Gradable and non-gradable adjectives: using adjectives with adverbs",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Tính từ phân độ (gradable adjectives như `rich`, `busy`, `friendly`, `important`) diễn tả mức độ cao thấp khác nhau nên đi được với trạng từ chỉ mức độ (`very`, `extremely`, `slightly`, `reasonably`, `a bit`, ...).",
+      "Tính từ không phân độ (non-gradable adjectives như `awful`, `excellent`, `huge`, `impossible`, `wrong`, hay tính từ phân loại như `domestic`, `agricultural`) không đi với `very` hay `extremely` mà đi với trạng từ nhấn mạnh tính tuyệt đối hoặc phạm vi (`absolutely`, `completely`, `totally`, `virtually`, `almost`, `largely`, `mainly`, ...).",
+      "Không phải mọi trạng từ không phân độ đều kết hợp tùy ý với mọi tính từ không phân độ (ví dụ: nói `absolutely huge` chứ thường không nói `completely huge`); đôi khi có thể cố tình kết hợp chéo giữa tính từ phân độ và trạng từ không phân độ (hoặc ngược lại) để tạo sắc thái nhấn mạnh hoặc hài hước (như `extremely impossible!`, `virtually rich!`).",
+      "Các trạng từ `fairly`, `really` và `pretty` (thân mật) dùng được với cả tính từ phân độ và không phân độ; tuy nhiên không dùng `fairly` (hay `very`) với các tính từ không phân độ mang nghĩa rất tốt hoặc thiết yếu như `essential`, `perfect`, `superb`, `wonderful`, `invaluable`."
+    ]
+  },
+  {
+    "unit_number": 68,
+    "title": "Gradable and non-gradable adjectives: differences in meaning",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Một số tính từ vừa có nghĩa phân độ vừa có nghĩa không phân độ nhưng khác hẳn nhau về nghĩa (ví dụ: `very common` = phổ biến vs `common interests` = chung; `very old` = lâu đời/già vs `old professor` = cũ/trước đây; tương tự với `civil`, `clean`, `critical`, `electric`, `empty`, `false`, `late`, `odd`, `original`, `particular`, `straight`).",
+      "Một số tính từ khác giữ nghĩa gần giống nhau, nhưng khi dùng ở dạng phân độ thì chỉ phẩm chất/tính chất (qualitative), còn khi dùng ở dạng không phân độ thì chỉ phân loại/phạm trù (classifying), ví dụ `a very professional job` (chuyên nghiệp) vs `professional advice` (thuộc về nghề nghiệp); tương tự với `academic`, `adult`, `average`, `diplomatic`, `foreign`, `genuine`, `public`, `scientific`, `true`, `wild`, ...",
+      "Trong văn nói, có thể dùng cấu trúc `good and ...`, `lovely and ...`, `nice and ...` kết hợp với một số tính từ phân độ cố định để nhấn mạnh (ví dụ: `good and ready/relaxed`, `lovely and warm/soft`, `nice and bright/fresh/quiet`).",
+      "Để diễn tả mức độ tính chất ngày càng tăng, ta nối hai dạng so sánh hơn bằng `and` (`higher and higher`, `louder and louder`) hoặc dùng `more and more + adjective` (`more and more excited`)."
+    ]
+  },
+  {
+    "unit_number": 69,
+    "title": "Participle adjectives and compound adjectives",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Phân từ hiện tại (`-ing`) và phân từ quá khứ (`-ed`) của một số động từ có thể dùng như tính từ, đứng trước danh từ hoặc sau động từ nối (ví dụ: `welcoming atmosphere`, `broken plate`, `seemed delighted`).",
+      "Nhiều tính từ phân từ có thể đứng ngay sau danh từ như mệnh đề quan hệ xác định rút gọn (`the rooms used`); trong đó một số từ hiếm khi đứng trước danh từ (`taken`, `applying`, `caused`, `found`, `included`, `provided`), còn một số khác đứng trước hay sau đều được (`affected`, `broken`, `chosen`, `remaining`, `stolen`, `watching`, ...).",
+      "Trong tiếng Anh trang trọng, có thể dùng `that` và `those` làm đại từ đứng trước tính từ phân từ để thay cho danh từ hoặc người đã nêu/ngụ ý (ví dụ: `that produced by...`, `those manufactured elsewhere`, `advice for those preparing...`).",
+      "Tính từ ghép (compound adjectives) thường kết hợp trạng từ/tính từ/danh từ với phân từ `-ed` hoặc `-ing` (`well-behaved`, `fast-growing`, `ready-made`, `tree-lined`, `money-making`, `made-up`); nhiều phân từ chỉ dùng được trong tính từ ghép chứ không đứng một mình trước danh từ (không nói `behaved children`), ngoài ra cũng có tính từ ghép không chứa phân từ (`short-term`, `small-scale`)."
+    ]
+  },
+  {
+    "unit_number": 70,
+    "title": "Adjective + to-infinitive, -ing, that-clause, wh-clause",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Sau `linking verb + adjective`, ta có thể dùng các cấu trúc bổ ngữ khác nhau tùy nhóm tính từ: `+ to-infinitive` (`free`, `easy`, `willing`, ...), `+ -ing` (`busy`, `crazy`, hoặc sau `feel` như `feel awful/guilty`), `+ that-clause` (`worried`, `certain`, `afraid`, ...), hoặc `+ wh-clause` (`not certain`, `unsure`, `doubtful`, ...).",
+      "Một số tính từ dùng được với nhiều cấu trúc tương đương như `to-infinitive` hoặc `that-clause` (nhóm tính từ cảm xúc như `afraid`, `glad`, `sorry`, trừ `aware`, `confident`, `positive`), `to-infinitive` hoặc `-ing` (`crazy`, `foolish`, `mad`, `stupid`), và `-ing` hoặc `that-clause` (sau `feel` với `awful`, `awkward`, `bad`, `good`, `guilty`, `terrible`).",
+      "Có thể dùng cấu trúc chủ ngữ giả `It + linking verb + adjective + to-infinitive` thay cho `Subject + linking verb + adjective + to-infinitive` (ví dụ: `It was amazing to watch the fireworks`); trong văn nói thân mật có thể thay `to-infinitive` bằng `-ing` (`It is easy understanding her`), và cũng dùng được với mệnh đề `wh-` hoặc `that-`.",
+      "Với các tính từ đánh giá hành vi (`rude`, `brave`, `generous`, `kind`, `mean`, ...), dùng `It + linking verb + adjective + of + subject + to-infinitive`; để diễn tả phản ứng trước một tình huống, dùng `it + make + object + adjective + to-infinitive / -ing / that-clause` (ví dụ: `It made me angry to discover that...`)."
+    ]
+  },
+  {
+    "unit_number": 71,
+    "title": "Adjectives and adverbs",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Trạng từ chỉ cách thức thường cấu tạo bằng `adjective + -ly` (`suddenly`, `happily`); nếu tính từ đã tận cùng bằng `-ly` (`friendly`, `lively`, `lonely`, `cowardly`, ...) thì không thêm `-ly` mà dùng cụm giới từ với `way`, `manner`, `fashion` (ví dụ: `in a friendly way`).",
+      "Đa số tính từ phân từ đuôi `-ed` không có dạng trạng từ `-ly`, nên phải dùng cụm giới từ (`in a subdued manner`) hoặc giới từ + danh từ cùng gốc (`in amazement`); tuy nhiên vẫn có một số ngoại lệ có dạng `-ly` như `unexpectedly`, `allegedly`, `excitedly`, `hurriedly`, `repeatedly`, `supposedly`, `worriedly`, ...",
+      "Một số trạng từ có hai dạng (có `-ly` và không có `-ly`, như `quick`/`quickly`, `cheap`/`cheaply`, `loud`/`loudly`, `slow`/`slowly`) với nghĩa tương đương, nhưng dạng `-ly` đúng chuẩn và trang trọng hơn, đồng thời bắt buộc dùng `-ly` khi đứng ngay trước động từ (`She quickly ran...`).",
+      "Nhiều cặp trạng từ có và không có `-ly` mang nghĩa hoàn toàn khác nhau, cần phân biệt kỹ: `free` (miễn phí) vs `freely` (tự nguyện), `late` (muộn) vs `lately` (gần đây), `deep` (sâu vào trong) vs `deeply` (sâu sắc), `direct` (trực tiếp/thẳng) vs `directly` (ngay lập tức/thẳng phía trước), `high` (cao) vs `highly` (đánh giá cao), `most` (nhất) vs `mostly` (chủ yếu), `short` (đột ngột/ngắn) vs `shortly` (sắp sửa), `wide` (mở toang) vs `widely` (rộng rãi)."
+    ]
+  },
+  {
+    "unit_number": 72,
+    "title": "Adjectives and adverbs: comparative and superlative forms",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Tính từ/trạng từ 1 âm tiết thường thêm `-er` khi so sánh hơn, nhưng bắt buộc dùng `more + adjective` với tính từ phân từ quá khứ 1 âm tiết (`more bored`, `more creased`), các từ `fun`, `real`, `right`, `wrong`, và khi so sánh hai tính chất của cùng một đối tượng (`more mad than brave`, hoặc dùng `not so much ... as ...`, `... rather than ...`).",
+      "Đa số tính từ 2 âm tiết dùng `more / less` (nhất là phân từ như `worried`, `boring` và đuôi `-ful`/`-less` như `careful`, `careless`, cùng các từ như `active`, `afraid`, `modern`, ...); riêng tính từ 2 âm tiết tận cùng bằng `-y`, `-ow`, `-er`, `-ure` có thể dùng cả `-er` lẫn `more` (nhưng `-er` phổ biến hơn). Các tính từ mang nghĩa tuyệt đối (`complete`, `ideal`, `perfect`, `unique`, ...) ít khi so sánh, trừ khi muốn nhấn mạnh đặc biệt.",
+      "Trước so sánh nhất thường có `the`, sở hữu cách hoặc đại từ sở hữu; trong ngữ cảnh thân mật có thể bỏ `the` sau động từ nối ở cuối câu (`It was (the) cheapest`), nhưng không được bỏ `the` khi theo sau có danh từ/nhóm đối tượng được so sánh (`the cheapest ones`).",
+      "Khi `most + adjective/adverb` đứng không có `the`, nó mang nghĩa tương đương `very` trong văn phong trang trọng/văn chương (`most carefully`); sau so sánh nhất, dùng `of + danh từ số nhiều` để chỉ tập hợp được so sánh (có thể đảo lên đầu câu để nhấn mạnh) và dùng `in + danh từ số ít` để chỉ địa điểm hoặc phạm vi."
+    ]
+  },
+  {
+    "unit_number": 73,
+    "title": "Comparative phrases and clauses",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `as + adjective/adverb + as` để so sánh ngang bằng; dạng phủ định dùng `not as / not so ... as`, hoặc `less + adjective + than` trong văn phong trang trọng.",
+      "Nếu có danh từ đếm được số ít chen vào giữa, phải đặt `a / an` trước danh từ: `as + adjective + a / an + noun + as` (`as normal a life as possible`, phủ định `not as quiet a place`, hoặc `not such a quiet place`); cấu trúc tương tự cũng áp dụng với `so`, `too`, `how` (`too strong a word`, `How big a piece`).",
+      "Dùng `as much/many as` hoặc `as little/few as` để nhấn mạnh số lượng lớn hoặc nhỏ hơn dự kiến (`many`/`few` ưu tiên trước con số đếm được, `much`/`little` ưu tiên trước lượng tiền, phần trăm, khoảng cách).",
+      "Dùng `not + adjective/adverb + enough + to-infinitive` (trang trọng hơn có thể đặt `sufficiently` trước tính từ/trạng từ) để chỉ chưa đủ mức làm gì; dùng `too + adjective/adverb + to-infinitive` để chỉ quá mức gây ra vấn đề (văn trang trọng có thể dùng `too + adjective + a/an + noun`).",
+      "Dùng `so + adjective/adverb + that-clause` (hoặc ít phổ biến hơn là `so + adjective/adverb + as + to-infinitive`) để diễn tả kết quả của một mức độ; dùng `go so / as far as + to-infinitive` để nói về hành động gây ngạc nhiên hoặc thái quá."
+    ]
+  },
+  {
+    "unit_number": 74,
+    "title": "Position of adverbs: end position",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Trạng từ bổ nghĩa cho động từ có ba vị trí chính: cuối câu (end), đầu câu (front) và giữa câu (mid — giữa chủ ngữ và động từ, ngay sau `be` chính, hoặc sau trợ động từ đầu tiên).",
+      "Ở vị trí cuối câu, trạng từ thường đứng sau tân ngữ chứ không chen giữa động từ và tân ngữ (`considered the problem briefly`), trừ khi tân ngữ quá dài; tránh đặt trạng từ giữa động từ chính và `-ing` hoặc `to-infinitive` theo sau vì dễ gây mơ hồ hoặc sai tự nhiên.",
+      "Vị trí của trạng từ có thể làm thay đổi nghĩa của câu (ví dụ: `recall telling him clearly` = kể rõ ràng vs `clearly recall telling him` = nhớ rõ ràng).",
+      "Khi có nhiều trạng ngữ ở cuối câu, thứ tự chuẩn trong văn viết là: cách thức (manner) -> nơi chốn (place) -> thời gian (time); tuy nhiên có thể đưa một thành phần ra cuối cùng để nhấn mạnh hoặc vì nó dài hơn hẳn các thành phần còn lại, và trạng từ đơn thường đứng trước cụm giới từ cùng chức năng (`downstairs to the cellar`).",
+      "Vị trí cuối câu là vị trí tự nhiên cho trạng ngữ chỉ nơi chốn, tần suất xác định (`weekly`) và thời gian xác định (`in May`); riêng trong văn phong báo chí, trạng từ chỉ thời gian hay được đặt ở vị trí giữa câu (`The government yesterday announced...`)."
+    ]
+  },
+  {
+    "unit_number": 75,
+    "title": "Position of adverbs front and mid position",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Vị trí đầu câu (front position) thường dành cho trạng từ liên kết (`As a result`), trạng từ thời gian/nơi chốn nối tiếp ngữ cảnh trước (`Tomorrow`), và trạng từ bình luận/quan điểm (`Presumably`); một số từ như `naturally`, `frankly`, `honestly`, `hopefully` khi đứng đầu câu là trạng từ bình luận (bổ nghĩa cả câu), còn khi đứng cuối câu lại là trạng từ chỉ cách thức (bổ nghĩa động từ).",
+      "Các trạng ngữ vốn thường ở vị trí giữa hoặc cuối câu vẫn có thể đưa lên đầu câu để nhấn mạnh hoặc tạo tiêu điểm (`In May, Maxine had a baby`, `Regularly, Helena works...`).",
+      "Vị trí giữa câu (mid position) thường dùng cho: trạng từ chỉ mức độ (`almost`, `hardly`, `nearly`, `quite`, `rather`, `scarcely` — một số từ như `completely`, `enormously`, `greatly` có thể đứng cuối câu, và lưu ý kết hợp tự nhiên với động từ), trạng từ chỉ thứ tự sự việc (`first`, `last`, `next`), và trạng từ tần suất bất định (`hardly ever`, `often`, `rarely`, `seldom`, `always`, `never`).",
+      "Các cụm trạng ngữ chỉ tần suất bất định dài (`as a rule`, `on many occasions`, `from time to time`) thường đứng đầu câu hoặc cuối câu chứ không chen vào giữa câu; tương tự, các cụm trạng ngữ dài, cụm giới từ, cụm danh từ hoặc mệnh đề trạng ngữ hiếm khi đứng ở vị trí giữa câu."
+    ]
+  },
+  {
+    "unit_number": 76,
+    "title": "Adverbs of place, direction, indefinite frequency, and time",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Trạng ngữ chỉ nơi chốn và phương hướng thường đứng cuối câu, nhưng có thể đảo lên đầu câu trong văn miêu tả trang trọng để nhấn mạnh địa điểm hoặc làm nổi bật chủ ngữ đứng sau; khi đó, chủ ngữ đứng sau `be` (`Next to the bookshelf was a fireplace`) hoặc sau nội động từ chỉ vị trí/chuyển động (`Beyond the houses lay open fields`), trừ khi chủ ngữ là đại từ (`they lay`).",
+      "Không đảo chủ ngữ ra sau động từ khi câu nói về hành động: tức là khi nội động từ đi kèm trạng từ chỉ cách thức (`swam powerfully`), với các nội động từ khác (`the choir sang`), hoặc với ngoại động từ (`Nik built a play house`).",
+      "Khi đưa các trạng từ thời gian phủ định mang tính tuyệt đối (`at no time`, `not once`, `only later`) hoặc tần suất bất định (`hardly ever`, `rarely`, `seldom`) lên đầu câu, phải đảo ngữ bằng cách đưa trợ động từ hoặc `be` chính ra trước chủ ngữ (hoặc mượn `do` nếu không có trợ động từ); với `first`, `next`, `now`, `then` đứng đầu câu cùng động từ `come` để giới thiệu sự kiện mới, chủ ngữ cũng đứng sau động từ (`Then came a voice...`).",
+      "Trạng từ thời gian xác định hoặc tần suất xác định (`yesterday`, `once a week`) đứng ở cuối câu hoặc đầu câu (không đảo ngữ khi đứng đầu), không đứng giữa câu; riêng các trạng từ tần suất đuôi `-ly` như `daily`, `hourly`, `monthly`, `weekly`, `annually`, `quarterly` chỉ đứng ở cuối câu."
+    ]
+  },
+  {
+    "unit_number": 77,
+    "title": "Degree adverbs and focus adverbs",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Trạng từ chỉ mức độ (degree adverbs) bổ nghĩa cho tính từ, động từ hoặc trạng từ khác: nhóm như `almost`, `largely`, `really`, `virtually` thường đứng trước động từ chính, còn `altogether`, `enormously`, `somewhat`, `tremendously` thường đứng sau động từ chính; trạng từ chỉ mức độ hiếm khi đứng đầu câu.",
+      "Trạng từ tiêu điểm (focus adverbs) hướng sự chú ý vào phần quan trọng nhất, gồm nhóm cụ thể hóa (`especially`, `even`, `mainly`, `mostly`, `particularly`, `specifically`) và nhóm giới hạn (`alone`, `just`, `only`, `simply`, `solely`).",
+      "Cách dùng `much` và `very much`: trong câu khẳng định trang trọng, `much` đứng trước `admire`, `appreciate`, `prefer`, `regret` (chủ yếu với `I`/`we`, ít dùng trong câu hỏi); `very much` dùng được với nhóm trên lẫn `agree`, `doubt`, `enjoy`, `fear`, `hope`, `like`, `want` (không dùng `much` đơn lẻ với nhóm sau). Cả `much` và `very much` dùng được trước quá khứ phân từ bị động (`was (very) much needed`), nhưng trước tính từ phân từ `-ed` chỉ dùng `very much` (`very much surprised`), không dùng cả hai trước tính từ phân từ `-ing` (`welcoming`); trong câu phủ định thân mật có thể dùng `(very) much` trước `appreciate`, `enjoy`, `like`, `look forward to`.",
+      "Phân biệt `very` (ở mức độ cao) và `too` (quá mức cần thiết/mong muốn; trong văn nói phủ định `not too` có thể mang nghĩa tương đương `not very`); `even` và `only` thường đứng ở vị trí giữa câu, nhưng nếu nhấn mạnh vào chủ ngữ thì đứng ngay trước chủ ngữ (`Only my mother...`, `Even Aya...`)."
+    ]
+  },
+  {
+    "unit_number": 78,
+    "title": "Comment adverbs and viewpoint adverbs",
+    "nhom_chu_diem": "Adjectives and adverbs",
+    "cac_diem_ngu_phap_chinh": [
+      "Trạng từ bình luận (comment adverbs) thể hiện đánh giá của người nói về mức độ chắc chắn (`apparently`, `certainly`, `obviously`, `presumably`, `undoubtedly`), thái độ/quan điểm (`astonishingly`, `frankly`, `honestly`, `luckily`, `sadly`, `surprisingly`), hoặc phán xét hành động (`bravely`, `carelessly`, `foolishly`, `kindly`, `wisely`).",
+      "Trạng từ bình luận bổ nghĩa cho cả câu thường đứng đầu câu (hoặc cuối câu, tách bằng dấu phẩy/ngữ điệu) và hay đứng sau `would` trong đề xuất trang trọng (`would undoubtedly ease`); riêng trạng từ phán xét hành động thường đứng sau chủ ngữ (`He kindly offered...`) trừ khi muốn nhấn mạnh ở đầu câu.",
+      "Nếu trạng từ bình luận chỉ bổ nghĩa cho một phần câu thì vị trí và nghĩa sẽ thay đổi (ví dụ: `Astonishingly, she did well` = thật đáng ngạc nhiên là cô ấy làm tốt vs `She did astonishingly well` = cô ấy làm tốt một cách đáng kinh ngạc); có thể dùng `not + trạng từ bình luận` (`not surprisingly`) để làm mềm câu khẳng định.",
+      "Trạng từ quan điểm (viewpoint adverbs như `financially`, `physically`, `politically`, `technically`, `biologically`) hoặc cụm từ tương đương (`in political terms`, `politically speaking`, `from a political point of view`, `as far as politics is concerned`) xác định khía cạnh đang được xét đến; ngoài ra có các cụm chỉ nguồn quan điểm (`according to reports`, `in my view`, `to my knowledge`, `personally`, `in my opinion`)."
+    ]
+  },
+  {
+    "unit_number": 79,
+    "title": "Adverbial clauses of time",
+    "nhom_chu_diem": "Adverbial clauses and conjunctions",
+    "cac_diem_ngu_phap_chinh": [
+      "`as`, `when`, `while` đều có thể mang nghĩa 'trong lúc', nhưng có sự phân biệt rõ: dùng `when` (không dùng `as`/`while`) cho sự kiện ngắn xảy ra đồng thời với sự kiện dài, hoàn cảnh xảy ra sự việc, nghĩa 'mỗi khi', giai đoạn quá khứ trong đời, hoặc hai sự việc xảy ra nối tiếp ngay lập tức; dùng `as` khi hai sự vật cùng thay đổi song song (`As the cheese matures...`); dùng `while` hoặc `as` cho hai hành động kéo dài song song, và ưu tiên `while`/`when` thay vì `as` để tránh hiểu nhầm nghĩa 'bởi vì'.",
+      "Dùng `before` và `after` để chỉ sự việc xảy ra trước hoặc sau sự việc khác; có thể dùng `until` hoặc `before` khi một tình huống kéo dài đến mốc thời gian nêu trong mệnh đề trạng ngữ.",
+      "Ưu tiên dùng `until` khi nhấn mạnh hành động kéo dài đến một thời điểm rồi dừng hẳn (`sat on the beach until the sun sank`), hoặc khi mệnh đề trạng ngữ chỉ kết quả của hành động ở mệnh đề chính (`cleaned his shoes until they shone`).",
+      "Để diễn tả một sự việc vừa mới xảy ra thì sự việc khác ập đến ngay sau đó, dùng cấu trúc với `hardly`, `scarcely` (mệnh đề sau bắt đầu bằng `when` hoặc `before`) và `no sooner` (mệnh đề sau bắt đầu bằng `than` hoặc `when`); mệnh đề chứa `hardly`/`scarcely`/`no sooner` thường chia quá khứ hoàn thành, mệnh đề còn lại chia quá khứ đơn."
+    ]
+  },
+  {
+    "unit_number": 80,
+    "title": "Giving reasons: as, because, etc.; for and with",
+    "nhom_chu_diem": "Adverbial clauses and conjunctions",
+    "cac_diem_ngu_phap_chinh": [
+      "Mệnh đề chỉ nguyên nhân có thể bắt đầu bằng `as`, `because`, `since`, `seeing that`, `seeing as`: `because` dùng phổ biến nhất trong văn nói và có thể đứng đầu câu; `so` giới thiệu kết quả và không đứng đầu câu; `since` (nghĩa 'bởi vì') mang sắc thái trang trọng, hay dùng trong văn viết học thuật; `seeing that` / `seeing as` dùng trong văn phong thân mật.",
+      "Trong văn viết trang trọng hoặc văn chương, có thể dùng `for` (thay cho `because`, không đứng đầu câu), `in that` hoặc `inasmuch as` (để làm rõ/giải thích thêm chi tiết cho điều vừa nói).",
+      "Trước danh từ hoặc cụm danh từ chỉ nguyên nhân, dùng giới từ `because of`, `due to`, `on account of`, `owing to` (không dùng `because` đơn lẻ trước danh từ). Hiện đại thường tránh đặt `owing to` ngay sau `be` (ưu tiên `is due to`), nhưng vẫn dùng `owing to` sau `be + trạng từ mức độ` (`was partly due to / owing to`); có thể dùng cấu trúc nhấn mạnh `It was because of / due to / on account of / owing to ... that ...`.",
+      "Cũng có thể dùng `for` hoặc `with` theo sau bởi cụm danh từ để nêu nguyên nhân (`looking all the better for her stay`, `With so many people ill, ...`)."
+    ]
+  },
+  {
+    "unit_number": 81,
+    "title": "Purposes and results: in order to, so as to, etc.",
+    "nhom_chu_diem": "Adverbial clauses and conjunctions",
+    "cac_diem_ngu_phap_chinh": [
+      "Để chỉ mục đích, dùng `in order to` / `so as to` + động từ nguyên mẫu (trong văn nói thường rút gọn chỉ còn `to-infinitive`); ở dạng phủ định, không dùng `not to` đơn lẻ mà phải dùng `in order not to` hoặc `so as not to`, trừ câu đối chiếu `not (in order / so as) to ..., but (in order / so as) to ...`.",
+      "Trước một mệnh đề chỉ mục đích, dùng `in order that` hoặc `so that` (`so that` phổ biến và ít trang trọng hơn; văn nói có thể bỏ `that` sau `so`, nhưng luôn giữ `that` sau `in order`); động từ trong mệnh đề này thường đi với động từ khuyết thiếu phù hợp thì với mệnh đề chính (hiện tại -> `can`/`will`, quá khứ -> `could`/`would`).",
+      "Trong văn phong trang trọng (như học thuật), dùng `such that` để giới thiệu kết quả; ít trang trọng hơn có thể dùng `in such a way that` hoặc `in such a way as + to-infinitive`.",
+      "Cũng có thể dùng `such + cụm danh từ + that` để diễn tả kết quả (`It is such a popular play that...`)."
+    ]
+  },
+  {
+    "unit_number": 82,
+    "title": "Contrasts: although and though; even though / if; while, whilst and whereas; not necessarily",
+    "nhom_chu_diem": "Adverbial clauses and conjunctions",
+    "cac_diem_ngu_phap_chinh": [
+      "`although` và `though` (ít trang trọng hơn) dùng để chỉ sự tương phản bất ngờ (tương đương `despite / in spite of + the fact that / -ing / noun`); chỉ `though` (không phải `although`) mới đứng được ở cuối câu, và để nhấn mạnh tính từ có thể đảo `adjective + though/as + S + linking verb` (`Hot though/as the night air was...`).",
+      "Phân biệt `even though` (mặc dù — sự việc có thật mà người nói biết chắc) và `even if` (kể cả nếu — giả định chưa chắc chắn có xảy ra hay không).",
+      "Trong văn trang trọng, `while` và `whilst` (văn chương) có thể mang nghĩa gần với `although` và chỉ đứng trước hoặc lồng trong mệnh đề chính chứ không đứng sau mệnh đề chính; khi đối chiếu hai vế tương phản, `while` và `whereas` có thể đứng trước hoặc sau mệnh đề chính, nhưng không dùng `whereas` khi vế phụ tạo ra kết quả bất ngờ ở vế chính. Sau `although`, `though`, `while`, `whilst` có thể rút gọn thành mệnh đề `-ing`, `-ed` hoặc lược bỏ chủ ngữ + động từ.",
+      "Dùng `not necessarily` để diễn tả một ngoại lệ có thể có đối với một nhận định chung."
+    ]
+  },
+  {
+    "unit_number": 83,
+    "title": "If: real and unreal conditionals",
+    "nhom_chu_diem": "Adverbial clauses and conjunctions",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong câu điều kiện có thật (real conditionals) nói về tương lai, mệnh đề `if` thường chia thì hiện tại (hoặc `be going to` trong hội thoại để chỉ dự định); mệnh đề chính có thể dùng câu mệnh lệnh để đề nghị, hướng dẫn hoặc khuyên bảo; mệnh đề `if` chia hiện tại cũng dùng để diễn tả điều luôn đúng trong điều kiện nhất định (`if` gần nghĩa với `when`).",
+      "Có thể dùng thì hiện tại hoàn thành trong mệnh đề `if` kết hợp thì tương lai ở mệnh đề chính; nếu muốn nhấn mạnh hệ quả tương lai của một việc đã diễn ra trong quá khứ (nhưng chưa biết kết quả), dùng hiện tại hoàn thành (`If I've failed...`) thay vì hiện tại đơn (`If I fail...`).",
+      "Trong câu điều kiện không có thật (unreal conditionals), có thể dùng `if ... were + to-infinitive` thay cho `if + quá khứ đơn` để nói về tình huống tương lai giả định ít khả năng xảy ra hoặc làm lời đề nghị lịch sự hơn; tuy nhiên không dùng cấu trúc này với động từ chỉ trạng thái như `belong`, `doubt`, `enjoy`, `know`, `like`, `remember`, `understand`.",
+      "Để nói một tình huống phụ thuộc vào người hay sự việc khác, dùng `if it was/were not for + cụm danh từ` (hiện tại/tương lai) hoặc `if it had not been for + cụm danh từ` (quá khứ); trong văn trang trọng có thể đảo thành `Were it not for...`, `Had it not been for...`, hoặc dùng `but for + danh từ`."
+    ]
+  },
+  {
+    "unit_number": 84,
+    "title": "If: other conditional patterns with if",
+    "nhom_chu_diem": "Adverbial clauses and conjunctions",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong câu điều kiện giả định trang trọng, nếu động từ đầu tiên trong mệnh đề `if` là `should`, `were` hoặc `had`, có thể bỏ `if` và đảo các trợ động từ này lên đầu mệnh đề (`Should any of this cost...`, `were she to find out...`, `Had they not rushed...`).",
+      "Thông thường không dùng `if ... will`, nhưng được phép dùng khi: mệnh đề `if` diễn tả kết quả của hành động ở mệnh đề chính (`Open a window if it will help you to sleep`), trong lời yêu cầu lịch sự hoặc mang nghĩa 'nếu bạn sẵn lòng' (`If you will/would take your seats...`), khi nhấn mạnh `will` để tỏ ý không hài lòng (`if you WILL go to bed so late`), hoặc dùng `if ... won't` để chỉ sự từ chối.",
+      "Trong câu điều kiện có thật, dùng `if ... happen to`, `if ... should`, hoặc `if ... should happen to` để nói về khả năng có thể xảy ra nhưng không cao (`if ... happen to` hay dùng trong văn nói); ít dùng mẫu này cho câu điều kiện không có thật mang tính quá phi thực tế.",
+      "Trong mệnh đề so sánh giả định, dùng `as if` (hoặc `as though`, và `like` trong văn nói thân mật) theo sau bởi mệnh đề, cụm danh từ, mệnh đề `-ing`, phân từ quá khứ (`-ed`) hoặc `to-infinitive` để diễn tả điều có vẻ như đúng nhưng thực tế không phải vậy."
+    ]
+  },
+  {
+    "unit_number": 85,
+    "title": "If I were you ...; imagine he were to win",
+    "nhom_chu_diem": "Adverbial clauses and conjunctions",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong câu điều kiện không có thật (unreal conditional) ở hiện tại hoặc tương lai, có thể dùng `were` (gọi là thức giả định quá khứ - past subjunctive) cho mọi chủ ngữ kể cả `I / she / he / it`, đặc biệt trong ngữ cảnh trang trọng; `was` có thể thay thế với nghĩa tương tự nhưng khi khuyên bảo vẫn ưu tiên `If I were you ...`.",
+      "Dùng đảo ngữ `were + chủ ngữ + to-infinitive` hoặc `were + chủ ngữ` để thay thế trang trọng hơn cho `if + chủ ngữ + was / were` (ví dụ: `Were the election to be held today...`, `Were I not rather unfit...`).",
+      "Dùng `were` cho các tình huống giả định sau `wish` và sau `if only` (diễn đạt sự nuối tiếc vì thực tế không khác đi), cũng như sau `would ('d) rather` và `would ('d) sooner` khi nói về mong muốn hoặc sự ưu tiên.",
+      "Có thể dùng `were` (hoặc `was`) trong mệnh đề giả định bắt đầu bằng `suppose`, `supposing`, `imagine` (ví dụ: `imagine the house were (to be) repainted`), và trong cấu trúc so sánh/nhượng bộ giả định sau `as if`, `as though` và `even if`."
+    ]
+  },
+  {
+    "unit_number": 86,
+    "title": "If ... not and unless; if and whether; etc.",
+    "nhom_chu_diem": "Adverbial clauses and conjunctions",
+    "cac_diem_ngu_phap_chinh": [
+      "`Unless` mang nghĩa 'trừ phi / nếu không' (`except if`) và luôn đi với thì hiện tại khi nói về tương lai; trong câu điều kiện có thật, `unless` và `if ... not` thường dùng thay thế nhau khi mang nghĩa 'chỉ khi không...'.",
+      "Phải dùng `if ... not` (không dùng `unless`) khi mệnh đề chính diễn đạt sự ngạc nhiên trước điều không xảy ra, khi mệnh đề chính là câu hỏi, hoặc khi nghĩa không phải 'only if'; trong câu điều kiện không có thật cũng thường dùng `if ... not`, trừ trường hợp mệnh đề chính ở thể phủ định.",
+      "Dùng `if` hoặc `whether` để nói về hai khả năng hoặc sự không chắc chắn; riêng `whether` có thể đi ngay trước `or not` (`whether or not ...`), còn `if` thì chỉ đặt `or not` ở cuối mệnh đề.",
+      "Bắt buộc dùng `whether` (không dùng `if`) sau giới từ (trừ văn nói thân mật), trước `to-infinitive` (ví dụ: `whether to buy`), và trong cấu trúc `danh từ / tính từ + as to whether` mang nghĩa 'về việc liệu rằng'.",
+      "Ưu tiên dùng `whether` thay vì `if` sau các động từ như `advise`, `choose`, `consider`, `depend on`, `discuss`, `talk about`, `think about`, và khi mệnh đề đóng vai trò chủ ngữ hoặc bổ ngữ trong câu."
+    ]
+  },
+  {
+    "unit_number": 87,
+    "title": "Connecting ideas in a sentence and between sentences",
+    "nhom_chu_diem": "Adverbial clauses and conjunctions",
+    "cac_diem_ngu_phap_chinh": [
+      "Phân biệt từ nối câu (`sentence connectors / discourse markers`, như `as a result`, `nevertheless`, `furthermore`, `meanwhile`) dùng để liên kết giữa các câu, với liên từ (`conjunctions`, như `although`, `because`, `so that`, `while`, `unless`) dùng để nối các mệnh đề trong cùng một câu.",
+      "Một số từ như `after`, `before`, `so` vừa có thể là từ nối câu vừa có thể là liên từ; lưu ý `as well` và `too` không đứng đầu câu để thêm thông tin.",
+      "Không được dùng từ nối câu sau dấu phẩy đơn thuần để nối hai mệnh đề trong một câu; nếu muốn nối trong cùng một câu, từ nối câu phải đi sau `and`, `but`, `or`, `so` hoặc dấu chấm phẩy (`;`), hai chấm (`:`), gạch ngang (`–`).",
+      "Phân biệt `even though` (liên từ nối hai ý trong cùng một câu, chỉ sự thật không làm vế còn lại sai) với `even so` (từ nối câu đứng đầu câu mới để giới thiệu sự thật gây ngạc nhiên so với câu trước).",
+      "`However` thường là từ nối câu, nhưng cũng có thể dùng như trạng từ trước tính từ/trạng từ/`much`/`many` (`however necessary`) hoặc làm liên từ mang nghĩa 'dù bằng cách nào' (`However she held the mirror...`)."
+    ]
+  },
+  {
+    "unit_number": 88,
+    "title": "Prepositions of position and movement",
+    "nhom_chu_diem": "Prepositions",
+    "cac_diem_ngu_phap_chinh": [
+      "`Across` và `over` đều chỉ vị trí hoặc sự di chuyển sang phía bên kia của đường, cầu, sông...; nhưng dùng `over` cho vật cản cao hơn chiều rộng (nhảy qua hàng rào), và ưu tiên `across` cho bề mặt phẳng hoặc không gian rộng như căn phòng, quốc gia, biển.",
+      "Dùng `all over` (ưu tiên hơn `all across`) để chỉ khắp nhiều nơi trong một khu vực; có thể dùng `(right) across` để nhấn mạnh độ rộng khắp.",
+      "Dùng `along` khi di chuyển men theo một đường thẳng (con đường, dòng sông), còn `through` nhấn mạnh sự di chuyển xuyên qua không gian ba chiều có vật bao quanh (đám đông, khu rừng) từ đầu này sang đầu kia.",
+      "`Above` và `over` đều chỉ vị trí cao hơn, nhưng `above` dùng khi không nằm thẳng phía trên; `over` bắt buộc dùng khi vật này che phủ và chạm vào vật kia (đắp chăn lên giường) hoặc chỉ chuyển động ngang ở tầng cao hơn (trực thăng bay qua mặt nước).",
+      "`Below` đối nghĩa với `above` (ở mức thấp hơn, không nhất thiết ngay dưới) và `under` đối nghĩa với `over` (ngay bên dưới, bị che phủ hoặc chuyển động ngang phía dưới); `underneath` thay thế cho `under` về vị trí, còn `beneath` mang sắc thái trang trọng hơn cho `under` hoặc `below`."
+    ]
+  },
+  {
+    "unit_number": 89,
+    "title": "Between and among",
+    "nhom_chu_diem": "Prepositions",
+    "cac_diem_ngu_phap_chinh": [
+      "Về vị trí, dùng `between` với hai hay nhiều người/vật được xem xét như từng cá thể tách biệt (ví dụ vị trí địa lý giáp ranh với bốn nước), còn `among` (hoặc `amongst` trong văn chương) chỉ dùng từ ba đối tượng trở lên khi xem chúng như một nhóm hoặc khối chung.",
+      "Cả `between` và `among` đều dùng được khi nói về việc chia sẻ hoặc phân chia thứ gì đó cho nhiều người (`divide / share between / among`).",
+      "Ưu tiên dùng `between` khi nói về sự so sánh, mối quan hệ (`balance`, `link`, `difference`, `relationship`...), sự lựa chọn giữa các phương án, cuộc thảo luận/thỏa thuận giữa các bên được nêu tên cụ thể, hoặc mức chia sẻ chung một số lượng (`Between them, ...`).",
+      "Dùng `among` với nghĩa 'tồn tại hoặc diễn ra trong một nhóm người/cộng đồng' (`popular among teenagers`) hoặc 'nằm trong số / thuộc một nhóm' (`among the best players`).",
+      "Ghi nhớ các cụm cố định thông dụng: `among others` (trong số những người khác), `among other things` (trong số nhiều việc khác), và `between ourselves / between you and me` (giữ bí mật giữa chúng ta)."
+    ]
+  },
+  {
+    "unit_number": 90,
+    "title": "Prepositions of time",
+    "nhom_chu_diem": "Prepositions",
+    "cac_diem_ngu_phap_chinh": [
+      "`During` và `in` đều chỉ khoảng thời gian mà sự việc diễn ra xuyên suốt hoặc lặp lại; tuy nhiên bắt buộc dùng `during` (không dùng `in`) trước các danh từ chỉ sự kiện kéo dài như `illness`, `holiday`, `meal`, `stay`, `treatment`, `visit` và trước cụm `the whole (of)`.",
+      "Dùng `throughout` để nhấn mạnh sự việc diễn ra liên tục trong toàn bộ khoảng thời gian (tương tự `during / through the winter`).",
+      "`Over` và `during` đều dùng được cho sự việc kéo dài một phần hoặc toàn bộ khoảng thời gian (`over / during the past few days`), nhưng với sự việc ngắn xảy ra đột ngột trong một khoảng thời gian thì chỉ dùng `during` (ví dụ: `sneezed during the performance`).",
+      "`Until` (thân mật: `till`) chỉ trạng thái/hành động kéo dài đến một mốc thời gian rồi dừng, còn `by` chỉ sự việc hoàn thành hoặc xảy ra trước hoặc muộn nhất là vào mốc thời gian đó; trong văn nói có thể dùng `up to` hoặc `up till` (nhất là với `now` / `then`).",
+      "Dùng `until now` cho tình huống đã chấm dứt ở hiện tại (không kéo dài sang tương lai); với tình huống vẫn còn tiếp diễn hoặc có thể tiếp diễn, dùng `so far` hoặc `to date` (trang trọng)."
+    ]
+  },
+  {
+    "unit_number": 91,
+    "title": "Talking about exceptions",
+    "nhom_chu_diem": "Prepositions",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `except (for)` để loại trừ người hoặc vật duy nhất khỏi một nhận định; tuy nhiên chỉ dùng `except` (không dùng `except for`) trước `to-infinitive`, mệnh đề `that` (kể cả khi lược `that`), giới từ và động từ nguyên mẫu không `to` (`bare infinitive`), trừ văn nói thân mật đôi khi dùng `except for`.",
+      "Phân biệt `except (for)` (loại trừ, không bao gồm) với `besides` (ngoài ra còn, thêm vào đó); riêng `apart from` có thể mang cả hai nghĩa của `except (for)` và `besides`.",
+      "Có thể dùng `but` với nghĩa tương tự `except (for)`, đặc biệt sau các từ phủ định như `no`, `nobody`, `nothing` (ví dụ: `nothing but / except / apart from`).",
+      "Cụm `but for` mang nghĩa giả định 'nếu không nhờ có / nếu không vì' (`if ... hadn't ...`), khác với `except for` (dù trong văn nói thân mật một số người vẫn dùng `except for` thay cho `but for`).",
+      "Các từ `excepted`, `apart`, `aside` có thể đặt ngay sau danh từ để diễn đạt ý loại trừ đối tượng đó khỏi phát biểu (`1984 excepted / apart / aside`)."
+    ]
+  },
+  {
+    "unit_number": 92,
+    "title": "Prepositions after verbs",
+    "nhom_chu_diem": "Prepositions",
+    "cac_diem_ngu_phap_chinh": [
+      "Nhiều động từ (`agree`, `argue`, `ask`, `care`, `know`, `learn`, `talk`) đi với các giới từ khác nhau (`about`, `for`, `of`, `on`, `with`) và mỗi kết hợp tạo ra sắc thái nghĩa riêng.",
+      "`About` thường mang nghĩa 'về một vấn đề cụ thể' (`learn about`, `care about` = quan tâm); `for` dùng với `ask for` (xin/yêu cầu), `argue for` (ủng hộ/lập luận cho), và `care for` (chăm sóc, hoặc mang nghĩa trang trọng 'thích' trong câu phủ định / 'muốn' trong lời mời).",
+      "`Of` đi với `talk`, `know`, `learn` để nói về việc bàn luận, biết hoặc hay tin về điều gì (trang trọng hơn `about`), và dùng `ask of` khi đề nghị/nhờ vả ai đó.",
+      "`On` đi với `talk on` (nói về chủ đề chuyên môn) và `agree on` (đồng thuận về kế hoạch/thời gian sau khi bàn bạc); lưu ý `agree to` mang nghĩa chấp thuận/cho phép điều gì diễn ra.",
+      "`With` đi với `argue` và `talk` khi nêu người cùng tham gia; `agree with` dùng khi đồng tình với ai đó, tán thành một ý kiến/hành động, hoặc chỉ hai thông tin khớp nhau."
+    ]
+  },
+  {
+    "unit_number": 93,
+    "title": "Prepositions after nouns",
+    "nhom_chu_diem": "Prepositions",
+    "cac_diem_ngu_phap_chinh": [
+      "Nhiều danh từ giữ nguyên giới từ của tính từ hoặc động từ gốc (`satisfied with` → `satisfaction with`), nhưng một số danh từ đổi giới từ (`fond of` → `fondness for`, `proud of` → `pride in`), hoặc cần thêm giới từ dù động từ gốc không có (`respect someone` → `respect for someone`, tương tự với `admiration for`, `ban on`, `lack of`...).",
+      "Nhiều danh từ thường đi kèm cụm `of` để chỉ sở hữu, thuộc tính hoặc phân loại đối tượng liên quan (ví dụ: `his description of the conductor`).",
+      "Một số danh từ chỉ đi với `of + -ing` chứ không đi với `to-infinitive` (`habit`, `cost`, `effect`, `fear`, `likelihood`, `possibility`, `risk`...), trong khi nhóm khác lại đi với `to-infinitive` (hoặc giới từ khác + `-ing`) chứ không đi với `of + -ing` (`ability`, `attempt`, `decision`, `desire`, `reluctance`, `reason`, `refusal`...).",
+      "Một số danh từ sau `the` như `opportunity`, `aim`, `ambition`, `idea`, `option`, `plan` có thể dùng cả `of + -ing` lẫn `to-infinitive` với nghĩa tương đương; riêng `chance`, `sense`, `way` thay đổi cấu trúc theo nghĩa (ví dụ `chance of -ing` = khả năng xảy ra, `chance to V` = cơ hội).",
+      "Danh từ `intention` thường đi với `of + -ing` khi đứng sau `no`, `every`, `the sole`, `(not) the slightest`, `(not) any`, `with the`; các trường hợp khác có thể dùng cả `of + -ing` lẫn `to-infinitive`."
+    ]
+  },
+  {
+    "unit_number": 94,
+    "title": "Multi-word verbs: word order",
+    "nhom_chu_diem": "Prepositions",
+    "cac_diem_ngu_phap_chinh": [
+      "Động từ nhiều từ (`multi-word verbs`) gồm động từ kết hợp với giới từ hoặc trạng từ (tiểu từ); khi nghĩa khác hẳn nghĩa từng từ riêng lẻ thì gọi là cụm động từ (`phrasal verbs`), gồm cả loại 3 từ (`động từ + trạng từ + giới từ` như `go through with`, `live up to`).",
+      "Động từ hai từ có loại luôn là nội động từ (`grow up`, `crop up`), loại dùng được cả nội/ngoại động từ cùng nghĩa (`call back`), và loại đổi nghĩa khi chuyển giữa nội động từ và ngoại động từ (`cut out`, `break in`, `look up`).",
+      "Với nhiều ngoại động từ hai từ (`động từ + trạng từ`), tân ngữ là danh từ có thể đứng trước hoặc sau trạng từ (`try out the food` / `try the food out`), nhưng nếu tân ngữ là đại từ thì bắt buộc đứng giữa (`count me out`), còn tân ngữ dài thì ưu tiên đặt sau trạng từ.",
+      "Một số ngoại động từ hai từ (`tell ... apart`, `catch out`, `hear out`) luôn đặt tân ngữ ở giữa động từ và trạng từ; ngược lại, cụm `động từ + giới từ` (`take after`, `flick through`, `look after`) luôn đặt tân ngữ sau giới từ.",
+      "Với phần lớn động từ ba từ (`look up to`, `put up with`), tân ngữ đứng sau giới từ; tuy nhiên một vài cụm ba từ (`talk ... out of`, `let ... in on`, `put ... down as`) đặt tân ngữ thứ nhất ngay sau động từ và danh từ thứ hai sau giới từ."
+    ]
+  },
+  {
+    "unit_number": 95,
+    "title": "There is, there was, etc.",
+    "nhom_chu_diem": "Organising information",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `There + be` (và đảo `be + there` trong câu hỏi) để giới thiệu một người/vật mới tồn tại, xảy ra hoặc xuất hiện; ngoài `be` đơn, có thể dùng `there` với trợ động từ/động từ khuyết thiếu (`there must be`), `verb + to be` (`there appears to be`), hoặc động từ chỉ sự tồn tại/xuất hiện (`there arose`, `emerge`, `exist`, `remain`).",
+      "Danh từ sau `there + be` thường mang nghĩa bất định (đi với `a/an`, danh từ không mạo từ, `some`, `any`, `no`...), không dùng `the`, `this`, `my` hay tên riêng trừ trường hợp dùng `there + be + the` để chuyển chủ đề sang một vấn đề người nghe đã biết.",
+      "Động từ `be` hòa hợp với danh từ đứng sau nó (văn nói thân mật có thể dùng `there's` trước danh từ số nhiều); nếu sau `there + be` là một danh sách nhiều danh từ, động từ chia theo danh từ đầu tiên trong danh sách.",
+      "Sau cụm `There + be + danh từ` có thể nối tiếp bằng mệnh đề `that-`, `wh-`, `to-infinitive` hoặc `-ing`; lưu ý không lược bỏ đại từ quan hệ khi nó làm chủ ngữ của động từ theo sau.",
+      "Trong văn phong trang trọng, có thể dùng mệnh đề phân từ `There being + danh từ` ở đầu câu để nêu nguyên nhân (tương đương `Because there was/is...`)."
+    ]
+  },
+  {
+    "unit_number": 96,
+    "title": "It as subject (introductory It)",
+    "nhom_chu_diem": "Organising information",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng chủ ngữ giả `It` ở đầu câu để đẩy thành phần dài hoặc phức tạp (như cụm `to-infinitive`, mệnh đề `that-`, `wh-`, hoặc `-ing`) ra cuối câu và nhấn mạnh thông tin quan trọng đặt ở cuối.",
+      "Ngoài cấu trúc phổ biến `It + be + tính từ/danh từ`, `It` còn dùng trong các mẫu: `it + verb + to-infinitive` (`It helps to...`), `it + verb + tân ngữ chỉ người + to-infinitive` (`It shocked him to...`), và `it + take + tân ngữ + to-infinitive` để nói về thời gian/nguồn lực cần thiết.",
+      "Chủ ngữ giả `It` cũng đi với mệnh đề `that-` trong mẫu `it + verb + that-clause` (`It seems/emerged that...`) và `it + verb + tân ngữ chỉ người + that-clause` (`It hit me that...`, `dawn on`, `strike`, `turn out`).",
+      "Thông thường không dùng `it` làm chủ ngữ giả để thay cho một cụm danh từ bình thường (`It was unexpected their success` là sai); tuy nhiên trong văn nói thân mật, mẫu này hay dùng để nhấn mạnh phần đứng ngay sau `it` hoặc đẩy cụm danh từ dài ra cuối câu (`It's ridiculous, all the bureaucracy...`)."
+    ]
+  },
+  {
+    "unit_number": 97,
+    "title": "It as object (referring forward): It is/was no... versus There is/was no...",
+    "nhom_chu_diem": "Organising information",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng `it` làm tân ngữ quy chiếu về sau (trước mệnh đề `that-`, `if-` hoặc `when-`) sau các động từ chỉ cảm xúc như `can't bear`, `hate`, `like`, `love`, `resent`, `can't stand` (đi với `that/if/when`) và `dislike`, `enjoy`, `prefer`, `understand` (đi với `if/when`).",
+      "Một số động từ (`accept`, `admit`, `deny`, `guarantee`, `mention`) có thể dùng hoặc lược `it` trước `that-clause` (nhất là trong văn nói), nhưng nhiều động từ khác (`remember`, `argue`, `discover`, `emphasise`, `notice`, `predict`) không dùng `it` theo cách này.",
+      "Sau động từ chỉ nhận thức/đánh giá (`believe`, `consider`, `feel`, `find`, `think`), dùng mẫu `verb + it + tính từ/cụm danh từ + that-/to-infinitive/when-clause`; với `leave` và `owe`, dùng `leave/owe it to somebody + to-infinitive`.",
+      "Với các động từ `accept`, `regard`, `see`, `take`, `view`, dùng cấu trúc `it + as + danh từ (hoặc tính từ) + mệnh đề/to-infinitive` để diễn đạt cách nhìn nhận một sự việc.",
+      "Phân biệt các cụm cố định `It is/was no ...` (`It's no secret/surprise/use/good/coincidence/longer...` — có thể đảo mệnh đề `that`/`-ing` lên làm chủ ngữ) với `There is/was no ...` (`There's no denying/alternative/hope/need/point/question/reason/chance...` — không đảo được lên làm chủ ngữ)."
+    ]
+  },
+  {
+    "unit_number": 98,
+    "title": "Focusing: it-clauses and what-clauses",
+    "nhom_chu_diem": "Organising information",
+    "cac_diem_ngu_phap_chinh": [
+      "Dùng câu chẻ với `it-clause` (`It + be + thông tin cần nhấn mạnh + that-clause`) để tập trung sự chú ý vào thành phần đứng ngay sau `it + be`, còn phần mệnh đề sau chứa thông tin đã biết hoặc ít quan trọng hơn.",
+      "Trong câu chẻ `it-clause`, có thể dùng `who`/`which` thay cho `that`, và dùng `when`/`where` trong văn phong thân mật, nhưng tuyệt đối không dùng `how` hoặc `why` để thay thế `that`.",
+      "Dùng câu chẻ với `what-clause` (`What-clause + be + thông tin trọng tâm`, rất phổ biến trong hội thoại) để giới thiệu chủ đề mới, giải thích, đưa ra hướng dẫn hoặc đính chính; có thể đặt `what-clause` ở đầu hoặc cuối câu.",
+      "Để nhấn mạnh một hành động, dùng cấu trúc `what + chủ ngữ + do + be + (to-)infinitive` (`what he did was (to) sell...`); không thể dùng `it-clause` cho mục đích này.",
+      "Không đặt các mệnh đề `wh-` khác (`how`, `when`, `where`, `who`, `why`) ở đầu câu như `what-clause`; thay vào đó dùng danh từ tương ứng nghĩa (`The only reason`, `The place`, `Somebody`, `The time`) kết hợp với `that-` hoặc `wh-clause`."
+    ]
+  },
+  {
+    "unit_number": 99,
+    "title": "Inversion for emphasis",
+    "nhom_chu_diem": "Organising information",
+    "cac_diem_ngu_phap_chinh": [
+      "Đảo ngữ (`inversion`) gồm hai dạng chính: đưa động từ chính lên trước chủ ngữ (thường không bắt buộc, như `In the doorway stood Alex`) và đưa trợ động từ lên trước chủ ngữ (thường bắt buộc, như `Rarely had I seen...`) nhằm đưa thông tin lên đầu câu (`fronting`) hoặc dồn trọng tâm về cuối câu.",
+      "Trong hội thoại, dùng `Here comes + danh từ` và `There goes + danh từ` để chỉ người/vật đang tiến lại gần hoặc rời xa, báo điều sắp xảy ra (`Here comes lunch`), mất mát (`There goes £100!`) hay chuông báo reo; trong văn kể chuyện cũng đảo động từ sau trạng từ chỉ hướng (`along`, `away`, `in`, `out`, `up`...) với các động từ `come`, `fly`, `go`.",
+      "Có thể dùng đảo ngữ để thay thế câu điều kiện `if` theo sắc thái trang trọng hơn: `were + chủ ngữ + to V`, `should + chủ ngữ + V`, `had + chủ ngữ + P2`; lưu ý ở dạng phủ định không viết tắt (`Had the plane not been diverted...`).",
+      "Trong văn viết trang trọng, thường đảo ngữ sau `as` và `than` trong câu so sánh (`as was the case`, `than do their children`), nhưng không đảo ngữ nếu chủ ngữ là đại từ (`than we did`, không viết `than did we`)."
+    ]
+  },
+  {
+    "unit_number": 100,
+    "title": "Inversion: other patterns",
+    "nhom_chu_diem": "Organising information",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong văn trang trọng hoặc văn chương, khi đặt trạng ngữ phủ định lên đầu mệnh đề thì phải đảo trợ động từ lên trước chủ ngữ (mượn `do/does/did` với thì đơn); áp dụng cho `never`, `rarely`, `seldom`, `barely/hardly/scarcely ... when/before`, `no sooner ... than`, và `little` mang nghĩa phủ định.",
+      "Đảo ngữ cũng xảy ra sau các cụm `only + thời gian` (`only after`, `only later`, `only when`...), `only + cụm giới từ` (`only by`, `only in`, `only with`...), các cụm phủ định (`at no time`, `in no way`, `on no account`, `under no circumstances`), và các cấu trúc với `not` (`not only`, `not until`, `not since`, `not a + danh từ`).",
+      "Lưu ý khi câu bắt đầu bằng một mệnh đề với `only after / if / when` hoặc `not until`, việc đảo ngữ không diễn ra ở mệnh đề phụ đó mà diễn ra ở mệnh đề chính theo sau.",
+      "Dùng đảo ngữ ở đầu mệnh đề với `so + tính từ + ... + that` và `such + be + danh từ/cụm danh từ + that` để nhấn mạnh mức độ của tính chất hoặc sự việc.",
+      "Đảo trợ động từ lên trước chủ ngữ sau `neither` và `nor` khi bổ sung một ý phủ định nối tiếp mệnh đề/câu phủ định trước đó, cũng như trong các câu đồng tình ngắn `Neither/Nor do I`, `So do I`."
+    ]
+  },
+  {
+    "unit_number": 101,
+    "title": "Complex noun phrases and complex prepositions",
+    "nhom_chu_diem": "Grammar in academic contexts",
+    "cac_diem_ngu_phap_chinh": [
+      "Cụm danh từ phức tạp (`complex noun phrases`) rất đặc trưng trong văn viết học thuật để nén nhiều thông tin vào một thành phần câu; trước danh từ chính thường là từ hạn định và tính từ, còn sau danh từ chính là mệnh đề quan hệ và cụm giới từ thường lồng ghép nhiều tầng vào nhau.",
+      "Danh từ hóa (`nominalisation`) là việc dùng danh từ để diễn đạt hành động, quá trình (thay cho động từ) hoặc tính chất (thay cho tính từ) — ví dụ dùng `decrease`, `availability` thay cho `has decreased`, `available` — giúp văn phong học thuật cô đọng hơn và tạo ra các cụm danh từ phức tạp.",
+      "Giới từ phức (`complex prepositions`) gồm 2, 3 hoặc 4 từ rất hay gặp trong văn viết học thuật, như `as for`, `with reference to`, `with the exception of`, `as a result of`, `in comparison with`, `in line with`, `irrespective of`, `prior to`, `regardless of`.",
+      "Các giới từ phức gồm 4 từ thường kết thúc bằng `of` và có chứa mạo từ ở giữa (`with the exception of`, `in the case of`, `on the part of`), và chúng thường xuất hiện như một phần bên trong cụm danh từ phức tạp."
+    ]
+  },
+  {
+    "unit_number": 102,
+    "title": "Expressing and reporting opinions: it-clauses",
+    "nhom_chu_diem": "Grammar in academic contexts",
+    "cac_diem_ngu_phap_chinh": [
+      "Văn phong học thuật ưu tiên tính khách quan, phi cá nhân nên thường dùng `it-clauses` để nêu quan điểm như `it + be + (trạng từ) + tính từ + to-infinitive` hoặc `+ that-clause`; lưu ý không phải trạng từ và tính từ nào cũng kết hợp được với nhau (ví dụ hay dùng `quite possible/clear`, hiếm dùng `quite doubtful/essential`).",
+      "Khi tường thuật ý kiến của người khác, thường dùng cấu trúc bị động `It + be + P2 + (trích dẫn) + that-clause` với các động từ như `argue`, `claim`, `contend`, `demonstrate`, `estimate`, `maintain`, `note`, `propose`, `report`, `show`, `suggest`.",
+      "Dùng `it-clauses` ở thể bị động (đặc biệt với các động từ như `claim`, `suggest`, `argue`, `contend`, `maintain`, `propose`, `report`) để giữ khoảng cách với một quan điểm cũ có thể đã bị bác bỏ hoặc còn hạn chế.",
+      "Khi phản biện trong học thuật, thường dùng `it-clauses` để thừa nhận một phần đúng của quan điểm đối lập trước khi nêu ý kiến phản đối (ví dụ `While it is quite correct that..., it must also be noted that...`); trong văn nói học thuật ít trang trọng hơn có thể dùng dạng chủ động như `We often assume that...`."
+    ]
+  },
+  {
+    "unit_number": 103,
+    "title": "Linking ideas in academic writing and speech",
+    "nhom_chu_diem": "Grammar in academic contexts",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong văn viết và nói học thuật, ý tưởng được liên kết qua ba nhóm chính: từ nối câu (`sentence connectors`, nối giữa hai câu riêng biệt như `In sum`, `Furthermore`, `As well`), liên từ (`conjunctions`, nối mệnh đề trong một câu như `in that`, `Given that`, `whereas`), và từ thay thế (`pro-forms`, từ/cụm từ khái quát quy chiếu lại ý trước để tránh lặp như `The former`, `as such`).",
+      "Nhiều phương tiện liên kết trang trọng trong văn viết học thuật có cụm từ tương đương tự nhiên hơn trong thuyết trình hoặc văn nói: ví dụ `In sum` ↔ `To put it briefly`, `in that` ↔ `The reason for this is that`, `Furthermore` ↔ `On top of that`, `Given that` ↔ `Taking into account that`, `As well` ↔ `Also`.",
+      "Các ví dụ mở rộng cho thấy sự chuyển đổi giữa văn phong trang trọng và thân mật hơn: từ nối (`in addition`, `as well` ↔ `also`; `first`, `firstly` ↔ `first of all`), liên từ (`albeit` ↔ `but`; `considering`, `given that`, `in the light of` ↔ `bearing in mind that`, `taking into account that`), và `pro-forms` (`as follows` ↔ `in this way`; `as such` ↔ `because of this`), dù không phải ngữ cảnh nào cũng thay thế được cho nhau."
+    ]
+  },
+  {
+    "unit_number": 104,
+    "title": "Referring to other work and sections in academic writing and speaking",
+    "nhom_chu_diem": "Grammar in academic contexts",
+    "cac_diem_ngu_phap_chinh": [
+      "Khi trích dẫn nghiên cứu khác, có thể dùng mệnh đề `as + bị động` (`as is argued in...`, `as has been shown...`, lưu ý không dùng chủ ngữ `it`) hoặc phổ biến hơn là dạng rút gọn `as + past participle` (`As noted by...`, `as demonstrated in...`).",
+      "Dùng cấu trúc bị động hoặc bị động rút gọn với `as` thường hàm ý người viết đồng tình một cách khách quan với tác giả được trích dẫn, trong khi dùng động từ chủ động (`Bird (2009) suggests that...`) mang tính trung lập hơn và có thể theo sau bằng sự đồng tình hoặc phản biện.",
+      "Trong bài viết, dùng `as + past participle` (`As (is) seen in...`, `as shown in Figure 2-2`) để dẫn chiếu bảng biểu, hình ảnh hoặc các phần khác trong văn bản cùng với trạng từ chỉ vị trí văn bản (`above`, `below`, `earlier`, `previously`, `later`, `next`, `elsewhere`).",
+      "Trong bài thuyết trình nói, khi nhắc lại phần đã trình bày hoặc giới thiệu phần sắp tới, phải dùng trạng từ chỉ thời gian (`before`, `earlier`, `previously`, `already`, `later on`, `next`) chứ không dùng trạng từ chỉ vị trí như `above` hay `below`; đồng thời hay dùng `what-clauses` và `-ing-clauses` (`Coming back to...`, `What I want to go on to next is...`)."
+    ]
+  },
+  {
+    "unit_number": 105,
+    "title": "Academic discussion: lead-in phrases",
+    "nhom_chu_diem": "Grammar in academic contexts",
+    "cac_diem_ngu_phap_chinh": [
+      "Trong thảo luận học thuật, để đưa ra ý kiến một cách thận trọng hoặc phản biện lịch sự quan điểm của người khác, thường dùng các mệnh đề dẫn tường thuật như `I should / would think that...`, `I shouldn't / wouldn't think that...`, hoặc thận trọng hơn nữa là `I should(n't) / would(n't) have thought that...` (tránh dùng hai phủ định trong cùng câu).",
+      "Để mời người khác nêu ý kiến hoặc làm rõ quan điểm, thường dùng câu hỏi có `wh-clause` kết hợp với các động từ tường thuật như `think`, `anticipate`, `feel`, `imagine`, `reckon`, `recommend`, `suggest`, `suppose` (có thể theo sau bởi `that`), hoặc `consider`, `expect`, `intend`, `propose`, `want` (thường theo sau bởi `to-infinitive`).",
+      "Nhiều cụm từ dẫn (`lead-in phrases`) giúp điều phối thảo luận học thuật theo từng mục đích cụ thể: giảm nhẹ khẳng định (`In a way...`), suy đoán (`I'd have thought...`, `I imagine...`), nói thẳng (`To be honest...`, `Frankly...`), và làm rõ ý (`What I mean is (that)...`, `What I'm saying is that...`).",
+      "Các nhóm cụm từ dẫn khác phục vụ việc hỏi lại/xác nhận (`So you mean that...`, `So what you're saying is...`), phản biện/nêu ý trái chiều (`There / Then again...`, `I take your point, but...`, `That's not to say...`), nêu nhược điểm (`The (only) thing/problem is...`, `For one thing...`), và nêu nhận xét khi chưa đủ bằng chứng (`As far as I can see/tell/judge...`)."
+    ]
+  }
+]
