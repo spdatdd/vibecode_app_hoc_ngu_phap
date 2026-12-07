@@ -36,7 +36,7 @@ export function renderSettings() {
     <div class="quiz-header">
       <div>
         <h1 style="margin:0; font-size:clamp(1.25rem, 3vw, 1.55rem);">⚙️ Cài đặt</h1>
-        <div style="color:var(--text-muted); font-size:0.9rem;">Giao diện, 3D, phát âm & dữ liệu.</div>
+        <div style="color:var(--text-muted); font-size:0.9rem;">Giao diện, phát âm & dữ liệu.</div>
       </div>
       <button class="btn" onclick="goHome()">← Về Menu chính</button>
     </div>
@@ -49,15 +49,6 @@ export function renderSettings() {
         </div>
         <button type="button" class="ios-switch ${state.theme === 'dark' ? 'on' : ''}"
           aria-label="Bật tắt giao diện tối" onclick="toggleTheme(); render();"></button>
-      </div>
-
-      <div class="settings-row">
-        <div>
-          <div class="settings-label">Đồ họa 3D Three.js</div>
-          <div class="settings-sub">Bật/tắt nền 3D (tắt để tiết kiệm pin)</div>
-        </div>
-        <button type="button" id="toggle3dBtn" class="ios-switch ${state.settings.enable3d ? 'on' : ''}"
-          aria-label="Bật tắt đồ họa 3D" onclick="toggle3dEnabled()"></button>
       </div>
 
       <div class="settings-row">
@@ -88,6 +79,48 @@ export function renderSettings() {
             </option>
           `).join('')}
         </select>
+      </div>
+
+      <div class="settings-row">
+        <div>
+          <div class="settings-label">Nhắc nhở học tập</div>
+          <div id="reminderStatusSub" class="settings-sub">
+            ${state.settings.reminderEnabled
+              ? `Đang bật: ${state.settings.reminderStart} – ${state.settings.reminderEnd}`
+              : 'Chưa bật nhắc nhở'}
+          </div>
+        </div>
+        <button type="button" id="toggleReminderBtn" class="ios-switch ${state.settings.reminderEnabled ? 'on' : ''}"
+          aria-label="Bật tắt nhắc nhở học tập" onclick="toggleStudyReminder()"></button>
+      </div>
+
+      <div class="settings-row">
+        <div>
+          <div class="settings-label">Khoảng thời gian nhắc</div>
+          <div class="settings-sub">Chọn khung giờ & tần suất trong ngày</div>
+        </div>
+        <div class="time-range-controls">
+          <div class="time-range-row">
+            <span class="time-sep">Từ</span>
+            <input type="time" id="reminderStartInput" class="input time-input"
+              value="${escapeHtml(state.settings.reminderStart || '08:00')}"
+              onchange="setReminderRange(this.value, document.getElementById('reminderEndInput').value)" />
+            <span class="time-sep">đến</span>
+            <input type="time" id="reminderEndInput" class="input time-input"
+              value="${escapeHtml(state.settings.reminderEnd || '21:00')}"
+              onchange="setReminderRange(document.getElementById('reminderStartInput').value, this.value)" />
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <select id="reminderIntervalSelect" class="select" onchange="setReminderInterval(this.value)" aria-label="Tần suất nhắc nhở">
+              <option value="30" ${state.settings.reminderIntervalMins === 30 ? 'selected' : ''}>Mỗi 30 phút</option>
+              <option value="60" ${state.settings.reminderIntervalMins === 60 ? 'selected' : ''}>Mỗi 1 giờ</option>
+              <option value="120" ${state.settings.reminderIntervalMins === 120 ? 'selected' : ''}>Mỗi 2 giờ</option>
+              <option value="180" ${state.settings.reminderIntervalMins === 180 ? 'selected' : ''}>Mỗi 3 giờ</option>
+              <option value="1440" ${state.settings.reminderIntervalMins === 1440 ? 'selected' : ''}>1 lần / ngày</option>
+            </select>
+            <button type="button" class="btn btn-sm" onclick="testStudyReminder()">🔔 Nhắc thử</button>
+          </div>
+        </div>
       </div>
 
       <div class="settings-row">

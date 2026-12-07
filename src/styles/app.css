@@ -77,18 +77,7 @@
     line-height: 1.55;
     background: var(--bg-gradient);
     background-attachment: fixed;
-    overflow-x: hidden;
-  }
-
-  /* Three.js Full-Screen 3D Spatial Canvas */
-  #three-bg {
-    position: fixed;
-    inset: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: 0;
-    pointer-events: none;
-    display: block;
+    overflow-x: clip;
   }
 
   .app-shell {
@@ -350,14 +339,6 @@
     padding: 14px 18px;
     overflow: hidden;
   }
-
-  #three-hero-canvas {
-    width: 120px;
-    height: 120px;
-    flex-shrink: 0;
-    cursor: grab;
-  }
-  #three-hero-canvas:active { cursor: grabbing; }
 
   .hero-3d-meta {
     text-align: right;
@@ -712,6 +693,13 @@
     height: 100%;
     display: block;
   }
+  .example-scene-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    background: #ffffff;
+  }
   .example-card-body {
     padding: 12px 14px;
     display: flex;
@@ -1062,6 +1050,55 @@
   .settings-label { font-weight: 600; font-size: 0.96rem; }
   .settings-sub { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
 
+  .time-range-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+  .time-range-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .time-sep {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+  .time-input {
+    padding: 6px 10px;
+    min-height: 38px;
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+  }
+  @media (max-width: 600px) {
+    .time-range-controls {
+      align-items: flex-start;
+      width: 100%;
+    }
+  }
+
+  .reminder-toast {
+    position: fixed;
+    top: calc(74px + env(safe-area-inset-top));
+    right: 16px;
+    z-index: 90;
+    max-width: 320px;
+    padding: 12px 16px;
+    border-radius: var(--radius-lg);
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s var(--spring);
+  }
+  .reminder-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
   .ios-switch {
     position: relative;
     width: 52px;
@@ -1351,10 +1388,6 @@
     .hero-3d-widget {
       height: 108px;
       padding: 10px 14px;
-    }
-    #three-hero-canvas {
-      width: 86px;
-      height: 86px;
     }
     .hero-3d-pct {
       font-size: 1.65rem;

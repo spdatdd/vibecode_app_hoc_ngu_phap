@@ -3,13 +3,13 @@ import {
   THEME_KEY,
   state,
   setDB,
+  setExampleImages,
   saveSettings,
   getBook,
   unitKey
 } from './state.js';
 import { speakText } from './utils.js?v=4';
-import { initNativeBridge, requestPushPermission } from './native.js?v=3';
-import { initThreeSpatial } from './three-spatial.js?v=3';
+import { initNativeBridge, requestPushPermission, applyStudyReminderSchedule } from './native.js?v=4';
 import {
   UNITS_BATCH_SIZE,
   renderHome,
@@ -18,16 +18,16 @@ import {
   appendMoreUnits,
   setupUnitInfiniteScroll,
   disconnectUnitInfiniteScroll
-} from './views/home.js?v=5';
+} from './views/home.js?v=6';
 import { renderLesson } from './views/lesson.js?v=9';
 import {
   renderQuiz,
   setQuizOption as quizSetOption,
   setQuizBlank,
   submitQuiz as quizSubmit
-} from './views/quiz.js?v=3';
+} from './views/quiz.js?v=4';
 import { renderSubmenu, renderReview, renderProgressView } from './views/submenu.js?v=3';
-import { renderSettings } from './views/settings.js?v=6';
+import { renderSettings } from './views/settings.js?v=8';
 
 function updateWrongBadge() {
   const count = Object.keys(state.progress.wrong).length;
@@ -56,7 +56,6 @@ function applyTheme(theme) {
   try {
     localStorage.setItem(THEME_KEY, theme);
   } catch (e) {}
-  if (window.ThreeSpatial) window.ThreeSpatial.setTheme(theme);
 }
 
 function toggleTheme() {
@@ -102,30 +101,56 @@ function render() {
   if (state.view === 'book') {
     setupUnitInfiniteScroll();
   }
-  if (state.view === 'home' && state.settings.enable3d && window.ThreeSpatial) {
-    window.ThreeSpatial.mountHeroOrb();
+}
+
+const MAIN_VIEWS = new Set(['home', 'book', 'lesson', 'quiz']);
+let savedMainTab = { view: 'home', scrollY: 0 };
+
+function saveMainTabPosition() {
+  if (MAIN_VIEWS.has(state.view)) {
+    savedMainTab = {
+      view: state.view,
+      scrollY: window.scrollY || window.pageYOffset || 0
+    };
   }
+}
+
+function returnToMainTab() {
+  if (!MAIN_VIEWS.has(state.view)) {
+    state.view = savedMainTab.view || 'home';
+    render();
+    const targetY = savedMainTab.scrollY || 0;
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: targetY, behavior: 'auto' });
+    });
+    return;
+  }
+  goHome();
 }
 
 function goHome() {
   state.view = 'home';
+  savedMainTab = { view: 'home', scrollY: 0 };
   render();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function goSubmenu() {
+  saveMainTabPosition();
   state.view = 'submenu';
   render();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function goSettings() {
+  saveMainTabPosition();
   state.view = 'settings';
   render();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function goReview() {
+  saveMainTabPosition();
   state.view = 'review';
   state.reviewAnswers = {};
   state.reviewChecked = {};
@@ -134,6 +159,7 @@ function goReview() {
 }
 
 function openProgressModal() {
+  saveMainTabPosition();
   state.view = 'progress';
   render();
   window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -175,7 +201,6 @@ function openBook(id) {
   state.unitLimit = UNITS_BATCH_SIZE;
   state.view = 'book';
   render();
-  if (window.ThreeSpatial) window.ThreeSpatial.setBook(id);
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -256,15 +281,6 @@ function resetProgress() {
   render();
 }
 
-function toggle3dEnabled() {
-  state.settings.enable3d = !state.settings.enable3d;
-  saveSettings();
-  const bgCanvas = document.getElementById('three-bg');
-  if (bgCanvas) bgCanvas.style.display = state.settings.enable3d ? 'block' : 'none';
-  if (window.ThreeSpatial) window.ThreeSpatial.setEnabled(state.settings.enable3d);
-  render();
-}
-
 function setSpeechRate(rate) {
   state.settings.speechRate = Number(rate) || 0.95;
   saveSettings();
@@ -275,6 +291,39 @@ function setSpeechVoice(voiceId) {
   state.settings.speechVoice = voiceId || '';
   saveSettings();
   render();
+}
+
+async function toggleStudyReminder() {
+  state.settings.reminderEnabled = !state.settings.reminderEnabled;
+  saveSettings();
+  await applyStudyReminderSchedule(state.settings, { sendTest: state.settings.reminderEnabled });
+  render();
+}
+
+async function setReminderRange(start, end) {
+  if (start) state.settings.reminderStart = start;
+  if (end) state.settings.reminderEnd = end;
+  saveSettings();
+  const sub = document.getElementById('reminderStatusSub');
+  if (sub && state.settings.reminderEnabled) {
+    sub.textContent = `Đang bật: ${state.settings.reminderStart} – ${state.settings.reminderEnd}`;
+  }
+  if (state.settings.reminderEnabled) {
+    await applyStudyReminderSchedule(state.settings);
+  }
+}
+
+async function setReminderInterval(mins) {
+  state.settings.reminderIntervalMins = Number(mins) || 60;
+  saveSettings();
+  if (state.settings.reminderEnabled) {
+    await applyStudyReminderSchedule(state.settings);
+  }
+  render();
+}
+
+async function testStudyReminder() {
+  await applyStudyReminderSchedule({ ...state.settings, reminderEnabled: true }, { sendTest: true });
 }
 
 function handlePushNavigate(bookId, unitNum, mode) {
@@ -295,6 +344,7 @@ async function enablePushNotifications() {
 Object.assign(window, {
   state,
   render,
+  returnToMainTab,
   goHome,
   goSubmenu,
   goSettings,
@@ -319,9 +369,12 @@ Object.assign(window, {
   removeWrongItem,
   exportProgress,
   resetProgress,
-  toggle3dEnabled,
   setSpeechRate,
   setSpeechVoice,
+  toggleStudyReminder,
+  setReminderRange,
+  setReminderInterval,
+  testStudyReminder,
   enablePushNotifications,
   speakText
 });
@@ -334,12 +387,18 @@ async function bootstrap() {
   }
 
   try {
-    const res = await fetch('./src/data/grammar-db.json');
+    const [res, imgRes] = await Promise.all([
+      fetch('./src/data/grammar-db.json'),
+      fetch('./src/data/example-images.json').catch(() => null)
+    ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const db = await res.json();
     setDB(db);
-    initThreeSpatial();
+    if (imgRes && imgRes.ok) {
+      setExampleImages(await imgRes.json());
+    }
     initNativeBridge({
+      settings: state.settings,
       onNavigate: handlePushNavigate,
       onStatusChange: () => {
         if (state.view === 'settings') render();

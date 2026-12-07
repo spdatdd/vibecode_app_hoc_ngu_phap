@@ -143,7 +143,6 @@ export function submitQuiz(onSaveAndRender) {
 
   state.quizSubmitted = true;
   if (onSaveAndRender) onSaveAndRender();
-  if (window.ThreeSpatial) window.ThreeSpatial.pulse(pct >= 70);
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 

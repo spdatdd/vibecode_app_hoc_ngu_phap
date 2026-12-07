@@ -2,7 +2,9 @@
  * Zero-cost Multi-Object Semantic Flat Editorial SVG Scene Engine
  * Detects ALL objects/items mentioned in each example (EN + VI) and renders them together
  * in non-overlapping slots with setting, character(s)/pet, tense pill, and speech bubble.
+ * Prefers curated raster illustrations from example-images.json when available.
  */
+import { EXAMPLE_IMAGES } from './state.js';
 
 const SHIRT_PALETTES = ['#3b82f6', '#fb7185', '#10b981', '#8b5cf6', '#f59e0b', '#0ea5e9', '#ec4899'];
 const SKIN_TONES = ['#fed7aa', '#fde68a', '#f5d0a9', '#e5b887'];
@@ -312,6 +314,15 @@ export function renderExampleVisual(bookId, unit, example) {
   if (!example) return '';
   const rawEn = String(example.en || '');
   const cleanEn = rawEn.replace(/\*\*/g, '');
+  const imgKey = `${bookId}:${unit?.unit_number}:${cleanEn.trim()}`;
+  const customImg = EXAMPLE_IMAGES[imgKey];
+  if (customImg) {
+    return `
+      <div class="example-scene-wrap" aria-hidden="true">
+        <img class="example-scene-img" src="${escapeXml(customImg)}" alt="" loading="lazy" />
+      </div>
+    `;
+  }
   const enLow = cleanEn.toLowerCase();
   const viLow = String(example.vi || '').toLowerCase();
   const ctx = `${enLow} ${viLow}`;

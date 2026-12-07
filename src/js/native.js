@@ -1,5 +1,166 @@
 const PUSH_TOKEN_KEY = 'english_grammar_push_token_v1';
 const LOCAL_NOTIF_KEY = 'english_grammar_local_notif_v1';
+const LAST_REMINDER_KEY = 'english_grammar_last_reminder_v1';
+
+let webReminderTimer = null;
+
+function parseMinutes(hhmm) {
+  const [h, m] = String(hhmm || '08:00').split(':').map(Number);
+  return (Number.isFinite(h) ? h : 8) * 60 + (Number.isFinite(m) ? m : 0);
+}
+
+export function computeReminderSlots(start = '08:00', end = '21:00', intervalMins = 60) {
+  const s = parseMinutes(start);
+  const e = parseMinutes(end);
+  const step = Math.max(15, Number(intervalMins) || 60);
+
+  if (step >= 1440 || e < s) {
+    return [{ hour: Math.floor(s / 60), minute: s % 60 }];
+  }
+
+  const slots = [];
+  for (let t = s; t <= e && slots.length < 24; t += step) {
+    slots.push({ hour: Math.floor(t / 60), minute: t % 60 });
+  }
+  return slots.length ? slots : [{ hour: Math.floor(s / 60), minute: s % 60 }];
+}
+
+export function showReminderToast(title, body) {
+  if (typeof document === 'undefined') return;
+  let toast = document.getElementById('studyReminderToast');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'studyReminderToast';
+    toast.className = 'reminder-toast glass';
+    document.body.appendChild(toast);
+  }
+  toast.innerHTML = `
+    <div style="font-weight:700;font-size:0.92rem;">${title}</div>
+    <div style="font-size:0.82rem;color:var(--text-muted);margin-top:2px;">${body}</div>
+  `;
+  toast.classList.add('show');
+  clearTimeout(toast._hideTimer);
+  toast._hideTimer = setTimeout(() => toast.classList.remove('show'), 4500);
+}
+
+function triggerWebReminder(title, body, forceToast = false) {
+  try {
+    localStorage.setItem(LAST_REMINDER_KEY, String(Date.now()));
+  } catch (e) {}
+
+  let sentNativeWeb = false;
+  if ('Notification' in window && Notification.permission === 'granted') {
+    try {
+      new Notification(title, { body });
+      sentNativeWeb = true;
+    } catch (e) {}
+  }
+  if (forceToast || !sentNativeWeb) {
+    showReminderToast(title, body);
+  }
+}
+
+export async function applyStudyReminderSchedule(settings = {}, { sendTest = false } = {}) {
+  const enabled = Boolean(settings.reminderEnabled);
+  const start = settings.reminderStart || '08:00';
+  const end = settings.reminderEnd || '21:00';
+  const intervalMins = Number(settings.reminderIntervalMins) || 60;
+
+  const cap = getCapacitor();
+  const localNotif = cap?.Plugins?.LocalNotifications;
+
+  if (isNativePlatform() && localNotif) {
+    try {
+      const cancelIds = Array.from({ length: 25 }, (_, i) => ({ id: 1001 + i }));
+      await localNotif.cancel({ notifications: cancelIds }).catch(() => {});
+
+      if (!enabled) {
+        saveLocalNotifEnabled(false);
+        return true;
+      }
+
+      let perm = await localNotif.checkPermissions();
+      if (perm.display === 'prompt' || perm.display === 'prompt-with-rationale') {
+        perm = await localNotif.requestPermissions();
+      }
+      if (perm.display !== 'granted') {
+        nativeState.pushStatus = 'denied';
+        return false;
+      }
+
+      const slots = computeReminderSlots(start, end, intervalMins);
+      const notifications = slots.map((slot, idx) => ({
+        id: 1001 + idx,
+        title: '📚 English Grammar Studio',
+        body: 'Đã đến giờ ôn Ngữ pháp Tiếng Anh! Hãy dành 5 phút học ngay.',
+        schedule: {
+          on: { hour: slot.hour, minute: slot.minute },
+          repeats: true,
+          allowWhileIdle: true
+        }
+      }));
+
+      if (sendTest) {
+        notifications.push({
+          id: 1025,
+          title: '🔔 Đã bật nhắc nhở học tập',
+          body: `Nhắc trong khung ${start} – ${end}.`,
+          schedule: { at: new Date(Date.now() + 1200) }
+        });
+      }
+
+      await localNotif.schedule({ notifications });
+      saveLocalNotifEnabled(true);
+      nativeState.pushStatus = 'local';
+      return true;
+    } catch (err) {
+      console.warn('Native reminder schedule failed:', err);
+      return false;
+    }
+  }
+
+  // Web mode scheduler
+  if (webReminderTimer) {
+    clearInterval(webReminderTimer);
+    webReminderTimer = null;
+  }
+
+  if (!enabled) return true;
+
+  if ('Notification' in window && Notification.permission === 'default') {
+    try {
+      await Notification.requestPermission();
+    } catch (e) {}
+  }
+
+  if (sendTest) {
+    triggerWebReminder(
+      '📚 Nhắc nhở học tập',
+      `Đã bật lịch nhắc từ ${start} đến ${end}.`,
+      true
+    );
+  }
+
+  webReminderTimer = setInterval(() => {
+    const now = new Date();
+    const curMins = now.getHours() * 60 + now.getMinutes();
+    const s = parseMinutes(start);
+    const e = parseMinutes(end);
+    const inWindow = e >= s ? (curMins >= s && curMins <= e) : (curMins >= s || curMins <= e);
+    if (!inWindow) return;
+
+    let last = 0;
+    try { last = Number(localStorage.getItem(LAST_REMINDER_KEY) || 0); } catch (err) {}
+    if (Date.now() - last >= intervalMins * 60 * 1000) {
+      triggerWebReminder(
+        '📚 Đã đến giờ học Ngữ pháp!',
+        'Dành 5 phút ôn lại 1 Unit hoặc làm vài câu trắc nghiệm nhé.'
+      );
+    }
+  }, 60 * 1000);
+
+  return true;
+}
 
 export const nativeState = {
   isNative: false,
@@ -251,13 +412,6 @@ function handleBackgroundState(paused) {
   nativeState.isPaused = paused;
   if (paused) {
     stopSpeaking();
-    if (window.ThreeSpatial && typeof window.ThreeSpatial.pause === 'function') {
-      window.ThreeSpatial.pause();
-    }
-  } else {
-    if (window.ThreeSpatial && typeof window.ThreeSpatial.resume === 'function') {
-      window.ThreeSpatial.resume();
-    }
   }
 }
 
@@ -336,6 +490,10 @@ export async function initNativeBridge(handlers = {}) {
 
   bindLifecyclePause();
   loadTtsVoices(handlers.onStatusChange);
+
+  if (handlers.settings?.reminderEnabled) {
+    applyStudyReminderSchedule(handlers.settings);
+  }
 
   if (!nativeState.isNative) {
     nativeState.pushStatus = 'unsupported';

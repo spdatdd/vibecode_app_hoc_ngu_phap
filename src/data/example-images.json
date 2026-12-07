@@ -5,5 +5,15 @@
   "g1:1:Tom isn't at home today; he's at the office.": "./src/assets/examples/g1_u1_4.webp",
   "g1:1:Look! There's a new coffee shop across the street.": "./src/assets/examples/g1_u1_5.webp",
   "g1:1:Here's your umbrella — it's raining outside.": "./src/assets/examples/g1_u1_6.webp",
-  "g1:1:I'm cold. Can you close the window? (không nói 'I cold')": "./src/assets/examples/g1_u1_7.webp"
+  "g1:1:I'm cold. Can you close the window? (không nói 'I cold')": "./src/assets/examples/g1_u1_7.webp",
+  "g1:3:Be quiet! The students are taking an exam right now.": "./src/assets/examples/g1_u3_1.svg",
+  "g1:3:I'm not watching TV; I'm writing an email to my boss.": "./src/assets/examples/g1_u3_2.svg",
+  "g1:3:Look at the kids — they're swimming in the pool.": "./src/assets/examples/g1_u3_3.svg",
+  "g1:3:The cat is lying on the sofa.": "./src/assets/examples/g1_u3_4.svg",
+  "g1:2:Is your mother at home? (không nói 'Is at home your mother?')": "./src/assets/examples/g1_u2_1.webp",
+  "g1:2:Are these shoes comfortable?": "./src/assets/examples/g1_u2_2.webp",
+  "g1:2:Where's the nearest bus stop?": "./src/assets/examples/g1_u2_3.webp",
+  "g1:2:Why are your friends late today?": "./src/assets/examples/g1_u2_4.webp",
+  "g1:2:Is your sister at school? — Yes, she is. (không nói 'Yes, she's')": "./src/assets/examples/g1_u2_5.webp",
+  "g1:2:Are they from Canada? — No, they aren't.": "./src/assets/examples/g1_u2_6.webp"
 }

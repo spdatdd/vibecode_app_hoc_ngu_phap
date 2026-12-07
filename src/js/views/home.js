@@ -175,15 +175,12 @@ export function renderHome() {
   return `
     <section class="spatial-hero glass">
       <div>
-        <div class="hero-badge">✦ Không gian 3D</div>
+        <div class="hero-badge">✦ Ngữ pháp Trọng tâm</div>
         <h1 class="hero-title">Không gian học Ngữ pháp Tiếng Anh</h1>
         <p class="hero-desc">Chọn bộ sách bên dưới để bắt đầu học.</p>
       </div>
       <div class="hero-3d-widget">
-        ${state.settings.enable3d
-          ? '<canvas id="three-hero-canvas" width="120" height="120" title="Kéo để xoay mô hình 3D"></canvas>'
-          : '<div style="width:88px;height:88px;border-radius:22px;background:var(--primary-soft);display:grid;place-items:center;font-size:2.2rem;">🎓</div>'
-        }
+        <div style="width:88px;height:88px;border-radius:22px;background:var(--primary-soft);display:grid;place-items:center;font-size:2.2rem;">🎓</div>
         <div class="hero-3d-meta">
           <div class="hero-3d-label">Mức độ hoàn thành</div>
           <div class="hero-3d-pct">${masteryPct}%</div>

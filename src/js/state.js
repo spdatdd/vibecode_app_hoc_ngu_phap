@@ -4,9 +4,14 @@ export const SETTINGS_KEY = 'english_grammar_settings_v1';
 export const UNITS_BATCH_SIZE = 18;
 
 export let DB = { books: [] };
+export let EXAMPLE_IMAGES = {};
 
 export function setDB(data) {
   DB = data || { books: [] };
+}
+
+export function setExampleImages(map) {
+  EXAMPLE_IMAGES = map || {};
 }
 
 export function loadProgress() {
@@ -38,13 +43,23 @@ export function loadSettings() {
     if (raw) {
       const parsed = JSON.parse(raw);
       return {
-        enable3d: parsed.enable3d !== false,
         speechRate: Number(parsed.speechRate) || 0.95,
-        speechVoice: typeof parsed.speechVoice === 'string' ? parsed.speechVoice : ''
+        speechVoice: typeof parsed.speechVoice === 'string' ? parsed.speechVoice : '',
+        reminderEnabled: Boolean(parsed.reminderEnabled),
+        reminderStart: typeof parsed.reminderStart === 'string' && /^\d{2}:\d{2}$/.test(parsed.reminderStart) ? parsed.reminderStart : '08:00',
+        reminderEnd: typeof parsed.reminderEnd === 'string' && /^\d{2}:\d{2}$/.test(parsed.reminderEnd) ? parsed.reminderEnd : '21:00',
+        reminderIntervalMins: Number(parsed.reminderIntervalMins) || 60
       };
     }
   } catch (e) {}
-  return { enable3d: true, speechRate: 0.95, speechVoice: '' };
+  return {
+    speechRate: 0.95,
+    speechVoice: '',
+    reminderEnabled: false,
+    reminderStart: '08:00',
+    reminderEnd: '21:00',
+    reminderIntervalMins: 60
+  };
 }
 
 export const state = {

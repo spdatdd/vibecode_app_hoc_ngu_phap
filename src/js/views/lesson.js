@@ -1,6 +1,6 @@
 import { state, getBook, getUnit, unitKey } from '../state.js';
 import { escapeHtml, formatInlineCode, formatExampleHighlight, stripHighlightMarkers } from '../utils.js';
-import { renderExampleVisual, hasExampleVisual } from '../visuals.js?v=9';
+import { renderExampleVisual, hasExampleVisual } from '../visuals.js?v=10';
 
 export function renderLesson() {
   const book = getBook();
