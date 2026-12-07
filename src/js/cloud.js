@@ -244,7 +244,17 @@ export async function signInWithGoogle() {
     if (isNativeApp()) {
       const authPlugin = getNativeAuth();
       if (!authPlugin) throw new Error('Thiếu plugin FirebaseAuthentication.');
-      const res = await authPlugin.signInWithGoogle();
+      let res;
+      try {
+        res = await authPlugin.signInWithGoogle();
+      } catch (credErr) {
+        const msg = String(credErr?.message || credErr || '').toLowerCase();
+        if (msg.includes('no credentials') || msg.includes('nocredential')) {
+          res = await authPlugin.signInWithGoogle({ useCredentialManager: false });
+        } else {
+          throw credErr;
+        }
+      }
       cloudState.user = normalizeUser(res?.user);
     } else {
       const { auth, authMod } = await ensureWebSdk();

@@ -40,7 +40,7 @@ import {
   signOutGoogle,
   syncProgressNow,
   scheduleCloudSync
-} from './cloud.js?v=2';
+} from './cloud.js?v=3';
 
 function updateWrongBadge() {
   const count = Object.keys(state.progress.wrong).length;
