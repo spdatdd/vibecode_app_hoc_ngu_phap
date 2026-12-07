@@ -9,7 +9,12 @@ import {
   unitKey
 } from './state.js';
 import { speakText } from './utils.js?v=4';
-import { initNativeBridge, requestPushPermission, applyStudyReminderSchedule } from './native.js?v=4';
+import {
+  initNativeBridge,
+  requestPushPermission,
+  applyStudyReminderSchedule,
+  exitNativeApp
+} from './native.js?v=6';
 import {
   UNITS_BATCH_SIZE,
   renderHome,
@@ -19,15 +24,23 @@ import {
   setupUnitInfiniteScroll,
   disconnectUnitInfiniteScroll
 } from './views/home.js?v=6';
-import { renderLesson } from './views/lesson.js?v=9';
+import { renderLesson } from './views/lesson.js?v=10';
 import {
   renderQuiz,
   setQuizOption as quizSetOption,
   setQuizBlank,
   submitQuiz as quizSubmit
 } from './views/quiz.js?v=4';
-import { renderSubmenu, renderReview, renderProgressView } from './views/submenu.js?v=3';
-import { renderSettings } from './views/settings.js?v=8';
+import { renderSubmenu, renderReview, renderProgressView } from './views/submenu.js?v=4';
+import { renderSettings } from './views/settings.js?v=10';
+import {
+  cloudState,
+  initCloudSync,
+  signInWithGoogle,
+  signOutGoogle,
+  syncProgressNow,
+  scheduleCloudSync
+} from './cloud.js?v=1';
 
 function updateWrongBadge() {
   const count = Object.keys(state.progress.wrong).length;
@@ -46,6 +59,43 @@ function updateWrongBadge() {
 function saveProgress() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
   updateWrongBadge();
+  scheduleCloudSync();
+}
+
+function updateCloudTopbar() {
+  const btn = document.getElementById('navBtnAccount');
+  if (!btn) return;
+  if (cloudState.user) {
+    const label = (cloudState.user.displayName || cloudState.user.email || 'Google').split(' ')[0];
+    const dot = cloudState.syncStatus === 'syncing'
+      ? '⏳'
+      : cloudState.syncStatus === 'error'
+        ? '⚠️'
+        : '☁️';
+    btn.textContent = `${dot} ${label}`;
+    btn.title = `Đã đăng nhập: ${cloudState.user.email || cloudState.user.displayName}`;
+  } else {
+    btn.textContent = '👤 Đăng nhập';
+    btn.title = 'Đăng nhập Google để lưu tiến độ học tập';
+  }
+}
+
+async function signInGoogle() {
+  await signInWithGoogle();
+  updateCloudTopbar();
+  render();
+}
+
+async function signOutGoogleAccount() {
+  await signOutGoogle();
+  updateCloudTopbar();
+  render();
+}
+
+async function syncCloudNow() {
+  await syncProgressNow({ mergeRemote: true });
+  updateCloudTopbar();
+  render();
 }
 
 function applyTheme(theme) {
@@ -266,14 +316,6 @@ function removeWrongItem(key) {
   render();
 }
 
-function exportProgress() {
-  const blob = new Blob([JSON.stringify(state.progress, null, 2)], { type: 'application/json' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = 'grammar-progress.json';
-  a.click();
-}
-
 function resetProgress() {
   if (!confirm('Bạn có chắc muốn xóa toàn bộ tiến độ học tập và danh sách câu sai?')) return;
   state.progress = { units: {}, wrong: {}, history: [] };
@@ -340,6 +382,40 @@ async function enablePushNotifications() {
   });
 }
 
+function openExitConfirm() {
+  const modal = document.getElementById('exitConfirmModal');
+  if (!modal) return;
+  modal.classList.add('show');
+  modal.setAttribute('aria-hidden', 'false');
+}
+
+function closeExitConfirm() {
+  const modal = document.getElementById('exitConfirmModal');
+  if (!modal) return;
+  modal.classList.remove('show');
+  modal.setAttribute('aria-hidden', 'true');
+}
+
+function confirmExitApp() {
+  closeExitConfirm();
+  if (!exitNativeApp()) {
+    window.close();
+  }
+}
+
+function handleBackNavigation() {
+  const modal = document.getElementById('exitConfirmModal');
+  if (modal && modal.classList.contains('show')) {
+    closeExitConfirm();
+    return;
+  }
+  if (state.view === 'quiz') return openLesson(state.bookId, state.activeUnitNum);
+  if (state.view === 'lesson') return openBook(state.bookId);
+  if (state.view === 'review' || state.view === 'progress') return goSubmenu();
+  if (state.view === 'book' || state.view === 'submenu' || state.view === 'settings') return goHome();
+  openExitConfirm();
+}
+
 // Expose actions for inline event handlers and easy console debugging
 Object.assign(window, {
   state,
@@ -367,7 +443,6 @@ Object.assign(window, {
   setReviewBlank,
   checkReviewItem,
   removeWrongItem,
-  exportProgress,
   resetProgress,
   setSpeechRate,
   setSpeechVoice,
@@ -376,15 +451,26 @@ Object.assign(window, {
   setReminderInterval,
   testStudyReminder,
   enablePushNotifications,
-  speakText
+  openExitConfirm,
+  closeExitConfirm,
+  confirmExitApp,
+  handleBackNavigation,
+  speakText,
+  signInGoogle,
+  signOutGoogleAccount,
+  syncCloudNow
 });
+
+function hideAppLoader() {
+  const loader = document.getElementById('appLoader');
+  if (!loader) return;
+  loader.classList.add('is-hidden');
+  setTimeout(() => loader.remove(), 380);
+}
 
 async function bootstrap() {
   applyTheme(state.theme);
   const app = document.getElementById('app');
-  if (app) {
-    app.innerHTML = '<div class="empty-state glass">Đang tải dữ liệu ngữ pháp...</div>';
-  }
 
   try {
     const [res, imgRes] = await Promise.all([
@@ -400,12 +486,39 @@ async function bootstrap() {
     initNativeBridge({
       settings: state.settings,
       onNavigate: handlePushNavigate,
+      onBack: handleBackNavigation,
       onStatusChange: () => {
         if (state.view === 'settings') render();
       }
     });
+    initCloudSync({
+      getProgress: () => state.progress,
+      onProgressMerged: merged => {
+        state.progress = merged;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+        } catch (e) {}
+        updateWrongBadge();
+        render();
+      },
+      onStateChange: () => {
+        updateCloudTopbar();
+        if (state.view === 'settings') render();
+      }
+    });
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') handleBackNavigation();
+    });
+    window.addEventListener('beforeunload', e => {
+      if (state.view === 'quiz' && !state.quizSubmitted && Object.keys(state.quizAnswers).length > 0) {
+        e.preventDefault();
+        e.returnValue = '';
+      }
+    });
     render();
+    hideAppLoader();
   } catch (err) {
+    hideAppLoader();
     if (app) {
       app.innerHTML = `
         <div class="empty-state glass">

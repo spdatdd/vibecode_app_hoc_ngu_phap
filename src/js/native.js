@@ -220,7 +220,44 @@ export function hasFirebaseConfig() {
   }
 }
 
+function readAndroidGoogleVoices() {
+  try {
+    const ab = window.__AndroidBridge;
+    if (!ab || typeof ab.getGoogleTtsVoices !== 'function') return null;
+    const raw = JSON.parse(ab.getGoogleTtsVoices() || '[]');
+    if (!Array.isArray(raw)) return [];
+    return raw.map((v, idx) => ({
+      id: v.id || `google_${idx}`,
+      name: v.name || v.id || `Google Voice ${idx + 1}`,
+      lang: v.lang || 'en-US',
+      nativeIndex: idx,
+      source: 'google-android'
+    }));
+  } catch (e) {
+    return null;
+  }
+}
+
 export async function loadTtsVoices(onUpdate) {
+  const ab = typeof window !== 'undefined' ? window.__AndroidBridge : null;
+  if (ab && typeof ab.getGoogleTtsVoices === 'function') {
+    window.__onGoogleTtsReady = () => {
+      const refreshed = readAndroidGoogleVoices();
+      if (refreshed && refreshed.length > 0) {
+        nativeState.voices = refreshed;
+        nativeState.voicesLoaded = true;
+        if (onUpdate) onUpdate();
+      }
+    };
+    const googleVoices = readAndroidGoogleVoices();
+    if (googleVoices && googleVoices.length > 0) {
+      nativeState.voices = googleVoices;
+      nativeState.voicesLoaded = true;
+      if (onUpdate) onUpdate();
+      return googleVoices;
+    }
+  }
+
   const cap = getCapacitor();
   const tts = cap?.Plugins?.TextToSpeech;
 
@@ -280,6 +317,12 @@ export async function loadTtsVoices(onUpdate) {
 }
 
 export function stopSpeaking() {
+  try {
+    const ab = window.__AndroidBridge;
+    if (ab && typeof ab.stopGoogleTts === 'function') {
+      ab.stopGoogleTts();
+    }
+  } catch (e) {}
   const cap = getCapacitor();
   const tts = cap?.Plugins?.TextToSpeech;
   if (isNativePlatform() && tts) {
@@ -291,6 +334,14 @@ export function stopSpeaking() {
 }
 
 export async function speakNativeOrWeb(cleanText, rate = 0.95, voiceId = '') {
+  try {
+    const ab = window.__AndroidBridge;
+    if (ab && typeof ab.isGoogleTtsReady === 'function' && ab.isGoogleTtsReady() && typeof ab.speakGoogleTts === 'function') {
+      ab.speakGoogleTts(String(cleanText || ''), Number(rate) || 0.95, String(voiceId || ''));
+      return;
+    }
+  } catch (e) {}
+
   const cap = getCapacitor();
   const tts = cap?.Plugins?.TextToSpeech;
 
@@ -482,6 +533,23 @@ export async function requestPushPermission(handlers = {}) {
   }
 }
 
+export function exitNativeApp() {
+  try {
+    const ab = window.__AndroidBridge;
+    if (ab && typeof ab.exitApp === 'function') {
+      ab.exitApp();
+      return true;
+    }
+  } catch (e) {}
+  const cap = getCapacitor();
+  const appPlugin = cap?.Plugins?.App;
+  if (appPlugin && typeof appPlugin.exitApp === 'function') {
+    appPlugin.exitApp();
+    return true;
+  }
+  return false;
+}
+
 export async function initNativeBridge(handlers = {}) {
   const cap = getCapacitor();
   nativeState.isNative = isNativePlatform();
@@ -490,6 +558,14 @@ export async function initNativeBridge(handlers = {}) {
 
   bindLifecyclePause();
   loadTtsVoices(handlers.onStatusChange);
+
+  if (typeof window !== 'undefined' && typeof handlers.onBack === 'function') {
+    window.__onNativeBack = () => handlers.onBack();
+    const appPlugin = cap?.Plugins?.App;
+    if (appPlugin && typeof appPlugin.addListener === 'function') {
+      appPlugin.addListener('backButton', () => handlers.onBack());
+    }
+  }
 
   if (handlers.settings?.reminderEnabled) {
     applyStudyReminderSchedule(handlers.settings);

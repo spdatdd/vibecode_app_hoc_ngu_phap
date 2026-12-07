@@ -1,0 +1,106 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: users
+    // Document ID: {userId} (must match authenticated Firebase Auth UID)
+    // Fields:
+    //   - email: string (optional, 0..320 chars) - user's Google account email
+    //   - displayName: string (optional, 0..200 chars) - user's display name
+    //   - progress: map (required) - learning progress object containing:
+    //       - units: map (required, <= 1000 entries) - learned units and best scores
+    //       - wrong: map (required, <= 2000 entries) - wrong exercise items
+    //       - history: list (required, <= 100 items) - recent quiz history
+    //   - updatedAt: int or float (required, >= 0) - epoch ms timestamp
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user owns the document at {userId}
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Validate that the document contains only the allowed fields
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    // Validate that the document contains all required fields
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    // Validate optional string (if present, must be string within length bounds)
+    function isValidOptionalString(data, field, minLen, maxLen) {
+      return !(field in data) ||
+        (data[field] is string &&
+         data[field].size() >= minLen &&
+         data[field].size() <= maxLen);
+    }
+
+    // Validate that a list is a list and enforces size limits
+    function isValidList(listVal, maxSize) {
+      return listVal is list && listVal.size() <= maxSize;
+    }
+
+    // ===============================================================
+    // Domain Validators (Used in BOTH create and update)
+    // ===============================================================
+
+    function isValidProgress(progress) {
+      return progress is map &&
+        progress.keys().hasOnly(['units', 'wrong', 'history']) &&
+        progress.keys().hasAll(['units', 'wrong', 'history']) &&
+        progress.units is map &&
+        progress.units.size() <= 1000 &&
+        progress.wrong is map &&
+        progress.wrong.size() <= 2000 &&
+        isValidList(progress.history, 100);
+    }
+
+    function isValidUserDoc(data) {
+      return hasOnlyAllowedFields(data, ['email', 'displayName', 'progress', 'updatedAt']) &&
+        hasRequiredFields(data, ['progress', 'updatedAt']) &&
+        isValidOptionalString(data, 'email', 0, 320) &&
+        isValidOptionalString(data, 'displayName', 0, 200) &&
+        isValidProgress(data.progress) &&
+        (data.updatedAt is int || data.updatedAt is float) &&
+        data.updatedAt >= 0;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /users/{userId} {
+      // Strict owner-only read to protect PII (email, displayName) and personal progress
+      allow read: if isOwner(userId);
+
+      // Owner can create or update their own progress document (supports set with merge: true)
+      allow create: if isOwner(userId) && isValidUserDoc(request.resource.data);
+      allow update: if isOwner(userId) && isValidUserDoc(request.resource.data);
+
+      // Disallow deleting user documents from client
+      allow delete: if false;
+    }
+
+    // Default deny all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

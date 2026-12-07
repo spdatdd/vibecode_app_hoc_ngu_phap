@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "629599858767",
+    "project_id": "app-learning-english-3131e",
+    "storage_bucket": "app-learning-english-3131e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629599858767:android:5250488e2d1e50eb57ba3a",
+        "android_client_info": {
+          "package_name": "com.grammarstudio.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "629599858767-dv407al132sl10rav53qnpojc4uqshj9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCY2bBE7H6gxcXd0qLquvflf07sSyz1TYQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "629599858767-dv407al132sl10rav53qnpojc4uqshj9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,6 +1,7 @@
 import { state } from '../state.js';
 import { escapeHtml } from '../utils.js?v=3';
 import { nativeState, loadTtsVoices } from '../native.js?v=3';
+import { cloudState } from '../cloud.js?v=1';
 
 function renderPushStatusLabel() {
   if (!nativeState.isNative) {
@@ -22,6 +23,72 @@ function renderPushStatusLabel() {
   }
 }
 
+function renderCloudSyncStatus() {
+  if (cloudState.busy) return 'Đang xử lý đăng nhập...';
+  if (cloudState.syncStatus === 'syncing') return 'Đang đồng bộ tiến độ lên đám mây...';
+  if (cloudState.syncStatus === 'error') {
+    return `Lỗi đồng bộ: ${escapeHtml(cloudState.lastError || 'Không xác định')}`;
+  }
+  if (cloudState.lastSyncAt) {
+    const t = new Date(cloudState.lastSyncAt).toLocaleString('vi-VN', {
+      hour: '2-digit',
+      minute: '2-digit',
+      day: '2-digit',
+      month: '2-digit'
+    });
+    return `Đã đồng bộ lúc ${t}`;
+  }
+  return 'Sẵn sàng đồng bộ tiến độ';
+}
+
+function renderAccountSection() {
+  const user = cloudState.user;
+  if (!user) {
+    return `
+      <div class="settings-group glass cloud-account-card">
+        <div class="settings-row">
+          <div>
+            <div class="settings-label">Tài khoản Google & Đồng bộ tiến độ</div>
+            <div class="settings-sub">Đăng nhập Google để lưu và đồng bộ bài đã học, điểm số & câu sai giữa các thiết bị.</div>
+            ${cloudState.lastError ? `<div class="cloud-error-text">${escapeHtml(cloudState.lastError)}</div>` : ''}
+          </div>
+          <button type="button" class="btn google-btn" onclick="signInGoogle()" ${cloudState.busy ? 'disabled' : ''}>
+            <span class="google-g" aria-hidden="true">G</span>
+            <span>${cloudState.busy ? 'Đang đăng nhập...' : 'Đăng nhập Google'}</span>
+          </button>
+        </div>
+      </div>
+    `;
+  }
+
+  const initial = escapeHtml((user.displayName || user.email || 'U').trim().charAt(0).toUpperCase());
+  return `
+    <div class="settings-group glass cloud-account-card">
+      <div class="settings-row">
+        <div class="cloud-user-info">
+          ${user.photoUrl
+            ? `<img class="cloud-avatar" src="${escapeHtml(user.photoUrl)}" alt="Avatar" referrerpolicy="no-referrer" />`
+            : `<div class="cloud-avatar cloud-avatar-fallback">${initial}</div>`
+          }
+          <div>
+            <div class="settings-label">${escapeHtml(user.displayName || 'Người dùng Google')}</div>
+            <div class="settings-sub">${escapeHtml(user.email)}</div>
+            <div class="cloud-sync-sub">${renderCloudSyncStatus()}</div>
+          </div>
+        </div>
+        <div class="cloud-actions">
+          <button type="button" class="btn btn-sm btn-primary" onclick="syncCloudNow()" ${cloudState.syncStatus === 'syncing' ? 'disabled' : ''}>
+            ${cloudState.syncStatus === 'syncing' ? '⏳ Đang đồng bộ...' : '🔄 Đồng bộ ngay'}
+          </button>
+          <button type="button" class="btn btn-sm" onclick="signOutGoogleAccount()" ${cloudState.busy ? 'disabled' : ''}>
+            Đăng xuất
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
 export function renderSettings() {
   const rate = state.settings.speechRate || 0.95;
   const selectedVoice = state.settings.speechVoice || '';
@@ -40,6 +107,8 @@ export function renderSettings() {
       </div>
       <button class="btn" onclick="goHome()">← Về Menu chính</button>
     </div>
+
+    ${renderAccountSection()}
 
     <div class="settings-group glass">
       <div class="settings-row">
@@ -138,14 +207,6 @@ export function renderSettings() {
     </div>
 
     <div class="settings-group glass">
-      <div class="settings-row">
-        <div>
-          <div class="settings-label">Sao lưu tiến độ</div>
-          <div class="settings-sub">Xuất lịch sử & câu sai (.json)</div>
-        </div>
-        <button class="btn btn-sm" onclick="exportProgress()">⬇️ Xuất file (.json)</button>
-      </div>
-
       <div class="settings-row">
         <div>
           <div class="settings-label" style="color:var(--danger);">Đặt lại dữ liệu</div>

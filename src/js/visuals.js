@@ -6,9 +6,10 @@
  */
 import { EXAMPLE_IMAGES } from './state.js';
 
-const SHIRT_PALETTES = ['#3b82f6', '#fb7185', '#10b981', '#8b5cf6', '#f59e0b', '#0ea5e9', '#ec4899'];
+const SHIRT_PALETTES = ['#3b82f6', '#fb7185', '#10b981', '#f59e0b', '#6366f1', '#0ea5e9', '#ea580c'];
 const SKIN_TONES = ['#fed7aa', '#fde68a', '#f5d0a9', '#e5b887'];
 const HAIR_COLORS = ['#1e293b', '#7c2d12', '#334155', '#451a03'];
+const INK = '#1e293b';
 
 function hashStr(s) {
   let h = 0;
@@ -24,69 +25,90 @@ function escapeXml(s) {
     .replace(/"/g, '&quot;');
 }
 
-function speechBubble(text, x = 118, y = 10, w = 112) {
-  const safe = escapeXml(text);
+function detectPose(ctx, isQuestion, isNeg) {
+  if (/\b(rain|raining|umbrella|mưa|ô|dù)\b/.test(ctx)) return 'umbrella';
+  if (/\b(run|running|jog|jogging|hurry|chạy|vội)\b/.test(ctx)) return 'run';
+  if (/\b(laptop|computer|email|write|writing|homework|exam|study|studying|work|working|desk|office|eat|eating|dinner|lunch|breakfast|viết|học|làm việc|ăn)\b/.test(ctx)) return 'desk';
+  if (/\b(look|there's|there is|there are|here's|nhìn|kìa)\b/.test(ctx)) return 'point';
+  if (isQuestion) return 'question';
+  if (isNeg) return 'sad';
+  return 'stand';
+}
+
+function drawPerson(cx, cy, { shirt, skin, hair, female = false, scale = 1, sad = false, pose = 'stand' }) {
+  const lean = pose === 'run' ? 'rotate(8)' : '';
+  const brow = sad
+    ? `<path d="M-7 -7.5l4 1.5M7 -7.5l-4 1.5" stroke="${INK}" stroke-width="1.2" stroke-linecap="round"/>`
+    : `<path d="M-7 -7.5q3 -1.5 5 0M2 -7.5q3 -1.5 5 0" stroke="${INK}" stroke-width="1.1" fill="none" stroke-linecap="round"/>`;
+  const mouth = sad
+    ? `<path d="M-3 4.5c2-2 4-2 6 0" stroke="${INK}" stroke-width="1.35" stroke-linecap="round" fill="none"/>`
+    : `<path d="M-3.5 3.2c2 2.4 5 2.4 7 0" stroke="${INK}" stroke-width="1.35" stroke-linecap="round" fill="none"/>`;
+
+  let limbs = '';
+  let extra = '';
+  if (pose === 'run') {
+    limbs = `
+      <path d="M-12 22l-10 9 7 4" fill="none" stroke="${INK}" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12 20l11 -7 5 5" fill="none" stroke="${INK}" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-6 40l-12 14M6 40l14 11" stroke="#334155" stroke-width="5.5" stroke-linecap="round"/>
+    `;
+  } else if (pose === 'umbrella') {
+    limbs = `
+      <path d="M12 22l10 -12" fill="none" stroke="${skin}" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M12 22l10 -12" fill="none" stroke="${INK}" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M-13 22l-3 14" fill="none" stroke="${skin}" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M-6 41v12M6 41v12" stroke="#334155" stroke-width="5.2" stroke-linecap="round"/>
+    `;
+    extra = `
+      <path d="M22 10V-32" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M-8 -30a30 22 0 0 1 60 0Z" fill="#334155" stroke="${INK}" stroke-width="1.4"/>
+    `;
+  } else if (pose === 'desk') {
+    limbs = `
+      <path d="M-12 22l6 12h8M12 22l-4 12h-8" fill="none" stroke="${skin}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="-28" y="34" width="56" height="6" rx="2" fill="#d97706" stroke="${INK}" stroke-width="1.3"/>
+      <rect x="-24" y="40" width="5" height="14" fill="#92400e" stroke="${INK}" stroke-width="1.1"/>
+      <rect x="19" y="40" width="5" height="14" fill="#92400e" stroke="${INK}" stroke-width="1.1"/>
+    `;
+  } else if (pose === 'point') {
+    limbs = `
+      <path d="M13 20l18 -4" fill="none" stroke="${skin}" stroke-width="4.4" stroke-linecap="round"/>
+      <path d="M13 20l18 -4" fill="none" stroke="${INK}" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M-13 22l-3 14" fill="none" stroke="${skin}" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M-6 41v12M6 41v12" stroke="#334155" stroke-width="5.2" stroke-linecap="round"/>
+    `;
+  } else if (pose === 'question') {
+    limbs = `
+      <path d="M13 22l9 -11" fill="none" stroke="${skin}" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M-13 22l-3 14" fill="none" stroke="${skin}" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M-6 41v12M6 41v12" stroke="#334155" stroke-width="5.2" stroke-linecap="round"/>
+    `;
+  } else {
+    limbs = `
+      <path d="M-14 22l-3 14M14 22l3 14" fill="none" stroke="${skin}" stroke-width="4.2" stroke-linecap="round"/>
+      <path d="M-6 41v12M6 41v12" stroke="#334155" stroke-width="5.2" stroke-linecap="round"/>
+    `;
+  }
+
   return `
-    <g>
-      <rect x="${x}" y="${y}" width="${w}" height="26" rx="13" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-      <path d="M${x + 14} ${y + 25}l-7 8 12-8" fill="#ffffff" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
-      <rect x="${x + 10}" y="${y + 22}" width="14" height="4" fill="#ffffff"/>
-      <text x="${x + w / 2}" y="${y + 16.5}" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="9.2" font-weight="700" fill="#0f172a">${safe}</text>
-    </g>
-  `;
-}
-
-function timelinePill(label) {
-  const w = Math.max(44, label.length * 6.1 + 12);
-  return `
-    <g>
-      <rect x="10" y="10" width="${w}" height="18" rx="9" fill="rgba(255,255,255,0.9)" stroke="rgba(15,23,42,0.14)" stroke-width="1"/>
-      <text x="${10 + w / 2}" y="22" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="8.2" font-weight="800" fill="#1e293b">${escapeXml(label)}</text>
-    </g>
-  `;
-}
-
-function extractBubbleText(example) {
-  const raw = String(example?.en || '');
-  const clean = raw.replace(/\*\*/g, '').replace(/\([^)]*\)/g, '').split('—')[0].trim();
-  if (clean.length <= 21) return clean;
-  const isQ = clean.includes('?');
-  const focusMatch = raw.match(/\*\*([^*]+)\*\*/);
-  if (focusMatch && focusMatch[1]) {
-    let phrase = focusMatch[1].trim();
-    if (phrase.length > 18) phrase = phrase.split(/\s+/).slice(0, 3).join(' ');
-    return phrase + (isQ ? '?' : '');
-  }
-  const words = clean.split(/\s+/).slice(0, 3).join(' ');
-  return words.length > 18 ? words.slice(0, 17) + '…' : words;
-}
-
-function detectTenseBadge(unit, cleanLower) {
-  const topic = String(unit?.nhom_chu_diem || '').toLowerCase();
-  if (topic.includes('past') || /\b(yesterday|ago|last\s+(?:week|month|year|night|friday|summer)|was|were|had\s+to)\b/.test(cleanLower)) {
-    return '◀ PAST';
-  }
-  if (topic.includes('future') || /\b(will|won't|going\s+to|tomorrow|next\s+(?:week|month|year))\b/.test(cleanLower)) {
-    return 'FUTURE ▶';
-  }
-  if (/\b(have|has|'ve)\s+(?:been|never|already|just|ever|[a-z]+ed)\b/.test(cleanLower)) {
-    return '◀──●';
-  }
-  return '● NOW';
-}
-
-function drawPerson(cx, cy, { shirt, skin, hair, female = false, scale = 1, sad = false }) {
-  return `
-    <g transform="translate(${cx},${cy}) scale(${scale})">
-      <path d="M-24 44c0-18 10-28 24-28s24 10 24 28Z" fill="${shirt}"/>
-      <circle cx="0" cy="-4" r="13.5" fill="${skin}"/>
+    <g transform="translate(${cx},${cy}) scale(${scale}) ${lean}">
+      <ellipse cx="0" cy="54" rx="22" ry="4.5" fill="rgba(15,23,42,0.08)"/>
+      ${limbs}
+      <path d="M-21 42c0-17 9-26 21-26s21 9 21 26Z" fill="${shirt}" stroke="${INK}" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M-5 16l5 5 5-5" fill="#ffffff" stroke="${INK}" stroke-width="1.1" stroke-linejoin="round"/>
+      <rect x="-3.5" y="8" width="7" height="9" rx="3" fill="${skin}" stroke="${INK}" stroke-width="1.1"/>
+      <circle cx="0" cy="-4" r="13.5" fill="${skin}" stroke="${INK}" stroke-width="1.4"/>
       ${female
-        ? `<path d="M-14 -6c0-14 10-18 19-15 8 2 11 10 10 24-4-10-8-15-15-15s-10 5-14 6Z" fill="${hair}"/>`
-        : `<path d="M-13.5 -6c2-11 25-11 27 0-4-4-23-4-27 0Z" fill="${hair}"/>`
+        ? `<path d="M-14 -5c0-14 10-18 19-15 8 2 11 10 10 24-4-10-8-15-15-15s-10 5-14 6Z" fill="${hair}" stroke="${INK}" stroke-width="1.2"/>`
+        : `<path d="M-13.5 -6c2-11 25-11 27 0-4-4-23-4-27 0Z" fill="${hair}" stroke="${INK}" stroke-width="1.2"/>`
       }
+      <circle cx="-6.5" cy="0" r="2.2" fill="#fda4af" fill-opacity="0.35"/>
+      <circle cx="6.5" cy="0" r="2.2" fill="#fda4af" fill-opacity="0.35"/>
+      ${brow}
       <circle cx="-4.2" cy="-3" r="1.4" fill="#0f172a"/>
       <circle cx="4.2" cy="-3" r="1.4" fill="#0f172a"/>
-      <path d="${sad ? 'M-3 4c2-2 4-2 6 0' : 'M-3 3c2 2 4 2 6 0'}" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+      ${mouth}
+      ${extra}
     </g>
   `;
 }
@@ -266,7 +288,7 @@ const PROP_CATALOG = [
   {
     id: 'money',
     re: /\b(money|pay|price|dollar|euro|coin|expensive|cheap|shop|store|buy|tiền|mua|giá|cửa hàng)\b/,
-    draw: () => `<rect x="-20" y="-10" width="40" height="22" rx="4" fill="#22c55e"/><circle cx="0" cy="1" r="6" fill="#dcfce7"/><text x="0" y="4.5" text-anchor="middle" font-size="10" font-weight="800" fill="#15803d">$</text>`
+    draw: () => `<rect x="-20" y="-10" width="40" height="22" rx="4" fill="#22c55e"/><circle cx="0" cy="1" r="6" fill="#dcfce7"/><circle cx="0" cy="1" r="2.5" fill="#16a34a"/>`
   },
   {
     id: 'key',
@@ -310,6 +332,60 @@ export function hasExampleVisual(bookId, unit) {
   return Boolean(bookId && unit);
 }
 
+function analyzeSentenceContext(enLow, viLow) {
+  const ctx = `${enLow} ${viLow}`;
+  const hasHuman = /\b(i|i'm|you|you're|he|he's|she|she's|we|we're|they|they're|my|our|his|her|their|tom|mary|john|anna|peter|lisa|sister|brother|mother|father|parents|friend|friends|student|students|teacher|kid|kids|children|people|person|man|woman|boy|girl|tôi|bạn|anh|chị|cô ấy|anh ấy|chúng tôi|họ|bố|mẹ|em|bạn bè|học sinh|giáo viên)\b/.test(ctx);
+  const hasAnimal = /\b(cat|kitten|dog|puppy|bird|fish|mèo|chó|chim|cá)\b/.test(ctx);
+  const hasVehicle = /\b(train|bus|car|taxi|plane|airplane|flight|ferry|boat|ship|bike|bicycle|tàu|xe buýt|ô tô|máy bay|phà|xe đạp)\b/.test(ctx);
+
+  let subject = 'person';
+  if (hasAnimal && !hasHuman) subject = 'animal';
+  else if (/\b(it's raining|it is raining|it's snowing|it's sunny|it's cold|it's hot|the sun|the weather|the wind|trời mưa|trời nắng|thời tiết)\b/.test(ctx) && !hasHuman) subject = 'weather';
+  else if (hasVehicle && !hasHuman) subject = 'vehicle';
+  else if (/^(there|this|that|these|those|the )\b/.test(enLow) && !hasHuman) subject = 'place_thing';
+  else if (/\b(we|we're|they|they're|our|friends|parents|visitors|students|people|children|kids|drivers|us|them|bạn bè|chúng tôi|họ|bố mẹ|trẻ em|các bạn)\b/.test(ctx)) subject = 'plural';
+
+  let setting = 'default';
+  if (/\b(rain|raining|umbrella|storm|mưa|ô|dù)\b/.test(ctx)) setting = 'rain';
+  else if (/\b(night|moon|star|evening|dark|tonight|tối|đêm)\b/.test(ctx)) setting = 'night';
+  else if (/\b(swim|swimming|pool|beach|sea|ocean|ferry|boat|ship|river|lake|bơi|hồ|biển|phà|sông)\b/.test(ctx)) setting = 'water';
+  else if (/\b(exam|test|classroom|homework|teacher|school|university|bài kiểm tra|lớp học|trường)\b/.test(ctx)) setting = 'classroom';
+  else if (/\b(office|boss|email|meeting|company|developer|computer|laptop|work|working|văn phòng|công ty|sếp|làm việc)\b/.test(ctx)) setting = 'office';
+  else if (/\b(kitchen|cook|cooking|dinner|lunch|breakfast|eat|eating|hungry|soup|pasta|bread|coffee|tea|restaurant|cafe|bếp|ăn|đói|cà phê|nhà hàng)\b/.test(ctx)) setting = 'dining';
+  else if (/\b(sofa|couch|tv|television|living room|bed|sleep|sleeping|tired|room|hotel|ghế|tivi|phòng|giường|ngủ|mệt)\b/.test(ctx)) setting = 'living';
+  else if (/\b(hospital|doctor|nurse|sick|ill|toothache|headache|pain|medicine|bệnh viện|bác sĩ|y tá|ốm|đau)\b/.test(ctx)) setting = 'hospital';
+  else if (/\b(bus|train|station|airport|plane|street|road|car|drive|bike|shop|store|across the street|đường|phố|xe|tàu|ga|sân bay|cửa hàng)\b/.test(ctx)) setting = 'street';
+  else if (/\b(park|garden|tree|forest|mountain|flower|walk|run|running|công viên|vườn|cây|núi|chạy)\b/.test(ctx)) setting = 'park';
+
+  return { subject, setting };
+}
+
+function renderSettingBackdrop(setting, ctx, hasProps) {
+  let decor = `<rect x="8" y="124" width="224" height="34" rx="6" fill="#f8fafc"/><line x1="8" y1="124" x2="232" y2="124" stroke="#cbd5e1" stroke-width="1.4"/>`;
+  if (setting === 'rain') {
+    decor += `<path d="M24 22l-6 15M62 18l-6 15M104 24l-6 15M152 18l-6 15M198 24l-6 15M42 70l-6 15M176 74l-6 15" stroke="#64748b" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="round"/>`;
+  } else if (setting === 'night') {
+    decor += `<rect x="164" y="20" width="54" height="44" rx="6" fill="#1e293b" stroke="${INK}" stroke-width="1.6"/><circle cx="196" cy="38" r="8" fill="#fef08a"/><circle cx="176" cy="30" r="1.5" fill="#fff"/><circle cx="182" cy="50" r="1.3" fill="#fff"/>`;
+  } else if (setting === 'water') {
+    decor = `<rect x="8" y="114" width="224" height="44" rx="8" fill="#bae6fd" stroke="#0284c7" stroke-width="1.4"/><path d="M22 132q14-4 28 0t28 0M130 138q14-4 28 0t28 0" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>`;
+  } else if (setting === 'classroom') {
+    decor += `<rect x="74" y="20" width="96" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/><line x1="90" y1="34" x2="154" y2="34" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="90" y1="45" x2="138" y2="45" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/><circle cx="202" cy="34" r="12" fill="#ffffff" stroke="${INK}" stroke-width="1.3"/><path d="M202 34v-6M202 34l5 3" stroke="${INK}" stroke-width="1.3" stroke-linecap="round"/>`;
+  } else if (setting === 'office') {
+    decor += `<rect x="158" y="22" width="56" height="42" rx="4" fill="#e0f2fe" stroke="#64748b" stroke-width="1.4"/><line x1="186" y1="22" x2="186" y2="64" stroke="#ffffff" stroke-width="1.6"/><line x1="158" y1="43" x2="214" y2="43" stroke="#ffffff" stroke-width="1.6"/>`;
+  } else if (setting === 'dining') {
+    decor += `<rect x="16" y="106" width="208" height="8" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>`;
+  } else if (setting === 'living') {
+    decor += `<rect x="166" y="24" width="48" height="36" rx="4" fill="#fef9c3" stroke="#64748b" stroke-width="1.3"/><circle cx="190" cy="42" r="8" fill="#fb7185" fill-opacity="0.45"/>`;
+  } else if (setting === 'street') {
+    decor = `<rect x="8" y="126" width="224" height="32" rx="6" fill="#e2e8f0"/><line x1="8" y1="126" x2="232" y2="126" stroke="#64748b" stroke-width="1.5"/><path d="M20 142h26M66 142h26M112 142h26M158 142h26M202 142h20" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>`;
+  } else if (setting === 'park') {
+    decor += `<path d="M18 124q34-22 72 0t76 0 56 0" fill="#dcfce7" stroke="#86efac" stroke-width="1.2"/>`;
+  } else if (/\b(few|little|many|much|plenty|lot|more|most|less|than|ít|nhiều|hơn)\b/.test(ctx) && !hasProps) {
+    decor += `<rect x="146" y="110" width="16" height="32" rx="3" fill="#c4b5fd" stroke="${INK}" stroke-width="1.3"/><rect x="168" y="92" width="16" height="50" rx="3" fill="#8b5cf6" stroke="${INK}" stroke-width="1.3"/><rect x="190" y="74" width="16" height="68" rx="3" fill="#6366f1" stroke="${INK}" stroke-width="1.3"/>`;
+  }
+  return decor;
+}
+
 export function renderExampleVisual(bookId, unit, example) {
   if (!example) return '';
   const rawEn = String(example.en || '');
@@ -333,68 +409,57 @@ export function renderExampleVisual(bookId, unit, example) {
   const skin = SKIN_TONES[h % SKIN_TONES.length];
   const hair = HAIR_COLORS[h % HAIR_COLORS.length];
 
-  const isPlural = /\b(we|they|our|friends|parents|visitors|students|people|children|kids|drivers|us|them|bạn bè|chúng tôi|họ|bố mẹ|trẻ em)\b/.test(ctx);
+  const { subject, setting } = analyzeSentenceContext(enLow, viLow);
   const isFemale = /\b(she|her|sister|mother|mom|girl|woman|nurse|lan|mai|mary|anna|lisa|sarah|chị|cô ấy|mẹ)\b/.test(ctx);
   const isNeg = /\b(isn't|aren't|wasn't|weren't|don't|doesn't|didn't|never|no\s|not\s|không)\b/.test(ctx);
-
-  const bubble = extractBubbleText(example);
-  const bubbleW = Math.min(134, Math.max(72, bubble.length * 6.0 + 18));
-  const bubbleX = 240 - bubbleW - 10;
-  const tenseLabel = detectTenseBadge(unit, enLow);
+  const isQuestion = cleanEn.includes('?');
+  const pose = detectPose(ctx, isQuestion, isNeg);
 
   const props = detectAllProps(ctx);
+  const decor = renderSettingBackdrop(setting, ctx, props.length > 0);
 
-  // Choose fitting atmospheric backdrop
-  let bg = '#f8fafc';
-  let decor = '';
-  if (/\b(rain|raining|umbrella|storm|mưa)\b/.test(ctx)) {
-    bg = '#64748b';
-    decor = `<path d="M24 22l-7 18M62 16l-7 18M104 24l-7 18M152 16l-7 18M198 26l-7 18M42 78l-7 18" stroke="#cbd5e1" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="round"/>`;
-  } else if (/\b(night|moon|star|evening|dark|tonight|tối|đêm)\b/.test(ctx)) {
-    bg = '#1e293b';
-    decor = `<circle cx="196" cy="44" r="11" fill="#fef08a"/><circle cx="144" cy="46" r="1.8" fill="#fff"/><circle cx="172" cy="30" r="1.5" fill="#fff"/>`;
-  } else if (/\b(ferry|boat|ship|swim|swimming|pool|beach|sea|water|phà|biển|bể bơi)\b/.test(ctx)) {
-    bg = '#e0f2fe';
-    decor = `<path d="M0 124c30-6 60 6 90 0s60 6 90 0 40 5 60 0v41H0Z" fill="#7dd3fc"/>`;
-  } else if (/\b(train|bus|car|street|road|traffic|drive|bike|đường|phố|tàu|xe)\b/.test(ctx)) {
-    bg = '#f1f5f9';
-    decor = `<rect x="0" y="128" width="240" height="37" fill="#94a3b8"/><path d="M16 146h28M64 146h28M112 146h28M160 146h28M208 146h20" stroke="#f8fafc" stroke-width="2.5" stroke-linecap="round"/>`;
-  } else if (/\b(few|little|many|much|plenty|lot|more|most|less|than|ít|nhiều|hơn)\b/.test(ctx) && !props.length) {
-    bg = '#faf5ff';
-    decor = `<rect x="146" y="114" width="16" height="30" rx="4" fill="#c4b5fd"/><rect x="168" y="96" width="16" height="48" rx="4" fill="#8b5cf6"/><rect x="190" y="78" width="16" height="66" rx="4" fill="#6366f1"/>`;
+  let chars = '';
+  let propsSvg = '';
+
+  if (subject === 'animal' || subject === 'vehicle' || subject === 'place_thing' || subject === 'weather') {
+    // Center the focal object/animal/weather when no human is in the sentence
+    const centerSlots = [
+      { x: 120, y: 98, s: 1.45 },
+      { x: 184, y: 106, s: 1.0 },
+      { x: 56, y: 106, s: 1.0 }
+    ];
+    propsSvg = props.map((p, idx) => {
+      const sl = centerSlots[idx];
+      return `<g transform="translate(${sl.x},${sl.y}) scale(${sl.s})"><ellipse cx="0" cy="22" rx="18" ry="3.5" fill="rgba(15,23,42,0.07)"/>${p.draw()}</g>`;
+    }).join('');
+    if (!props.length) {
+      chars = drawPerson(120, 94, { shirt, skin, hair, female: isFemale, scale: 0.96, sad: isNeg, pose });
+    }
   } else {
-    const bgs = ['#eff6ff', '#f5f3ff', '#ecfeff', '#fff7ed'];
-    bg = bgs[h % bgs.length];
-    decor = `<rect x="0" y="132" width="240" height="33" fill="rgba(148,163,184,0.14)"/>`;
+    const slots = [
+      { x: 160, y: 108, s: 1.02 },
+      { x: 205, y: 112, s: 0.85 },
+      { x: 118, y: 116, s: 0.78 }
+    ];
+    propsSvg = props.map((p, idx) => {
+      const sl = slots[idx];
+      return `<g transform="translate(${sl.x},${sl.y}) scale(${sl.s})"><ellipse cx="0" cy="22" rx="18" ry="3.5" fill="rgba(15,23,42,0.07)"/>${p.draw()}</g>`;
+    }).join('');
+
+    const charX = props.length >= 3 ? 42 : (props.length === 0 ? 120 : 58);
+    chars = subject === 'plural'
+      ? drawPerson(charX - 14, 98, { shirt, skin, hair, female: isFemale, scale: 0.86, sad: isNeg, pose }) +
+        drawPerson(charX + 22, 102, { shirt: shirt2, skin: SKIN_TONES[(h + 1) % SKIN_TONES.length], hair: HAIR_COLORS[(h + 1) % HAIR_COLORS.length], female: !isFemale, scale: 0.82, sad: isNeg, pose })
+      : drawPerson(charX, 94, { shirt, skin, hair, female: isFemale, scale: 0.96, sad: isNeg, pose });
   }
-
-  // Render up to 3 detected objects in dedicated non-overlapping slots
-  const slots = [
-    { x: 158, y: 108, s: 1.0 },
-    { x: 204, y: 112, s: 0.85 },
-    { x: 118, y: 116, s: 0.78 }
-  ];
-  const propsSvg = props.map((p, idx) => {
-    const sl = slots[idx];
-    return `<g transform="translate(${sl.x},${sl.y}) scale(${sl.s})">${p.draw()}</g>`;
-  }).join('');
-
-  // Position character(s) cleanly on the left so they never collide with props
-  const charX = props.length >= 3 ? 42 : 60;
-  const chars = isPlural
-    ? drawPerson(charX - 14, 108, { shirt, skin, hair, female: isFemale, scale: 0.86, sad: isNeg }) +
-      drawPerson(charX + 20, 112, { shirt: shirt2, skin: SKIN_TONES[(h + 1) % SKIN_TONES.length], hair: HAIR_COLORS[(h + 1) % HAIR_COLORS.length], female: !isFemale, scale: 0.82, sad: isNeg })
-    : drawPerson(charX, 104, { shirt, skin, hair, female: isFemale, scale: 0.96, sad: isNeg });
 
   return `
     <div class="example-scene-wrap" aria-hidden="true">
       <svg class="example-scene-svg" viewBox="0 0 240 165" xmlns="http://www.w3.org/2000/svg">
-        <rect width="240" height="165" rx="14" fill="${bg}"/>
+        <rect width="240" height="165" rx="14" fill="#ffffff"/>
         ${decor}
         ${chars}
         ${propsSvg}
-        ${timelinePill(tenseLabel)}
-        ${speechBubble(bubble, bubbleX, 10, bubbleW)}
       </svg>
     </div>
   `;

@@ -47,7 +47,7 @@ export function renderSubmenu() {
         </div>
         <div class="menu-tile-title">Tiến độ & Lịch sử</div>
         <div class="menu-tile-desc">
-          Xem điểm số và sao lưu dữ liệu.
+          Xem điểm số và lịch sử làm bài.
         </div>
       </button>
     </div>
@@ -142,7 +142,6 @@ export function renderProgressView() {
     <div class="card glass">
       <div class="section-title">Quản lý dữ liệu tiến độ (localStorage)</div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
-        <button class="btn" onclick="exportProgress()">⬇️ Xuất file tiến độ (.json)</button>
         <button class="btn btn-danger-soft" onclick="resetProgress()">🗑️ Đặt lại toàn bộ tiến độ</button>
       </div>
     </div>
