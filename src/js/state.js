@@ -1,3 +1,5 @@
+import { normalizeProgress, emptyProgress } from './progress.js';
+
 export const STORAGE_KEY = 'english_grammar_studio_v1';
 export const THEME_KEY = 'english_grammar_theme_v1';
 export const SETTINGS_KEY = 'english_grammar_settings_v1';
@@ -17,16 +19,9 @@ export function setExampleImages(map) {
 export function loadProgress() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      return {
-        units: parsed.units || {},
-        wrong: parsed.wrong || {},
-        history: parsed.history || []
-      };
-    }
+    if (raw) return normalizeProgress(JSON.parse(raw));
   } catch (e) {}
-  return { units: {}, wrong: {}, history: [] };
+  return emptyProgress();
 }
 
 export function loadTheme() {

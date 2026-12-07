@@ -1,4 +1,4 @@
-import { DB, state, getBook, unitKey } from '../state.js';
+import { DB, state, getBook, getUnit, unitKey } from '../state.js';
 import { escapeHtml, formatInlineCode, checkExercise } from '../utils.js';
 import { renderQuestionInput } from './quiz.js';
 
@@ -78,7 +78,16 @@ export function renderSubmenu() {
 }
 
 export function renderReview() {
-  const items = Object.values(state.progress.wrong).sort((a, b) => b.addedAt - a.addedAt);
+  const items = Object.values(state.progress.wrong)
+    .map(item => {
+      const book = DB.books.find(b => b.id === item.bookId);
+      if (!book) return null;
+      const unit = getUnit(item.bookId, item.unitNumber);
+      const ex = (unit?.bai_tap || []).find(e => e.id === item.exId);
+      return ex ? { ...item, exercise: ex, bookName: book?.name || item.bookId, unitTitle: unit.title } : null;
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.addedAt - a.addedAt);
   return `
     <div class="quiz-header">
       <div>

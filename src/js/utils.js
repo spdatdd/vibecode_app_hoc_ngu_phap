@@ -1,5 +1,5 @@
 import { state } from './state.js';
-import { speakNativeOrWeb } from './native.js?v=3';
+import { speakNativeOrWeb } from './native.js';
 
 export function escapeHtml(str) {
   return String(str ?? '')

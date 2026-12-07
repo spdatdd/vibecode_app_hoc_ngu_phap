@@ -16,6 +16,8 @@ service cloud.firestore {
     //       - units: map (required, <= 1000 entries) - learned units and best scores
     //       - wrong: map (required, <= 2000 entries) - wrong exercise items
     //       - history: list (required, <= 100 items) - recent quiz history
+    //       - deletedWrong: map (optional, <= 2000 entries) - tombstones {key: deletedAt}
+    //       - resetAt: int or float (optional, >= 0) - epoch ms of last "reset progress"
     //   - updatedAt: int or float (required, >= 0) - epoch ms timestamp
     //
     // ===============================================================
@@ -63,13 +65,17 @@ service cloud.firestore {
 
     function isValidProgress(progress) {
       return progress is map &&
-        progress.keys().hasOnly(['units', 'wrong', 'history']) &&
+        progress.keys().hasOnly(['units', 'wrong', 'history', 'deletedWrong', 'resetAt']) &&
         progress.keys().hasAll(['units', 'wrong', 'history']) &&
         progress.units is map &&
         progress.units.size() <= 1000 &&
         progress.wrong is map &&
         progress.wrong.size() <= 2000 &&
-        isValidList(progress.history, 100);
+        isValidList(progress.history, 100) &&
+        (!('deletedWrong' in progress) ||
+          (progress.deletedWrong is map && progress.deletedWrong.size() <= 2000)) &&
+        (!('resetAt' in progress) ||
+          ((progress.resetAt is int || progress.resetAt is float) && progress.resetAt >= 0));
     }
 
     function isValidUserDoc(data) {

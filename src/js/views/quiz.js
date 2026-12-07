@@ -1,5 +1,6 @@
 import { state, getBook, getUnit, unitKey, wrongKey } from '../state.js';
 import { escapeHtml, formatInlineCode, checkExercise } from '../utils.js';
+import { addWrongEntry, removeWrongEntry, HISTORY_LIMIT } from '../progress.js';
 
 export function renderQuestionInput(ex, ansVal, disabled, onChangeName, key) {
   if (ex.type === 'multiple_choice' || ex.type === 'find_error') {
@@ -104,18 +105,15 @@ export function submitQuiz(onSaveAndRender) {
     const wk = wrongKey(book.id, u.unit_number, ex.id);
     if (ok) {
       correctCount++;
-      if (state.progress.wrong[wk]) delete state.progress.wrong[wk];
+      if (state.progress.wrong[wk]) removeWrongEntry(state.progress, wk);
     } else {
-      state.progress.wrong[wk] = {
-        key: wk,
+      addWrongEntry(state.progress, wk, {
         bookId: book.id,
-        bookName: book.name,
         unitNumber: u.unit_number,
-        unitTitle: u.title,
-        exercise: ex,
+        exId: ex.id,
         lastUserAnswer: state.quizAnswers[ex.id] || '',
         addedAt: Date.now()
-      };
+      });
     }
   });
 
@@ -139,7 +137,7 @@ export function submitQuiz(onSaveAndRender) {
     total: u.bai_tap.length,
     at: Date.now()
   });
-  state.progress.history = state.progress.history.slice(0, 50);
+  state.progress.history = state.progress.history.slice(0, HISTORY_LIMIT);
 
   state.quizSubmitted = true;
   if (onSaveAndRender) onSaveAndRender();

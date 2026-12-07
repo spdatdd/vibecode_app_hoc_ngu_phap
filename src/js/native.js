@@ -423,41 +423,6 @@ function bindPushListeners(pushPlugin, { onNavigate, onStatusChange } = {}) {
   });
 }
 
-async function scheduleDailyStudyReminder(localNotif, sendImmediateTest = false) {
-  try {
-    await localNotif.cancel({ notifications: [{ id: 1001 }, { id: 1002 }] }).catch(() => {});
-
-    const notifications = [
-      {
-        id: 1001,
-        title: '📚 English Grammar Studio',
-        body: 'Đã đến giờ ôn Ngữ pháp Tiếng Anh! Hãy dành 5 phút học 1 Unit mới hôm nay.',
-        schedule: {
-          on: { hour: 20, minute: 0 },
-          repeats: true,
-          allowWhileIdle: true
-        }
-      }
-    ];
-
-    if (sendImmediateTest) {
-      notifications.push({
-        id: 1002,
-        title: '🔔 Đã bật thông báo học tập',
-        body: 'Ứng dụng sẽ nhắc bạn ôn ngữ pháp lúc 20:00 mỗi ngày.',
-        schedule: { at: new Date(Date.now() + 1500) }
-      });
-    }
-
-    await localNotif.schedule({ notifications });
-    saveLocalNotifEnabled(true);
-    return true;
-  } catch (err) {
-    console.warn('Schedule local notification failed:', err);
-    return false;
-  }
-}
-
 function handleBackgroundState(paused) {
   if (nativeState.isPaused === paused) return;
   nativeState.isPaused = paused;
@@ -505,7 +470,16 @@ export async function requestPushPermission(handlers = {}) {
         return false;
       }
 
-      await scheduleDailyStudyReminder(localNotif, true);
+      // Dùng chung lịch nhắc theo khung giờ người dùng chọn (không ghi đè bằng giờ cố định).
+      const ok = await applyStudyReminderSchedule(
+        { ...(handlers.settings || {}), reminderEnabled: true },
+        { sendTest: true }
+      );
+      if (!ok) {
+        if (nativeState.pushStatus !== 'denied') nativeState.pushStatus = 'error';
+        if (handlers.onStatusChange) handlers.onStatusChange();
+        return false;
+      }
       nativeState.pushStatus = 'local';
       nativeState.lastError = '';
     }

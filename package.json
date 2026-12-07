@@ -4,6 +4,7 @@
   "private": true,
   "description": "English Grammar Studio — Web & Android (Capacitor) with Native TTS & Push Notifications",
   "scripts": {
+    "test": "node --test tests/",
     "build:web": "node scripts/build-web.mjs",
     "pack:colab": "node scripts/pack-colab.mjs",
     "cap:sync": "npm run build:web && npx cap sync android",

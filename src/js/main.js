@@ -8,13 +8,13 @@ import {
   getBook,
   unitKey
 } from './state.js';
-import { speakText } from './utils.js?v=4';
+import { speakText } from './utils.js';
 import {
   initNativeBridge,
   requestPushPermission,
   applyStudyReminderSchedule,
   exitNativeApp
-} from './native.js?v=6';
+} from './native.js';
 import {
   UNITS_BATCH_SIZE,
   renderHome,
@@ -23,16 +23,16 @@ import {
   appendMoreUnits,
   setupUnitInfiniteScroll,
   disconnectUnitInfiniteScroll
-} from './views/home.js?v=6';
-import { renderLesson } from './views/lesson.js?v=10';
+} from './views/home.js';
+import { renderLesson } from './views/lesson.js';
 import {
   renderQuiz,
   setQuizOption as quizSetOption,
   setQuizBlank,
   submitQuiz as quizSubmit
-} from './views/quiz.js?v=4';
-import { renderSubmenu, renderReview, renderProgressView } from './views/submenu.js?v=4';
-import { renderSettings } from './views/settings.js?v=11';
+} from './views/quiz.js';
+import { renderSubmenu, renderReview, renderProgressView } from './views/submenu.js';
+import { renderSettings } from './views/settings.js';
 import {
   cloudState,
   initCloudSync,
@@ -40,7 +40,8 @@ import {
   signOutGoogle,
   syncProgressNow,
   scheduleCloudSync
-} from './cloud.js?v=3';
+} from './cloud.js';
+import { emptyProgress, removeWrongEntry } from './progress.js';
 
 function updateWrongBadge() {
   const count = Object.keys(state.progress.wrong).length;
@@ -309,7 +310,7 @@ function checkReviewItem(key) {
 }
 
 function removeWrongItem(key) {
-  delete state.progress.wrong[key];
+  removeWrongEntry(state.progress, key);
   delete state.reviewAnswers[key];
   delete state.reviewChecked[key];
   saveProgress();
@@ -318,7 +319,7 @@ function removeWrongItem(key) {
 
 function resetProgress() {
   if (!confirm('Bạn có chắc muốn xóa toàn bộ tiến độ học tập và danh sách câu sai?')) return;
-  state.progress = { units: {}, wrong: {}, history: [] };
+  state.progress = emptyProgress(Date.now());
   saveProgress();
   render();
 }
@@ -374,12 +375,18 @@ function handlePushNavigate(bookId, unitNum, mode) {
 }
 
 async function enablePushNotifications() {
-  await requestPushPermission({
+  const ok = await requestPushPermission({
+    settings: state.settings,
     onNavigate: handlePushNavigate,
     onStatusChange: () => {
       if (state.view === 'settings') render();
     }
   });
+  if (ok && !state.settings.reminderEnabled) {
+    state.settings.reminderEnabled = true;
+    saveSettings();
+    if (state.view === 'settings') render();
+  }
 }
 
 function openExitConfirm() {

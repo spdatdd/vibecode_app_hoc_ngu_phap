@@ -1,7 +1,7 @@
 import { state } from '../state.js';
-import { escapeHtml } from '../utils.js?v=3';
-import { nativeState, loadTtsVoices } from '../native.js?v=3';
-import { cloudState } from '../cloud.js?v=3';
+import { escapeHtml } from '../utils.js';
+import { nativeState, loadTtsVoices } from '../native.js';
+import { cloudState } from '../cloud.js';
 
 function renderPushStatusLabel() {
   if (!nativeState.isNative) {
@@ -11,7 +11,9 @@ function renderPushStatusLabel() {
     case 'registered':
       return 'Đã bật thông báo & đăng ký FCM thành công';
     case 'local':
-      return 'Đã bật nhắc học hằng ngày (20:00)';
+      return state.settings.reminderEnabled
+        ? `Đã bật nhắc học (${state.settings.reminderStart} – ${state.settings.reminderEnd})`
+        : 'Đã cấp quyền thông báo (nhắc học đang tắt)';
     case 'granted':
       return 'Đã cấp quyền (đang chờ token FCM...)';
     case 'denied':

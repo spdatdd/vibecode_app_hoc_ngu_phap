@@ -1,4 +1,7 @@
 import { FIREBASE_WEB_CONFIG, isFirebaseWebConfigured } from './firebase-config.js';
+import { mergeProgressData, normalizeProgress } from './progress.js';
+
+export { mergeProgressData };
 const SYNC_META_KEY = 'english_grammar_cloud_meta_v1';
 const FIREBASE_JS_VERSION = '11.2.0';
 
@@ -103,56 +106,6 @@ async function ensureWebSdk() {
   return webSdk;
 }
 
-/**
- * Gộp tiến độ local và cloud theo hướng bảo toàn thành tích cao nhất.
- */
-export function mergeProgressData(local = {}, remote = {}) {
-  const mergedUnits = { ...(remote.units || {}) };
-  for (const [key, lu] of Object.entries(local.units || {})) {
-    const ru = mergedUnits[key] || {};
-    const lScore = typeof lu.bestScore === 'number' ? lu.bestScore : -1;
-    const rScore = typeof ru.bestScore === 'number' ? ru.bestScore : -1;
-    const bestScore = Math.max(lScore, rScore);
-    const lUpdated = Number(lu.updatedAt) || 0;
-    const rUpdated = Number(ru.updatedAt) || 0;
-    const newer = lUpdated >= rUpdated ? lu : ru;
-    mergedUnits[key] = {
-      ...ru,
-      ...lu,
-      learned: Boolean(lu.learned || ru.learned),
-      ...(bestScore >= 0 ? { bestScore } : {}),
-      ...(newer.lastScore !== undefined ? { lastScore: newer.lastScore } : {}),
-      updatedAt: Math.max(lUpdated, rUpdated)
-    };
-  }
-
-  const mergedWrong = { ...(remote.wrong || {}) };
-  for (const [key, lw] of Object.entries(local.wrong || {})) {
-    const rw = mergedWrong[key];
-    if (!rw || (Number(lw.addedAt) || 0) >= (Number(rw.addedAt) || 0)) {
-      mergedWrong[key] = lw;
-    }
-  }
-
-  const seenHistory = new Set();
-  const mergedHistory = [...(local.history || []), ...(remote.history || [])]
-    .filter(item => {
-      if (!item) return false;
-      const sig = `${item.bookId || ''}:${item.unitNumber || ''}:${item.date || ''}:${item.score ?? ''}`;
-      if (seenHistory.has(sig)) return false;
-      seenHistory.add(sig);
-      return true;
-    })
-    .sort((a, b) => new Date(b.date || 0).getTime() - new Date(a.date || 0).getTime())
-    .slice(0, 100);
-
-  return {
-    units: mergedUnits,
-    wrong: mergedWrong,
-    history: mergedHistory
-  };
-}
-
 async function readRemoteProgress(uid) {
   const refPath = `users/${uid}`;
   if (isNativeApp()) {
@@ -166,16 +119,21 @@ async function readRemoteProgress(uid) {
   return snap.exists() ? (snap.data()?.progress || null) : null;
 }
 
+// Bỏ các field tùy chọn khi rỗng để document vẫn hợp lệ với rules cũ.
+function toRemoteProgress(progress) {
+  const p = normalizeProgress(progress);
+  const out = { units: p.units, wrong: p.wrong, history: p.history };
+  if (Object.keys(p.deletedWrong).length) out.deletedWrong = p.deletedWrong;
+  if (p.resetAt > 0) out.resetAt = p.resetAt;
+  return out;
+}
+
 async function writeRemoteProgress(uid, progress) {
   const refPath = `users/${uid}`;
   const payload = {
     email: cloudState.user?.email || '',
     displayName: cloudState.user?.displayName || '',
-    progress: {
-      units: progress.units || {},
-      wrong: progress.wrong || {},
-      history: progress.history || []
-    },
+    progress: toRemoteProgress(progress),
     updatedAt: Date.now()
   };
 
@@ -185,12 +143,14 @@ async function writeRemoteProgress(uid, progress) {
     await fsPlugin.setDocument({
       reference: refPath,
       data: payload,
-      merge: true
+      // Ghi đè toàn bộ: merge:true của Firestore gộp map lồng nhau theo từng key,
+      // khiến các mục đã xóa (câu sai, reset) không bao giờ bị xóa trên cloud.
+      merge: false
     });
     return;
   }
   const { db, fsMod } = await ensureWebSdk();
-  await fsMod.setDoc(fsMod.doc(db, 'users', uid), payload, { merge: true });
+  await fsMod.setDoc(fsMod.doc(db, 'users', uid), payload);
 }
 
 export async function syncProgressNow({ mergeRemote = true } = {}) {
@@ -205,11 +165,11 @@ export async function syncProgressNow({ mergeRemote = true } = {}) {
 
     if (mergeRemote) {
       const remote = await readRemoteProgress(uid);
-      if (remote) {
-        current = mergeProgressData(current, remote);
-        if (typeof onProgressMergedCallback === 'function') {
-          onProgressMergedCallback(current);
-        }
+      // Đọc lại tiến độ local SAU khi await để không làm mất thay đổi xảy ra trong lúc chờ mạng.
+      const local = getProgressFn();
+      current = remote ? mergeProgressData(local, remote) : normalizeProgress(local);
+      if (JSON.stringify(current) !== JSON.stringify(local) && typeof onProgressMergedCallback === 'function') {
+        onProgressMergedCallback(current);
       }
     }
 
@@ -230,7 +190,8 @@ export function scheduleCloudSync() {
   if (!cloudState.user?.uid) return;
   clearTimeout(syncTimer);
   syncTimer = setTimeout(() => {
-    syncProgressNow({ mergeRemote: false });
+    // Luôn đọc + gộp trước khi ghi vì ghi là ghi đè toàn bộ document.
+    syncProgressNow({ mergeRemote: true });
   }, 1200);
 }
 
