@@ -32,7 +32,7 @@ import {
   submitQuiz as quizSubmit
 } from './views/quiz.js?v=4';
 import { renderSubmenu, renderReview, renderProgressView } from './views/submenu.js?v=4';
-import { renderSettings } from './views/settings.js?v=10';
+import { renderSettings } from './views/settings.js?v=11';
 import {
   cloudState,
   initCloudSync,
@@ -40,7 +40,7 @@ import {
   signOutGoogle,
   syncProgressNow,
   scheduleCloudSync
-} from './cloud.js?v=1';
+} from './cloud.js?v=2';
 
 function updateWrongBadge() {
   const count = Object.keys(state.progress.wrong).length;

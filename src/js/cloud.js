@@ -1,8 +1,14 @@
 import { FIREBASE_WEB_CONFIG, isFirebaseWebConfigured } from './firebase-config.js';
-import { nativeState } from './native.js';
-
 const SYNC_META_KEY = 'english_grammar_cloud_meta_v1';
 const FIREBASE_JS_VERSION = '11.2.0';
+
+function isNativeApp() {
+  const cap = typeof window !== 'undefined' ? window.Capacitor : null;
+  if (cap && typeof cap.isNativePlatform === 'function' && cap.isNativePlatform()) {
+    return true;
+  }
+  return Boolean(cap?.Plugins?.FirebaseAuthentication);
+}
 
 export const cloudState = {
   user: null, // { uid, email, displayName, photoUrl }
@@ -149,7 +155,7 @@ export function mergeProgressData(local = {}, remote = {}) {
 
 async function readRemoteProgress(uid) {
   const refPath = `users/${uid}`;
-  if (nativeState.isNative) {
+  if (isNativeApp()) {
     const fsPlugin = getNativeFirestore();
     if (!fsPlugin) throw new Error('Thiếu plugin FirebaseFirestore.');
     const res = await fsPlugin.getDocument({ reference: refPath });
@@ -173,7 +179,7 @@ async function writeRemoteProgress(uid, progress) {
     updatedAt: Date.now()
   };
 
-  if (nativeState.isNative) {
+  if (isNativeApp()) {
     const fsPlugin = getNativeFirestore();
     if (!fsPlugin) throw new Error('Thiếu plugin FirebaseFirestore.');
     await fsPlugin.setDocument({
@@ -235,7 +241,7 @@ export async function signInWithGoogle() {
   notifyChange();
 
   try {
-    if (nativeState.isNative) {
+    if (isNativeApp()) {
       const authPlugin = getNativeAuth();
       if (!authPlugin) throw new Error('Thiếu plugin FirebaseAuthentication.');
       const res = await authPlugin.signInWithGoogle();
@@ -270,7 +276,7 @@ export async function signOutGoogle() {
   notifyChange();
 
   try {
-    if (nativeState.isNative) {
+    if (isNativeApp()) {
       const authPlugin = getNativeAuth();
       if (authPlugin) await authPlugin.signOut();
     } else if (webSdk) {
@@ -295,7 +301,7 @@ export async function initCloudSync({ getProgress, onProgressMerged, onStateChan
   onStateChangeCallback = onStateChange;
 
   try {
-    if (nativeState.isNative) {
+    if (isNativeApp()) {
       const authPlugin = getNativeAuth();
       if (authPlugin) {
         const res = await authPlugin.getCurrentUser().catch(() => ({ user: null }));

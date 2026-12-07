@@ -1,7 +1,7 @@
 import { state } from '../state.js';
 import { escapeHtml } from '../utils.js?v=3';
 import { nativeState, loadTtsVoices } from '../native.js?v=3';
-import { cloudState } from '../cloud.js?v=1';
+import { cloudState } from '../cloud.js?v=2';
 
 function renderPushStatusLabel() {
   if (!nativeState.isNative) {
