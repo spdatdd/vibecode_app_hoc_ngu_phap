@@ -18,6 +18,11 @@ service cloud.firestore {
     //       - history: list (required, <= 100 items) - recent quiz history
     //       - deletedWrong: map (optional, <= 2000 entries) - tombstones {key: deletedAt}
     //       - resetAt: int or float (optional, >= 0) - epoch ms of last "reset progress"
+    //       - vocab: map (optional) - vocabulary learning progress containing:
+    //           - words: map (required, <= 15000 entries)
+    //           - unitsDone: map (required, <= 500 entries)
+    //           - history: list (required, <= 40 items)
+    //           - streak: map (required) - { count: int|float >= 0, lastDate: string <= 20 chars }
     //   - updatedAt: int or float (required, >= 0) - epoch ms timestamp
     //
     // ===============================================================
@@ -63,9 +68,27 @@ service cloud.firestore {
     // Domain Validators (Used in BOTH create and update)
     // ===============================================================
 
+    function isValidVocabProgress(vocab) {
+      return vocab is map &&
+        vocab.keys().hasOnly(['words', 'unitsDone', 'history', 'streak']) &&
+        vocab.keys().hasAll(['words', 'unitsDone', 'history', 'streak']) &&
+        vocab.words is map &&
+        vocab.words.size() <= 15000 &&
+        vocab.unitsDone is map &&
+        vocab.unitsDone.size() <= 500 &&
+        isValidList(vocab.history, 40) &&
+        vocab.streak is map &&
+        vocab.streak.keys().hasOnly(['count', 'lastDate']) &&
+        vocab.streak.keys().hasAll(['count', 'lastDate']) &&
+        (vocab.streak.count is int || vocab.streak.count is float) &&
+        vocab.streak.count >= 0 &&
+        vocab.streak.lastDate is string &&
+        vocab.streak.lastDate.size() <= 20;
+    }
+
     function isValidProgress(progress) {
       return progress is map &&
-        progress.keys().hasOnly(['units', 'wrong', 'history', 'deletedWrong', 'resetAt']) &&
+        progress.keys().hasOnly(['units', 'wrong', 'history', 'deletedWrong', 'resetAt', 'vocab']) &&
         progress.keys().hasAll(['units', 'wrong', 'history']) &&
         progress.units is map &&
         progress.units.size() <= 1000 &&
@@ -75,7 +98,8 @@ service cloud.firestore {
         (!('deletedWrong' in progress) ||
           (progress.deletedWrong is map && progress.deletedWrong.size() <= 2000)) &&
         (!('resetAt' in progress) ||
-          ((progress.resetAt is int || progress.resetAt is float) && progress.resetAt >= 0));
+          ((progress.resetAt is int || progress.resetAt is float) && progress.resetAt >= 0)) &&
+        (!('vocab' in progress) || isValidVocabProgress(progress.vocab));
     }
 
     function isValidUserDoc(data) {

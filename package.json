@@ -1,8 +1,8 @@
 {
-  "name": "english-grammar-studio",
+  "name": "english-learning",
   "version": "1.0.0",
   "private": true,
-  "description": "English Grammar Studio — Web & Android (Capacitor) with Native TTS & Push Notifications",
+  "description": "English Learning — Grammar & Vocabulary for Web & Android (Capacitor) with Native TTS & Push Notifications",
   "scripts": {
     "test": "node --test tests/",
     "build:web": "node scripts/build-web.mjs",

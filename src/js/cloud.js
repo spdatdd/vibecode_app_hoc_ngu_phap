@@ -1,5 +1,5 @@
 import { FIREBASE_WEB_CONFIG, isFirebaseWebConfigured } from './firebase-config.js';
-import { mergeProgressData, normalizeProgress } from './progress.js';
+import { mergeProgressData, normalizeProgress, toRemoteVocab } from './progress.js';
 
 export { mergeProgressData };
 const SYNC_META_KEY = 'english_grammar_cloud_meta_v1';
@@ -73,6 +73,9 @@ function normalizeUser(raw) {
 function mapCloudError(err) {
   const msg = String(err?.message || err || '');
   const lower = msg.toLowerCase();
+  if (msg.startsWith('DOC_TOO_LARGE')) {
+    return 'Dữ liệu tiến độ quá lớn để đồng bộ (vượt giới hạn 1 MB của Firestore). Tiến độ vẫn được lưu trên máy.';
+  }
   if (lower.includes('cancel') || lower.includes('12501')) {
     return 'Bạn đã hủy đăng nhập Google.';
   }
@@ -125,8 +128,15 @@ function toRemoteProgress(progress) {
   const out = { units: p.units, wrong: p.wrong, history: p.history };
   if (Object.keys(p.deletedWrong).length) out.deletedWrong = p.deletedWrong;
   if (p.resetAt > 0) out.resetAt = p.resetAt;
+  const v = p.vocab;
+  if (Object.keys(v.words).length || Object.keys(v.unitsDone).length || v.history.length || v.streak.lastDate) {
+    out.vocab = toRemoteVocab(v);
+  }
   return out;
 }
+
+// Firestore giới hạn 1 MB / document; chừa khoảng an toàn cho phần overhead.
+const MAX_DOC_BYTES = 900 * 1024;
 
 async function writeRemoteProgress(uid, progress) {
   const refPath = `users/${uid}`;
@@ -136,6 +146,10 @@ async function writeRemoteProgress(uid, progress) {
     progress: toRemoteProgress(progress),
     updatedAt: Date.now()
   };
+  const approxBytes = new Blob([JSON.stringify(payload)]).size;
+  if (approxBytes > MAX_DOC_BYTES) {
+    throw new Error(`DOC_TOO_LARGE:${approxBytes}`);
+  }
 
   if (isNativeApp()) {
     const fsPlugin = getNativeFirestore();

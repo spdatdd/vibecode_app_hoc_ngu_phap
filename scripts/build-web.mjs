@@ -22,14 +22,14 @@ fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
 // Entry HTML for Capacitor WebView
-fs.copyFileSync(path.join(root, 'grammar-app.html'), path.join(outDir, 'index.html'));
+fs.copyFileSync(path.join(root, 'index.html'), path.join(outDir, 'index.html'));
 
 // Copy only runtime web assets (skip source PDFs and raw per-book JSONs)
 copyRecursive(path.join(root, 'src', 'js'), path.join(outDir, 'src', 'js'));
 copyRecursive(path.join(root, 'src', 'styles'), path.join(outDir, 'src', 'styles'));
 copyRecursive(path.join(root, 'src', 'assets', 'examples'), path.join(outDir, 'src', 'assets', 'examples'));
 
-const runtimeDataFiles = ['grammar-db.json', 'example-images.json'];
+const runtimeDataFiles = ['grammar-db.json', 'vocab-db.json', 'example-images.json'];
 for (const file of runtimeDataFiles) {
   const srcFile = path.join(root, 'src', 'data', file);
   if (fs.existsSync(srcFile)) {

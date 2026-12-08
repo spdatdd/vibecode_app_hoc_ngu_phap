@@ -91,8 +91,8 @@ export async function applyStudyReminderSchedule(settings = {}, { sendTest = fal
       const slots = computeReminderSlots(start, end, intervalMins);
       const notifications = slots.map((slot, idx) => ({
         id: 1001 + idx,
-        title: '📚 English Grammar Studio',
-        body: 'Đã đến giờ ôn Ngữ pháp Tiếng Anh! Hãy dành 5 phút học ngay.',
+        title: '📚 English Learning',
+        body: 'Đã đến giờ ôn Tiếng Anh! Hãy dành 5 phút học ngữ pháp hoặc từ vựng.',
         schedule: {
           on: { hour: slot.hour, minute: slot.minute },
           repeats: true,
@@ -153,7 +153,7 @@ export async function applyStudyReminderSchedule(settings = {}, { sendTest = fal
     try { last = Number(localStorage.getItem(LAST_REMINDER_KEY) || 0); } catch (err) {}
     if (Date.now() - last >= intervalMins * 60 * 1000) {
       triggerWebReminder(
-        '📚 Đã đến giờ học Ngữ pháp!',
+        '📚 Đã đến giờ học Tiếng Anh!',
         'Dành 5 phút ôn lại 1 Unit hoặc làm vài câu trắc nghiệm nhé.'
       );
     }

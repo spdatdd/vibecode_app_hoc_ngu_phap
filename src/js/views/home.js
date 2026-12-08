@@ -1,5 +1,6 @@
 import { DB, state, getBook, unitKey } from '../state.js';
 import { escapeHtml } from '../utils.js';
+import { renderVocabHome } from './vocab.js';
 
 export const UNITS_BATCH_SIZE = 18;
 let unitObserver = null;
@@ -172,7 +173,22 @@ export function renderHome() {
 
   const recentHistory = (state.progress.history || []).slice(0, 8).reverse();
 
-  return `
+  const modeSwitcher = `
+    <div class="mode-switcher-wrap">
+      <div class="segmented-pill mode-switcher" role="tablist" aria-label="Chế độ học">
+        <button type="button" role="tab" aria-selected="${state.homeMode === 'grammar'}"
+          class="${state.homeMode === 'grammar' ? 'active' : ''}" onclick="switchHomeMode('grammar')">📘 Ngữ pháp</button>
+        <button type="button" role="tab" aria-selected="${state.homeMode === 'vocab'}"
+          class="${state.homeMode === 'vocab' ? 'active' : ''}" onclick="switchHomeMode('vocab')">📗 Từ vựng</button>
+      </div>
+    </div>
+  `;
+
+  if (state.homeMode === 'vocab') {
+    return modeSwitcher + renderVocabHome();
+  }
+
+  return modeSwitcher + `
     <section class="spatial-hero glass">
       <div>
         <div class="hero-badge">✦ Ngữ pháp Trọng tâm</div>

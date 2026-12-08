@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 
 const root = process.cwd();
 const stageDir = path.join(root, '.colab-stage');
-const zipPath = path.join(root, 'grammar-studio-colab.zip');
+const zipPath = path.join(root, 'english-learning-colab.zip');
 
 const SKIP_DIRS = new Set(['node_modules', 'www', '.git', '.colab-stage', 'build', '.gradle']);
 
@@ -14,7 +14,7 @@ function copyFiltered(src, dest, rel = '') {
   const normRel = rel.replace(/\\/g, '/');
 
   if (normRel === 'src/assets/Cambridge') return; // skip heavy source PDFs
-  if (normRel === 'grammar-studio-colab.zip') return;
+  if (normRel === 'english-learning-colab.zip') return;
 
   if (stat.isDirectory()) {
     const base = path.basename(src);

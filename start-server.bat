@@ -4,8 +4,8 @@ cd /d "%~dp0"
 
 set PORT=8765
 echo ==================================================
-echo   English Grammar Studio - Local Server
-echo   URL: http://localhost:%PORT%/grammar-app.html
+echo   English Learning - Local Server
+echo   URL: http://localhost:%PORT%/
 echo   Nhan Ctrl+C hoac dong cua so de tat server.
 echo ==================================================
 echo.

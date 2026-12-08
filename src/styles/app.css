@@ -1436,6 +1436,120 @@
     gap: 10px;
   }
 
+  /* Vocabulary Studio Styles */
+  .mode-switcher-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 14px;
+  }
+  .mode-switcher button {
+    padding: 8px 18px;
+    font-size: 0.92rem;
+  }
+  .book-pills {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .topic-section { margin-bottom: 22px; }
+  .topic-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding: 2px 4px;
+  }
+  .topic-title {
+    font-size: 1.02rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .word-list { display: grid; gap: 10px; }
+  .word-card {
+    border-radius: var(--radius-lg);
+    padding: 14px 16px;
+    cursor: pointer;
+    transition: border-color 0.15s ease;
+  }
+  .word-card:hover { border-color: var(--primary); }
+  .word-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .word-main { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .word-en { font-size: 1.12rem; font-weight: 800; color: var(--text); }
+  .word-ipa { font-size: 0.88rem; color: var(--primary); font-family: ui-monospace, monospace; }
+  .word-pos { font-size: 0.74rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); background: var(--glass-bg-subtle); border: 1px solid var(--glass-border); color: var(--text-muted); }
+  .word-vi-short { font-size: 0.92rem; color: var(--text-muted); margin-top: 4px; }
+  .word-details {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--glass-border);
+    display: grid;
+    gap: 8px;
+    font-size: 0.9rem;
+  }
+  .detail-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { background: var(--primary-soft); color: var(--primary); padding: 2px 9px; border-radius: var(--radius-pill); font-size: 0.8rem; font-weight: 600; }
+  .ex-box {
+    background: var(--glass-bg-subtle);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .flashcard-stage {
+    perspective: 1100px;
+    max-width: 560px;
+    margin: 16px auto;
+  }
+  .flashcard {
+    position: relative;
+    min-height: 300px;
+    transform-style: preserve-3d;
+    transition: transform 0.5s var(--spring);
+    cursor: pointer;
+  }
+  .flashcard.flipped { transform: rotateY(180deg); }
+  .flash-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: var(--radius-xl);
+    padding: 26px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+  .flash-back {
+    transform: rotateY(180deg);
+    justify-content: flex-start;
+    text-align: left;
+    align-items: stretch;
+    overflow-y: auto;
+  }
+  .flash-word { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 900; }
+  .srs-bar {
+    max-width: 560px;
+    margin: 14px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
   /* Responsive Breakpoints */
   @media (max-width: 860px) {
     .spatial-hero {

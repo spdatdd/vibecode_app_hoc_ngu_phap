@@ -14,8 +14,12 @@ export const WRONG_LIMIT = 1500;
 const TOMBSTONE_TTL_MS = 120 * 24 * 60 * 60 * 1000; // 120 ngày
 const TOMBSTONE_LIMIT = 1500;
 
+export function emptyVocabProgress() {
+  return { words: {}, unitsDone: {}, history: [], streak: { count: 0, lastDate: '' } };
+}
+
 export function emptyProgress(resetAt = 0) {
-  return { units: {}, wrong: {}, deletedWrong: {}, history: [], resetAt };
+  return { units: {}, wrong: {}, deletedWrong: {}, history: [], vocab: emptyVocabProgress(), resetAt };
 }
 
 function isObj(v) {
@@ -56,6 +60,29 @@ export function normalizeProgress(raw) {
   for (const [k, ts] of Object.entries(isObj(p.deletedWrong) ? p.deletedWrong : {})) {
     if (Number(ts) > 0) deletedWrong[k] = Number(ts);
   }
+  const rawVocab = isObj(p.vocab) ? p.vocab : {};
+  const vocabStreak = isObj(rawVocab.streak) ? rawVocab.streak : {};
+  const words = {};
+  for (const [k, rec] of Object.entries(isObj(rawVocab.words) ? rawVocab.words : {})) {
+    if (typeof rec === 'string') {
+      const decoded = decodeVocabRecord(rec);
+      if (decoded) words[decodeVocabWordKey(k)] = decoded;
+    } else if (isObj(rec)) {
+      words[k] = rec;
+    }
+  }
+  const vocab = {
+    words,
+    unitsDone: isObj(rawVocab.unitsDone) ? rawVocab.unitsDone : {},
+    history: Array.isArray(rawVocab.history)
+      ? rawVocab.history.filter(h => isObj(h) && Number(h.at) > 0).slice(0, 40)
+      : [],
+    streak: {
+      count: Math.max(0, Number(vocabStreak.count) || 0),
+      lastDate: typeof vocabStreak.lastDate === 'string' ? vocabStreak.lastDate : ''
+    }
+  };
+
   return {
     units: isObj(p.units) ? p.units : {},
     wrong,
@@ -63,8 +90,75 @@ export function normalizeProgress(raw) {
     history: Array.isArray(p.history)
       ? p.history.filter(Boolean).map(h => ({ ...h, at: historyTime(h) })).filter(h => h.at > 0)
       : [],
+    vocab,
     resetAt: Number(p.resetAt) || 0
   };
+}
+
+// ---------------------------------------------------------------------------
+// Nén tiến độ từ vựng khi lưu lên Firestore (giới hạn 1 MB / document).
+// Local vẫn giữ dạng object đầy đủ; chỉ dữ liệu gửi lên cloud được nén:
+//   key  "Vocabulary 2.1:45:word" -> "v21:45:word"
+//   giá trị {level,reps,intervalMins,mastered,lastReviewedAt,nextReviewAt}
+//        -> "m2:4320:<lastReviewedAt giây, base36>"
+// ---------------------------------------------------------------------------
+const LEVEL_CODES = { hard: 'h', medium: 'm', easy: 'e' };
+const CODE_LEVELS = { h: 'hard', m: 'medium', e: 'easy' };
+
+export function encodeVocabWordKey(key) {
+  return String(key).replace(/^Vocabulary (\d)(?:\.(\d))?:/, (_, a, b) => `v${a}${b || ''}:`);
+}
+
+export function decodeVocabWordKey(key) {
+  return String(key).replace(/^v(\d)(\d)?:/, (_, a, b) => `Vocabulary ${a}${b ? '.' + b : ''}:`);
+}
+
+export function encodeVocabRecord(rec) {
+  const code = LEVEL_CODES[rec?.level] || 'm';
+  const reps = Math.max(0, Math.round(Number(rec?.reps) || 0));
+  const interval = Math.max(0, Math.round(Number(rec?.intervalMins) || 0));
+  const last = Math.max(0, Math.round((Number(rec?.lastReviewedAt) || 0) / 1000));
+  return `${code}${reps}:${interval}:${last.toString(36)}`;
+}
+
+export function decodeVocabRecord(str) {
+  const m = /^([hme])(\d+):(\d+):([0-9a-z]+)$/.exec(String(str));
+  if (!m) return null;
+  const level = CODE_LEVELS[m[1]];
+  const reps = Number(m[2]);
+  const intervalMins = Number(m[3]);
+  const lastReviewedAt = parseInt(m[4], 36) * 1000;
+  return {
+    level,
+    reps,
+    intervalMins,
+    mastered: level === 'easy' || (level === 'medium' && reps >= 2),
+    lastReviewedAt,
+    nextReviewAt: lastReviewedAt + intervalMins * 60 * 1000
+  };
+}
+
+/** Dạng gửi lên Firestore của phần từ vựng. */
+export function toRemoteVocab(vocab) {
+  const v = vocab || emptyVocabProgress();
+  const words = {};
+  for (const [k, rec] of Object.entries(v.words || {})) {
+    words[encodeVocabWordKey(k)] = encodeVocabRecord(rec);
+  }
+  return {
+    words,
+    unitsDone: v.unitsDone || {},
+    history: (v.history || []).slice(0, 40),
+    streak: {
+      count: Math.max(0, Number(v.streak?.count) || 0),
+      lastDate: typeof v.streak?.lastDate === 'string' ? v.streak.lastDate.slice(0, 20) : ''
+    }
+  };
+}
+
+function dateKey(ts) {
+  const d = new Date(ts);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
 /** Xóa 1 câu sai và ghi tombstone để thiết bị khác / cloud cũng xóa theo. */
@@ -154,5 +248,61 @@ export function mergeProgressData(localRaw = {}, remoteRaw = {}, now = Date.now(
     .sort((a, b) => b.at - a.at)
     .slice(0, HISTORY_LIMIT);
 
-  return { units, wrong, deletedWrong: prunedTombs, history, resetAt };
+  // Merge Vocabulary progress (SRS words, unit scores, quiz history, daily streak)
+  const lv = local.vocab || emptyVocabProgress();
+  const rv = remote.vocab || emptyVocabProgress();
+
+  const vocabWords = {};
+  for (const key of new Set([...Object.keys(lv.words), ...Object.keys(rv.words)])) {
+    const lw = lv.words[key];
+    const rw = rv.words[key];
+    const picked = (!lw || (rw && (Number(rw.lastReviewedAt) || 0) > (Number(lw.lastReviewedAt) || 0))) ? rw : lw;
+    if (picked && (Number(picked.lastReviewedAt) || 0) >= resetAt) {
+      vocabWords[key] = picked;
+    }
+  }
+
+  const vocabUnitsDone = {};
+  for (const key of new Set([...Object.keys(lv.unitsDone), ...Object.keys(rv.unitsDone)])) {
+    const lu = lv.unitsDone[key];
+    const ru = rv.unitsDone[key];
+    const at = Math.max(Number(lu?.at) || 0, Number(ru?.at) || 0);
+    if (at >= resetAt) {
+      vocabUnitsDone[key] = {
+        bestScore: Math.max(Number(lu?.bestScore) || 0, Number(ru?.bestScore) || 0),
+        at
+      };
+    }
+  }
+
+  const seenVh = new Set();
+  const vocabHistory = [...lv.history, ...rv.history]
+    .filter(h => {
+      if ((Number(h.at) || 0) < resetAt) return false;
+      const sig = `${h.unit || ''}:${h.at}`;
+      if (seenVh.has(sig)) return false;
+      seenVh.add(sig);
+      return true;
+    })
+    .sort((a, b) => b.at - a.at)
+    .slice(0, 40);
+
+  // Chuỗi ngày học: lấy bản có ngày học gần nhất; bỏ chuỗi có ngày cuối trước ngày reset.
+  const resetDay = resetAt > 0 ? dateKey(resetAt) : '';
+  const validStreak = s => (s.lastDate && s.lastDate >= resetDay ? s : { count: 0, lastDate: '' });
+  const ls = validStreak(lv.streak);
+  const rs = validStreak(rv.streak);
+  let vocabStreak;
+  if (ls.lastDate > rs.lastDate) vocabStreak = { ...ls };
+  else if (rs.lastDate > ls.lastDate) vocabStreak = { ...rs };
+  else vocabStreak = { count: Math.max(ls.count || 0, rs.count || 0), lastDate: ls.lastDate };
+
+  return {
+    units,
+    wrong,
+    deletedWrong: prunedTombs,
+    history,
+    vocab: { words: vocabWords, unitsDone: vocabUnitsDone, history: vocabHistory, streak: vocabStreak },
+    resetAt
+  };
 }

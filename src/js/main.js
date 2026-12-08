@@ -1,8 +1,11 @@
 import {
   STORAGE_KEY,
   THEME_KEY,
+  HOME_MODE_KEY,
+  VOCAB_UNITS,
   state,
   setDB,
+  setVocabUnits,
   setExampleImages,
   saveSettings,
   getBook,
@@ -33,6 +36,18 @@ import {
 } from './views/quiz.js';
 import { renderSubmenu, renderReview, renderProgressView } from './views/submenu.js';
 import { renderSettings } from './views/settings.js';
+import {
+  renderVocabSectionsOnly,
+  renderVocabUnit,
+  renderVocabFlashcardOrSrs,
+  renderVocabQuiz,
+  getDueVocabWords,
+  rateVocabWordSRS,
+  recordVocabStreak,
+  buildVocabQuiz,
+  vocabUnitId,
+  vocabWordKey
+} from './views/vocab.js';
 import {
   cloudState,
   initCloudSync,
@@ -114,8 +129,9 @@ function toggleTheme() {
 }
 
 function updateActiveNav() {
-  const isHome = state.view === 'home' || state.view === 'book' || state.view === 'lesson' || state.view === 'quiz';
-  const isSubmenu = state.view === 'submenu' || state.view === 'review' || state.view === 'progress';
+  const isHome = state.view === 'home' || state.view === 'book' || state.view === 'lesson' || state.view === 'quiz' ||
+    state.view === 'vocab-unit' || state.view === 'vocab-flashcard' || state.view === 'vocab-quiz';
+  const isSubmenu = state.view === 'submenu' || state.view === 'review' || state.view === 'progress' || state.view === 'vocab-srs';
   const isSettings = state.view === 'settings';
 
   const navHome = document.getElementById('navBtnHome');
@@ -148,13 +164,16 @@ function render() {
   else if (state.view === 'review') app.innerHTML = renderReview();
   else if (state.view === 'progress') app.innerHTML = renderProgressView();
   else if (state.view === 'settings') app.innerHTML = renderSettings();
+  else if (state.view === 'vocab-unit') app.innerHTML = renderVocabUnit();
+  else if (state.view === 'vocab-flashcard' || state.view === 'vocab-srs') app.innerHTML = renderVocabFlashcardOrSrs();
+  else if (state.view === 'vocab-quiz') app.innerHTML = renderVocabQuiz();
 
   if (state.view === 'book') {
     setupUnitInfiniteScroll();
   }
 }
 
-const MAIN_VIEWS = new Set(['home', 'book', 'lesson', 'quiz']);
+const MAIN_VIEWS = new Set(['home', 'book', 'lesson', 'quiz', 'vocab-unit', 'vocab-flashcard', 'vocab-quiz']);
 let savedMainTab = { view: 'home', scrollY: 0 };
 
 function saveMainTabPosition() {
@@ -410,6 +429,160 @@ function confirmExitApp() {
   }
 }
 
+async function ensureVocabLoaded() {
+  if (state.vocabLoaded || state.vocabLoading) return;
+  state.vocabLoading = true;
+  if (state.view === 'home' && state.homeMode === 'vocab') render();
+  try {
+    const res = await fetch('./src/data/vocab-db.json');
+    if (res.ok) {
+      setVocabUnits(await res.json());
+      state.vocabLoaded = true;
+    }
+  } catch (e) {
+    console.warn('Could not load vocab-db.json:', e);
+  } finally {
+    state.vocabLoading = false;
+    render();
+  }
+}
+
+function switchHomeMode(mode) {
+  state.homeMode = mode === 'vocab' ? 'vocab' : 'grammar';
+  try {
+    localStorage.setItem(HOME_MODE_KEY, state.homeMode);
+  } catch (e) {}
+  state.view = 'home';
+  if (state.homeMode === 'vocab' && !state.vocabLoaded) {
+    ensureVocabLoaded();
+  }
+  render();
+}
+
+let vocabSearchTimer = null;
+function debouncedVocabSearch(val) {
+  state.vocabSearch = val;
+  state.vocabLimit = 24;
+  if (vocabSearchTimer) clearTimeout(vocabSearchTimer);
+  vocabSearchTimer = setTimeout(() => {
+    renderVocabSectionsOnly();
+  }, 110);
+}
+
+function openVocabUnit(idx) {
+  state.vocabActiveUnitIdx = idx;
+  state.vocabExpandedWordIdx = null;
+  state.view = 'vocab-unit';
+  if (recordVocabStreak()) saveProgress();
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function toggleVocabWordDetail(wIdx) {
+  state.vocabExpandedWordIdx = state.vocabExpandedWordIdx === wIdx ? null : wIdx;
+  render();
+}
+
+function rateVocabWord(wordKey, level) {
+  rateVocabWordSRS(wordKey, level);
+  saveProgress();
+  render();
+}
+
+function openVocabFlashcards(idx) {
+  state.vocabActiveUnitIdx = idx;
+  const u = VOCAB_UNITS[idx];
+  if (!u) return;
+  state.fcQueue = (u.tu_vung || []).map((w, wIdx) => ({
+    u, uIdx: idx, w, wIdx, k: vocabWordKey(u, w.word)
+  }));
+  state.fcIndex = 0;
+  state.fcFlipped = false;
+  state.view = 'vocab-flashcard';
+  if (recordVocabStreak()) saveProgress();
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+async function openVocabSrs() {
+  saveMainTabPosition();
+  if (!state.vocabLoaded) {
+    await ensureVocabLoaded();
+  }
+  state.fcQueue = getDueVocabWords();
+  state.fcIndex = 0;
+  state.fcFlipped = false;
+  state.view = 'vocab-srs';
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function rateCurrentFlashcard(level) {
+  const cur = state.fcQueue[state.fcIndex];
+  if (!cur) return;
+  rateVocabWordSRS(cur.k, level);
+  saveProgress();
+  if (level === 'hard' && state.fcQueue.length > 1) {
+    const insertAt = Math.min(state.fcQueue.length, state.fcIndex + 3);
+    state.fcQueue.splice(insertAt, 0, cur);
+  }
+  if (state.fcIndex < state.fcQueue.length - 1) {
+    state.fcIndex++;
+    state.fcFlipped = false;
+  } else if (state.view === 'vocab-srs') {
+    state.fcQueue = getDueVocabWords();
+    state.fcIndex = 0;
+    state.fcFlipped = false;
+  } else {
+    state.fcIndex = 0;
+    state.fcFlipped = false;
+  }
+  render();
+}
+
+function openVocabQuiz(idx) {
+  state.vocabActiveUnitIdx = idx;
+  const u = VOCAB_UNITS[idx];
+  if (!u) return;
+  state.vQuizQuestions = buildVocabQuiz(u);
+  state.vQuizAnswers = {};
+  state.vQuizSubmitted = false;
+  state.view = 'vocab-quiz';
+  if (recordVocabStreak()) saveProgress();
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function setVocabQuizAnswer(qId, val) {
+  state.vQuizAnswers[qId] = val;
+  render();
+}
+
+function submitVocabQuiz() {
+  const u = VOCAB_UNITS[state.vocabActiveUnitIdx];
+  if (!u) return;
+  let correct = 0;
+  state.vQuizQuestions.forEach(q => {
+    const userAns = String(state.vQuizAnswers[q.id] || '').trim().toLowerCase();
+    const rightAns = String(q.answer || '').trim().toLowerCase();
+    if (userAns === rightAns) correct++;
+  });
+  const pct = state.vQuizQuestions.length ? Math.round((correct / state.vQuizQuestions.length) * 100) : 0;
+  if (!state.progress.vocab) {
+    state.progress.vocab = { words: {}, unitsDone: {}, history: [], streak: { count: 0, lastDate: '' } };
+  }
+  const uid = vocabUnitId(u, state.vocabActiveUnitIdx);
+  const prev = state.progress.vocab.unitsDone[uid] || {};
+  state.progress.vocab.unitsDone[uid] = { bestScore: Math.max(prev.bestScore || 0, pct), at: Date.now() };
+  state.progress.vocab.history.unshift({ unit: u.title, score: pct, at: Date.now() });
+  state.progress.vocab.history = state.progress.vocab.history.slice(0, 40);
+  state.vQuizSubmitted = true;
+  recordVocabStreak();
+  saveProgress();
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
 function handleBackNavigation() {
   const modal = document.getElementById('exitConfirmModal');
   if (modal && modal.classList.contains('show')) {
@@ -418,7 +591,9 @@ function handleBackNavigation() {
   }
   if (state.view === 'quiz') return openLesson(state.bookId, state.activeUnitNum);
   if (state.view === 'lesson') return openBook(state.bookId);
-  if (state.view === 'review' || state.view === 'progress') return goSubmenu();
+  if (state.view === 'vocab-flashcard' || state.view === 'vocab-quiz') return openVocabUnit(state.vocabActiveUnitIdx);
+  if (state.view === 'vocab-unit') return goHome();
+  if (state.view === 'review' || state.view === 'progress' || state.view === 'vocab-srs') return goSubmenu();
   if (state.view === 'book' || state.view === 'submenu' || state.view === 'settings') return goHome();
   openExitConfirm();
 }
@@ -462,6 +637,18 @@ Object.assign(window, {
   closeExitConfirm,
   confirmExitApp,
   handleBackNavigation,
+  switchHomeMode,
+  debouncedVocabSearch,
+  renderVocabSectionsOnly,
+  openVocabUnit,
+  toggleVocabWordDetail,
+  rateVocabWord,
+  openVocabFlashcards,
+  openVocabSrs,
+  rateCurrentFlashcard,
+  openVocabQuiz,
+  setVocabQuizAnswer,
+  submitVocabQuiz,
   speakText,
   signInGoogle,
   signOutGoogleAccount,
@@ -523,6 +710,7 @@ async function bootstrap() {
       }
     });
     render();
+    if (state.homeMode === 'vocab') ensureVocabLoaded();
     hideAppLoader();
   } catch (err) {
     hideAppLoader();
@@ -531,7 +719,7 @@ async function bootstrap() {
         <div class="empty-state glass">
           <div style="font-size:2rem;margin-bottom:8px;">⚠️</div>
           <div style="font-weight:700;color:var(--text);">Không thể tải dữ liệu ngữ pháp</div>
-          <p>Vui lòng mở ứng dụng thông qua local server (chạy <code>start-server.bat</code> và truy cập <code>http://localhost:8765/grammar-app.html</code>).</p>
+          <p>Vui lòng mở ứng dụng thông qua local server (chạy <code>start-server.bat</code> và truy cập <code>http://localhost:8765/</code>).</p>
           <div style="font-size:0.82rem;opacity:0.8;">Chi tiết: ${err.message}</div>
         </div>
       `;
