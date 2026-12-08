@@ -1,5 +1,6 @@
 import { VOCAB_UNITS, state } from '../state.js';
 import { escapeHtml } from '../utils.js';
+import { formatVocabExample } from '../vocab-highlight.js';
 
 export function vocabUnitId(u, idx) {
   return `${u.book || 'Custom'}:${u.unit_number}:${idx}`;
@@ -405,7 +406,7 @@ export function renderVocabUnit() {
                 ${(w.vi_du && w.vi_du.length) ? w.vi_du.map(v => `
                   <div class="ex-box">
                     <div>
-                      <div style="font-weight:700;">${escapeHtml(v.en)}</div>
+                      <div style="font-weight:700;">${formatVocabExample(v.en, w.word)}</div>
                       <div style="color:var(--text-muted);font-size:0.84rem;">${escapeHtml(v.vi)}</div>
                     </div>
                     <button type="button" class="btn btn-sm" onclick="speakText('${escapeHtml(v.en).replace(/'/g, "\\'")}')">🔊</button>
@@ -480,7 +481,7 @@ export function renderVocabFlashcardOrSrs() {
       ${(w.vi_du || []).slice(0, 2).map(v => `
         <div class="ex-box" onclick="event.stopPropagation()">
           <div>
-            <div style="font-weight:700;font-size:0.88rem;">${escapeHtml(v.en)}</div>
+            <div style="font-weight:700;font-size:0.88rem;">${formatVocabExample(v.en, w.word)}</div>
             <div style="color:var(--text-muted);font-size:0.82rem;">${escapeHtml(v.vi)}</div>
           </div>
           <button type="button" class="btn btn-sm" onclick="speakText('${escapeHtml(v.en).replace(/'/g, "\\'")}')">🔊</button>
@@ -496,7 +497,7 @@ export function renderVocabFlashcardOrSrs() {
       ${(w.vi_du || []).slice(0, 2).map(v => `
         <div class="ex-box" onclick="event.stopPropagation()">
           <div>
-            <div style="font-weight:700;font-size:0.88rem;">${escapeHtml(v.en)}</div>
+            <div style="font-weight:700;font-size:0.88rem;">${formatVocabExample(v.en, w.word)}</div>
             <div style="color:var(--text-muted);font-size:0.82rem;">${escapeHtml(v.vi)}</div>
           </div>
           <button type="button" class="btn btn-sm" onclick="speakText('${escapeHtml(v.en).replace(/'/g, "\\'")}')">🔊</button>
