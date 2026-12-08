@@ -90,7 +90,43 @@ function formatIntervalLabel(mins) {
   return `${Math.round(mins / 1440)} ngày`;
 }
 
+export const VOCAB_EXERCISE_LABELS = {
+  chon_nghia: 'Chọn nghĩa đúng',
+  dien_tu: 'Điền từ',
+  ghep_collocation: 'Ghép collocation',
+  trai_nghia: 'Từ trái nghĩa',
+  nghe_chon_tu: 'Nghe & chọn'
+};
+
+// Prepared exercises stored in the unit (`bai_tap`), shown in a new random order each time.
+function buildFromBaiTap(u) {
+  const byWord = new Map((u.tu_vung || []).map(w => [String(w.word || '').toLowerCase(), w]));
+  const list = u.bai_tap
+    .filter(q => q && q.question && q.answer && Array.isArray(q.options) && q.options.length)
+    .map(q => ({
+      id: `bt_${q.id}`,
+      type: q.type,
+      prompt: q.question,
+      options: q.options,
+      answer: q.answer,
+      hintVi: q.hint || '',
+      audio: q.audio_text || '',
+      ipa: q.ipa || '',
+      explanation: q.explanation || '',
+      item: byWord.get(String(q.word || '').toLowerCase()) || null
+    }));
+  for (let i = list.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [list[i], list[j]] = [list[j], list[i]];
+  }
+  return list;
+}
+
 export function buildVocabQuiz(u) {
+  if (Array.isArray(u.bai_tap) && u.bai_tap.length) {
+    const prepared = buildFromBaiTap(u);
+    if (prepared.length) return prepared;
+  }
   const words = (u.tu_vung || []).filter(w => w.word && w.nghia_tieng_viet);
   const pool = words.length >= 4
     ? words
@@ -539,8 +575,14 @@ export function renderVocabQuiz() {
       const cls = 'question-card glass-card' + (state.vQuizSubmitted ? (isOk ? ' correct' : ' wrong') : '');
       return `
         <div class="${cls}">
-          <div class="q-meta"><span>Câu ${i + 1} / ${qs.length}</span></div>
+          <div class="q-meta"><span>Câu ${i + 1} / ${qs.length}</span>${VOCAB_EXERCISE_LABELS[q.type] ? `<span>${VOCAB_EXERCISE_LABELS[q.type]}</span>` : ''}</div>
           <div class="q-text">${escapeHtml(q.prompt)}</div>
+          ${q.audio ? `
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
+              <button type="button" class="btn btn-sm" onclick="speakText('${escapeHtml(q.audio).replace(/'/g, "\\'")}')">🔊 Nghe phát âm</button>
+              ${state.vQuizSubmitted && q.ipa ? `<span style="color:var(--text-muted);">${escapeHtml(q.ipa)}</span>` : ''}
+            </div>
+          ` : ''}
           ${q.hintVi ? `<div style="font-size:0.85rem;color:var(--text-muted);margin-bottom:8px;">Gợi ý: ${escapeHtml(q.hintVi)}</div>` : ''}
           ${q.type === 'fill' ? `
             <input class="input" style="width:100%;max-width:280px;" type="text"
@@ -563,9 +605,12 @@ export function renderVocabQuiz() {
           ${state.vQuizSubmitted ? `
             <div class="feedback-box">
               <strong style="color:${isOk ? 'var(--success)' : 'var(--danger)'};">${isOk ? '✓ Chính xác!' : '✗ Đáp án đúng: ' + escapeHtml(q.answer)}</strong>
-              <div style="margin-top:4px;color:var(--text-muted);">
-                <strong>${escapeHtml(q.item.word)}</strong> ${escapeHtml(q.item.ipa || '')} (${escapeHtml(q.item.loai_tu || '')}): ${escapeHtml(q.item.nghia_tieng_viet)}
-              </div>
+              ${q.explanation ? `<div style="margin-top:4px;">${escapeHtml(q.explanation)}</div>` : ''}
+              ${q.item ? `
+                <div style="margin-top:4px;color:var(--text-muted);">
+                  <strong>${escapeHtml(q.item.word)}</strong> ${escapeHtml(q.item.ipa || '')} (${escapeHtml(q.item.loai_tu || '')}): ${escapeHtml(q.item.nghia_tieng_viet)}
+                </div>
+              ` : ''}
             </div>
           ` : ''}
         </div>
