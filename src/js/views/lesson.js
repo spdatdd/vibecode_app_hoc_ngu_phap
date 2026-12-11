@@ -1,6 +1,5 @@
 import { state, getBook, getUnit, unitKey } from '../state.js';
 import { escapeHtml, formatInlineCode, formatExampleHighlight, stripHighlightMarkers } from '../utils.js';
-import { renderExampleVisual, hasExampleVisual } from '../visuals.js';
 
 export function renderLesson() {
   const book = getBook();
@@ -39,22 +38,7 @@ export function renderLesson() {
           <div class="theory-point">
             <div class="theory-point-title">${i + 1}. ${formatInlineCode(pt.noi_dung || '')}</div>
             ${pt.cong_thuc ? `<div class="formula-box">${formatInlineCode(pt.cong_thuc)}</div>` : ''}
-            ${Array.isArray(pt.vi_du) && pt.vi_du.length ? (hasExampleVisual(book.id, u) ? `
-              <div class="example-gallery">
-                ${pt.vi_du.map(v => `
-                  <div class="example-card">
-                    ${renderExampleVisual(book.id, u, v)}
-                    <div class="example-card-body">
-                      <div class="example-en">${formatExampleHighlight(v.en, pt, u.title)}</div>
-                      <div class="example-vi">${escapeHtml(v.vi)}</div>
-                      <div style="margin-top:8px;">
-                        <button class="btn btn-sm" onclick="speakText('${escapeHtml(stripHighlightMarkers(v.en)).replace(/'/g, "\\'")}')">🔊 Nghe</button>
-                      </div>
-                    </div>
-                  </div>
-                `).join('')}
-              </div>
-            ` : pt.vi_du.map(v => `
+            ${Array.isArray(pt.vi_du) && pt.vi_du.length ? pt.vi_du.map(v => `
               <div class="example-row">
                 <div>
                   <div class="example-en">${formatExampleHighlight(v.en, pt, u.title)}</div>
@@ -62,7 +46,7 @@ export function renderLesson() {
                 </div>
                 <button class="btn btn-sm" onclick="speakText('${escapeHtml(stripHighlightMarkers(v.en)).replace(/'/g, "\\'")}')">🔊 Nghe</button>
               </div>
-            `).join('')) : ''}
+            `).join('') : ''}
           </div>
         `).join('')}
       </div>

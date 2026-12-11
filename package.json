@@ -7,15 +7,9 @@
     "test": "node --test tests/",
     "build:web": "node scripts/build-web.mjs",
     "pack:colab": "node scripts/pack-colab.mjs",
-    "images:vocab": "node scripts/vocab-images-build.mjs",
-    "review:vocab": "node scripts/vocab-images-review.mjs",
     "cap:sync": "npm run build:web && npx cap sync android",
     "cap:open": "npx cap open android",
-    "android:run": "npm run cap:sync && npx cap run android",
-    "svg:vocab": "node --no-warnings scripts/vocab-svg.mjs",
-    "icons:vocab": "node --no-warnings scripts/vocab-icons.mjs",
-    "review:icons": "node --no-warnings scripts/vocab-icons-review.mjs",
-    "missing:vocab": "node --no-warnings scripts/vocab-missing-images.mjs"
+    "android:run": "npm run cap:sync && npx cap run android"
   },
   "dependencies": {
     "@capacitor-community/text-to-speech": "^6.0.0",

@@ -1,32 +1,6 @@
-import { VOCAB_UNITS, VOCAB_IMAGES, VOCAB_SVG, VOCAB_ICONS, state } from '../state.js';
+import { VOCAB_UNITS, state } from '../state.js';
 import { escapeHtml } from '../utils.js';
 import { formatVocabExample } from '../vocab-highlight.js';
-import { renderWordScene } from '../visuals.js';
-
-// Ảnh minh họa từ vựng (0 byte tải về, 0 token khi chạy):
-//  1. emoji của hệ điều hành từ vocab-images.json: { "word": "chính phụ1 phụ2" } — glyph đầu to, các glyph sau nhỏ;
-//  2. hình từ bộ icon miễn phí Mulberry / Fluent Emoji (vocab-icons.json → src/assets/vocab-icons/, scripts/vocab-icons.mjs);
-//  3. icon SVG do ChatGPT viết code (vocab-svg.json, đã lọc an toàn bởi scripts/vocab-svg.mjs);
-//  4. còn lại → cảnh SVG vẽ bằng engine của phần grammar (visuals.js) từ câu ví dụ + nghĩa của từ.
-export function renderWordVisual(w, size = '') {
-  const word = typeof w === 'string' ? w : w?.word;
-  const raw = VOCAB_IMAGES[word] ?? VOCAB_IMAGES[String(word || '').toLowerCase()];
-  if (!raw) {
-    const file = VOCAB_ICONS[String(word || '').toLowerCase().trim()];
-    if (file && /^[\w.-]+\.svg$/.test(file)) {
-      return `<div class="word-visual is-icon ${size}" aria-hidden="true"><img src="./src/assets/vocab-icons/${file}" alt="" loading="lazy" decoding="async"></div>`;
-    }
-    const icon = VOCAB_SVG[String(word || '').toLowerCase().trim()];
-    if (icon) return `<div class="word-visual is-icon ${size}" aria-hidden="true"><svg viewBox="0 0 100 100">${icon}</svg></div>`;
-    if (!w || typeof w === 'string') return '';
-    const scene = renderWordScene(w, { thumb: size !== 'is-large' });
-    return scene ? `<div class="word-visual is-scene ${size}" aria-hidden="true">${scene}</div>` : '';
-  }
-  const [main, ...rest] = String(raw).trim().split(/\s+/);
-  return `<div class="word-visual ${size}" aria-hidden="true"><span class="wv-main">${escapeHtml(main)}</span>${
-    rest.length ? `<span class="wv-sub">${rest.map(escapeHtml).join('')}</span>` : ''
-  }</div>`;
-}
 
 export function vocabUnitId(u, idx) {
   return `${u.book || 'Custom'}:${u.unit_number}:${idx}`;
@@ -402,7 +376,6 @@ export function renderVocabUnit() {
         return `
           <div class="word-card glass-card" onclick="toggleVocabWordDetail(${wIdx})">
             <div class="word-row">
-            ${renderWordVisual(w)}
             <div class="word-body">
             <div class="word-top">
               <div class="word-main">
@@ -489,7 +462,6 @@ export function renderVocabFlashcardOrSrs() {
   const frontHtml = !state.fcReverse
     ? `
       <div class="badge badge-indigo">${escapeHtml(w.loai_tu || 'vocab')}</div>
-      ${renderWordVisual(w, 'is-large')}
       <div class="flash-word">${escapeHtml(w.word)}</div>
       ${w.ipa ? `<div class="word-ipa" style="font-size:1.05rem;">${escapeHtml(w.ipa)}</div>` : ''}
       <button type="button" class="btn btn-sm" onclick="event.stopPropagation(); speakText('${escapeHtml(w.word).replace(/'/g, "\\'")}')">🔊 Nghe</button>

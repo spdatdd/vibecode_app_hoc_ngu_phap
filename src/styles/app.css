@@ -664,48 +664,6 @@
     padding: 4px 2px 3px;
     flex-shrink: 0;
   }
-  .example-gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 360px));
-    gap: 12px;
-    margin-top: 8px;
-  }
-  .example-card {
-    border: 1px solid var(--glass-border);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    background: var(--glass-bg-subtle);
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.2s var(--spring);
-  }
-  .example-card:hover {
-    transform: translateY(-2px);
-  }
-  .example-scene-wrap {
-    width: 100%;
-    aspect-ratio: 240 / 165;
-    overflow: hidden;
-    border-bottom: 1px solid var(--glass-border);
-  }
-  .example-scene-svg {
-    width: 100%;
-    height: 100%;
-    display: block;
-  }
-  .example-scene-img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-    background: #ffffff;
-  }
-  .example-card-body {
-    padding: 12px 14px;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
   .example-visual-tag {
     font-size: 0.58rem;
     font-weight: 800;
@@ -1485,42 +1443,6 @@
   .word-main { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; flex: 1; min-width: 0; }
   .word-row { display: flex; align-items: center; gap: 14px; }
   .word-body { flex: 1; min-width: 0; }
-  .word-visual {
-    position: relative; flex: 0 0 auto;
-    width: 84px; height: 84px; border-radius: 20px;
-    display: grid; place-items: center;
-    background: color-mix(in srgb, var(--primary) 9%, transparent);
-    border: 1px solid color-mix(in srgb, var(--primary) 22%, transparent);
-    font-family: "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
-    line-height: 1; user-select: none;
-  }
-  .word-visual .wv-main { font-size: 50px; }
-  .word-visual .wv-sub {
-    position: absolute; right: -6px; bottom: -6px;
-    font-size: 22px; padding: 2px 5px; border-radius: 12px;
-    background: var(--glass-bg-strong); border: 1px solid var(--glass-border); backdrop-filter: blur(6px);
-    white-space: nowrap;
-  }
-  .word-visual.is-large { width: 150px; height: 150px; border-radius: 32px; margin: 8px auto; }
-  .word-visual.is-large .wv-main { font-size: 92px; }
-  .word-visual.is-large .wv-sub { font-size: 36px; right: -12px; bottom: -12px; padding: 4px 8px; border-radius: 18px; }
-  @media (max-width: 480px) {
-    .word-row { gap: 12px; }
-    .word-visual { width: 76px; height: 76px; border-radius: 18px; }
-    .word-visual .wv-main { font-size: 46px; }
-    .word-visual .wv-sub { font-size: 20px; }
-    .word-visual.is-large { width: 144px; height: 144px; }
-    .word-visual.is-large .wv-main { font-size: 90px; }
-  }
-  /* Cảnh SVG kiểu grammar cho từ chưa có emoji (khung 240×165) */
-  .word-visual.is-scene { overflow: hidden; background: #fff; }
-  .word-visual.is-icon { background: #fff; padding: 6px; box-sizing: border-box; }
-  .word-visual.is-icon svg, .word-visual.is-icon img { width: 100%; height: 100%; display: block; object-fit: contain; }
-  .word-visual.is-scene .word-scene-svg { width: 100%; height: 100%; display: block; }
-  .word-visual.is-scene.is-large { width: min(300px, 100%); height: auto; aspect-ratio: 224 / 140; border-radius: 24px; }
-  @media (max-width: 480px) {
-    .word-visual.is-scene.is-large { width: min(280px, 100%); height: auto; }
-  }
   .word-en { font-size: 1.12rem; font-weight: 800; color: var(--text); }
   .word-ipa { font-size: 0.88rem; color: var(--primary); font-family: ui-monospace, monospace; }
   .word-pos { font-size: 0.74rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); background: var(--glass-bg-subtle); border: 1px solid var(--glass-border); color: var(--text-muted); }
@@ -1558,7 +1480,6 @@
     cursor: pointer;
   }
   .flashcard.flipped { transform: rotateY(180deg); }
-  .flashcard:has(.word-visual.is-large) { min-height: 410px; }
   .flash-face {
     position: absolute;
     inset: 0;
@@ -1708,9 +1629,6 @@
     .unit-grid {
       grid-template-columns: 1fr;
       gap: 10px;
-    }
-    .example-gallery {
-      grid-template-columns: 1fr;
     }
     .unit-card {
       padding: 15px;
