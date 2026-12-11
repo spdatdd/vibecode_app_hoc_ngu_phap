@@ -28,8 +28,9 @@ fs.copyFileSync(path.join(root, 'index.html'), path.join(outDir, 'index.html'));
 copyRecursive(path.join(root, 'src', 'js'), path.join(outDir, 'src', 'js'));
 copyRecursive(path.join(root, 'src', 'styles'), path.join(outDir, 'src', 'styles'));
 copyRecursive(path.join(root, 'src', 'assets', 'examples'), path.join(outDir, 'src', 'assets', 'examples'));
+if (fs.existsSync(path.join(root, 'src', 'assets', 'vocab-icons'))) copyRecursive(path.join(root, 'src', 'assets', 'vocab-icons'), path.join(outDir, 'src', 'assets', 'vocab-icons'));
 
-const runtimeDataFiles = ['grammar-db.json', 'vocab-db.json', 'example-images.json'];
+const runtimeDataFiles = ['grammar-db.json', 'vocab-db.json', 'example-images.json', 'vocab-images.json', 'vocab-svg.json', 'vocab-icons.json'];
 for (const file of runtimeDataFiles) {
   const srcFile = path.join(root, 'src', 'data', file);
   if (fs.existsSync(srcFile)) {

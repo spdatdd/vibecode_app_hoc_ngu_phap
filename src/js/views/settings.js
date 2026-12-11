@@ -217,5 +217,19 @@ export function renderSettings() {
         <button class="btn btn-danger-soft btn-sm" onclick="resetProgress()">🗑️ Đặt lại</button>
       </div>
     </div>
+
+    <div class="settings-group glass">
+      <div class="settings-row">
+        <div>
+          <div class="settings-label">Nguồn hình minh họa</div>
+          <div class="settings-sub">
+            Mulberry Symbols © Steve Lee — CC BY-SA 4.0 (mulberrysymbols.org)<br>
+            Fluent Emoji © Microsoft — MIT License<br>
+            OpenMoji © HfG Schwäbisch Gmünd — CC BY-SA 4.0 (openmoji.org)<br>
+            Tabler Icons © Paweł Kuna — MIT License
+          </div>
+        </div>
+      </div>
+    </div>
   `;
 }

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duyệt ảnh từ vựng</title>
+<style>
+  :root { --bg:#f4f6fb; --card:#fff; --ink:#1d2433; --muted:#6b7385; --line:#e2e6ef; --pri:#3b5bdb; --ok:#2b8a3e; --warn:#e8590c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  .emo { font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif; }
+  header { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); padding:10px 16px; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; }
+  header h1 { font-size:17px; margin:0 8px 0 0; }
+  header select, header input { max-width:100%; font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  header input[type=search] { width:180px; }
+  .stats { color:var(--muted); font-size:13px; margin-left:auto; }
+  .help { color:var(--muted); font-size:12.5px; padding:8px 16px 0; }
+  kbd { background:#eef1f7; border:1px solid var(--line); border-radius:4px; padding:0 4px; font-size:11.5px; }
+  main { padding:12px 16px 40px; display:grid; gap:10px; max-width:1100px; margin:0 auto; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; display:grid; grid-template-columns:84px 1fr; gap:12px; outline:none; }
+  .card.active { border-color:var(--pri); box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 18%,transparent); }
+  .card.done { opacity:.55; }
+  .card > div { min-width:0; }
+  .cur { width:84px; height:84px; border-radius:18px; background:#eef2ff; display:grid; place-items:center; font-size:46px; position:relative; }
+  .cur.none { font-size:13px; color:var(--muted); background:#f1f3f5; }
+  .cur .sub { position:absolute; right:-4px; bottom:-4px; font-size:20px; background:#fff; border-radius:10px; padding:0 3px; }
+  .top { display:flex; flex-wrap:wrap; gap:4px 10px; align-items:baseline; }
+  .word { font-weight:700; font-size:17px; }
+  .pos { color:var(--muted); font-size:12px; }
+  .vi { color:#364152; }
+  .unit { color:var(--muted); font-size:12px; width:100%; }
+  .badge { font-size:11.5px; border-radius:999px; padding:1px 8px; background:#f1f3f5; color:var(--muted); }
+  .badge.rev { background:#e6fcf5; color:var(--ok); }
+  .badge.auto { background:#edf2ff; color:var(--pri); }
+  .badge.low { background:#fff4e6; color:var(--warn); }
+  .cands { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .cands button, .res button { font-size:26px; width:46px; height:46px; border:1px solid var(--line); border-radius:12px; background:#fff; cursor:pointer; position:relative; padding:0; }
+  .cands button:hover, .res button:hover { border-color:var(--pri); background:#f5f7ff; }
+  .cands button.sel { border-color:var(--pri); background:#e7ecff; }
+  .cands button i { position:absolute; left:3px; top:1px; font:10px system-ui; color:var(--muted); font-style:normal; }
+  .acts { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; align-items:center; }
+  .acts button { font:inherit; font-size:13.5px; padding:6px 10px; border-radius:9px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  .acts button.keep { background:var(--ok); color:#fff; border-color:var(--ok); }
+  .acts input { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:9px; width:220px; max-width:100%; }
+  .res { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .more { justify-self:center; font:inherit; padding:8px 18px; border-radius:10px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  .empty { text-align:center; color:var(--muted); padding:40px; }
+  .toast { position:fixed; bottom:16px; left:50%; transform:translateX(-50%); background:#1d2433; color:#fff; padding:8px 14px; border-radius:10px; font-size:13.5px; opacity:0; transition:opacity .2s; pointer-events:none; }
+  .toast.show { opacity:1; }
+  .toast.err { background:#c92a2a; }
+  @media (max-width:520px) { .card { grid-template-columns:64px 1fr; } .cur { width:64px; height:64px; font-size:36px; } header input[type=search] { width:100%; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Duyệt ảnh từ vựng</h1>
+  <select id="f-status">
+    <option value="auto">Có ảnh tự động, chưa duyệt</option>
+    <option value="noimg">Chưa có ảnh, chưa duyệt</option>
+    <option value="todo">Tất cả chưa duyệt</option>
+    <option value="reviewed">Đã duyệt</option>
+    <option value="all">Tất cả</option>
+  </select>
+  <select id="f-unit"><option value="">Mọi unit</option></select>
+  <select id="f-sort">
+    <option value="asc">Điểm thấp trước</option>
+    <option value="desc">Điểm cao trước</option>
+    <option value="book">Theo thứ tự sách</option>
+  </select>
+  <input id="f-q" type="search" placeholder="Tìm từ / nghĩa…">
+  <span class="stats" id="stats"></span>
+</header>
+<div class="help">
+  Bấm emoji để chọn làm ảnh chính, <kbd>Shift</kbd>+bấm để thêm ảnh phụ (góc nhỏ). Ô tìm emoji: gõ tiếng Anh (vd. <em>coffee</em>) hoặc dán emoji rồi <kbd>Enter</kbd>.
+  Phím tắt trên thẻ đang chọn: <kbd>1</kbd>–<kbd>0</kbd> chọn ứng viên, <kbd>Enter</kbd> giữ ảnh hiện tại, <kbd>X</kbd> không ảnh, <kbd>J</kbd>/<kbd>K</kbd> thẻ sau/trước.
+  Mọi thay đổi lưu ngay vào <code>scripts/data/vocab-images-manual.json</code> và <code>src/data/vocab-images.json</code>.
+</div>
+<main id="list"></main>
+<div class="toast" id="toast"></div>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const PAGE = 40;
+let D, manual = {}, manualLc = new Map(), view = [], shown = PAGE, active = null;
+const labelOf = new Map();
+
+const isReviewed = (w) => manualLc.has(w.toLowerCase());
+const current = (w) => isReviewed(w) ? manualLc.get(w.toLowerCase()) : D.rows[w].auto;
+
+function rebuildLc() { manualLc = new Map(Object.entries(manual).map(([k, v]) => [k.toLowerCase(), v])); }
+
+async function load() {
+  D = await (await fetch('/api/data')).json();
+  manual = D.manual; rebuildLc();
+  for (const [e, l] of D.palette) labelOf.set(e, l);
+  const units = [...new Set(D.words.map((w) => D.rows[w].unit))];
+  $('#f-unit').insertAdjacentHTML('beforeend', units.map((u) => `<option>${esc(u)}</option>`).join(''));
+  for (const id of ['#f-status', '#f-unit', '#f-sort']) $(id).addEventListener('change', refresh);
+  let t; $('#f-q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(refresh, 200); });
+  refresh();
+}
+
+function refresh() {
+  const st = $('#f-status').value, unit = $('#f-unit').value, q = $('#f-q').value.trim().toLowerCase(), sort = $('#f-sort').value;
+  view = D.words.filter((w) => {
+    const r = D.rows[w], rev = isReviewed(w);
+    if (st === 'auto' && (rev || !r.auto)) return false;
+    if (st === 'noimg' && (rev || r.auto)) return false;
+    if (st === 'todo' && rev) return false;
+    if (st === 'reviewed' && !rev) return false;
+    if (unit && r.unit !== unit) return false;
+    if (q && !w.toLowerCase().includes(q) && !r.vi.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  if (sort !== 'book') view.sort((a, b) => (D.rows[a].score - D.rows[b].score) * (sort === 'asc' ? 1 : -1));
+  shown = PAGE; active = null;
+  render();
+}
+
+function stats() {
+  const total = D.words.length;
+  const reviewed = D.words.filter(isReviewed).length;
+  const withImg = D.words.filter((w) => current(w)).length;
+  $('#stats').textContent = `Đang lọc: ${view.length} · Đã duyệt ${reviewed}/${total} · Có ảnh ${withImg} (${Math.round(withImg / total * 100)}%)`;
+}
+
+function visual(v) {
+  if (!v) return `<div class="cur none">không ảnh</div>`;
+  const [m, ...rest] = v.split(/\s+/);
+  return `<div class="cur emo">${esc(m)}${rest.length ? `<span class="sub">${esc(rest.join(''))}</span>` : ''}</div>`;
+}
+
+function cardHtml(w, i) {
+  const r = D.rows[w], rev = isReviewed(w), v = current(w);
+  const main = (v || '').split(/\s+/)[0];
+  const badge = rev ? `<span class="badge rev">đã duyệt</span>`
+    : r.auto ? `<span class="badge auto">tự động</span>` : `<span class="badge low">dưới ngưỡng</span>`;
+  return `<section class="card${rev && $('#f-status').value !== 'reviewed' && $('#f-status').value !== 'all' ? ' done' : ''}" tabindex="0" data-i="${i}">
+    ${visual(v)}
+    <div>
+      <div class="top"><span class="word">${esc(w)}</span><span class="pos">${esc(r.pos)}</span><span class="vi">${esc(r.vi)}</span>
+        ${badge}<span class="badge">điểm ${r.score.toFixed(2)}</span><span class="unit">${esc(r.unit)}</span></div>
+      <div class="cands emo">${r.cands.map((e, k) => `<button data-e="${esc(e)}" title="${esc(labelOf.get(e) || '')}" class="${e === main ? 'sel' : ''}"><i>${(k + 1) % 10}</i>${esc(e)}</button>`).join('')}</div>
+      <div class="acts">
+        <button class="keep" data-act="keep">✓ Giữ ${v ? 'ảnh này' : 'không ảnh'}</button>
+        <button data-act="none">🚫 Không ảnh</button>
+        ${rev ? `<button data-act="reset">↺ Về tự động</button>` : ''}
+        <input class="find" placeholder="Tìm emoji (tiếng Anh) hoặc dán emoji…">
+      </div>
+      <div class="res emo"></div>
+    </div>
+  </section>`;
+}
+
+function render() {
+  stats();
+  const list = $('#list');
+  if (!view.length) { list.innerHTML = `<div class="empty">Không còn từ nào trong bộ lọc này 🎉</div>`; return; }
+  list.innerHTML = view.slice(0, shown).map(cardHtml).join('') +
+    (view.length > shown ? `<button class="more" id="more">Xem thêm (${view.length - shown} từ)</button>` : '');
+  if (active !== null) setActive(active, false);
+}
+
+function rerenderCard(i) {
+  const old = $(`.card[data-i="${i}"]`);
+  if (!old) return;
+  old.insertAdjacentHTML('afterend', cardHtml(view[i], i));
+  old.remove();
+  if (active === i) setActive(i, false);
+  stats();
+}
+
+function setActive(i, scroll = true) {
+  document.querySelectorAll('.card.active').forEach((c) => c.classList.remove('active'));
+  if (i >= shown && i < view.length) { shown = i + PAGE; render(); }
+  const c = $(`.card[data-i="${i}"]`);
+  if (!c) return;
+  active = i;
+  c.classList.add('active');
+  if (scroll) c.scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+
+let toastT;
+function toast(msg, err) {
+  const t = $('#toast'); t.textContent = msg; t.className = 'toast show' + (err ? ' err' : '');
+  clearTimeout(toastT); toastT = setTimeout(() => (t.className = 'toast'), 1400);
+}
+
+async function setValue(i, value, advance = true) {
+  const w = view[i];
+  try {
+    const res = await fetch('/api/set', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ word: w, value }) });
+    const j = await res.json();
+    if (!res.ok) throw new Error(j.error);
+    for (const k of Object.keys(manual)) if (k.toLowerCase() === w.toLowerCase()) delete manual[k];
+    if (j.manual !== null) manual[w] = j.manual;
+    rebuildLc();
+    rerenderCard(i);
+    toast(value === null ? `${w}: về ảnh tự động` : `${w}: ${value || 'không ảnh'} ✓`);
+    if (advance && i + 1 < view.length) setActive(i + 1);
+  } catch (e) { toast('Lỗi lưu: ' + e.message, true); }
+}
+
+function pick(i, emoji, addSub) {
+  const w = view[i], v = current(w) || '';
+  if (addSub && v) {
+    const parts = v.split(/\s+/);
+    return setValue(i, parts.includes(emoji) ? parts.filter((p) => p !== emoji).join(' ') : [...parts, emoji].slice(0, 3).join(' '), false);
+  }
+  const q = /\?\s*$/.test(w) && emoji !== '❓' ? `${emoji} ❓` : emoji;
+  setValue(i, q);
+}
+
+$('#list').addEventListener('click', (ev) => {
+  if (ev.target.id === 'more') { shown += PAGE; render(); return; }
+  const card = ev.target.closest('.card'); if (!card) return;
+  const i = +card.dataset.i;
+  if (active !== i) setActive(i, false);
+  const b = ev.target.closest('button'); if (!b) return;
+  if (b.dataset.e) return pick(i, b.dataset.e, ev.shiftKey);
+  if (b.dataset.act === 'keep') return setValue(i, current(view[i]) || '');
+  if (b.dataset.act === 'none') return setValue(i, '');
+  if (b.dataset.act === 'reset') return setValue(i, null, false);
+});
+
+const hasEmoji = (s) => /\p{Extended_Pictographic}/u.test(s);
+$('#list').addEventListener('input', (ev) => {
+  if (!ev.target.classList.contains('find')) return;
+  const q = ev.target.value.trim().toLowerCase();
+  const box = ev.target.closest('.card').querySelector('.res');
+  if (!q || hasEmoji(q) || q.length < 2) { box.innerHTML = ''; return; }
+  const hits = D.palette.filter(([, l, t]) => l.includes(q) || t.split(' ').includes(q))
+    .sort((a, b) => (b[1] === q) - (a[1] === q) || a[1].length - b[1].length).slice(0, 24);
+  box.innerHTML = hits.length ? hits.map(([e, l]) => `<button data-e="${esc(e)}" title="${esc(l)}">${esc(e)}</button>`).join('')
+    : '<span style="font:13px system-ui;color:var(--muted)">Không tìm thấy</span>';
+});
+
+document.addEventListener('keydown', (ev) => {
+  const inField = ev.target.matches?.('input, select');
+  if (inField) {
+    if (ev.key === 'Enter' && ev.target.classList.contains('find') && hasEmoji(ev.target.value)) {
+      setValue(+ev.target.closest('.card').dataset.i, ev.target.value);
+    }
+    if (ev.key === 'Escape') ev.target.blur();
+    return;
+  }
+  if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+  if (active === null) { if ((/^[jkx]$|^Enter$/i.test(ev.key) || /^Digit/.test(ev.code)) && view.length) { setActive(0); ev.preventDefault(); } return; }
+  const i = active, r = D.rows[view[i]];
+  const digit = /^Digit([0-9])$/.exec(ev.code);
+  if (digit) {
+    const k = digit[1] === '0' ? 9 : +digit[1] - 1;
+    if (r.cands[k]) pick(i, r.cands[k], ev.shiftKey);
+  } else if (ev.key === 'Enter') setValue(i, current(view[i]) || '');
+  else if (ev.key.toLowerCase() === 'x') setValue(i, '');
+  else if (ev.key.toLowerCase() === 'j') setActive(Math.min(i + 1, view.length - 1));
+  else if (ev.key.toLowerCase() === 'k') setActive(Math.max(i - 1, 0));
+  else if (ev.key === '/') { ev.preventDefault(); $(`.card[data-i="${i}"] .find`)?.focus(); }
+  else return;
+  ev.preventDefault();
+});
+
+load();
+</script>
+</body>
+</html>

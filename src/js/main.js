@@ -7,6 +7,9 @@ import {
   setDB,
   setVocabUnits,
   setExampleImages,
+  setVocabImages,
+  setVocabSvg,
+  setVocabIcons,
   saveSettings,
   getBook,
   unitKey
@@ -434,7 +437,13 @@ async function ensureVocabLoaded() {
   state.vocabLoading = true;
   if (state.view === 'home' && state.homeMode === 'vocab') render();
   try {
-    const res = await fetch('./src/data/vocab-db.json');
+    const [res, svgRes, iconRes] = await Promise.all([
+      fetch('./src/data/vocab-db.json'),
+      fetch('./src/data/vocab-svg.json').catch(() => null), // icons drawn from ChatGPT SVG code (scripts/vocab-svg.mjs)
+      fetch('./src/data/vocab-icons.json').catch(() => null) // free icon sets (scripts/vocab-icons.mjs)
+    ]);
+    if (iconRes && iconRes.ok) setVocabIcons(await iconRes.json().catch(() => ({})));
+    if (svgRes && svgRes.ok) setVocabSvg(await svgRes.json().catch(() => ({})));
     if (res.ok) {
       setVocabUnits(await res.json());
       state.vocabLoaded = true;
@@ -667,15 +676,19 @@ async function bootstrap() {
   const app = document.getElementById('app');
 
   try {
-    const [res, imgRes] = await Promise.all([
+    const [res, imgRes, vImgRes] = await Promise.all([
       fetch('./src/data/grammar-db.json'),
-      fetch('./src/data/example-images.json').catch(() => null)
+      fetch('./src/data/example-images.json').catch(() => null),
+      fetch('./src/data/vocab-images.json').catch(() => null)
     ]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const db = await res.json();
     setDB(db);
     if (imgRes && imgRes.ok) {
       setExampleImages(await imgRes.json());
+    }
+    if (vImgRes && vImgRes.ok) {
+      setVocabImages(await vImgRes.json().catch(() => ({})));
     }
     initNativeBridge({
       settings: state.settings,

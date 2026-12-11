@@ -11,6 +11,9 @@ export const UNITS_BATCH_SIZE = 18;
 export let DB = { books: [] };
 export let VOCAB_UNITS = [];
 export let EXAMPLE_IMAGES = {};
+export let VOCAB_IMAGES = {};
+export let VOCAB_SVG = {};
+export let VOCAB_ICONS = {};
 
 export function setDB(data) {
   DB = data || { books: [] };
@@ -18,6 +21,18 @@ export function setDB(data) {
 
 export function setVocabUnits(arr) {
   VOCAB_UNITS = Array.isArray(arr) ? arr : [];
+}
+
+export function setVocabImages(map) {
+  VOCAB_IMAGES = map || {};
+}
+
+export function setVocabSvg(map) {
+  VOCAB_SVG = map || {};
+}
+
+export function setVocabIcons(map) {
+  VOCAB_ICONS = map || {};
 }
 
 export function setExampleImages(map) {
