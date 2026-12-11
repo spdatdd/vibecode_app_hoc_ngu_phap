@@ -1,0 +1,180 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Look at that little dog climbing onto the wet wall; it ________ (slip)!",
+  "answer": "is going to slip",
+  "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên dấu hiệu hiện tại."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "\"Do you have a plan for Father's Day?\" — \"Yes, I ________ Dad a new bag.\"",
+  "options": [
+   "A. will buy",
+   "B. am going to buy",
+   "C. buy",
+   "D. bought"
+  ],
+  "answer": "B. am going to buy",
+  "explanation": "Dùng be going to để diễn tả kế hoạch đã có từ trước."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "\"We don't have (A) enough chairs for all the people.\" — \"No problem, I (B) am going to get (C) three more chairs (D) from the next room right now.\"",
+  "options": [
+   "A. enough chairs",
+   "B. am going to get",
+   "C. three more chairs",
+   "D. from the next room right now"
+  ],
+  "answer": "B. am going to get -> 'll get",
+  "explanation": "Dùng will để diễn tả quyết định giúp đỡ được đưa ra ngay lúc nói."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "\"Why did you buy three new chairs?\" — \"I ______ (put) them in the garden this weekend.\"",
+  "answer": "am going to put / 'm going to put",
+  "explanation": "Dùng be going to để diễn tả kế hoạch đã có từ trước."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Look at how high the water is in the pot—it ______ (boil) over in a second!",
+  "answer": "is going to boil",
+  "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên dấu hiệu hiện tại."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "\"Do you have a plan for the holiday?\" — \"Yes, we ______ (visit) my grandparents in Can Tho.\"",
+  "answer": "are going to visit / 're going to visit",
+  "explanation": "Dùng be going to để diễn tả kế hoạch đã có từ trước."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "That small child is sitting too close to the side of the sofa; he ______ (fall) onto the floor!",
+  "answer": "is going to fall",
+  "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên tình huống hiện tại."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "\"Why are you packing your sleeping bag?\" — \"I ______ at Bach Ma National Park with my club.\"",
+  "options": [
+   "A. will sleep there",
+   "B. am going to sleep there",
+   "C. sleep there",
+   "D. was sleeping there"
+  ],
+  "answer": "B. am going to sleep there",
+  "explanation": "Dùng be going to để diễn tả kế hoạch đã có từ trước."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Look at the crack in that glass vase. If you pour hot water into it, it ______.",
+  "options": [
+   "A. is going to break",
+   "B. was breaking",
+   "C. breaks",
+   "D. has broken"
+  ],
+  "answer": "A. is going to break",
+  "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên dấu hiệu nhìn thấy."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Lan has already bought two notebooks and a new pen because she ______ writing in a diary every night.",
+  "options": [
+   "A. will start",
+   "B. starts",
+   "C. started",
+   "D. is going to start"
+  ],
+  "answer": "D. is going to start",
+  "explanation": "Dùng be going to để diễn tả dự định đã được chuẩn bị trước."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "\"Why did you (A) take out the machine?\" — \"I (B) will make (C) a fruit drink (D) for breakfast.\"",
+  "options": [
+   "A. take out the machine",
+   "B. will make",
+   "C. a fruit drink",
+   "D. for breakfast"
+  ],
+  "answer": "B. will make -> am going to make",
+  "explanation": "Dùng be going to vì việc làm đồ uống là kế hoạch đã có trước, thể hiện qua hành động lấy máy ra."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Look at that (A) small dog running (B) across the busy road—a motorbike (C) will hit (D) it!",
+  "options": [
+   "A. small dog running",
+   "B. across the busy road",
+   "C. will hit",
+   "D. it"
+  ],
+  "answer": "C. will hit -> is going to hit",
+  "explanation": "Dùng is going to hit để dự đoán dựa trên dấu hiệu rõ ràng ở hiện tại."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "A: \"Someone left the (A) garden tap running!\" B: \"I (B) am going to turn (C) it off (D) right now.\"",
+  "options": [
+   "A. garden tap running",
+   "B. am going to turn",
+   "C. it off",
+   "D. right now"
+  ],
+  "answer": "B. am going to turn -> 'll turn",
+  "explanation": "Dùng will để diễn tả quyết định được đưa ra ngay lúc nói."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "My brother (A) has joined a night class; he (B) will learn (C) Japanese (D) starting next month.",
+  "options": [
+   "A. has joined a night class",
+   "B. will learn",
+   "C. Japanese",
+   "D. starting next month"
+  ],
+  "answer": "B. will learn -> is going to learn",
+  "explanation": "Dùng be going to để diễn tả kế hoạch học đã được sắp xếp trước."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Look at the thermometer—it's 39 degrees already; today (A) will be (B) a very hot (C) afternoon (D) for everyone.",
+  "options": [
+   "A. will be",
+   "B. a very hot",
+   "C. afternoon",
+   "D. for everyone"
+  ],
+  "answer": "A. will be -> is going to be",
+  "explanation": "Dùng be going to để dự đoán dựa trên dấu hiệu hiện tại là nhiệt độ cao."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "\"I'm too tired to (A) walk to the station.\" — \"Stay here, I (B) am going to give (C) you a lift (D) on my bike.\"",
+  "options": [
+   "A. walk to the station",
+   "B. am going to give",
+   "C. you a lift",
+   "D. on my bike"
+  ],
+  "answer": "B. am going to give -> 'll give",
+  "explanation": "Dùng will để diễn tả lời đề nghị giúp đỡ được đưa ra ngay lúc nói."
+ }
+]

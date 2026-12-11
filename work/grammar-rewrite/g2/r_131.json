@@ -1,0 +1,213 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Your bag is very similar ___ your father's.",
+  "answer": "to",
+  "explanation": "Dùng similar to để nói hai người hoặc vật giống nhau."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Are you interested ___ joining our weekend sports club?",
+  "options": [
+   "A. on",
+   "B. in",
+   "C. at",
+   "D. for"
+  ],
+  "answer": "B. in",
+  "explanation": "Dùng interested in + danh từ hoặc V-ing."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "That was so ___ him to bring my bag on the morning of the trip.",
+  "options": [
+   "A. kind of",
+   "B. kind for",
+   "C. kind with",
+   "D. kind to"
+  ],
+  "answer": "A. kind of",
+  "explanation": "Dùng kind of + người: tính từ chỉ tính cách đi với of."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "She wants to live away ___ her parents after school.",
+  "options": [
+   "A. on",
+   "B. from",
+   "C. of",
+   "D. to"
+  ],
+  "answer": "C. of",
+  "explanation": "Dùng independent of để diễn tả sự không phụ thuộc vào ai. Câu này cần giữ cấu trúc independent of."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "My cousin (A) has always been (B) very good in (C) fixing old clocks (D) at home.",
+  "options": [
+   "A. My cousin",
+   "B. has always been",
+   "C. very good in",
+   "D. fixing old clocks"
+  ],
+  "answer": "C. very good in -> very good at",
+  "explanation": "Dùng good at + danh từ hoặc V-ing để nói về khả năng làm việc gì."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "He has been (A) married with (B) a doctor (C) for nearly (D) ten years.",
+  "options": [
+   "A. He has been",
+   "B. married with",
+   "C. a doctor",
+   "D. for nearly"
+  ],
+  "answer": "B. married with -> married to",
+  "explanation": "Dùng married to để nói một người đã kết hôn với ai."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: Switzerland is famous ___ its high mountains and good watches.",
+  "answer": "for",
+  "explanation": "Dùng famous for để nói một nơi nổi tiếng về điều gì."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: Are you aware ___ the new rules near the hospital?",
+  "answer": "of",
+  "explanation": "Dùng aware of để diễn tả việc biết hoặc nhận thức được điều gì."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: My younger sister has always been keen ___ learning new languages.",
+  "answer": "on",
+  "explanation": "Dùng keen on + danh từ hoặc V-ing để nói về sự yêu thích."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: The town's money mainly comes ___ shops and small businesses.",
+  "answer": "from",
+  "explanation": "Dùng come from để nói về nguồn gốc."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: He felt very bad ___ his words during the fight.",
+  "answer": "of",
+  "explanation": "Dùng ashamed of để diễn tả cảm giác xấu hổ về hành động của mình."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The school hall was full ___ people watching the show.'",
+  "options": [
+   "A. with",
+   "B. of",
+   "C. by",
+   "D. in"
+  ],
+  "answer": "B. of",
+  "explanation": "Dùng full of để nói một nơi có nhiều người hoặc vật."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Is this new phone very different ___ last year's phone?'",
+  "options": [
+   "A. with",
+   "B. of",
+   "C. from",
+   "D. than"
+  ],
+  "answer": "C. from",
+  "explanation": "Dùng different from để nói hai người hoặc vật khác nhau."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Do you think she is good enough ___ leading a large group?'",
+  "options": [
+   "A. to",
+   "B. for",
+   "C. of",
+   "D. with"
+  ],
+  "answer": "C. of",
+  "explanation": "Dùng capable of + danh từ hoặc V-ing để nói về khả năng làm việc gì."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Every person in the group is responsible ___ keeping the room clean.'",
+  "options": [
+   "A. of",
+   "B. to",
+   "C. for",
+   "D. with"
+  ],
+  "answer": "C. for",
+  "explanation": "Dùng responsible for + danh từ hoặc V-ing để nói về trách nhiệm."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "She is (A) very good (B) in (C) doing difficult math questions (D) before the test ends.",
+  "options": [
+   "A. She is",
+   "B. very good",
+   "C. in",
+   "D. doing difficult math questions"
+  ],
+  "answer": "C. in -> at",
+  "explanation": "Dùng good at + V-ing để nói về khả năng làm việc gì."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Some young children (A) are (B) very afraid (C) from (D) loud noise at night.",
+  "options": [
+   "A. Some young children",
+   "B. are",
+   "C. very afraid",
+   "D. from"
+  ],
+  "answer": "D. from -> of",
+  "explanation": "Dùng afraid of để diễn tả sự sợ hãi."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The two ways of speaking (A) are very (B) similar (C) with (D) each other.",
+  "options": [
+   "A. The two ways of speaking",
+   "B. are very",
+   "C. similar",
+   "D. with"
+  ],
+  "answer": "D. with -> to",
+  "explanation": "Dùng similar to để diễn tả sự giống nhau."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "He is (A) very keen (B) in (C) music and spends weekends (D) listening to songs.",
+  "options": [
+   "A. He is",
+   "B. very keen",
+   "C. in",
+   "D. listening to songs"
+  ],
+  "answer": "C. in -> on",
+  "explanation": "Dùng keen on để nói về sở thích hoặc sự yêu thích."
+ }
+]

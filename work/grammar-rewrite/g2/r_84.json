@@ -1,0 +1,166 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "______ (There / It) is a shop across the street, and it stays open until late.",
+  "answer": "There",
+  "explanation": "Dùng There is để giới thiệu sự tồn tại của một người hoặc vật."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "How far is ______ (there / it) from your apartment to the nearest bus stop?",
+  "answer": "it",
+  "explanation": "Dùng It để hỏi khoảng cách giữa hai địa điểm."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "If the bus is late, ______ many people at the bus stop.",
+  "options": [
+   "A. it is likely to be",
+   "B. there is likely to be",
+   "C. there are likely to be",
+   "D. it will have"
+  ],
+  "answer": "C. there are likely to be",
+  "explanation": "Dùng There are likely to be trước danh từ số nhiều để nói điều có khả năng xảy ra."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "We wanted to play outside, but ______ calm and there wasn't any wind at all.",
+  "options": [
+   "A. there was",
+   "B. it was",
+   "C. they were",
+   "D. it had"
+  ],
+  "answer": "B. it was",
+  "explanation": "Dùng It was để miêu tả thời tiết."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "(A) There is very hard (B) to find a free place to park (C) near the big shop (D) on Sundays.",
+  "options": [
+   "A. There is",
+   "B. to find a free place to park",
+   "C. near the big shop",
+   "D. on Sundays"
+  ],
+  "answer": "A. There is -> It is",
+  "explanation": "Dùng It is + tính từ + to V, không dùng There is."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Twenty years ago, (A) it used to be (B) a big field where (C) that new school (D) now stands.",
+  "options": [
+   "A. it used to be",
+   "B. a big field",
+   "C. that new school",
+   "D. now stands"
+  ],
+  "answer": "A. it used to be -> there used to be",
+  "explanation": "Dùng There used to be để nói rằng một thứ từng tồn tại trong quá khứ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "I heard a loud noise in the kitchen; (A) there must have been (B) a cat, because (C) there broke (D) a cup on the table.",
+  "options": [
+   "A. there must have been",
+   "B. a cat",
+   "C. there broke",
+   "D. a cup on the table"
+  ],
+  "answer": "C. there broke -> it broke",
+  "explanation": "Dùng It làm chủ ngữ khi nói một vật bị vỡ."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Look, someone dropped a bag on the road! — Let's pick it up; ______ (there / it) might have an ID card inside.",
+  "answer": "it",
+  "explanation": "Dùng It để thay thế cho danh từ số ít đã được nhắc đến."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Don't worry about the test; ______ plenty of time to study before dinner.",
+  "options": [
+   "A. it will be",
+   "B. there will be",
+   "C. there are",
+   "D. it is"
+  ],
+  "answer": "B. there will be",
+  "explanation": "Dùng There will be để nói về sự tồn tại của điều gì đó trong tương lai."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "______ sad that nobody saw the wrong word on the first page.",
+  "options": [
+   "A. There was",
+   "B. There is",
+   "C. It was",
+   "D. It has"
+  ],
+  "answer": "C. It was",
+  "explanation": "Dùng It was + tính từ + that."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "If you leave your bike outside without a lock, ______ taken one day.",
+  "options": [
+   "A. there is sure to be",
+   "B. it is sure to be",
+   "C. there is likely to",
+   "D. it is supposed to have"
+  ],
+  "answer": "B. it is sure to be",
+  "explanation": "Dùng It is sure to be khi dự đoán một việc chắc chắn có thể xảy ra với chủ ngữ đã xác định."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "(A) There was (B) very cold yesterday evening, so we (C) stayed at home and (D) watched a film.",
+  "options": [
+   "A. There was",
+   "B. very cold",
+   "C. stayed at home and",
+   "D. watched a film"
+  ],
+  "answer": "A. There was -> It was",
+  "explanation": "Dùng It was để miêu tả thời tiết."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "(A) There is impossible (B) to do this hard job (C) in less than (D) two hours.",
+  "options": [
+   "A. There is",
+   "B. to do this hard job",
+   "C. in less than",
+   "D. two hours"
+  ],
+  "answer": "A. There is -> It is",
+  "explanation": "Dùng It is + tính từ + to-infinitive để nhận xét một hành động."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "There (A) is supposed to (B) being a bus (C) to the airport every (D) ten minutes.",
+  "options": [
+   "A. is supposed to",
+   "B. being a bus",
+   "C. to the airport every",
+   "D. ten minutes"
+  ],
+  "answer": "B. being a bus -> be a bus",
+  "explanation": "Sau be supposed to dùng động từ nguyên mẫu."
+ }
+]

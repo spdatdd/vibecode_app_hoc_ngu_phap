@@ -1,0 +1,454 @@
+```
+{
+  "56": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Did you remember ______ (turn) off the gas before we left the apartment?",
+      "answer": "to turn",
+      "explanation": "Remember to do something: nhớ phải làm một việc."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "I'll never forget ______ (meet) a famous writer at the book fair in Hanoi.",
+      "answer": "meeting",
+      "explanation": "Forget doing something: không bao giờ quên một việc đã xảy ra."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "After she got her biology degree, Priya went on ______ (study) sea life.",
+      "answer": "to study",
+      "explanation": "Go on to do something: tiếp tục chuyển sang một việc khác."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "I regret ______ so badly to my younger brother during yesterday's talk.",
+      "options": ["A. to speak", "B. speaking", "C. speak", "D. to speaking"],
+      "answer": "B. speaking",
+      "explanation": "Regret doing something: hối tiếc về việc đã làm."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "We regret ______ that your application for the summer job was not successful.",
+      "options": ["A. informing you", "B. inform you", "C. to inform you", "D. to informing you"],
+      "answer": "C. to inform you",
+      "explanation": "Regret to do something: lấy làm tiếc khi phải thông báo một tin không vui."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Although several people left the room, the speaker went on ______ his pictures.",
+      "options": ["A. showing", "B. to show", "C. show", "D. showed"],
+      "answer": "A. showing",
+      "explanation": "Go on doing something: tiếp tục việc đang làm."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "I clearly (A) remember to lock (B) the bike to the metal bar (C) outside the library (D) this morning.",
+      "options": ["A. clearly", "B. remember to lock", "C. the bike to the metal bar", "D. outside the library"],
+      "answer": "B. remember to lock -> remember locking",
+      "explanation": "Remember doing something: nhớ lại việc đã làm trong quá khứ."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "Please (A) remember bringing (B) a water bottle (C) when you join (D) the walk tomorrow.",
+      "options": ["A. Please", "B. remember bringing", "C. a water bottle", "D. when you join"],
+      "answer": "B. remember bringing -> remember to bring",
+      "explanation": "Remember to do something: nhớ phải làm một việc trong tương lai."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "I clearly remember _____ (put) the spare key in the bowl by the front door.",
+      "answer": "putting",
+      "explanation": "Remember doing something: nhớ lại việc đã làm."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Please remember _____ (back) up your school files onto another drive tonight.",
+      "answer": "to back",
+      "explanation": "Remember to do something: nhớ phải làm một việc."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "After talking about the main people, the writer went on _____ (talk about) the small town by the sea.",
+      "answer": "to talk about",
+      "explanation": "Go on to do something: tiếp tục chuyển sang nói về một việc khác."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "He stopped to drink some water, and then went on _____ the numbers in the plan.",
+      "options": ["A. explaining", "B. to explain", "C. explain", "D. explained"],
+      "answer": "B. to explain",
+      "explanation": "Go on to do something: sau khi dừng việc trước, chuyển sang làm việc khác."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "I regret _____ so much money on things that I hardly ever use.",
+      "options": ["A. to spend", "B. spending", "C. spend", "D. spent"],
+      "answer": "B. spending",
+      "explanation": "Regret doing something: hối tiếc về việc đã làm."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "The leaves on the trees are starting _____ bright orange.",
+      "options": ["A. turning", "B. turn", "C. to turn", "D. turned"],
+      "answer": "C. to turn",
+      "explanation": "Start có thể đi với to + động từ nguyên mẫu."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "I will never (A) forget to swim (B) with sea animals (C) in Con Dao last summer (D).",
+      "options": ["A. I will never", "B. forget to swim", "C. with sea animals", "D. in Con Dao last summer"],
+      "answer": "B. forget to swim -> forget swimming",
+      "explanation": "Forget doing something: không quên một việc đã xảy ra trong quá khứ."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "I (A) remember to meet (B) her at a big meeting (C) two years ago (D).",
+      "options": ["A. I", "B. remember to meet", "C. her at a big meeting", "D. two years ago"],
+      "answer": "B. remember to meet -> remember meeting",
+      "explanation": "Remember doing something: nhớ lại việc đã xảy ra."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "He said he (A) was sorry and (B) regretted to shout (C) at his friend during the game (D).",
+      "options": ["A. He said he", "B. was sorry and", "C. regretted to shout", "D. at his friend during the game"],
+      "answer": "C. regretted to shout -> regretted shouting",
+      "explanation": "Regret doing something: hối tiếc về hành động đã làm."
+    }
+  ],
+  "57": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "My laptop is very slow today; try ______ (start) it again to see if that fixes the problem.",
+      "answer": "starting",
+      "explanation": "Try doing something: thử làm một việc để xem có hiệu quả không."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "The grass behind the house has grown too tall; it really needs ______ (cut).",
+      "answer": "cutting",
+      "explanation": "Need doing có nghĩa là cần được làm; cutting mang nghĩa bị động."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "When the man fell over the microphone, everyone couldn't help ______ (laugh).",
+      "answer": "laughing",
+      "explanation": "Can't help doing something: không thể nhịn được việc gì."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Could you help me ______ these bags from the back of the car?",
+      "options": ["A. carrying", "B. carried", "C. carry", "D. to carrying"],
+      "answer": "C. carry",
+      "explanation": "Help someone có thể đi với động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "The air conditioner (A) is making a loud sound (B) and definitely (C) needs to clean (D) before summer.",
+      "options": ["A. The air conditioner", "B. is making a loud sound", "C. and definitely", "D. needs to clean"],
+      "answer": "D. needs to clean -> needs cleaning",
+      "explanation": "Need doing có nghĩa là cần được làm; cleaning mang nghĩa bị động."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "Have you (A) tried to hold (B) your breath for ten seconds (C) to stop (D) the noise in your throat?",
+      "options": ["A. Have you", "B. tried to hold", "C. your breath for ten seconds", "D. to stop"],
+      "answer": "B. tried to hold -> tried holding",
+      "explanation": "Try doing something: thử làm một việc để xem có hiệu quả không."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "If the soup has little taste, try _____ (add) a little salt and some lemon juice.",
+      "answer": "adding",
+      "explanation": "Try doing something: thử làm một việc để cải thiện kết quả."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "The windows are not clean; they really need _____ (wash).",
+      "answer": "washing",
+      "explanation": "Need doing có nghĩa là cần được làm; washing mang nghĩa bị động."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "You don't need _____ (print) the paper; you can show the code on your phone.",
+      "answer": "to print",
+      "explanation": "Need to do something: cần phải làm một việc."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Every time I hear that old song, I can't help _____ (smile).",
+      "answer": "smiling",
+      "explanation": "Can't help doing something: không thể nhịn được việc gì."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "The chain on my bike is making a loud sound; it needs _____ (oil).",
+      "answer": "oiling",
+      "explanation": "Need doing có nghĩa là cần được làm; oiling mang nghĩa bị động."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "The kitchen sink is blocked! Have you tried _____ hot water down the pipe?",
+      "options": ["A. pour", "B. to pour", "C. pouring", "D. poured"],
+      "answer": "C. pouring",
+      "explanation": "Try doing something: thử làm một việc để xem có hiệu quả không."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Your phone battery is too big; it needs _____ at once.",
+      "options": ["A. replace", "B. replacing", "C. to replace", "D. replaced"],
+      "answer": "B. replacing",
+      "explanation": "Need doing có nghĩa là cần được làm; replacing mang nghĩa bị động."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "We need _____ the hotel before twelve if we want to avoid paying more.",
+      "options": ["A. leaving", "B. to leave", "C. leave", "D. left"],
+      "answer": "B. to leave",
+      "explanation": "Need to do something: cần phải làm một việc."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Drinking warm ginger tea might help _____ your sore throat.",
+      "options": ["A. making better", "B. make better", "C. made better", "D. to making better"],
+      "answer": "B. make better",
+      "explanation": "Help có thể đi với động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "If you can't (A) fall asleep, why don't you (B) try to drink (C) a cup of warm tea (D)?",
+      "options": ["A. If you can't", "B. fall asleep, why don't you", "C. try to drink", "D. a cup of warm tea"],
+      "answer": "C. try to drink -> try drinking",
+      "explanation": "Try doing something: thử làm một việc để xem có hiệu quả không."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "The roof (A) has some loose parts (B) and definitely (C) needs to repair before the rainy season (D).",
+      "options": ["A. The roof", "B. has some loose parts", "C. and definitely", "D. needs to repair before the rainy season"],
+      "answer": "D. needs to repair before the rainy season -> needs repairing before the rainy season",
+      "explanation": "Need doing có nghĩa là cần được làm; repairing mang nghĩa bị động."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "I tried (A) opening the tight jar (B) with both hands, (C) but the top would not move at all (D).",
+      "options": ["A. I tried", "B. opening the tight jar", "C. with both hands,", "D. but the top would not move at all"],
+      "answer": "B. opening the tight jar -> to open the tight jar",
+      "explanation": "Try to do something: cố gắng làm một việc nhưng có thể không thành công."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Could you (A) help me (B) packing these bowls (C) into the box (D)?",
+      "options": ["A. Could you", "B. help me", "C. packing these bowls", "D. into the box"],
+      "answer": "C. packing these bowls -> pack these bowls",
+      "explanation": "Help someone có thể đi với động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "The plants (A) have grown (B) over the path and (C) need to cut soon (D).",
+      "options": ["A. The plants", "B. have grown", "C. over the path and", "D. need to cut soon"],
+      "answer": "D. need to cut soon -> need cutting soon",
+      "explanation": "Need doing có nghĩa là cần được làm; cutting mang nghĩa bị động."
+    }
+  ],
+  "58": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "I'd love ______ (join) your walking group this weekend if there is still room.",
+      "answer": "to join",
+      "explanation": "Would love to do something: rất muốn làm một việc."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Would you mind ______ (wait) in the hall for five minutes while I print the paper?",
+      "answer": "waiting",
+      "explanation": "Would you mind dùng với động từ thêm -ing."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "I'm sorry I missed your school party; I would like ______ there to celebrate with you.",
+      "options": ["A. to be", "B. to have been", "C. being", "D. having been"],
+      "answer": "B. to have been",
+      "explanation": "Would like to have done something diễn tả mong muốn đã không thực hiện được trong quá khứ."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "I don't really enjoy washing pots, so I like ______ the dishes right after dinner so they don't get dry.",
+      "options": ["A. to wash", "B. wash", "C. washed", "D. to washing"],
+      "answer": "A. to wash",
+      "explanation": "Like to do something diễn tả thói quen hoặc lựa chọn mà mình thích làm."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "David enjoys (A) to draw pictures (B) in his book (C) whenever he travels (D) by train.",
+      "options": ["A. David enjoys", "B. to draw pictures", "C. in his book", "D. whenever he travels"],
+      "answer": "B. to draw pictures -> drawing pictures",
+      "explanation": "Sau enjoy dùng động từ thêm -ing."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "I would prefer (A) staying inside (B) tonight because (C) the wind outside (D) is very cold.",
+      "options": ["A. I would prefer", "B. staying inside", "C. tonight because", "D. the wind outside"],
+      "answer": "B. staying inside -> to stay inside",
+      "explanation": "Would prefer thường dùng với to + động từ nguyên mẫu."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "I wouldn't mind _____ (live) on a quiet island for a few months to write my book.",
+      "answer": "living",
+      "explanation": "Wouldn't mind dùng với động từ thêm -ing."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "I hate _____ (wake) up by loud noise on Sunday mornings.",
+      "answer": "being woken",
+      "explanation": "Being + V3 diễn tả việc chủ ngữ bị đánh thức."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Would you like _____ (try) a piece of cake?",
+      "answer": "to try",
+      "explanation": "Would like dùng với to + động từ nguyên mẫu."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "I'd hate _____ (let down) my friends by missing the last practice.",
+      "answer": "to let down",
+      "explanation": "Would hate dùng với to + động từ nguyên mẫu."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "We wanted to see the moon, and we would like _____ a better view, but it was too cloudy.",
+      "options": ["A. having", "B. to have", "C. to have had", "D. had"],
+      "answer": "C. to have had",
+      "explanation": "Would like to have done something diễn tả mong muốn đã không thực hiện được trong quá khứ."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Lan loves _____ in the mountains; she goes for long walks there almost every month.",
+      "options": ["A. walk", "B. walking", "C. walked", "D. to walking"],
+      "answer": "B. walking",
+      "explanation": "Sau love có thể dùng động từ thêm -ing để nói về sở thích."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "I'd love (A) visiting the old buildings (B) in Bagan when I travel (C) to Myanmar next year (D).",
+      "options": ["A. I'd love", "B. visiting the old buildings", "C. in Bagan when I travel", "D. to Myanmar next year"],
+      "answer": "B. visiting the old buildings -> to visit the old buildings",
+      "explanation": "Would love dùng với to + động từ nguyên mẫu."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "I'm sorry I missed (A) your music show; I would like (B) to be there (C) to support you (D).",
+      "options": ["A. I'm sorry I missed", "B. your music show; I would like", "C. to be there", "D. to support you"],
+      "answer": "C. to be there -> to have been there",
+      "explanation": "Would like to have been diễn tả mong muốn đã không thể thực hiện trong quá khứ."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Do you mind (A) to wait outside (B) for a few minutes (C) while we clean the floor (D)?",
+      "options": ["A. Do you mind", "B. to wait outside", "C. for a few minutes", "D. while we clean the floor"],
+      "answer": "B. to wait outside -> waiting outside",
+      "explanation": "Sau mind dùng động từ thêm -ing."
+    }
+  ],
+  "59": [
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "I'd rather you ______ your dirty shoes by the door before coming into the living room.",
+      "options": ["A. leave", "B. left", "C. to leave", "D. leaving"],
+      "answer": "B. left",
+      "explanation": "Would rather + chủ ngữ + quá khứ đơn diễn tả mong muốn người khác làm gì."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "I'd rather you _____ (call) me after six o'clock because I'm busy all afternoon.",
+      "answer": "called",
+      "explanation": "Would rather + chủ ngữ + quá khứ đơn diễn tả mong muốn ở hiện tại hoặc tương lai."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "I'd rather you _____ (not/park) your motorbike in front of the house gate.",
+      "answer": "didn't park",
+      "explanation": "Would rather + chủ ngữ + didn't + động từ nguyên mẫu."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "She prefers to walk along the river _____ the bus in heavy traffic.",
+      "options": ["A. than take", "B. to taking", "C. rather than take", "D. instead take"],
+      "answer": "C. rather than take",
+      "explanation": "Prefer to do A rather than do B: thích làm A hơn làm B."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "I'd rather you (A) pay the phone bill (B) today instead of (C) waiting until the last day (D).",
+      "options": ["A. I'd rather you", "B. pay the phone bill", "C. today instead of", "D. waiting until the last day"],
+      "answer": "B. pay the phone bill -> paid the phone bill",
+      "explanation": "Would rather + chủ ngữ + quá khứ đơn diễn tả mong muốn người khác làm gì."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "We'd prefer (A) going to a small shop (B) rather than eat (C) at a fast-food place (D).",
+      "options": ["A. We'd prefer", "B. going to a small shop", "C. rather than eat", "D. at a fast-food place"],
+      "answer": "B. going to a small shop -> to go to a small shop",
+      "explanation": "Prefer dùng với to + động từ nguyên mẫu khi nói về lựa chọn."
+    }
+  ]
+}
+```

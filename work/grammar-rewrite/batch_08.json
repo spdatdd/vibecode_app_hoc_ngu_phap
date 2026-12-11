@@ -1,0 +1,4688 @@
+[
+  {
+    "book": "grammar_2",
+    "unit_number": 69,
+    "title": "Countable and uncountable 1",
+    "focus": "Unit này giới thiệu khái niệm cơ bản về danh từ đếm được (có số ít/số nhiều, số ít cần từ hạn định) và danh từ không đếm được (không có số nhiều, không đi với a/an), cách dùng cụm đơn vị đo lường ('a bowl of...'), và cách kết hợp với some/any, many/few, much/little. | Danh từ đếm được (`countable nouns`) có cả dạng số ít và số nhiều, đi được với số đếm. Khi ở dạng số ít, chúng bắt buộc phải có từ hạn định đứng trước (`a/an`, `the`, `my`, `this`...); khi ở dạng số nhiều, có thể đứng một mình để chỉ chung chung. => Số ít: a/the/my + N(số ít) | Số nhiều: N(s/es) đứng một mình hoặc kèm số đếm | Danh từ không đếm được (`uncountable nouns`) chỉ có một hình thức duy nhất, không thêm `-s/-es`, không đi với số đếm hay `a/an`, và có thể đứng một mình trong câu. => Uncountable N (KHÔNG dùng: a/an + N, không thêm -s) | Để đếm hoặc định lượng danh từ không đếm được, ta dùng cấu trúc `a/an` + danh từ ",
+    "other_questions_in_unit": [
+      "There isn't ______ (much / many) sugar left in the jar; could you pick up a bag on your way home?",
+      "Would you like a ______ (bar / loaf / cup) of dark chocolate to go with your coffee?",
+      "My younger brother (A) never leaves (B) the house without (C) wearing watch (D) on his wrist.",
+      "There wasn't (A) many traffic (B) on the bridge (C) at six o'clock (D) this morning.",
+      "Would you like ______ (a / some) warm soup before the main course arrives?",
+      "I have ______ (a little / a few) free time this afternoon if you need help moving the boxes.",
+      "Every morning, my father drinks a ______ (cup / piece / bar) of black coffee without sugar.",
+      "I'm sorry, I can't lend you my umbrella because I don't have ______.",
+      "Did you buy ______ fresh strawberries at the weekend market?",
+      "He added ______ salt to the broth, and it tasted much better immediately.",
+      "My aunt (A) always carries (B) umbrella in (C) her handbag during (D) the rainy season.",
+      "There were (A) only a little (B) seats available (C) on the evening train (D) to Nha Trang.",
+      "Could you (A) pass me (B) a butter from (C) the top shelf (D) of the fridge?",
+      "I need (A) to buy (B) a new toothbrush (C) and some toothpastes (D) before our camping trip."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Only a ______ (few / little) volunteers showed up early to set up the folding chairs.",
+        "answer": "few",
+        "explanation": "'volunteers' là danh từ đếm được số nhiều nên dùng 'a few'.",
+        "out_of_scope": [
+          "volunteers"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "I'm going to the grocery store because we need ______ fresh milk and ______ oranges.",
+        "options": [
+          "A. a / some",
+          "B. some / some",
+          "C. many / much",
+          "D. a / an"
+        ],
+        "answer": "B. some / some",
+        "explanation": "'some' dùng được cho cả danh từ không đếm được ('fresh milk') và danh từ đếm được số nhiều ('oranges').",
+        "out_of_scope": [
+          "grocery"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "How ______ bottles of sparkling water should we chill for tonight's dinner?",
+        "options": [
+          "A. much",
+          "B. little",
+          "C. many",
+          "D. any"
+        ],
+        "answer": "C. many",
+        "explanation": "'bottles' là danh từ đếm được số nhiều nên dùng 'How many'.",
+        "out_of_scope": [
+          "chill"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Waiter, could we have two ______ of toasted sourdough bread, please?",
+        "options": [
+          "A. slices",
+          "B. slice",
+          "C. breads",
+          "D. piece"
+        ],
+        "answer": "A. slices",
+        "explanation": "Danh từ chỉ đơn vị 'slice' phải chia số nhiều 'slices' sau số đếm 'two'.",
+        "out_of_scope": [
+          "sourdough"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "She has ______ patience for people who arrive late without sending a message.",
+        "options": [
+          "A. few",
+          "B. a few",
+          "C. little",
+          "D. many"
+        ],
+        "answer": "C. little",
+        "explanation": "'patience' (sự kiên nhẫn) là danh từ không đếm được, mang nghĩa 'rất ít' nên dùng 'little'.",
+        "out_of_scope": [
+          "patience"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Do you (A) have a butter (B) in the fridge (C) that I can use (D) for the pancakes?",
+        "options": [
+          "A. Do you",
+          "B. a butter",
+          "C. in the fridge",
+          "D. for the pancakes"
+        ],
+        "answer": "B. a butter -> any butter",
+        "explanation": "'butter' là danh từ không đếm được nên không đi với mạo từ 'a'; sửa thành 'any butter' hoặc 'some butter'.",
+        "out_of_scope": [
+          "pancakes"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Could you pick up a ______ (loaf / slice / bowl) of rye bread from the bakery on your way home?",
+        "answer": "loaf",
+        "explanation": "Dùng đơn vị đếm 'a loaf of bread' cho một ổ bánh mì.",
+        "out_of_scope": [
+          "rye"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "We don't have ______ (much / many) olive oil left, so let's add it to the shopping list.",
+        "answer": "much",
+        "explanation": "'olive oil' là danh từ không đếm được, nên dùng 'much' trong câu phủ định.",
+        "out_of_scope": [
+          "olive"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Only a ______ (few / little) tourists knew about the hidden waterfall behind the bamboo grove.",
+        "answer": "few",
+        "explanation": "'tourists' là danh từ đếm được số nhiều, nên dùng 'a few'.",
+        "out_of_scope": [
+          "grove"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Are there ______ (any / a) clean towels in the linen closet?",
+        "answer": "any",
+        "explanation": "Với danh từ đếm được số nhiều (clean towels) trong câu hỏi, dùng 'any'.",
+        "out_of_scope": [
+          "linen"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "How ______ teaspoons of honey should I stir into the ginger tea?",
+        "options": [
+          "A. much",
+          "B. many",
+          "C. little",
+          "D. a lot"
+        ],
+        "answer": "B. many",
+        "explanation": "'teaspoons' là danh từ đếm được số nhiều nên dùng 'How many'.",
+        "out_of_scope": [
+          "teaspoons",
+          "honey"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "There is very ______ snow on the lower slopes, so the ski lift remains closed.",
+        "options": [
+          "A. few",
+          "B. many",
+          "C. little",
+          "D. a few"
+        ],
+        "answer": "C. little",
+        "explanation": "'snow' là danh từ không đếm được; 'very little' mang nghĩa rất ít, không đủ.",
+        "out_of_scope": [
+          "remains"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Could you bring me two ______ of cold lemonade from the kitchen?",
+        "options": [
+          "A. loaves",
+          "B. glasses",
+          "C. bars",
+          "D. slices"
+        ],
+        "answer": "B. glasses",
+        "explanation": "Đơn vị phù hợp cho nước chanh (lemonade) là 'glasses' (ly).",
+        "out_of_scope": [
+          "lemonade"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "We didn't (A) buy many rice (B) today because (C) there is still a bag (D) in the pantry.",
+        "options": [
+          "A. buy many rice",
+          "B. today because",
+          "C. there is still a bag",
+          "D. in the pantry"
+        ],
+        "answer": "A. buy many rice -> buy much rice",
+        "explanation": "'rice' là danh từ không đếm được, không dùng 'many'; phải dùng 'much'.",
+        "out_of_scope": [
+          "pantry"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "She doesn't (A) drink many (B) milk, even though (C) she loves eating (D) cheese and yogurt.",
+        "options": [
+          "A. drink many",
+          "B. milk, even though",
+          "C. she loves eating",
+          "D. cheese and yogurt"
+        ],
+        "answer": "A. drink many -> drink much",
+        "explanation": "'milk' là danh từ không đếm được, phải dùng 'much' trong câu phủ định.",
+        "out_of_scope": [
+          "yogurt"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "He never (A) goes to (B) the office without (C) wallet and (D) his employee badge.",
+        "options": [
+          "A. goes to",
+          "B. the office without",
+          "C. wallet and",
+          "D. his employee badge"
+        ],
+        "answer": "C. wallet and -> a wallet and",
+        "explanation": "'wallet' là danh từ đếm được số ít, cần mạo từ 'a' (hoặc 'his') đứng trước.",
+        "out_of_scope": [
+          "wallet",
+          "employee"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 70,
+    "title": "Countable and uncountable 2",
+    "focus": "Unit này mở rộng về các danh từ vừa đếm được vừa không đếm được tùy ngữ cảnh (như coffee, paper, room, experience, time), liệt kê nhóm danh từ luôn không đếm được trong tiếng Anh (advice, furniture, news, luggage...), và phân biệt các cặp từ dễ nhầm lẫn như travel/trip, work/job. | Nhiều danh từ có thể vừa đếm được vừa không đếm được tùy theo ý nghĩa: chỉ đồ uống gọi theo ly (`a coffee` vs `coffee`), hoặc các cặp nghĩa khác nhau như `paper` (giấy vs tờ báo), `hair` (tóc nói chung vs một sợi tóc), `room` (chỗ trống vs căn phòng), `experience` (kinh nghiệm vs một trải nghiệm), `time` (thời gian vs số lần/dịp). => Không đếm được (chất liệu/khái niệm chung) ≠ Đếm được (đơn vị/sự việc cụ thể) | Một nhóm danh từ rất phổ biến luôn luôn không đếm được trong tiếng Anh dù tiếng Việt có thể đếm được: `accommodation`, `advice`, `baggage/luggage`, `behaviour`, `bread`, `chaos`, `damage`, `furniture`,",
+    "other_questions_in_unit": [
+      "Waiter, could we order two ______ (coffee) and a pot of green tea, please?",
+      "Good news! Our team ______ (have) been selected for the final round of the competition.",
+      "It's hard to find ______ in this town right now, even if you are willing to take any part-time ______.",
+      "The airline (A) lost two of (B) my luggages (C) during the connecting flight (D) through Singapore.",
+      "I'm glad (A) to hear that (B) your son is making (C) a good progress (D) in his violin lessons.",
+      "The news (A) about the new (B) high-speed railway (C) were broadcast (D) on every channel last night.",
+      "There ______ (be) plenty of room in the trunk for two more suitcases.",
+      "We ordered three ______ (orange juice) and a bottle of mineral water for our table.",
+      "Our train ______ (trip / travel) from Da Nang to Hue along the coast took about three hours.",
+      "The hotel staff offered to carry all our ______ up to the fourth floor.",
+      "After graduating from college, my brother spent six months looking for ______ in architecture.",
+      "We didn't have ______ to visit the botanical garden before our flight left.",
+      "We had (A) a wonderful travel (B) to the Mekong Delta (C) with our grandparents (D) last month.",
+      "My Persian cat (A) always leaves (B) so many (C) hair on (D) the living room sofa.",
+      "My sister (A) bought several new (B) furnitures for (C) her studio apartment (D) last weekend."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The weather forecast ______ (be) surprisingly accurate this week; it rained right at noon.",
+        "answer": "was",
+        "explanation": "Chủ ngữ 'The weather forecast' ở số ít và câu kể chuyện đã xảy ra ('rained') nên dùng 'was'.",
+        "out_of_scope": [
+          "surprisingly",
+          "noon"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "You can find ______ about train schedules and ticket prices on the official website.",
+        "options": [
+          "A. many informations",
+          "B. an information",
+          "C. some information",
+          "D. a lot of informations"
+        ],
+        "answer": "C. some information",
+        "explanation": "'information' là danh từ không đếm được, không có dạng số nhiều 'informations' và không đi với 'an'.",
+        "out_of_scope": [
+          "schedules"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The storm caused ______ to the roofs of several old barns along the coast.",
+        "options": [
+          "A. many damages",
+          "B. a lot of damage",
+          "C. a damage",
+          "D. several damages"
+        ],
+        "answer": "B. a lot of damage",
+        "explanation": "'damage' (sự hư hại) là danh từ không đếm được nên dùng 'a lot of damage'.",
+        "out_of_scope": [
+          "barns"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "We are looking for a ______ near the university because we don't have a car.",
+        "options": [
+          "A. cheap accommodation",
+          "B. cheap accommodations",
+          "C. place to stay",
+          "D. an accommodation"
+        ],
+        "answer": "C. place to stay",
+        "explanation": "Sau mạo từ 'a' phải là danh từ đếm được ('place to stay'); 'accommodation' không đếm được nên không dùng với 'a' hay thêm '-s'.",
+        "out_of_scope": [
+          "cheap"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "My mentor gave me some really practical ______ (advice) before my first job interview.",
+        "answer": "advice",
+        "explanation": "'advice' là danh từ luôn không đếm được trong tiếng Anh, không thêm 's'.",
+        "out_of_scope": [
+          "mentor"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "I dropped a glass bowl on the tile floor, and there was broken ______ (glass) everywhere.",
+        "answer": "glass",
+        "explanation": "'glass' với nghĩa chất liệu thủy tinh là danh từ không đếm được, không thêm 'es'.",
+        "out_of_scope": [
+          "tile"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "All the antique wooden furniture in that living room ______ (look) well preserved.",
+        "answer": "looks",
+        "explanation": "'furniture' là danh từ không đếm được nên động từ chia ở số ít (looks).",
+        "out_of_scope": [
+          "preserved"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Have you got ______ (a / any) paper? I need to jot down this phone number.",
+        "answer": "any",
+        "explanation": "'paper' với nghĩa giấy viết nói chung là danh từ không đếm được, nên dùng 'any' (không dùng 'a').",
+        "out_of_scope": [
+          "jot"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "When I opened the door, I noticed ______ lying on the welcome mat.",
+        "options": [
+          "A. a paper",
+          "B. paper",
+          "C. some papers",
+          "D. the papers"
+        ],
+        "answer": "A. a paper",
+        "explanation": "'a paper' mang nghĩa một tờ báo (newspaper) — là danh từ đếm được số ít.",
+        "out_of_scope": [
+          "welcome"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Applying for that volunteer role was ______; I learned so much about wildlife conservation.",
+        "options": [
+          "A. great experience",
+          "B. a great experience",
+          "C. many experiences",
+          "D. some experience"
+        ],
+        "answer": "B. a great experience",
+        "explanation": "Nói về một sự kiện/trải nghiệm cụ thể đã trải qua, 'experience' là danh từ đếm được: 'a great experience'.",
+        "out_of_scope": [
+          "volunteer",
+          "role"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The heavy rain caused ______ to the newly paved footpath in the park.",
+        "options": [
+          "A. many damages",
+          "B. a damage",
+          "C. a lot of damage",
+          "D. several damages"
+        ],
+        "answer": "C. a lot of damage",
+        "explanation": "'damage' (sự hư hại) là danh từ không đếm được nên dùng 'a lot of damage'.",
+        "out_of_scope": [
+          "paved"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The receptionist (A) gave us (B) a useful information (C) about local bus routes (D) and museum hours.",
+        "options": [
+          "A. gave us",
+          "B. a useful information",
+          "C. about local bus routes",
+          "D. and museum hours"
+        ],
+        "answer": "B. a useful information -> some useful information",
+        "explanation": "'information' là danh từ không đếm được nên không đi với mạo từ 'a'.",
+        "out_of_scope": [
+          "routes"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The news (A) about the scholarship (B) winners were (C) announced during (D) the morning assembly.",
+        "options": [
+          "A. about the scholarship",
+          "B. winners were",
+          "C. announced during",
+          "D. the morning assembly"
+        ],
+        "answer": "B. winners were -> winners was",
+        "explanation": "Chủ ngữ chính là 'The news' (danh từ không đếm được, luôn chia số ít), nên dùng 'was'.",
+        "out_of_scope": [
+          "announced",
+          "assembly"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Because of (A) the new metro line, (B) the traffic in this district (C) have become much lighter (D) this year.",
+        "options": [
+          "A. the new metro line",
+          "B. the traffic in this district",
+          "C. have become much lighter",
+          "D. this year"
+        ],
+        "answer": "C. have become much lighter -> has become much lighter",
+        "explanation": "'traffic' là danh từ không đếm được nên động từ chia ở số ít: 'has become'.",
+        "out_of_scope": [
+          "metro"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "I'm looking for (A) a part-time work (B) at a local bookstore (C) to save money (D) for a bicycle.",
+        "options": [
+          "A. a part-time work",
+          "B. at a local bookstore",
+          "C. to save money",
+          "D. for a bicycle"
+        ],
+        "answer": "A. a part-time work -> a part-time job",
+        "explanation": "'work' không đếm được nên không dùng với 'a'; thay bằng 'a part-time job'.",
+        "out_of_scope": [
+          "bookstore"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 71,
+    "title": "Countable nouns with a/an and some",
+    "focus": "Unit này nhắc lại quy tắc danh từ đếm được số ít không bao giờ đứng một mình, cách dùng 'a/an' cho nghề nghiệp/chủng loại ở số ít (và bỏ mạo từ khi chuyển sang số nhiều), miêu tả đặc điểm ngoại hình, và hai cách dùng 'some' với danh từ đếm được số nhiều. | Danh từ đếm được số ít không bao giờ được đứng trơ trọi một mình; nó luôn cần một từ hạn định đi trước như `a/an`, `the`, `my`, `this`, `every`... => a/an / the / my + Danh từ đếm được số ít | Dùng `a/an` trước danh từ số ít để nói về nghề nghiệp, chủng loại hoặc tính chất của sự vật/con người. Khi chuyển sang dạng số nhiều tương ứng, chỉ dùng danh từ số nhiều mà KHÔNG thêm `some`. => Số ít: S + be + a/an + N | Số nhiều: S + be + N(s/es) (không dùng some) | Khi miêu tả đặc điểm ngoại hình, dùng `a/an` cho bộ phận số ít (`has a pointed chin`) và dùng danh từ số nhiều không mạo từ cho bộ phận số nhiều (`has dark eyebrows`). => have + a/a",
+    "other_questions_in_unit": [
+      "I need to buy ______ (a / some / -) new sunglasses before our beach holiday next week.",
+      "Both of Priya's parents are ______ at the local hospital.",
+      "I love ______; I eat at least one every single afternoon.",
+      "Does your brother really walk to school without ______ coat in December?",
+      "My uncle (A) is very talented (B) and has been (C) software engineer (D) for ten years.",
+      "In general, (A) I really enjoy (B) watching some (C) historical documentaries (D) on weekends.",
+      "My cousin graduated last summer and now works as ______ (a / an / -) architect in Ho Chi Minh City.",
+      "Have you noticed that ______ (a / some / -) bicycles are parked right in front of the fire exit?",
+      "I need to buy ______ (a / some / -) new running shoes before the autumn marathon.",
+      "Do you think ______ (a / an / -) owl can really turn its head almost all the way around?",
+      "Both of my aunts are ______ (a / some / -) nurses at the regional children's hospital.",
+      "I really (A) admire (B) some firefighters (C) because they risk their lives (D) to save others.",
+      "My grandfather (A) has (B) thick white hair (C) and (D) a bright blue eyes.",
+      "It is (A) quite dangerous (B) to cross a busy street (C) while looking at (D) smartphone."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My older sister works as ______ (a / an / -) interpreter for an international law firm.",
+        "answer": "an",
+        "explanation": "Nói về nghề nghiệp số ít bắt đầu bằng nguyên âm -> dùng 'an' ('an interpreter').",
+        "out_of_scope": [
+          "international"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Our neighbor's dog has ______ (a / some / -) fluffy white tail and floppy ears.",
+        "answer": "a",
+        "explanation": "Miêu tả đặc điểm ngoại hình số ít ('tail') -> dùng mạo từ 'a'.",
+        "out_of_scope": [
+          "neighbor",
+          "fluffy",
+          "floppy"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "______ plants thrive in direct sunlight, whereas ferns prefer shaded corners.",
+        "options": [
+          "A. A",
+          "B. Some",
+          "C. An",
+          "D. Every"
+        ],
+        "answer": "B. Some",
+        "explanation": "'Some' mang nghĩa 'một số (nhưng không phải tất cả)' đi với danh từ số nhiều 'plants'.",
+        "out_of_scope": [
+          "thrive",
+          "sunlight",
+          "ferns"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Those (A) are some (B) really nice (C) leather armchairs (D) in the hotel lobby.",
+        "options": [
+          "A. Those",
+          "B. are some",
+          "C. really nice",
+          "D. leather armchairs"
+        ],
+        "answer": "B. are some -> are",
+        "explanation": "Khi chuyển câu giới thiệu tính chất/loại hình sang số nhiều ('Those are ...'), không dùng 'some'.",
+        "out_of_scope": [
+          "lobby"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Our new neighbor has ______ (a / an / -) friendly smile and a warm voice.",
+        "answer": "a",
+        "explanation": "'smile' là danh từ đếm được số ít khi miêu tả đặc điểm ngoại hình/thái độ: 'has a friendly smile'.",
+        "out_of_scope": [
+          "neighbor"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Would you like ______ (a / some / -) fresh apricots from our orchard?",
+        "answer": "some",
+        "explanation": "Trong lời mời với danh từ đếm được số nhiều (apricots), dùng 'some'.",
+        "out_of_scope": [
+          "apricots",
+          "orchard"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Excuse me, could you lend me ______? I need to cut this ribbon.",
+        "options": [
+          "A. a scissor",
+          "B. a scissors",
+          "C. some scissors",
+          "D. scissor"
+        ],
+        "answer": "C. some scissors",
+        "explanation": "'scissors' (cái kéo) là danh từ luôn ở số nhiều, nên dùng 'some scissors' hoặc 'a pair of scissors'.",
+        "out_of_scope": [
+          "ribbon",
+          "scissor"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "My little sister is terrified of ______, even tiny ones in the garden.",
+        "options": [
+          "A. a spider",
+          "B. some spiders",
+          "C. spiders",
+          "D. spider"
+        ],
+        "answer": "C. spiders",
+        "explanation": "Khi nói về một loài vật/chủng loại nói chung, dùng danh từ đếm được số nhiều không mạo từ (spiders).",
+        "out_of_scope": [
+          "terrified"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "What ______! I didn't expect to run into you at the train station in Da Nang.",
+        "options": [
+          "A. nice surprise",
+          "B. a nice surprise",
+          "C. some nice surprise",
+          "D. the nice surprise"
+        ],
+        "answer": "B. a nice surprise",
+        "explanation": "Câu cảm thán với danh từ đếm được số ít: 'What a + adj + N!' (What a nice surprise!).",
+        "out_of_scope": [
+          "surprise"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "______ students prefer studying early in the morning, while others focus better at night.",
+        "options": [
+          "A. A",
+          "B. An",
+          "C. Some",
+          "D. The some"
+        ],
+        "answer": "C. Some",
+        "explanation": "'Some + danh từ số nhiều' mang nghĩa 'một số (người/vật)' trong tổng thể.",
+        "out_of_scope": [
+          "focus"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "You shouldn't ride a motorbike on the highway without ______.",
+        "options": [
+          "A. helmet",
+          "B. a helmet",
+          "C. some helmet",
+          "D. helmets"
+        ],
+        "answer": "B. a helmet",
+        "explanation": "'helmet' là danh từ đếm được số ít, không được đứng một mình sau 'without' mà phải có 'a'.",
+        "out_of_scope": [
+          "highway"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The main character in the cartoon is a cheerful fox with ______.",
+        "options": [
+          "A. bushy tail",
+          "B. a bushy tail",
+          "C. some bushy tail",
+          "D. the bushy tail"
+        ],
+        "answer": "B. a bushy tail",
+        "explanation": "Miêu tả bộ phận cơ thể số ít lần đầu dùng 'a + tính từ + danh từ' (a bushy tail).",
+        "out_of_scope": [
+          "bushy"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "My brother (A) wants to become (B) mechanical engineer (C) after he finishes (D) university.",
+        "options": [
+          "A. wants to become",
+          "B. mechanical engineer",
+          "C. after he finishes",
+          "D. university"
+        ],
+        "answer": "B. mechanical engineer -> a mechanical engineer",
+        "explanation": "Danh từ chỉ nghề nghiệp số ít (mechanical engineer) bắt buộc phải có mạo từ 'a'.",
+        "out_of_scope": [
+          "mechanical",
+          "finishes"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Those (A) are some (B) very comfortable (C) hiking boots (D) for mountain trails.",
+        "options": [
+          "A. are some",
+          "B. very comfortable",
+          "C. hiking boots",
+          "D. for mountain trails"
+        ],
+        "answer": "A. are some -> are",
+        "explanation": "Khi chỉ vào vật cụ thể (Those are...) để nhận xét tính chất, không dùng 'some'.",
+        "out_of_scope": [
+          "trails"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Have you (A) ever seen (B) giraffe (C) standing next to (D) an acacia tree?",
+        "options": [
+          "A. ever seen",
+          "B. giraffe",
+          "C. standing next to",
+          "D. an acacia tree"
+        ],
+        "answer": "B. giraffe -> a giraffe",
+        "explanation": "'giraffe' là danh từ đếm được số ít, không thể đứng trơ trọi thiếu mạo từ 'a'.",
+        "out_of_scope": [
+          "acacia"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "We picked (A) a lovely (B) wildflower (C) and some (D) ripe berry along the path.",
+        "options": [
+          "A. a lovely",
+          "B. wildflower",
+          "C. and some",
+          "D. ripe berry along the path"
+        ],
+        "answer": "D. ripe berry along the path -> ripe berries along the path",
+        "explanation": "'some' đi với danh từ đếm được thì danh từ đó phải ở dạng số nhiều: 'ripe berries'.",
+        "out_of_scope": [
+          "wildflower",
+          "berry"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 72,
+    "title": "a/an and the",
+    "focus": "Unit này phân biệt cách dùng mạo từ bất định 'a/an' (nhắc lần đầu, loại hình chung, tần suất/đơn giá) và mạo từ xác định 'the' (nhắc lại đối tượng đã biết, vật xác định trong ngữ cảnh xung quanh, và các dịch vụ/địa điểm quen thuộc hàng ngày). | Dùng `a/an` khi nhắc đến một người hoặc vật lần đầu tiên, hoặc nói đến một đối tượng bất kỳ chưa xác định. Dùng `the` khi nhắc lại đối tượng đó hoặc khi cả người nói lẫn người nghe đều biết rõ đang nói về cái nào. => Nhắc lần đầu: a/an + N | Nhắc lại / Đã xác định: the + N | Dùng `the` khi nói về một sự vật cụ thể được xác định rõ ràng bởi ngữ cảnh xung quanh (như `the ceiling`, `the light`, `the door` trong một căn phòng; `the station` của thị trấn; `the manager` của cửa hàng). => the + danh từ xác định theo ngữ cảnh xung quanh | Dùng `the` với các địa điểm và dịch vụ quen thuộc trong sinh hoạt hàng ngày như `(go to) the bank`, `the post office`,",
+    "other_questions_in_unit": [
+      "My grandparents visit the botanical garden at least once ______ (a / the) month.",
+      "Please close ______ window behind you; a chilly breeze is blowing onto my desk.",
+      "Can you (A) take this package (B) to a post office (C) on your way (D) to work?",
+      "My dentist (A) recommends that (B) I get my teeth (C) cleaned twice (D) the year.",
+      "I spotted (A) an owl sitting (B) on our fence, (C) and an owl stared (D) right back at me.",
+      "Excuse me, is there ______ (a / the) bicycle repair shop anywhere on this street?",
+      "Could you turn down ______ (a / the) air conditioner? The living room is getting chilly.",
+      "I need to stop by ______ (a / the) bank during my lunch break to deposit a check.",
+      "Tom has had a high fever since last night, so his parents are taking him to ______ this morning.",
+      "Did you lock ______ front door before we got into the taxi?",
+      "I'm looking for ______ quiet place to read my book for an hour.",
+      "I bought (A) a silk scarf (B) and a wool hat, (C) and I gave (D) a scarf to my mother.",
+      "My dentist (A) advises everyone (B) to brush their teeth (C) at least twice (D) the day.",
+      "Could you (A) sit down on (B) a floor for a moment (C) while I sweep (D) under the table?",
+      "Where is (A) your sister? — She went to (B) a post office (C) to buy some envelopes (D) and stamps."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "I bought a leather backpack yesterday, but ______ (a / the) zipper broke this morning.",
+        "answer": "the",
+        "explanation": "Khóa kéo của chiếc ba lô vừa nhắc ở vế trước đã được xác định theo ngữ cảnh -> dùng 'the'.",
+        "out_of_scope": [
+          "backpack"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Excuse me, is there ______ (a / the) pharmacy near this bus stop?",
+        "answer": "a",
+        "explanation": "Hỏi xem có một hiệu thuốc bất kỳ nào gần đây không (chưa xác định) -> dùng 'a'.",
+        "out_of_scope": [
+          "pharmacy"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "I'm feeling a sharp pain in my molar, so I'm going to ______ this afternoon.",
+        "options": [
+          "A. a dentist",
+          "B. the dentist",
+          "C. dentist",
+          "D. an dentist"
+        ],
+        "answer": "B. the dentist",
+        "explanation": "Đi khám nha sĩ (dịch vụ quen thuộc hàng ngày) dùng 'go to the dentist'.",
+        "out_of_scope": [
+          "molar"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Freshly picked cherries are selling for five dollars ______ kilo at the farmers' market.",
+        "options": [
+          "A. the",
+          "B. one",
+          "C. a",
+          "D. per a"
+        ],
+        "answer": "C. a",
+        "explanation": "Chỉ đơn giá mỗi ki-lô-gam dùng 'a kilo'.",
+        "out_of_scope": [
+          "cherries"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "We rented a small cabin by a lake. Unfortunately, ______ cabin didn't have hot water.",
+        "options": [
+          "A. a",
+          "B. the",
+          "C. an",
+          "D. -"
+        ],
+        "answer": "B. the",
+        "explanation": "Nhắc lại ngôi nhà gỗ đã được giới thiệu ở câu trước -> dùng 'the cabin'.",
+        "out_of_scope": [
+          "unfortunately"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "My mother waters the orchids on our balcony twice ______ (a / the) week.",
+        "answer": "a",
+        "explanation": "Dùng 'a/an' để chỉ tần suất: 'twice a week' (hai lần một tuần).",
+        "out_of_scope": [
+          "orchids"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "I adopted a stray kitten yesterday, and ______ (a / the) kitten already loves sleeping on my lap.",
+        "answer": "the",
+        "explanation": "Khi nhắc lại đối tượng đã được giới thiệu ở vế trước (a stray kitten), dùng 'the'.",
+        "out_of_scope": [
+          "adopted",
+          "stray",
+          "kitten",
+          "lap"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Fresh dragon fruit costs only forty thousand dong ______ (a / the) kilogram at this market.",
+        "answer": "a",
+        "explanation": "Dùng 'a/an' cho đơn giá theo đơn vị đo lường: 'a kilogram'.",
+        "out_of_scope": [
+          "dragon",
+          "dong",
+          "kilogram"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "We ordered a pepperoni pizza and a salad, but ______ (a / the) salad never arrived.",
+        "answer": "the",
+        "explanation": "Nhắc lại món salad đã gọi ở vế trước nên dùng mạo từ xác định 'the'.",
+        "out_of_scope": [
+          "pepperoni",
+          "pizza"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Please hand me ______ salt shaker on the counter next to the stove.",
+        "options": [
+          "A. a",
+          "B. an",
+          "C. the",
+          "D. -"
+        ],
+        "answer": "C. the",
+        "explanation": "Lọ muối được xác định rõ vị trí (on the counter next to the stove) nên dùng 'the'.",
+        "out_of_scope": [
+          "stove"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "We found a cozy café near the river. Unfortunately, ______ café was completely full.",
+        "options": [
+          "A. a",
+          "B. the",
+          "C. an",
+          "D. -"
+        ],
+        "answer": "B. the",
+        "explanation": "Quán cà phê đã được nhắc ở câu đầu (a cozy café), khi nhắc lại dùng 'the'.",
+        "out_of_scope": [
+          "cozy",
+          "unfortunately"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "How fast were you driving? — About fifty kilometers ______ hour, officer.",
+        "options": [
+          "A. the",
+          "B. an",
+          "C. a",
+          "D. -"
+        ],
+        "answer": "B. an",
+        "explanation": "Chỉ tốc độ/tần suất dùng 'a/an'; 'hour' có âm 'h' câm, bắt đầu bằng nguyên âm /aʊ/, nên dùng 'an'.",
+        "out_of_scope": [
+          "kilometers"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Yesterday I saw (A) an eagle flying (B) over the valley, (C) and an eagle landed (D) on a tall pine.",
+        "options": [
+          "A. an eagle flying",
+          "B. over the valley",
+          "C. and an eagle landed",
+          "D. on a tall pine"
+        ],
+        "answer": "C. and an eagle landed -> and the eagle landed",
+        "explanation": "Nhắc lại con đại bàng đã xuất hiện ở vế trước phải dùng 'the eagle'.",
+        "out_of_scope": [
+          "eagle",
+          "pine"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "These organic (A) mangoes are on sale (B) for sixty thousand dong (C) the kilo (D) until Sunday.",
+        "options": [
+          "A. mangoes are on sale",
+          "B. for sixty thousand dong",
+          "C. the kilo",
+          "D. until Sunday"
+        ],
+        "answer": "C. the kilo -> a kilo",
+        "explanation": "Chỉ đơn giá theo kilôgam dùng 'a kilo', không dùng 'the kilo'.",
+        "out_of_scope": [
+          "mangoes",
+          "dong"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Look at (A) a ceiling! There is (B) a huge spider (C) building a web (D) near the lamp.",
+        "options": [
+          "A. a ceiling",
+          "B. a huge spider",
+          "C. building a web",
+          "D. near the lamp"
+        ],
+        "answer": "A. a ceiling -> the ceiling",
+        "explanation": "Trần nhà của căn phòng đang đứng là vật xác định duy nhất trong bối cảnh, dùng 'the ceiling'.",
+        "out_of_scope": [
+          "ceiling"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 73,
+    "title": "the 1",
+    "focus": "Unit 73 hướng dẫn cách dùng mạo từ xác định 'the' với các đối tượng duy nhất, so sánh nhất, môi trường tự nhiên, phương tiện truyền thông, bữa ăn và các cụm danh từ đánh số thứ tự. | Dùng '`the`' cho những đối tượng hoặc vị trí duy nhất mà cả người nói và người nghe đều biết rõ, trước tính từ/trạng từ so sánh nhất, và trong cụm cố định '`the same`'. => the + danh từ duy nhất / the + so sánh nhất / the same (+ noun) | Dùng '`the`' với các yếu tố tự nhiên, môi trường quen thuộc (`the world`, `the universe`, `the sun`, `the moon`, `the earth`, `the sky`, `the sea`, `the ground`, `the country`). Tuy nhiên, không dùng '`the`' khi '`Earth`' được nhắc đến như một hành tinh trong hệ mặt trời hoặc khi '`space`' mang nghĩa không gian vũ trụ (khác với '`the space`' = khoảng trống). => the sun / the sky / the sea / the country ≠ Earth (hành tinh) / space (vũ trụ) | Dùng '`the`' với '`the cinema`', '",
+    "other_questions_in_unit": [
+      "My grandparents prefer listening to ______ (radio / the radio) rather than reading online news.",
+      "Excuse me, could you check if you have these running shoes in ______ (size 41 / the size 41)?",
+      "Which sentence is grammatically correct?",
+      "Look! There isn't enough room to park the van in ______ between those two trees.",
+      "Dr. Minh works in ______ on the third floor of the main building.",
+      "Passengers for the Da Lat express should proceed to ______ (Platform 4 / the Platform 4).",
+      "Although they are twins, they don't always have ______ (same / the same) taste in music.",
+      "My grandfather rarely watches ______ (TV / the TV) in the afternoon; he prefers gardening.",
+      "Which is ______ (longest / the longest) river in Southeast Asia?",
+      "We love spending our summer holidays in ______ away from the noise of the city.",
+      "Can you move that suitcase? There isn't enough ______ for me to sit down.",
+      "My parents (A) have lived in (B) same apartment building (C) for more than (D) twenty years.",
+      "Our flight (A) to Phu Quoc (B) will depart from (C) the Gate 12 (D) in twenty minutes.",
+      "You can (A) easily look up (B) the train timetable (C) on internet before (D) heading to the station."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Astronauts spend months training before they travel into ______ (space / the space).",
+        "answer": "space",
+        "explanation": "Khi mang nghĩa 'không gian vũ trụ', 'space' không dùng mạo từ 'the'.",
+        "out_of_scope": [
+          "astronauts"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "After finishing her homework, Linh sat down to watch ______ for half an hour.",
+        "options": [
+          "A. the TV",
+          "B. TV",
+          "C. a TV",
+          "D. the television programme"
+        ],
+        "answer": "B. TV",
+        "explanation": "Khi nói về hoạt động xem truyền hình nói chung, dùng 'watch TV' (không có 'the').",
+        "out_of_scope": [
+          "finishing"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Venus is (A) the second planet from (B) the sun, and it is roughly (C) same size as (D) Earth.",
+        "options": [
+          "A. the second",
+          "B. the sun",
+          "C. same size",
+          "D. Earth"
+        ],
+        "answer": "C. same size -> the same size",
+        "explanation": "Luôn phải dùng 'the' trước 'same' ('the same size').",
+        "out_of_scope": [
+          "venus",
+          "planet"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "We are planning to (A) go to (B) the cinema tonight after (C) we finish (D) the dinner.",
+        "options": [
+          "A. go to",
+          "B. the cinema",
+          "C. we finish",
+          "D. the dinner"
+        ],
+        "answer": "D. the dinner -> dinner",
+        "explanation": "Không dùng 'the' trước tên bữa ăn ('dinner') khi nói chung.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Many teenagers spend hours (A) on (B) internet instead of (C) playing outdoors in (D) the fresh air.",
+        "options": [
+          "A. on",
+          "B. internet",
+          "C. playing outdoors",
+          "D. the fresh air"
+        ],
+        "answer": "B. internet -> the internet",
+        "explanation": "Luôn dùng 'the' với 'internet' ('on the internet').",
+        "out_of_scope": [
+          "outdoors"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Before the sun sets, ______ (sky / the sky) often turns brilliant shades of orange and pink.",
+        "answer": "the sky",
+        "explanation": "'the sky' (bầu trời) là đối tượng duy nhất trong tự nhiên, luôn đi với 'the'.",
+        "out_of_scope": [
+          "pink"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Our hotel room had a balcony overlooking ______ (sea / the sea), so we heard waves all night.",
+        "answer": "the sea",
+        "explanation": "Các yếu tố môi trường tự nhiên quen thuộc (the sea, the ocean, the countryside) luôn dùng 'the'.",
+        "out_of_scope": [
+          "overlooking"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "What did you have for ______ (lunch / the lunch) at the school cafeteria today?",
+        "answer": "lunch",
+        "explanation": "Trước tên các bữa ăn nói chung (breakfast, lunch, dinner) không dùng 'the'.",
+        "out_of_scope": [
+          "cafeteria"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Please open your textbooks to ______ and read the first paragraph silently.",
+        "options": [
+          "A. the page 42",
+          "B. page 42",
+          "C. a page 42",
+          "D. the 42 page"
+        ],
+        "answer": "B. page 42",
+        "explanation": "Danh từ + số (page 42) không dùng mạo từ 'the'.",
+        "out_of_scope": [
+          "paragraph"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "I heard an interesting interview with a marine biologist on ______ this morning.",
+        "options": [
+          "A. radio",
+          "B. the radio",
+          "C. a radio",
+          "D. radios"
+        ],
+        "answer": "B. the radio",
+        "explanation": "Khi nói về phương tiện phát thanh, dùng 'on the radio' (có 'the'), khác với 'on TV'.",
+        "out_of_scope": [
+          "marine",
+          "biologist"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "After the ceremony, all the guests sat down to enjoy ______ at the lakeside restaurant.",
+        "options": [
+          "A. a wonderful dinner",
+          "B. the wonderful dinner",
+          "C. wonderful dinner",
+          "D. dinners"
+        ],
+        "answer": "A. a wonderful dinner",
+        "explanation": "Khi có tính từ miêu tả đứng trước tên bữa ăn (wonderful dinner), ta dùng 'a/an'.",
+        "out_of_scope": [
+          "guests",
+          "lakeside"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Ottawa, not Toronto, is ______ of Canada.",
+        "options": [
+          "A. capital",
+          "B. a capital",
+          "C. the capital",
+          "D. capitals"
+        ],
+        "answer": "C. the capital",
+        "explanation": "Thủ đô của một quốc gia là đối tượng duy nhất, nên dùng 'the capital'.",
+        "out_of_scope": [
+          "ottawa"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "What time (A) do you usually (B) have the breakfast (C) on weekdays before (D) leaving for school?",
+        "options": [
+          "A. do you usually",
+          "B. have the breakfast",
+          "C. on weekdays before",
+          "D. leaving for school"
+        ],
+        "answer": "B. have the breakfast -> have breakfast",
+        "explanation": "Trước tên bữa ăn nói chung (breakfast) không dùng 'the'.",
+        "out_of_scope": [
+          "weekdays"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The documentary (A) showed how (B) astronauts float weightlessly (C) when they travel in (D) the space.",
+        "options": [
+          "A. showed how",
+          "B. astronauts float weightlessly",
+          "C. when they travel in",
+          "D. the space"
+        ],
+        "answer": "D. the space -> space",
+        "explanation": "'space' với nghĩa vũ trụ/không gian bên ngoài Trái Đất không dùng 'the'.",
+        "out_of_scope": [
+          "astronauts",
+          "float",
+          "weightlessly"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I prefer (A) watching the television (B) with my family (C) rather than scrolling on (D) my phone.",
+        "options": [
+          "A. watching the television",
+          "B. with my family",
+          "C. rather than scrolling on",
+          "D. my phone"
+        ],
+        "answer": "A. watching the television -> watching television",
+        "explanation": "Khi nói đến hoạt động xem truyền hình nói chung, dùng 'watch television / watch TV', không dùng 'the'.",
+        "out_of_scope": [
+          "scrolling"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Mount Fansipan (A) is highest peak (B) in Vietnam and attracts (C) thousands of hikers (D) every year.",
+        "options": [
+          "A. is highest peak",
+          "B. in Vietnam and attracts",
+          "C. thousands of hikers",
+          "D. every year"
+        ],
+        "answer": "A. is highest peak -> is the highest peak",
+        "explanation": "Trước tính từ so sánh nhất (highest) bắt buộc phải có 'the'.",
+        "out_of_scope": [
+          "hikers"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 74,
+    "title": "the 2 (school / the school etc.)",
+    "focus": "Unit 74 giải thích sự khác biệt giữa việc dùng và không dùng 'the' trước các danh từ chỉ cơ sở công cộng (school, hospital, prison, church...) tùy theo mục đích đến nơi đó, cùng một số cụm cố định như bed, work, home. | Không dùng '`the`' trước `school`, `university`, `college`, `hospital`, `prison` (hoặc `jail`), `church` khi người nói đề cập đến chức năng chính, mục đích chung của nơi đó (học sinh đi học, bệnh nhân nằm viện, tù nhân ở tù, đi lễ nhà thờ). => go to / be in + school / university / hospital / prison / church (mục đích chính) | Phải dùng '`the`' trước các danh từ trên khi xem chúng như một tòa nhà hoặc địa điểm cụ thể mà người đến không nhằm mục đích chính (ví dụ: phụ huynh đến trường gặp giáo viên, người thân vào bệnh viện thăm bệnh nhân, thợ sửa chữa đến nhà thờ). => go to / be at + the school / the hospital / the prison / the church (địa điểm cụ thể) | Với phần lớn các đ",
+    "other_questions_in_unit": [
+      "What time do you usually leave ______ (work / the work) on Fridays?",
+      "Why did Mrs. Hoa go to ______ this morning? — She wanted to pay her son's tuition fee.",
+      "After a ten-hour flight, all I wanted to do was get ______ and take a shower.",
+      "I need to stop at ______ to mail this parcel before it closes at five.",
+      "If you feel dizzy, you should stay ______ and drink plenty of water.",
+      "Two men were sentenced to (A) five years in (B) the prison for (C) stealing rare paintings from (D) the museum.",
+      "When I got (A) to home last night, I found my cat (B) sleeping peacefully (C) on (D) the sofa.",
+      "We arrived at (A) airport two hours early, so we had time (B) to grab (C) a quick coffee before (D) boarding.",
+      "My aunt went to ______ (hospital / the hospital) yesterday afternoon to bring fresh flowers to her friend.",
+      "It's already 11:30 p.m.; you should go to ______ (bed / the bed) now if you have an early class.",
+      "Is your father still at ______ (work / the work), or has he left the office already?",
+      "Every Saturday evening, my friends and I meet outside ______ (cinema / the cinema) at seven.",
+      "Let's hurry! We need to get ______ (home / to home) before the storm starts.",
+      "After the car accident, the driver was taken to ______ for emergency surgery.",
+      "Waiter, could we stay in ______ a little longer this Sunday? It's raining outside.",
+      "After the bank robbery, (A) the two suspects (B) were sent to (C) the prison for (D) eight years.",
+      "What time (A) did you (B) arrive at home (C) after the concert (D) last night?",
+      "I usually (A) go to (B) the bed around (C) ten-thirty on (D) school nights.",
+      "Let's meet (A) at station (B) twenty minutes before (C) the express train (D) departs."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My brother is still in ______ (hospital / the hospital) recovering from a broken collarbone.",
+        "answer": "hospital",
+        "explanation": "Nói về bệnh nhân đang điều trị tại bệnh viện (chức năng chính), không dùng 'the'.",
+        "out_of_scope": [
+          "collarbone"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Several local photographers visited ______ (church / the church) to take pictures of its stained-glass windows.",
+        "answer": "the church",
+        "explanation": "Các nhiếp ảnh gia đến nhà thờ để chụp ảnh kiến trúc, không phải để dự lễ, nên xem như một tòa nhà cụ thể -> dùng 'the church'.",
+        "out_of_scope": [
+          "church"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "After finishing secondary school, Minh plans to study engineering at ______ (university / the university).",
+        "answer": "university",
+        "explanation": "Nói về việc đi học đại học theo đúng chức năng học tập, không dùng 'the': 'at university'.",
+        "out_of_scope": [
+          "finishing"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "On Sundays, many villagers go to ______ (church / the church) for the morning service.",
+        "answer": "church",
+        "explanation": "Đi nhà thờ để dự lễ theo đúng mục đích tôn giáo chính, không dùng 'the': 'go to church'.",
+        "out_of_scope": [
+          "villagers",
+          "church"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Why did Mr. Nam go to ______ this morning? — He had a meeting with the principal about the sports festival.",
+        "options": [
+          "A. school",
+          "B. the school",
+          "C. a school",
+          "D. schools"
+        ],
+        "answer": "B. the school",
+        "explanation": "Phụ huynh/khách đến trường để họp (không phải học sinh đi học) dùng 'the school'.",
+        "out_of_scope": [
+          "principal"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The architect visited ______ to inspect the cracked bell tower before restoration began.",
+        "options": [
+          "A. church",
+          "B. the church",
+          "C. a church",
+          "D. churches"
+        ],
+        "answer": "B. the church",
+        "explanation": "Đến nhà thờ để kiểm tra tòa nhà/kiến trúc (không phải đi lễ) dùng 'the church'.",
+        "out_of_scope": [
+          "restoration",
+          "church",
+          "churches"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "My brother didn't go to ______ yesterday because he had a terrible migraine.",
+        "options": [
+          "A. the work",
+          "B. work",
+          "C. a work",
+          "D. working"
+        ],
+        "answer": "B. work",
+        "explanation": "Cụm cố định 'go to work' (đi làm) không dùng 'the'.",
+        "out_of_scope": [
+          "migraine"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "We are going to ______ tonight to see a new play by a local playwright.",
+        "options": [
+          "A. theatre",
+          "B. the theatre",
+          "C. a theatre",
+          "D. theatres"
+        ],
+        "answer": "B. the theatre",
+        "explanation": "Cụm cố định 'go to the theatre' (đi xem kịch) luôn có 'the'.",
+        "out_of_scope": [
+          "playwright"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The electrician (A) went to (B) school to repair (C) the faulty ceiling fans (D) in Room 104.",
+        "options": [
+          "A. went to",
+          "B. school to repair",
+          "C. the faulty ceiling fans",
+          "D. in Room 104"
+        ],
+        "answer": "B. school to repair -> the school to repair",
+        "explanation": "Thợ điện đến trường để sửa quạt (không phải đi học) nên phải dùng 'the school'.",
+        "out_of_scope": [
+          "ceiling"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Do your (A) children take (B) the bus to (C) the school every (D) weekday morning?",
+        "options": [
+          "A. children take",
+          "B. the bus to",
+          "C. the school every",
+          "D. weekday morning"
+        ],
+        "answer": "C. the school every -> school every",
+        "explanation": "Trẻ em đi học ở trường theo đúng chức năng giáo dục không dùng 'the': 'to school'.",
+        "out_of_scope": [
+          "weekday"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "I stayed (A) at the home (B) all weekend (C) to finish reading (D) my history novel.",
+        "options": [
+          "A. at the home",
+          "B. all weekend",
+          "C. to finish reading",
+          "D. my history novel"
+        ],
+        "answer": "A. at the home -> at home",
+        "explanation": "Cụm cố định 'at home' (ở nhà) không dùng 'the'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 75,
+    "title": "the 3 (children / the children)",
+    "focus": "Unit 75 phân biệt cách dùng danh từ không có 'the' khi nói về đối tượng nói chung và có 'the' khi chỉ một nhóm người/sự vật cụ thể, kể cả trường hợp có tính từ hoặc mệnh đề bổ nghĩa. | Không dùng '`the`' khi nói về người hoặc sự vật nói chung; khi đó ta dùng danh từ đếm được số nhiều hoặc danh từ không đếm được. => Plural noun / Uncountable noun (không 'the') = nghĩa chung | Các danh từ chỉ môn học, môn thể thao, ngôn ngữ, thể loại âm nhạc hoặc đồ ăn nói chung cũng không dùng '`the`'. => Không 'the' + academic subjects / sports / languages / music / food | Không dùng '`the`' trước '`most` + danh từ' khi nói về đa số nói chung (`most people`, `most shops`). => Most + plural/uncountable noun (không 'the') | Dùng '`the`' khi thu hẹp danh từ thành một nhóm người hoặc sự vật cụ thể. Lưu ý rằng nếu có tính từ hay mệnh đề quan hệ đứng kèm nhưng vẫn mang nghĩa chung thì vẫn không dùng '`the`'; c",
+    "other_questions_in_unit": [
+      "Where are ______? They were playing in the garden five minutes ago.",
+      "Who put ______ (salt / the salt) in the sugar bowl? This tea tastes awful!",
+      "My younger brother isn't very interested in ______ (politics / the politics), though he reads about science.",
+      "We shouldn't judge ______ (people / the people) solely by the clothes they wear.",
+      "I don't usually drink ______, but I love a cup of iced green tea after lunch.",
+      "(A) The life in (B) the twentieth century was (C) very different from (D) life today.",
+      "My sister (A) loves (B) the horses and (C) takes riding lessons (D) every Saturday.",
+      "I really (A) enjoyed (B) vegetables that (C) your grandfather grew (D) in his garden.",
+      "Where are (A) apples I (B) bought at the (C) farmers' market (D) this morning?",
+      "(A) The fresh air and (B) regular exercise (C) are vital for (D) good health."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "______ (Most / The most) small businesses in this town rely heavily on tourism.",
+        "answer": "Most",
+        "explanation": "Khi nói về đa số nói chung, dùng 'Most + danh từ', không dùng 'The most'.",
+        "out_of_scope": [
+          "tourism"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Did you enjoy ______ (coffee / the coffee) we bought from that roastery in Da Lat?",
+        "answer": "the coffee",
+        "explanation": "Cà phê ở đây đã được xác định cụ thể bởi mệnh đề 'we bought from that roastery in Da Lat' nên dùng 'the coffee'.",
+        "out_of_scope": [
+          "roastery"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "My younger sister is really keen on ______ (history / the history) and wants to become a museum curator.",
+        "answer": "history",
+        "explanation": "Tên môn học nói chung ('history') không dùng 'the'.",
+        "out_of_scope": [
+          "curator"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "______ can be dangerous if you don't wear proper safety gear.",
+        "options": [
+          "A. The rock climbing",
+          "B. Rock climbing",
+          "C. A rock climbing",
+          "D. The climbing of rock"
+        ],
+        "answer": "B. Rock climbing",
+        "explanation": "Môn thể thao nói chung ('rock climbing') không dùng 'the'.",
+        "out_of_scope": [
+          "safety",
+          "gear"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "I prefer ______ to sweet pastries in the morning.",
+        "options": [
+          "A. the savoury food",
+          "B. savoury food",
+          "C. a savoury food",
+          "D. savoury foods the"
+        ],
+        "answer": "B. savoury food",
+        "explanation": "'Savoury food' dù có tính từ 'savoury' bổ nghĩa nhưng vẫn chỉ đồ ăn mặn nói chung nên không dùng 'the'.",
+        "out_of_scope": [
+          "pastries"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "______ we met at the conference last week sent us a very helpful report.",
+        "options": [
+          "A. Engineers",
+          "B. Some the engineers",
+          "C. The engineers",
+          "D. An engineers"
+        ],
+        "answer": "C. The engineers",
+        "explanation": "'Engineers' được giới hạn cụ thể bởi 'we met at the conference last week' nên phải dùng 'The engineers'.",
+        "out_of_scope": [
+          "conference"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) The classical music often helps (B) university students focus better when they are (C) revising for (D) exams.",
+        "options": [
+          "A. The classical music",
+          "B. university students",
+          "C. revising for",
+          "D. exams"
+        ],
+        "answer": "A. The classical music -> Classical music",
+        "explanation": "Nhạc cổ điển nói chung không dùng 'the' -> 'Classical music'.",
+        "out_of_scope": [
+          "focus"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "(A) The most employees in our department (B) commute to work (C) by bus or (D) underground train.",
+        "options": [
+          "A. The most",
+          "B. commute to work",
+          "C. by bus",
+          "D. underground train"
+        ],
+        "answer": "A. The most -> Most",
+        "explanation": "Không dùng 'the' trước 'most + danh từ' khi nói đa số nói chung.",
+        "out_of_scope": [
+          "commute"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "I don't really trust (A) the people who (B) constantly make promises (C) that they never intend (D) to keep.",
+        "options": [
+          "A. the people",
+          "B. constantly make",
+          "C. that",
+          "D. to keep"
+        ],
+        "answer": "A. the people -> people",
+        "explanation": "'Những người hay hứa suông' vẫn là đối tượng nói chung (dù có mệnh đề quan hệ theo sau), nên không dùng 'the' -> 'people'.",
+        "out_of_scope": [
+          "constantly"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "______ (Dolphins / The dolphins) are remarkably intelligent marine mammals.",
+        "answer": "Dolphins",
+        "explanation": "Nói về loài cá heo nói chung, dùng danh từ đếm được số nhiều không có 'the'.",
+        "out_of_scope": [
+          "remarkably",
+          "marine",
+          "mammals"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Did you enjoy ______ (music / the music) that the string quartet played at the wedding?",
+        "answer": "the music",
+        "explanation": "Âm nhạc cụ thể do nhóm tứ tấu chơi ở đám cưới (có mệnh đề bổ nghĩa) nên dùng 'the music'.",
+        "out_of_scope": [
+          "string",
+          "quartet"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "______ (Most / The most) teenagers in this city ride bicycles or electric scooters to school.",
+        "answer": "Most",
+        "explanation": "'Most + danh từ' dùng khi nói về đa số một nhóm nói chung, không dùng 'The most'.",
+        "out_of_scope": [
+          "electric",
+          "scooters"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "______ (Flowers / The flowers) in my grandmother's courtyard bloom brightest in April.",
+        "answer": "The flowers",
+        "explanation": "Chỉ những bông hoa cụ thể trong sân nhà bà (có cụm giới từ xác định), dùng 'The flowers'.",
+        "out_of_scope": [
+          "courtyard",
+          "bloom"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "______ can be exhausting if you have to drive in heavy rain for hours.",
+        "options": [
+          "A. The driving",
+          "B. Driving",
+          "C. A driving",
+          "D. Drivings"
+        ],
+        "answer": "B. Driving",
+        "explanation": "Nói về hoạt động lái xe nói chung dùng danh động từ không mạo từ (Driving).",
+        "out_of_scope": [
+          "exhausting",
+          "drivings"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "______ who live next door to us are organizing a street clean-up this Sunday.",
+        "options": [
+          "A. People",
+          "B. The people",
+          "C. A people",
+          "D. Most people"
+        ],
+        "answer": "B. The people",
+        "explanation": "Nhóm người cụ thể (những người sống cạnh nhà chúng tôi) được xác định bởi mệnh đề quan hệ, dùng 'The people'.",
+        "out_of_scope": [
+          "organizing"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "______ of the students in our workshop brought their own laptops.",
+        "options": [
+          "A. The most",
+          "B. Most",
+          "C. Almost",
+          "D. Mostly"
+        ],
+        "answer": "B. Most",
+        "explanation": "Cụm chuẩn là 'Most of the + danh từ' (không dùng 'The most of').",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "We are learning about ______ of ancient Southeast Asia in our history class this term.",
+        "options": [
+          "A. art",
+          "B. the art",
+          "C. an art",
+          "D. arts"
+        ],
+        "answer": "B. the art",
+        "explanation": "Chỉ nghệ thuật của một nền văn minh/giai đoạn cụ thể (of ancient Southeast Asia) nên dùng 'the art'.",
+        "out_of_scope": [
+          "ancient"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "______ has changed dramatically since the internet became part of daily life.",
+        "options": [
+          "A. The communication",
+          "B. Communication",
+          "C. A communication",
+          "D. Communications"
+        ],
+        "answer": "B. Communication",
+        "explanation": "Sự giao tiếp nói chung (danh từ trừu tượng không đếm được) không dùng 'the'.",
+        "out_of_scope": [
+          "dramatically"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "(A) The most restaurants (B) along the riverside (C) serve fresh seafood (D) every evening.",
+        "options": [
+          "A. The most restaurants",
+          "B. along the riverside",
+          "C. serve fresh seafood",
+          "D. every evening"
+        ],
+        "answer": "A. The most restaurants -> Most restaurants",
+        "explanation": "Không dùng 'The most' trước danh từ để chỉ đa số; phải dùng 'Most restaurants'.",
+        "out_of_scope": [
+          "riverside",
+          "seafood"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "(A) The patience is (B) an essential quality (C) for anyone working (D) with young children.",
+        "options": [
+          "A. The patience is",
+          "B. an essential quality",
+          "C. for anyone working",
+          "D. with young children"
+        ],
+        "answer": "A. The patience is -> Patience is",
+        "explanation": "Danh từ trừu tượng chỉ đức tính nói chung (patience) không dùng 'the'.",
+        "out_of_scope": [
+          "patience"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 76,
+    "title": "the 4 (the giraffe / the telephone / the old etc.)",
+    "focus": "Unit 76 trình bày cách dùng 'the + danh từ đếm được số ít' để đại diện cho cả loài hoặc phát minh, 'the + tính từ' để chỉ một nhóm người, và cách dùng 'the' với các từ chỉ quốc tịch. | Dùng '`the` + danh từ đếm được số ít' để nói chung về cả một loài động vật, một loại máy móc, phát minh, tiền tệ hoặc nhạc cụ (`play the guitar`). Riêng danh từ '`man`' (không '`the`') được dùng với nghĩa loài người nói chung. => the + singular countable noun (loài vật / phát minh / tiền tệ / nhạc cụ) | man (loài người) | Dùng '`the` + tính từ' (không có danh từ theo sau, không thêm `-s`) để chỉ một nhóm người có chung đặc điểm (`the old`, `the rich`, `the poor`, `the homeless`, `the unemployed`, `the sick`). Cụm này luôn mang nghĩa số nhiều và chia động từ số nhiều. Nếu chỉ một cá nhân phải thêm danh từ (`a homeless person`). => the + adjective (+ V số nhiều) ≠ a/an + adjective + person | Dùng '`the` + tí",
+    "other_questions_in_unit": [
+      "Can you play ______ (piano / the piano), or do you only sing?",
+      "The new tax policy aims to reduce the gap between ______ and the poor.",
+      "We met ______ on the ferry who was travelling around Southeast Asia by motorbike.",
+      "______ is currently stronger against the euro than it was last quarter.",
+      "(A) The man has always been (B) fascinated by the idea of (C) flying like (D) a bird.",
+      "My younger brother has been learning to play ______ (the violin / violin) since he was seven.",
+      "During our stay in Rome, we shared a table with ______ who taught history at a secondary school.",
+      "My cousin (A) wants to buy (B) the new flute because she (C) loves playing (D) flute in the school orchestra.",
+      "On the flight to Paris, I sat next to (A) a French who (B) gave me great tips on (C) local bakeries and (D) museums."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Who invented ______ (printing press / the printing press) in the fifteenth century?",
+        "answer": "the printing press",
+        "explanation": "Dùng 'the + danh từ đếm được số ít' để chỉ một phát minh nói chung.",
+        "out_of_scope": [
+          "fifteenth"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "This charity provides free job training for ______ (unemployed / the unemployed) in rural areas.",
+        "answer": "the unemployed",
+        "explanation": "Dùng 'the + tính từ' ('the unemployed') để chỉ nhóm người thất nghiệp nói chung.",
+        "out_of_scope": [
+          "charity"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "______ in this coastal town are famous for their hospitality.",
+        "options": [
+          "A. The Thai",
+          "B. Thais",
+          "C. The Thais people",
+          "D. Thai"
+        ],
+        "answer": "B. Thais",
+        "explanation": "Với quốc tịch không kết thúc bằng -ch/-sh/-ese/-ss, dạng số nhiều nói chung thêm -s và không dùng 'the' ('Thais').",
+        "out_of_scope": [
+          "coastal",
+          "hospitality"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) The young often (B) adapts to (C) new technology much faster than (D) older generations.",
+        "options": [
+          "A. The young",
+          "B. adapts",
+          "C. new technology",
+          "D. older generations"
+        ],
+        "answer": "B. adapts -> adapt",
+        "explanation": "'The young' mang nghĩa số nhiều (những người trẻ), nên động từ phải chia ở số nhiều là 'adapt'.",
+        "out_of_scope": [
+          "adapts"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "During the storm, (A) the elderly neighbour needed help, and (B) the disableds (C) were evacuated (D) first.",
+        "options": [
+          "A. the elderly neighbour",
+          "B. the disableds",
+          "C. were evacuated",
+          "D. first"
+        ],
+        "answer": "B. the disableds -> the disabled",
+        "explanation": "Cụm 'the + tính từ' để chỉ nhóm người không bao giờ thêm -s ('the disabled').",
+        "out_of_scope": [
+          "neighbour",
+          "disableds",
+          "evacuated"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "______ (The bamboo / Bamboo) grows remarkably fast and is a staple food for giant pandas.",
+        "answer": "Bamboo",
+        "explanation": "Danh từ không đếm được 'bamboo' khi nói chung không dùng 'the'. 'The + danh từ số ít' chỉ áp dụng cho danh từ đếm được số ít đại diện cho cả loài/loại.",
+        "out_of_scope": [
+          "remarkably",
+          "staple",
+          "pandas"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Has ______ (the smartphone / smartphone) changed the way teenagers communicate with their friends?",
+        "answer": "the smartphone",
+        "explanation": "Dùng 'the + danh từ đếm được số ít' (the smartphone) để nói chung về một loại máy móc, thiết bị hoặc phát minh.",
+        "out_of_scope": [
+          "communicate"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Volunteers delivered hot meals to ______ (the homeless / homeless) sleeping near the train station.",
+        "answer": "the homeless",
+        "explanation": "Dùng 'the + tính từ' (the homeless) để chỉ một nhóm người nói chung trong xã hội (những người vô gia cư); luôn mang nghĩa số nhiều.",
+        "out_of_scope": [
+          "volunteers"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "In the documentary, ______ (the blue whale / a blue whale) is described as the largest animal ever known to live on Earth.",
+        "answer": "the blue whale",
+        "explanation": "Dùng 'the + danh từ đếm được số ít' (the blue whale) để đại diện cho cả một loài động vật nói chung.",
+        "out_of_scope": [
+          "described"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Since ancient times, ______ (man / the man) has relied on rivers for drinking water and agriculture.",
+        "answer": "man",
+        "explanation": "Danh từ 'man' không có 'the' được dùng để chỉ loài người nói chung.",
+        "out_of_scope": [
+          "ancient",
+          "agriculture"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "______ (The yen / Yen) fell slightly against the pound after the central bank's announcement.",
+        "answer": "The yen",
+        "explanation": "Dùng 'the' trước tên đơn vị tiền tệ khi nói chung về đồng tiền đó (the yen, the pound).",
+        "out_of_scope": [
+          "pound"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "______ are well known for their precision in watchmaking and engineering.",
+        "options": [
+          "A. The Swiss",
+          "B. A Swiss",
+          "C. Swisses",
+          "D. The Swisses"
+        ],
+        "answer": "A. The Swiss",
+        "explanation": "Các tính từ chỉ quốc tịch tận cùng bằng -ss (Swiss) dùng với 'the' (the Swiss) để chỉ người dân nước đó nói chung và không thêm -s.",
+        "out_of_scope": [
+          "watchmaking"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Before the invention of ______, sailors depended entirely on the stars to navigate at night.",
+        "options": [
+          "A. compass",
+          "B. the compass",
+          "C. a compasses",
+          "D. compasses the"
+        ],
+        "answer": "B. the compass",
+        "explanation": "Dùng 'the + danh từ đếm được số ít' (the compass) để nói về một phát minh nói chung.",
+        "out_of_scope": [
+          "compass",
+          "compasses"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The community centre offers free swimming lessons for ______ every Tuesday morning.",
+        "options": [
+          "A. elderly",
+          "B. the elderlies",
+          "C. the elderly",
+          "D. an elderly"
+        ],
+        "answer": "C. the elderly",
+        "explanation": "Dùng 'the + tính từ' (the elderly) để chỉ nhóm người cao tuổi nói chung; không thêm -s vào tính từ.",
+        "out_of_scope": [
+          "community"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "______ is a nocturnal bird that hunts small rodents in open fields.",
+        "options": [
+          "A. Barn owl",
+          "B. The barn owl",
+          "C. Barn owls is",
+          "D. A barn owls"
+        ],
+        "answer": "B. The barn owl",
+        "explanation": "Dùng 'the + danh từ đếm được số ít' (The barn owl) với động từ số ít để nói chung về cả loài chim cú lợn.",
+        "out_of_scope": [
+          "nocturnal",
+          "hunts",
+          "rodents",
+          "barn"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "______ often struggle to find affordable housing in major cities.",
+        "options": [
+          "A. The unemployed is",
+          "B. Unemployed",
+          "C. An unemployed",
+          "D. The unemployed"
+        ],
+        "answer": "D. The unemployed",
+        "explanation": "'The unemployed' chỉ những người thất nghiệp nói chung và luôn đi với động từ số nhiều (struggle).",
+        "out_of_scope": [
+          "struggle",
+          "affordable"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "(A) The injured was (B) taken to (C) the nearest clinic immediately after (D) the bus accident.",
+        "options": [
+          "A. The injured was",
+          "B. taken to",
+          "C. the nearest clinic",
+          "D. the bus accident"
+        ],
+        "answer": "A. The injured was -> The injured were",
+        "explanation": "'The + tính từ' (the injured) luôn mang nghĩa số nhiều nên động từ phải chia ở số nhiều (were).",
+        "out_of_scope": [
+          "clinic"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "(A) The Japanese is (B) renowned for their (C) politeness and attention to (D) detail.",
+        "options": [
+          "A. The Japanese is",
+          "B. renowned for their",
+          "C. politeness and",
+          "D. detail"
+        ],
+        "answer": "A. The Japanese is -> The Japanese are",
+        "explanation": "'The Japanese' chỉ người Nhật nói chung, mang nghĩa số nhiều nên động từ phải là 'are'.",
+        "out_of_scope": [
+          "renowned"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "According to (A) the exhibition guide, (B) steam engine transformed (C) factory production in (D) the nineteenth century.",
+        "options": [
+          "A. the exhibition guide",
+          "B. steam engine",
+          "C. factory production in",
+          "D. the nineteenth century"
+        ],
+        "answer": "B. steam engine -> the steam engine",
+        "explanation": "Danh từ đếm được số ít chỉ phát minh nói chung phải có 'the' (the steam engine).",
+        "out_of_scope": [
+          "exhibition",
+          "guide",
+          "steam",
+          "transformed",
+          "nineteenth"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The charity (A) raises money (B) every winter to support (C) the blinds and people with (D) hearing loss.",
+        "options": [
+          "A. raises money",
+          "B. every winter",
+          "C. the blinds",
+          "D. hearing loss"
+        ],
+        "answer": "C. the blinds -> the blind",
+        "explanation": "Cấu trúc 'the + tính từ' chỉ nhóm người (the blind) không thêm -s vào tính từ.",
+        "out_of_scope": [
+          "charity"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "(A) The cheetah is (B) faster than any other land mammal, whereas (C) the man can only run at a fraction of (D) that speed.",
+        "options": [
+          "A. The cheetah is",
+          "B. faster than",
+          "C. the man",
+          "D. that speed"
+        ],
+        "answer": "C. the man -> man",
+        "explanation": "Khi nói về loài người nói chung, dùng 'man' không có 'the'.",
+        "out_of_scope": [
+          "cheetah",
+          "mammal"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 77,
+    "title": "Names with and without the 1",
+    "focus": "Unit 77 tổng hợp quy tắc dùng hoặc không dùng 'the' với tên địa danh, tên người, chức danh, sông biển, sa mạc, quần đảo, dãy núi và phương hướng. | Không dùng '`the`' với tên người, tên châu lục, phần lớn quốc gia/bang, đảo đơn lẻ, thành phố/thị trấn và ngọn núi đơn lẻ. Tuy nhiên, phải dùng '`the`' với tên quốc gia có chứa `Republic`, `Kingdom`, `States`. => Không 'the': Asia, Japan, Bali, Hanoi, Everest ≠ có 'the': the UK, the USA, the Czech Republic | Không dùng '`the`' trước 'chức danh/danh xưng + tên riêng' (`Mr`, `Doctor`, `President`, `Queen`...) và trước '`Mount` / `Lake` + tên riêng'. => Title + Name (không 'the') | Mount / Lake + Name (không 'the') | Dùng '`the`' với tên đại dương, biển, sông, kênh đào và tên sa mạc. => the + ocean / sea / river / canal / desert | Dùng '`the`' với các tên riêng ở dạng số nhiều: tên gia đình (`the Taylors`), tên nước số nhiều (`the Netherlands`, ",
+    "other_questions_in_unit": [
+      "Have you ever visited ______ (Philippines / the Philippines) during the dry season?",
+      "We rented a cabin near ______ (Lake Como / the Lake Como) for our anniversary.",
+      "Which sentence uses 'the' correctly?",
+      "(A) The Pacific Ocean is (B) much larger than (C) Atlantic Ocean and covers (D) nearly a third of Earth.",
+      "We are staying with (A) Taylors next weekend at their (B) cottage near (C) the sea in (D) northern Wales.",
+      "Last autumn, my parents took a cruise along ______ (Danube / the Danube) from Vienna to Budapest.",
+      "The ferry takes about forty minutes to reach ______ (Isle of Wight / the Isle of Wight).",
+      "Strong winds are blowing from ______ (north / the north), bringing much colder temperatures.",
+      "Which sentence uses 'the' with geographical names correctly?",
+      "Our flight from ______ to Bangkok was delayed by ninety minutes due to fog.",
+      "They spent their honeymoon on a quiet beach in ______.",
+      "We are having dinner with ______ at their new house on Saturday."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Cargo ships save weeks of travel time by passing through ______ (Panama Canal / the Panama Canal).",
+        "answer": "the Panama Canal",
+        "explanation": "Tên kênh đào luôn dùng 'the' ('the Panama Canal').",
+        "out_of_scope": [
+          "cargo"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "______ welcomed the foreign delegates at the airport this morning.",
+        "options": [
+          "A. The President Morales",
+          "B. President Morales",
+          "C. A President Morales",
+          "D. President the Morales"
+        ],
+        "answer": "B. President Morales",
+        "explanation": "Không dùng 'the' trước 'chức danh + tên riêng'.",
+        "out_of_scope": [
+          "welcomed",
+          "foreign",
+          "delegates"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Our ski resort is located high in ______ near the Swiss border.",
+        "options": [
+          "A. Alps",
+          "B. the Alps",
+          "C. an Alps",
+          "D. Mount Alps"
+        ],
+        "answer": "B. the Alps",
+        "explanation": "Tên dãy núi ở dạng số nhiều luôn dùng 'the' ('the Alps').",
+        "out_of_scope": [
+          "located",
+          "border"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The town lies in ______ of the country, about two hours from the coast.",
+        "options": [
+          "A. east",
+          "B. the east",
+          "C. eastern",
+          "D. the eastern"
+        ],
+        "answer": "B. the east",
+        "explanation": "Khi phương hướng đóng vai trò danh từ ('in the east of...'), ta dùng 'the'.",
+        "out_of_scope": [
+          "eastern"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "My aunt moved to (A) Czech Republic after (B) finishing her master's degree in (C) Vienna (D) last autumn.",
+        "options": [
+          "A. Czech Republic",
+          "B. finishing",
+          "C. Vienna",
+          "D. last autumn"
+        ],
+        "answer": "A. Czech Republic -> the Czech Republic",
+        "explanation": "Tên nước có chứa 'Republic' phải dùng 'the' ('the Czech Republic').",
+        "out_of_scope": [
+          "finishing"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "We spent two weeks backpacking across ______ (Peru / the Peru) and hiking in the Andes.",
+        "answer": "Peru",
+        "explanation": "Tên phần lớn các quốc gia không dùng 'the' (Peru).",
+        "out_of_scope": [
+          "backpacking"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Camel caravans once crossed ______ (Sahara / the Sahara) carrying salt and spices.",
+        "answer": "the Sahara",
+        "explanation": "Tên các sa mạc luôn dùng 'the' (the Sahara).",
+        "out_of_scope": [
+          "caravans",
+          "spices"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "______ (Dr Patel / The Dr Patel) has been appointed head of the cardiology department.",
+        "answer": "Dr Patel",
+        "explanation": "Không dùng 'the' trước chức danh đi kèm tên riêng (Dr Patel).",
+        "out_of_scope": [
+          "cardiology"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "My brother plans to study marine biology in ______ (Netherlands / the Netherlands) next year.",
+        "answer": "the Netherlands",
+        "explanation": "Tên quốc gia ở dạng số nhiều (the Netherlands) phải dùng 'the'.",
+        "out_of_scope": [
+          "marine"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "______ separates England from northern France.",
+        "options": [
+          "A. English Channel",
+          "B. An English Channel",
+          "C. The English Channel",
+          "D. Channel English"
+        ],
+        "answer": "C. The English Channel",
+        "explanation": "Tên eo biển, kênh đào, biển và đại dương luôn dùng 'the' (the English Channel).",
+        "out_of_scope": [
+          "separates"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Heavy rainfall in ______ caused minor flooding in several coastal villages.",
+        "options": [
+          "A. southern Spain",
+          "B. the southern Spain",
+          "C. south Spain",
+          "D. a southern Spain"
+        ],
+        "answer": "A. southern Spain",
+        "explanation": "Không dùng 'the' trước cụm 'tính từ chỉ phương hướng + tên quốc gia/châu lục' (southern Spain).",
+        "out_of_scope": [
+          "rainfall",
+          "coastal"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Next summer, (A) my cousin is travelling through (B) the South America to visit (C) ancient ruins in (D) Peru.",
+        "options": [
+          "A. my cousin is travelling through",
+          "B. the South America",
+          "C. ancient ruins in",
+          "D. Peru"
+        ],
+        "answer": "B. the South America -> South America",
+        "explanation": "Không dùng 'the' trước tên các châu lục (South America).",
+        "out_of_scope": [
+          "ancient"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "(A) Rocky Mountains stretch (B) for thousands of kilometres across (C) western Canada and (D) the United States.",
+        "options": [
+          "A. Rocky Mountains",
+          "B. for thousands of kilometres",
+          "C. western Canada and",
+          "D. the United States"
+        ],
+        "answer": "A. Rocky Mountains -> The Rocky Mountains",
+        "explanation": "Tên các dãy núi (dạng số nhiều) phải dùng 'the' (The Rocky Mountains).",
+        "out_of_scope": [
+          "kilometres"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "During the boat tour, we swam in (A) Red Sea and saw (B) colourful coral reefs near (C) the coast of (D) Egypt.",
+        "options": [
+          "A. Red Sea",
+          "B. colourful coral reefs",
+          "C. the coast of",
+          "D. Egypt"
+        ],
+        "answer": "A. Red Sea -> the Red Sea",
+        "explanation": "Tên biển và đại dương phải dùng 'the' (the Red Sea).",
+        "out_of_scope": [
+          "coral",
+          "reefs"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "My sister is (A) doing an internship in (B) United Arab Emirates after (C) graduating from university in (D) June.",
+        "options": [
+          "A. doing an internship in",
+          "B. United Arab Emirates",
+          "C. graduating from university in",
+          "D. June"
+        ],
+        "answer": "B. United Arab Emirates -> the United Arab Emirates",
+        "explanation": "Tên quốc gia có chứa từ 'Emirates' / 'States' / 'Kingdom' / 'Republic' phải dùng 'the' (the United Arab Emirates).",
+        "out_of_scope": [
+          "internship"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "(A) The Captain Miller ordered (B) the crew to check (C) all lifeboats before leaving (D) the harbour.",
+        "options": [
+          "A. The Captain Miller",
+          "B. the crew to check",
+          "C. all lifeboats before leaving",
+          "D. the harbour"
+        ],
+        "answer": "A. The Captain Miller -> Captain Miller",
+        "explanation": "Không dùng 'the' trước chức danh/cấp bậc đi kèm tên riêng (Captain Miller).",
+        "out_of_scope": [
+          "lifeboats"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "We rented (A) a small villa in (B) the Crete for two weeks and (C) explored nearby (D) olive groves.",
+        "options": [
+          "A. a small villa in",
+          "B. the Crete",
+          "C. explored nearby",
+          "D. olive groves"
+        ],
+        "answer": "B. the Crete -> Crete",
+        "explanation": "Không dùng 'the' trước tên một hòn đảo đơn lẻ (Crete).",
+        "out_of_scope": [
+          "olive",
+          "groves"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Water from (A) the Lake Michigan supplies (B) millions of residents in (C) Chicago and neighbouring (D) towns.",
+        "options": [
+          "A. the Lake Michigan",
+          "B. millions of residents in",
+          "C. Chicago and neighbouring",
+          "D. towns"
+        ],
+        "answer": "A. the Lake Michigan -> Lake Michigan",
+        "explanation": "Không dùng 'the' trước tên hồ (Lake Michigan).",
+        "out_of_scope": [
+          "residents",
+          "neighbouring"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 78,
+    "title": "Names with and without the 2",
+    "focus": "Unit 78 tiếp tục hướng dẫn cách dùng 'the' với tên đường phố, công viên, nhà ga, sân bay, tòa nhà nổi tiếng, cửa hàng, báo chí, tổ chức và công ty. | Không dùng '`the`' với tên đường phố, đại lộ, quảng trường, công viên (`Union Street`, `Fifth Avenue`, `Hyde Park`, `Times Square`) và các công trình gồm 'tên riêng + danh từ' (`Manchester Airport`, `Harvard University`, `Victoria Station`, `Buckingham Palace` — khác với `the Royal Palace` vì `Royal` là tính từ). => Street / Avenue / Park / Square & Proper Name + Airport/Station/University/Palace (không 'the') | Dùng '`the`' với tên phần lớn khách sạn, nhà hát, rạp phim, bảo tàng và các tòa nhà, công trình nổi tiếng (`the Sheraton`, `the Palace Theatre`, `the Guggenheim`, `the Eiffel Tower`, `the White House`, `the Kremlin`). => the + hotel / theatre / cinema / museum / famous building | Các tên gọi có chứa giới từ '`of`' thường dùng '`the`",
+    "other_questions_in_unit": [
+      "Tourists often take photos in front of ______ (Eiffel Tower / the Eiffel Tower) at sunset.",
+      "Which of the following is correct?",
+      "We are flying to Singapore with ______ next Tuesday.",
+      "I bought this winter coat at ______ during their end-of-season sale.",
+      "We stayed at (A) Hilton Hotel near (B) Central Park during our (C) three-day trip to (D) New York.",
+      "My grandmother used to buy (A) the Times every morning from (B) the newsagent opposite (C) the King's Cross Station.",
+      "She has always wanted to see (A) Great Wall of China and (B) explore (C) the Forbidden City in (D) Beijing.",
+      "My cousin works as a software engineer for ______ (Google / the Google) in Dublin.",
+      "Our train departs from ______ (Paddington Station / the Paddington Station) at 8:15 a.m.",
+      "She won a scholarship to study economics at ______ (University of Toronto / the University of Toronto).",
+      "The tour bus stopped outside ______ so everyone could take photos of the famous building.",
+      "They reserved tickets to see (A) a musical at (B) Palace Theatre in (C) London's West End (D) this Friday.",
+      "She graduated from (A) the Stanford University with (B) a degree in (C) computer science three years (D) ago.",
+      "We are flying with (A) the Lufthansa from (B) Frankfurt Airport to (C) Rome early (D) tomorrow morning."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My brother-in-law works for ______ (Toyota / the Toyota) at their assembly plant.",
+        "answer": "Toyota",
+        "explanation": "Tên công ty ('Toyota') không dùng 'the'.",
+        "out_of_scope": [
+          "assembly"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Our office is located on ______ (Oxford Street / the Oxford Street), right above a bookshop.",
+        "answer": "Oxford Street",
+        "explanation": "Tên đường phố ('Oxford Street') không dùng 'the'.",
+        "out_of_scope": [
+          "located"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Did you watch the documentary about marine life on ______ last night?",
+        "options": [
+          "A. BBC",
+          "B. the BBC",
+          "C. a BBC",
+          "D. BBC's"
+        ],
+        "answer": "B. the BBC",
+        "explanation": "Tên tổ chức, đài phát thanh/truyền hình lớn như 'the BBC' dùng 'the'.",
+        "out_of_scope": [
+          "marine"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "We spent the whole afternoon admiring ancient sculptures at ______ (British Museum / the British Museum).",
+        "answer": "the British Museum",
+        "explanation": "Tên phần lớn các bảo tàng dùng 'the' (the British Museum).",
+        "out_of_scope": [
+          "ancient"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "I usually read ______ (Guardian / the Guardian) on my tablet while commuting to work.",
+        "answer": "the Guardian",
+        "explanation": "Tên hầu hết các tờ báo đều dùng 'the' (the Guardian).",
+        "out_of_scope": [
+          "commuting"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "There is a cosy Italian bakery on ______ (Baker Street / the Baker Street) near the corner.",
+        "answer": "Baker Street",
+        "explanation": "Không dùng 'the' trước tên đường phố (Baker Street).",
+        "out_of_scope": [
+          "cosy"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "We booked a conference room at ______ (Marriott Hotel / the Marriott Hotel) for the annual seminar.",
+        "answer": "the Marriott Hotel",
+        "explanation": "Tên phần lớn khách sạn dùng 'the' (the Marriott Hotel).",
+        "out_of_scope": [
+          "conference"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically correct?",
+        "options": [
+          "A. Let's meet near the Times Square at seven.",
+          "B. He flew into the Heathrow Airport last night.",
+          "C. We walked past Buckingham Palace on our way to the park.",
+          "D. She bought a new handbag at the Macy's."
+        ],
+        "answer": "C. We walked past Buckingham Palace on our way to the park.",
+        "explanation": "Không dùng 'the' với quảng trường (Times Square), sân bay (Heathrow Airport), cung điện có tên riêng (Buckingham Palace) và cửa hàng mang tên người có -'s (Macy's).",
+        "out_of_scope": [
+          "macy"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The wedding ceremony will take place at ______ on Sunday afternoon.",
+        "options": [
+          "A. the St Paul's Cathedral",
+          "B. St Paul's Cathedral",
+          "C. a St Paul's Cathedral",
+          "D. Cathedral of St Paul's"
+        ],
+        "answer": "B. St Paul's Cathedral",
+        "explanation": "Không dùng 'the' với tên nhà thờ, thánh đường đặt theo tên thánh (St Paul's Cathedral).",
+        "out_of_scope": [
+          "paul"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Members of ______ voted to introduce new environmental standards across member states.",
+        "options": [
+          "A. European Parliament",
+          "B. the European Parliament",
+          "C. a European Parliament",
+          "D. Parliament European"
+        ],
+        "answer": "B. the European Parliament",
+        "explanation": "Dùng 'the' trước tên nhiều tổ chức quốc tế và cơ quan (the European Parliament).",
+        "out_of_scope": [
+          "standards"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "We went for a morning jog in ______ before having breakfast.",
+        "options": [
+          "A. the Hyde Park",
+          "B. a Hyde Park",
+          "C. Hyde Park",
+          "D. Park Hyde"
+        ],
+        "answer": "C. Hyde Park",
+        "explanation": "Không dùng 'the' trước tên công viên (Hyde Park).",
+        "out_of_scope": [
+          "jog"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "My father has banked with ______ for more than twenty years.",
+        "options": [
+          "A. the Barclays",
+          "B. a Barclays",
+          "C. Barclays",
+          "D. Barclay's the"
+        ],
+        "answer": "C. Barclays",
+        "explanation": "Không dùng 'the' với tên ngân hàng/cửa hàng đặt theo tên người tận cùng bằng -s hoặc -'s (Barclays).",
+        "out_of_scope": [
+          "barclay"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Every morning, commuters line up outside (A) the McDonald's near (B) Union Street to grab (C) a quick cup of (D) coffee.",
+        "options": [
+          "A. the McDonald's",
+          "B. Union Street to grab",
+          "C. a quick cup of",
+          "D. coffee"
+        ],
+        "answer": "A. the McDonald's -> McDonald's",
+        "explanation": "Không dùng 'the' trước tên nhà hàng/cửa hàng có dạng sở hữu -'s (McDonald's).",
+        "out_of_scope": [
+          "mcdonald"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "During our trip to Washington, we took (A) a guided tour of (B) White House and visited (C) the Lincoln Memorial (D) nearby.",
+        "options": [
+          "A. a guided tour of",
+          "B. White House",
+          "C. the Lincoln Memorial",
+          "D. nearby"
+        ],
+        "answer": "B. White House -> the White House",
+        "explanation": "Các tòa nhà nổi tiếng có tính từ đứng trước như White House dùng 'the' (the White House).",
+        "out_of_scope": [
+          "guided"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The exhibition is being held at (A) Royal Academy of Arts on (B) Piccadilly until (C) the end of (D) November.",
+        "options": [
+          "A. Royal Academy of Arts",
+          "B. Piccadilly until",
+          "C. the end of",
+          "D. November"
+        ],
+        "answer": "A. Royal Academy of Arts -> the Royal Academy of Arts",
+        "explanation": "Tên gọi có 'of' và tính từ 'Royal' đứng trước phải dùng 'the' (the Royal Academy of Arts).",
+        "out_of_scope": [
+          "exhibition"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "He read an article in (A) New York Times about (B) the restoration of (C) historic bridges in (D) Prague.",
+        "options": [
+          "A. New York Times",
+          "B. the restoration of",
+          "C. historic bridges in",
+          "D. Prague"
+        ],
+        "answer": "A. New York Times -> the New York Times",
+        "explanation": "Tên tờ báo phải dùng 'the' (the New York Times).",
+        "out_of_scope": [
+          "restoration"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 79,
+    "title": "Singular and plural",
+    "focus": "Unit 79 làm rõ sự hòa hợp giữa chủ ngữ và động từ với các danh từ luôn ở số nhiều, danh từ tận cùng bằng -ics, danh từ tập hợp, 'police', 'people' và các cụm chỉ tiền bạc, thời gian, khoảng cách. | Một số đồ vật gồm hai phần đối xứng luôn ở dạng số nhiều và đi với động từ số nhiều (`trousers`, `jeans`, `shorts`, `pyjamas`, `glasses`, `binoculars`, `scissors`). Để đếm từng chiếc, ta dùng '`a pair of` + danh từ'. => trousers / glasses / scissors + V (số nhiều) | a pair of + N + V (số ít) | Một số danh từ tận cùng bằng `-ics` (`athletics`, `gymnastics`, `economics`, `politics`, `physics`, `electronics`, `maths`) và '`news`' luôn dùng như danh từ số ít. Riêng '`means`', '`series`', '`species`' có hình thức giống nhau cho cả số ít và số nhiều. => news / physics / economics + V (số ít) | a/many + means / series / species | Các danh từ tập hợp chỉ nhóm người (`audience`, `committee`, `company`,",
+    "other_questions_in_unit": [
+      "Ten years ______ (is / are) a long time to wait for a bridge to be built.",
+      "Subway trains are ______ fast and reliable means of public transport.",
+      "Look at (A) those dark jeans in the shop window; (B) it would look (C) great with (D) your white jacket.",
+      "There (A) was over two hundred (B) people waiting outside (C) the concert hall before (D) the doors opened.",
+      "Where ______ (is / are) the sunglasses I left on the kitchen table?",
+      "Many ______ (person / people) prefer working remotely at least two days a week.",
+      "Two hundred pounds ______ (was / were) stolen from the cash register last night.",
+      "The police ______ asking anyone who saw the silver van to contact the station.",
+      "I'm looking for my ______, because I can't read the small print on this medicine bottle.",
+      "Three hours ______ a long time to sit in a waiting room without any updates.",
+      "I bought (A) a new shorts at (B) the sports shop (C) because my old ones (D) were torn.",
+      "A (A) police were directing (B) traffic around (C) the fallen tree on (D) Oak Avenue.",
+      "The (A) news about the train strike (B) have caused many commuters (C) to work from home (D) today."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The news about the new subway line ______ (was / were) welcomed by commuters.",
+        "answer": "was",
+        "explanation": "'News' là danh từ không đếm được, luôn chia động từ số ít ('was').",
+        "out_of_scope": [
+          "welcomed"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "These scissors ______ (is / are) too blunt to cut thick cardboard.",
+        "answer": "are",
+        "explanation": "'Scissors' là danh từ gồm hai phần đối xứng, luôn ở dạng số nhiều -> chia động từ số nhiều ('are').",
+        "out_of_scope": [
+          "cardboard"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "I need to buy ______ before we go on our camping trip.",
+        "options": [
+          "A. a new binocular",
+          "B. a pair of binoculars",
+          "C. new binocular",
+          "D. one binoculars"
+        ],
+        "answer": "B. a pair of binoculars",
+        "explanation": "'Binoculars' (ống nhòm) luôn ở dạng số nhiều; muốn đếm một chiếc phải dùng 'a pair of binoculars'.",
+        "out_of_scope": [
+          "binocular"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The police ______ investigating how the fire started in the warehouse.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. has",
+          "D. was"
+        ],
+        "answer": "B. are",
+        "explanation": "Danh từ 'police' luôn đi với động từ ở dạng số nhiều ('are').",
+        "out_of_scope": [
+          "warehouse"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "______ my favourite subject when I was in secondary school.",
+        "options": [
+          "A. Physics were",
+          "B. Physic was",
+          "C. Physics was",
+          "D. The physics were"
+        ],
+        "answer": "C. Physics was",
+        "explanation": "Các môn học tận cùng bằng -ics như 'Physics' luôn chia động từ số ít ('was').",
+        "out_of_scope": [
+          "favourite",
+          "physic"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Forty thousand pounds (A) were spent on (B) renovating the old library (C) in the city centre (D) last year.",
+        "options": [
+          "A. were spent",
+          "B. renovating",
+          "C. in the city centre",
+          "D. last year"
+        ],
+        "answer": "A. were spent -> was spent",
+        "explanation": "Khoản tiền 'Forty thousand pounds' được xem là một tổng thể thống nhất nên chia động từ số ít -> 'was spent'.",
+        "out_of_scope": [
+          "renovating"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Physics ______ (is / are) my favourite subject because I enjoy doing lab experiments.",
+        "answer": "is",
+        "explanation": "Các danh từ chỉ môn học tận cùng bằng -ics (physics, maths, economics) luôn chia động từ ở số ít.",
+        "out_of_scope": [
+          "favourite"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Fifty kilometres ______ (is / are) too far to cycle in this scorching heat.",
+        "answer": "is",
+        "explanation": "Khoảng cách (Fifty kilometres) được xem như một tổng thể thống nhất nên chia động từ ở số ít (is).",
+        "out_of_scope": [
+          "kilometres",
+          "cycle",
+          "scorching"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "A new ______ (series / serieses) of documentaries about ocean exploration starts tonight.",
+        "answer": "series",
+        "explanation": "'Series' có hình thức giống nhau ở cả số ít và số nhiều; không bao giờ thêm -es.",
+        "out_of_scope": [
+          "exploration"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Can you lend me ______ (a / a pair of) trousers? Mine got soaked in the rain.",
+        "answer": "a pair of",
+        "explanation": "Với danh từ luôn ở dạng số nhiều như 'trousers', muốn đếm một chiếc phải dùng 'a pair of'.",
+        "out_of_scope": [
+          "soaked"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically correct?",
+        "options": [
+          "A. The news were quite encouraging for small business owners.",
+          "B. Gymnastics require a lot of flexibility and balance.",
+          "C. Several endangered species live in this national park.",
+          "D. I need to buy a new pyjamas for the winter."
+        ],
+        "answer": "C. Several endangered species live in this national park.",
+        "explanation": "'Species' dùng chung cho cả số ít và số nhiều (several species live). 'News' và 'gymnastics' chia số ít; 'pyjamas' không đi với 'a'.",
+        "out_of_scope": [
+          "flexibility",
+          "balance"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The committee ______ unable to agree on a date for the charity concert, so they postponed the vote.",
+        "options": [
+          "A. were",
+          "B. is",
+          "C. was",
+          "D. has"
+        ],
+        "answer": "A. were",
+        "explanation": "Danh từ tập hợp 'committee' đi với 'they' phía sau (nhấn mạnh các thành viên riêng lẻ) nên chia động từ số nhiều (were).",
+        "out_of_scope": [
+          "committee",
+          "charity"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Cycling is ______ of transport that is both cheap and environmentally friendly.",
+        "options": [
+          "A. a mean",
+          "B. a means",
+          "C. means",
+          "D. one mean"
+        ],
+        "answer": "B. a means",
+        "explanation": "'Means' (phương tiện) luôn có -s kể cả ở số ít: 'a means of transport'.",
+        "out_of_scope": [
+          "cheap"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Although (A) politics are not (B) everyone's favourite topic, (C) it affects our (D) daily lives.",
+        "options": [
+          "A. politics are",
+          "B. everyone's favourite topic",
+          "C. it affects our",
+          "D. daily lives"
+        ],
+        "answer": "A. politics are -> politics is",
+        "explanation": "'Politics' là danh từ tận cùng bằng -ics mang nghĩa số ít, phải đi với động từ số ít (is).",
+        "out_of_scope": [
+          "favourite"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Two million dollars (A) are a huge amount (B) of money to spend on (C) renovating a single (D) library.",
+        "options": [
+          "A. are a huge amount",
+          "B. of money to spend on",
+          "C. renovating a single",
+          "D. library"
+        ],
+        "answer": "A. are a huge amount -> is a huge amount",
+        "explanation": "Một khoản tiền (Two million dollars) xem như một tổng thể nên chia động từ số ít (is).",
+        "out_of_scope": [
+          "renovating"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "These (A) binoculars is very (B) powerful; you can (C) clearly see the eagles on (D) that cliff.",
+        "options": [
+          "A. binoculars is",
+          "B. powerful; you can",
+          "C. clearly see the eagles on",
+          "D. that cliff"
+        ],
+        "answer": "A. binoculars is -> binoculars are",
+        "explanation": "'Binoculars' (ống nhòm) gồm hai phần đối xứng, luôn ở dạng số nhiều nên động từ phải là 'are'.",
+        "out_of_scope": [
+          "eagles"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "(A) Athletics have always been (B) popular at our school, especially (C) the 400-metre relay (D) race.",
+        "options": [
+          "A. Athletics have",
+          "B. popular at our school, especially",
+          "C. the 400-metre relay",
+          "D. race"
+        ],
+        "answer": "A. Athletics have -> Athletics has",
+        "explanation": "'Athletics' (môn điền kinh) là danh từ tận cùng bằng -ics dùng như số ít, đi với 'has'.",
+        "out_of_scope": [
+          "especially",
+          "relay"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 80,
+    "title": "Noun + noun (a bus driver / a headache)",
+    "focus": "Unit 80 hướng dẫn cách ghép danh từ (Noun + Noun), chính tả viết liền hay tách rời, phân biệt vật dụng với vật chứa bên trong (a coffee cup vs a cup of coffee) và nguyên tắc giữ dạng số ít cho danh từ đứng trước. | Cấu trúc 'danh từ + danh từ' dùng để ghép thành một khái niệm, trong đó danh từ thứ nhất đóng vai trò bổ nghĩa (như tính từ) cho danh từ thứ hai. Ta cũng có thể dùng dạng '`-ing` + danh từ' hoặc ghép nhiều hơn hai danh từ. => Noun 1 + Noun 2 / V-ing + Noun | Về chính tả, một số danh từ ghép viết dính thành một từ (`headache`, `toothpaste`, `weekend`), số khác viết tách thành hai từ (`car park`, `road sign`). Nếu không chắc chắn, tốt nhất nên viết tách thành hai từ. => One word (headache, toothpaste) / Two words (car park, road sign) | Phân biệt cụm '`noun + noun`' chỉ loại vật dụng (có thể đang rỗng) với cụm '`noun + of + noun`' chỉ vật chứa đầy thứ gì đó bên trong. => a coffe",
+    "other_questions_in_unit": [
+      "My sister is training to become a ______ (drive / bus driver / buses driver).",
+      "We took a ______ (two-week / two-weeks) holiday in Da Nang last summer.",
+      "Can you pass me ______ (a tea cup / a cup of tea)? I'm really thirsty.",
+      "He found ______ lying on the pavement outside the bakery.",
+      "We bought a set of six ______ as a wedding gift for our friends.",
+      "She carried (A) two heavy (B) bags of shoppings up the stairs to (C) her apartment on (D) the fourth floor.",
+      "There was a long ______ (traffic jam / jam of traffic) on the ring road this morning.",
+      "My grandmother gave me a ______ (ten-euro / ten-euros) note to buy an ice cream.",
+      "We had to wait in ______ for twenty minutes before boarding the ferry.",
+      "He was exhausted after ______ in the mountains.",
+      "Could you pick up ______ from the supermarket on your way home?",
+      "I left my umbrella in the ______ on the second floor of the office building.",
+      "She bought (A) a lovely pair of (B) leathers boots at (C) the market yesterday (D) afternoon.",
+      "A (A) shoes shop just opened (B) on the ground floor of (C) our neighbourhood shopping (D) centre."
+    ],
+    "items": [
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "I have a terrible ______ because I stared at my laptop screen all day.",
+        "options": [
+          "A. head ache",
+          "B. headsache",
+          "C. headache",
+          "D. aching head"
+        ],
+        "answer": "C. headache",
+        "explanation": "'Headache' là danh từ ghép viết liền thành một từ.",
+        "out_of_scope": [
+          "headsache"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The new ______ in the city centre makes it much easier to find a spot on weekends.",
+        "options": [
+          "A. cars park",
+          "B. car park",
+          "C. parking car",
+          "D. park of car"
+        ],
+        "answer": "B. car park",
+        "explanation": "Danh từ đứng trước bổ nghĩa giữ dạng số ít -> 'car park'.",
+        "out_of_scope": [
+          "spot"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Our orchard has (A) more than thirty (B) apples trees that (C) produce sweet fruit every (D) autumn.",
+        "options": [
+          "A. more than thirty",
+          "B. apples trees",
+          "C. produce sweet fruit",
+          "D. autumn"
+        ],
+        "answer": "B. apples trees -> apple trees",
+        "explanation": "Danh từ đứng trước bổ nghĩa phải ở dạng số ít ('apple trees').",
+        "out_of_scope": [
+          "orchard"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "It was (A) a four-hours drive from the capital to (B) the coastal village, so we (C) stopped halfway for (D) lunch.",
+        "options": [
+          "A. a four-hours drive",
+          "B. the coastal village",
+          "C. stopped halfway",
+          "D. lunch"
+        ],
+        "answer": "A. a four-hours drive -> a four-hour drive",
+        "explanation": "Cụm số đếm có gạch nối dùng danh từ số ít ('a four-hour drive').",
+        "out_of_scope": [
+          "coastal",
+          "halfway"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "We booked a ______ (five-star / five-stars) hotel overlooking the bay for our parents' anniversary.",
+        "answer": "five-star",
+        "explanation": "Trong cụm danh từ ghép có số đếm và dấu gạch nối bổ nghĩa cho danh từ phía sau, danh từ đứng trước luôn ở dạng số ít (five-star).",
+        "out_of_scope": [
+          "overlooking"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Please put the empty ______ (milk bottle / bottle of milk) in the recycling bin outside.",
+        "answer": "milk bottle",
+        "explanation": "'Milk bottle' chỉ loại chai dùng để đựng sữa (có thể đang rỗng); còn 'bottle of milk' chỉ một chai chứa đầy sữa bên trong.",
+        "out_of_scope": [
+          "empty"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "She works as a ______ (tour guide / tours guide) at the historic quarter in Hoi An.",
+        "answer": "tour guide",
+        "explanation": "Danh từ đứng trước đóng vai trò bổ nghĩa luôn ở dạng số ít (tour guide).",
+        "out_of_scope": [
+          "guide"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "I need to buy a new tube of ______ (toothpaste / teethpaste) before we leave for the trip.",
+        "answer": "toothpaste",
+        "explanation": "Danh từ ghép chỉ kem đánh răng là 'toothpaste' (danh từ đứng trước ở số ít và viết liền).",
+        "out_of_scope": [
+          "teethpaste"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The hikers carried ______ (a bottle of water / a water bottle) each, and they drank all of it before noon.",
+        "answer": "a bottle of water",
+        "explanation": "Vì câu sau nói 'they drank all of it' (họ uống hết chỗ nước đó), nên phải dùng 'a bottle of water' (chai có chứa nước bên trong).",
+        "out_of_scope": [
+          "hikers",
+          "noon"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The company is looking for an experienced ______ to manage its new warehouse.",
+        "options": [
+          "A. logisticses manager",
+          "B. manager of logistic",
+          "C. warehouse manager",
+          "D. warehouses manager"
+        ],
+        "answer": "C. warehouse manager",
+        "explanation": "Cụm 'noun + noun' chuẩn là 'warehouse manager' (danh từ đứng trước ở dạng số ít).",
+        "out_of_scope": [
+          "warehouse",
+          "logisticses",
+          "logistic",
+          "warehouses"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "After the storm, workers had to repair several damaged ______ along the highway.",
+        "options": [
+          "A. roads signs",
+          "B. road signs",
+          "C. road sign",
+          "D. sign of roads"
+        ],
+        "answer": "B. road signs",
+        "explanation": "Danh từ đứng trước (road) giữ ở số ít, chỉ danh từ chính phía sau (signs) chia số nhiều: 'road signs'.",
+        "out_of_scope": [
+          "highway"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "We planted (A) three lemons trees in (B) the backyard so we (C) could have fresh fruit (D) in summer.",
+        "options": [
+          "A. three lemons trees",
+          "B. the backyard so we",
+          "C. could have fresh fruit",
+          "D. in summer"
+        ],
+        "answer": "A. three lemons trees -> three lemon trees",
+        "explanation": "Danh từ đứng trước bổ nghĩa (lemon) luôn giữ ở dạng số ít: 'three lemon trees'.",
+        "out_of_scope": [
+          "backyard"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "They are (A) building a new (B) ten-storeys apartment block near (C) the riverfront in (D) District 2.",
+        "options": [
+          "A. building a new",
+          "B. ten-storeys apartment block",
+          "C. the riverfront in",
+          "D. District 2"
+        ],
+        "answer": "B. ten-storeys apartment block -> ten-storey apartment block",
+        "explanation": "Trong cụm ghép có số đếm và gạch nối (ten-storey), không thêm -s.",
+        "out_of_scope": [
+          "storeys",
+          "riverfront"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The flight from (A) Hanoi to Seoul (B) took nearly (C) four-hour because of (D) strong headwinds.",
+        "options": [
+          "A. Hanoi to Seoul",
+          "B. took nearly",
+          "C. four-hour",
+          "D. strong headwinds"
+        ],
+        "answer": "C. four-hour -> four hours",
+        "explanation": "Khi đứng sau động từ mà không bổ nghĩa trực tiếp cho danh từ phía sau, phải dùng dạng số nhiều bình thường: 'four hours'.",
+        "out_of_scope": [
+          "headwinds"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I always keep (A) an extra (B) car keys in (C) my desk drawer in case I (D) lose my main set.",
+        "options": [
+          "A. an extra",
+          "B. car keys",
+          "C. my desk drawer in case I",
+          "D. lose my main set"
+        ],
+        "answer": "B. car keys -> car key",
+        "explanation": "Có mạo từ 'an extra' (một chiếc dự phòng) nên danh từ chính phải ở số ít: 'car key'.",
+        "out_of_scope": [
+          "extra"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Before the guests arrived, I arranged (A) six empty (B) glasses of wine on (C) the dining table next to (D) the plates.",
+        "options": [
+          "A. six empty",
+          "B. glasses of wine",
+          "C. the dining table next to",
+          "D. the plates"
+        ],
+        "answer": "B. glasses of wine -> wine glasses",
+        "explanation": "Vì có từ 'empty' (rỗng), tức là chỉ loại ly dùng để uống rượu vang chứ chưa có rượu bên trong, nên phải dùng 'wine glasses'.",
+        "out_of_scope": [
+          "guests",
+          "empty"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 81,
+    "title": "-'s (your sister's name) and of ... (the name of the book)",
+    "focus": "Unit 81 giải thích cách dùng sở hữu cách -'s (cho người, động vật, tổ chức, địa điểm, thời gian) và cấu trúc 'of ...' (cho đồ vật, khái niệm trừu tượng hoặc cụm từ dài). | Sở hữu cách `-'s` chủ yếu dùng cho người và động vật, có thể lược bỏ danh từ theo sau nếu ngữ cảnh đã rõ. Tuy nhiên, không dùng `-'s` sau một cụm danh từ quá dài; khi đó dùng '`of ...`'. => Person/Animal + 's (+ Noun) ≠ the + Noun + of + long phrase | Quy tắc viết dấu nháy: danh từ số ít dùng `-'s` (`my sister's room`); danh từ số nhiều có `-s` chỉ thêm dấu nháy `'` (`my sisters' room`); danh từ số nhiều bất quy tắc không có `-s` dùng `-'s` (`children's books`). Nếu hai người cùng sở hữu chung một thứ, chỉ thêm `-'s` vào tên người cuối. => singular's | plurals' | irregular plural's | A and B's | Với đồ vật, sự việc hoặc khái niệm trừu tượng, thường dùng cấu trúc '`of ...`' (`the name of the book`, `the top of the hill`",
+    "other_questions_in_unit": [
+      "We didn't have time to see ______ (the film's end / the end of the film) because we had to catch the last bus.",
+      "I'm taking ______ (two week's / two weeks') leave in December to visit my family.",
+      "The ______ changing room is on the left side of the swimming pool.",
+      "That's ______ parked near the main gate.",
+      "I bumped into ______ at the supermarket yesterday.",
+      "I left my laptop on (A) the desk's corner, right next to (B) my colleague's (C) coffee mug and (D) notebook.",
+      "My (A) sisters' bedroom is much larger than (B) mine, even though (C) she is (D) three years younger.",
+      "Have you read ______ (today's newspaper / the newspaper of today)? There is a story about our school.",
+      "The hotel is only ______ (five minute's / five minutes') walk from the sandy beach.",
+      "I couldn't attend ______ because my flight from Da Nang was delayed.",
+      "Can you tell me ______?",
+      "Whose bikes are these? — One is Tom's, and the other is ______.",
+      "Don't forget to check (A) the car's tyres before (B) we set off on (C) our long drive to (D) the coast.",
+      "The (A) womens' basketball team won (B) the regional championship for (C) the third year in (D) a row.",
+      "Did you see (A) the woman who sits next to me's (B) new leather handbag (C) on the table (D) earlier?",
+      "Both (A) Ann and Mark's passports (B) are kept in (C) the hotel safe while they are (D) out sightseeing.",
+      "I left my jacket at (A) the doctor when I went for (B) my annual check-up (C) yesterday (D) morning."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My ______ (parents' / parent's) anniversary is next Sunday, so my brothers and I are cooking dinner for them.",
+        "answer": "parents'",
+        "explanation": "'Parents' là danh từ số nhiều có -s nên chỉ thêm dấu nháy ở cuối ('parents'').",
+        "out_of_scope": [
+          "parent"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Have you seen the agenda for ______?",
+        "options": [
+          "A. tomorrow meeting",
+          "B. the meeting of tomorrow",
+          "C. tomorrow's meeting",
+          "D. tomorrows' meeting"
+        ],
+        "answer": "C. tomorrow's meeting",
+        "explanation": "Dùng -'s với từ chỉ thời gian ('tomorrow's meeting').",
+        "out_of_scope": [
+          "agenda"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "After (A) a twenty minute's drive along (B) the coast, we finally reached (C) the lighthouse at (D) the tip of the island.",
+        "options": [
+          "A. a twenty minute's drive",
+          "B. the coast",
+          "C. the lighthouse",
+          "D. the tip of the island"
+        ],
+        "answer": "A. a twenty minute's drive -> a twenty minutes' drive",
+        "explanation": "Với khoảng thời gian số nhiều ('twenty minutes'), dấu nháy đặt sau chữ -s ('twenty minutes' drive' hoặc 'a twenty-minute drive').",
+        "out_of_scope": [
+          "lighthouse"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The hikers finally reached ______ (the mountain's top / the top of the mountain) just before noon.",
+        "answer": "the top of the mountain",
+        "explanation": "Với đồ vật, địa điểm hoặc vị trí như 'top, bottom, front, back', thường dùng cấu trúc 'of ...' (the top of the mountain).",
+        "out_of_scope": [
+          "hikers",
+          "noon"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "We are staying at ______ (my aunt's / my aunt) for the weekend while our flat is being painted.",
+        "answer": "my aunt's",
+        "explanation": "Có thể lược bỏ danh từ 'house/flat' sau sở hữu cách -'s khi ngữ cảnh đã rõ (at my aunt's = tại nhà dì tôi).",
+        "out_of_scope": [
+          "painted"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "All the ______ (children's / childrens') paintings were displayed along the school corridor.",
+        "answer": "children's",
+        "explanation": "Danh từ số nhiều bất quy tắc không tận cùng bằng -s (children) thêm -'s để tạo sở hữu cách: 'children's'.",
+        "out_of_scope": [
+          "corridor"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Do you remember ______ (the book's title / the title of the book) that Minh recommended?",
+        "answer": "the title of the book",
+        "explanation": "Với đồ vật (the book), dùng cấu trúc 'of ...' (the title of the book).",
+        "out_of_scope": [
+          "title"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "______ (Linh and Tuan's / Linh's and Tuan's) wedding reception will be held in a riverside garden.",
+        "answer": "Linh and Tuan's",
+        "explanation": "Khi hai người cùng sở hữu chung một sự kiện/đồ vật (một tiệc cưới chung), chỉ thêm -'s vào tên người cuối.",
+        "out_of_scope": [
+          "riverside"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "My ______ house is in a quiet village near Ninh Binh.",
+        "options": [
+          "A. grandparents's",
+          "B. grandparent's",
+          "C. grandparents'",
+          "D. grandparents"
+        ],
+        "answer": "C. grandparents'",
+        "explanation": "Danh từ số nhiều tận cùng bằng -s (grandparents = ông bà) chỉ thêm dấu nháy ' ở cuối: 'grandparents''.",
+        "out_of_scope": [
+          "grandparent"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "She is going to ______ this afternoon to have her hair trimmed.",
+        "options": [
+          "A. the hairdresser",
+          "B. the hairdresser's",
+          "C. hairdresser",
+          "D. the hairdressers"
+        ],
+        "answer": "B. the hairdresser's",
+        "explanation": "Chỉ tiệm làm tóc (lược bỏ 'shop/salon'), dùng sở hữu cách 'the hairdresser's'.",
+        "out_of_scope": [
+          "trimmed"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "We noticed a small scratch on ______ when we unpacked the box.",
+        "options": [
+          "A. the door's back",
+          "B. the back of the door",
+          "C. the door back",
+          "D. door's back"
+        ],
+        "answer": "B. the back of the door",
+        "explanation": "Với bộ phận của đồ vật (the back, the front...), dùng cấu trúc 'of ...': 'the back of the door'.",
+        "out_of_scope": [
+          "scratch"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "I'm exhausted after (A) a two week's training course in (B) project management at (C) our head office (D) downtown.",
+        "options": [
+          "A. a two week's training course",
+          "B. project management at",
+          "C. our head office",
+          "D. downtown"
+        ],
+        "answer": "A. a two week's training course -> a two weeks' training course",
+        "explanation": "'Two weeks' là số nhiều tận cùng bằng -s nên dấu nháy đặt sau chữ s: 'two weeks''.",
+        "out_of_scope": [
+          "project",
+          "downtown"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The (A) building's entrance was decorated with (B) colourful lanterns to welcome (C) the guests for (D) Lunar New Year.",
+        "options": [
+          "A. building's entrance",
+          "B. colourful lanterns to welcome",
+          "C. the guests for",
+          "D. Lunar New Year"
+        ],
+        "answer": "A. building's entrance -> entrance of the building",
+        "explanation": "Với đồ vật/tòa nhà, dùng cấu trúc 'of ...' (the entrance of the building) tự nhiên và chuẩn mực hơn.",
+        "out_of_scope": [
+          "decorated",
+          "lanterns",
+          "welcome",
+          "guests"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 82,
+    "title": "myself/yourself/themselves etc.",
+    "focus": "Unit 82 trình bày cách dùng đại từ phản thân (myself, yourself, themselves...) khi chủ ngữ và tân ngữ là cùng một đối tượng, các động từ không đi kèm đại từ phản thân, phân biệt với 'each other', và cách dùng để nhấn mạnh. | Đại từ phản thân (`myself`, `yourself`, `himself`, `herself`, `itself`, `ourselves`, `yourselves`, `themselves`) được dùng làm tân ngữ khi chủ ngữ và tân ngữ chỉ cùng một người hoặc vật. => Subject + Verb (+ prep) + reflexive pronoun (cùng đối tượng với Subject) | Không dùng đại từ phản thân sau các động từ `feel`, `relax`, `concentrate`, `meet`. Thông thường cũng không dùng sau `wash`, `shave`, `dress` (dùng động từ không hoặc dùng '`get dressed`'). => feel / relax / concentrate / meet / wash / shave / dress (không thêm -self) | Phân biệt đại từ phản thân (`-selves`: mỗi người tự làm với chính mình) với '`each other` / `one another`' (làm qua lại lẫn nhau giữa hai h",
+    "other_questions_in_unit": [
+      "My brother and his wife built that wooden bookshelf ______ (themselves / each other) last weekend.",
+      "Why don't you sit down and try to ______ (relax / relax yourself) for a few minutes?",
+      "Lan and Hoa always send ______ (themselves / each other) postcards whenever they travel abroad.",
+      "I'm afraid I can't help you move the sofa, so you'll have to lift it ______.",
+      "Let's ______ outside the science museum at ten o'clock tomorrow.",
+      "The cat spent twenty minutes cleaning ______ in the sunny garden.",
+      "Did you ______ well after taking that herbal tea?",
+      "Even though they live in (A) different cities, the cousins (B) call (C) themselves every Sunday to (D) catch up.",
+      "Be careful when you take the tray out of the oven, or you'll burn ______ (you / yourself).",
+      "My sister and I haven't seen ______ (ourselves / each other) since she moved to Melbourne.",
+      "I need to ______ (shave / shave myself) quickly before the Zoom call starts.",
+      "Please ______ (concentrate / concentrate yourself) on the road instead of checking your messages.",
+      "I'm not going to pay a mechanic to fix the bike; I'll repair it ______.",
+      "After the long hike, we (A) washed (B) ourselves, changed into dry clothes, and (C) relaxed (D) ourselves by the fire.",
+      "I woke up late this morning, so I had to (A) dress (B) myself in (C) less than five (D) minutes.",
+      "Let's (A) meet (B) ourselves at the café opposite (C) the library around (D) three o'clock."
+    ],
+    "items": [
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Turn off the notifications on your phone (A) if you want to (B) concentrate (C) yourself on (D) finishing the report.",
+        "options": [
+          "A. if you want",
+          "B. concentrate",
+          "C. yourself",
+          "D. finishing the report"
+        ],
+        "answer": "C. yourself -> (bỏ yourself)",
+        "explanation": "Động từ 'concentrate' không dùng với đại từ phản thân -> chỉ cần 'concentrate on'.",
+        "out_of_scope": [
+          "finishing"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Boys and girls, please (A) help (B) yourself to some (C) fresh fruit and (D) lemonade on the table.",
+        "options": [
+          "A. help",
+          "B. yourself",
+          "C. fresh fruit",
+          "D. lemonade"
+        ],
+        "answer": "B. yourself -> yourselves",
+        "explanation": "Đối tượng được gọi là 'Boys and girls' (số nhiều) nên đại từ phản thân phải là 'yourselves'.",
+        "out_of_scope": [
+          "boys",
+          "girls",
+          "lemonade"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The director ______ (himself / him) called to congratulate our team on the successful launch.",
+        "answer": "himself",
+        "explanation": "Dùng đại từ phản thân 'himself' để nhấn mạnh chính người đó (đích thân giám đốc) đã gọi điện.",
+        "out_of_scope": [
+          "congratulate"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Did you all enjoy ______ (yourself / yourselves) at the outdoor jazz festival last night?",
+        "answer": "yourselves",
+        "explanation": "Chủ ngữ là 'you all' (số nhiều) nên đại từ phản thân phải ở dạng số nhiều 'yourselves'.",
+        "out_of_scope": [
+          "outdoor"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "He accidentally locked ______ (him / himself) out of his apartment while taking out the rubbish.",
+        "answer": "himself",
+        "explanation": "Chủ ngữ (he) và tân ngữ là cùng một người, nên dùng đại từ phản thân 'himself'.",
+        "out_of_scope": [
+          "accidentally"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The little bird looked at ______ in the bathroom mirror and started chirping.",
+        "options": [
+          "A. it",
+          "B. itself",
+          "C. himself",
+          "D. themselves"
+        ],
+        "answer": "B. itself",
+        "explanation": "Chủ ngữ là 'the little bird' (vật/động vật số ít) nên đại từ phản thân là 'itself'.",
+        "out_of_scope": [
+          "chirping"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "We had a great time at the reunion; we really enjoyed ______.",
+        "options": [
+          "A. us",
+          "B. each other",
+          "C. ourselves",
+          "D. ourself"
+        ],
+        "answer": "C. ourselves",
+        "explanation": "Cụm cố định 'enjoy oneself' (tận hưởng, vui vẻ); chủ ngữ là 'we' nên dùng 'ourselves'.",
+        "out_of_scope": [
+          "reunion",
+          "ourself"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Even though they were rivals on the pitch, the two players respected ______.",
+        "options": [
+          "A. themselves",
+          "B. each other",
+          "C. themself",
+          "D. ourselves"
+        ],
+        "answer": "B. each other",
+        "explanation": "Tôn trọng lẫn nhau (hai chiều giữa hai cầu thủ) dùng 'each other'.",
+        "out_of_scope": [
+          "rivals",
+          "themself"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The children were told to ______ while the teacher stepped out of the classroom.",
+        "options": [
+          "A. behave",
+          "B. behave them",
+          "C. behave each other",
+          "D. behave theirself"
+        ],
+        "answer": "A. behave",
+        "explanation": "Động từ 'behave' (cư xử đúng mực) thường đứng một mình không cần đại từ phản thân (hoặc 'behave themselves', không có 'theirself' hay 'behave them').",
+        "out_of_scope": [
+          "stepped",
+          "classroom",
+          "theirself"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "She blamed ______ for missing the early train, even though the alarm clock didn't ring.",
+        "options": [
+          "A. her",
+          "B. herself",
+          "C. sheself",
+          "D. himself"
+        ],
+        "answer": "B. herself",
+        "explanation": "Chủ ngữ (she) tự trách chính mình nên dùng đại từ phản thân 'herself'.",
+        "out_of_scope": [
+          "sheself"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "My grandfather (A) taught (B) him how to play (C) chess by reading (D) old library books.",
+        "options": [
+          "A. taught",
+          "B. him",
+          "C. chess by reading",
+          "D. old library books"
+        ],
+        "answer": "B. him -> himself",
+        "explanation": "Ông tự dạy chính mình chơi cờ, nên tân ngữ phải là đại từ phản thân 'himself'.",
+        "out_of_scope": [
+          "chess"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The two neighbours (A) argued loudly last week, and now they (B) aren't speaking to (C) themselves at (D) all.",
+        "options": [
+          "A. argued loudly last week",
+          "B. aren't speaking to",
+          "C. themselves",
+          "D. all"
+        ],
+        "answer": "C. themselves -> each other",
+        "explanation": "Hai người không nói chuyện với nhau (tương tác hai chiều), phải dùng 'each other' thay cho 'themselves'.",
+        "out_of_scope": [
+          "neighbours"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "They built the (A) wooden cabin in the mountains (B) all by (C) themself without hiring (D) a contractor.",
+        "options": [
+          "A. wooden cabin in the mountains",
+          "B. all by",
+          "C. themself",
+          "D. a contractor"
+        ],
+        "answer": "C. themself -> themselves",
+        "explanation": "Đại từ phản thân của 'they' là 'themselves', không phải 'themself'.",
+        "out_of_scope": [
+          "themself",
+          "contractor"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The guests (A) served (B) them from the buffet table while (C) the band played (D) soft jazz.",
+        "options": [
+          "A. served",
+          "B. them",
+          "C. the band played",
+          "D. soft jazz"
+        ],
+        "answer": "B. them -> themselves",
+        "explanation": "Khách tự phục vụ chính mình tại tiệc buffet nên phải dùng đại từ phản thân 'themselves'.",
+        "out_of_scope": [
+          "guests"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 83,
+    "title": "a friend of mine  my own house  on my own / by myself",
+    "focus": "Unit 83 hướng dẫn cấu trúc sở hữu kép (a friend of mine), cách dùng 'own' để nhấn mạnh quyền sở hữu riêng hoặc tự làm, và hai cụm tương đương 'on my own' và 'by myself'. | Cấu trúc sở hữu kép dùng để nói 'một trong những ... của ai đó': dùng đại từ sở hữu (`mine`, `yours`, `his`, `hers`, `ours`, `theirs`) hoặc danh từ có `-'s` đứng sau '`of`'. Không dùng đại từ tân ngữ (`me`, `him`, `them`). => a/an/some/that + noun + of + mine/yours/his/hers/ours/theirs / Name's | Dùng '`my/your/his/... own` + danh từ' (luôn có tính từ sở hữu đứng trước, không dùng '`an own ...`') hoặc '`a` + danh từ + `of my own`' để nhấn mạnh thứ thuộc quyền sở hữu riêng, không dùng chung hoặc đi thuê/mượn. => possessive adj + own + noun | a/an + noun + of + possessive adj + own | Dùng '`own`' để nhấn mạnh việc tự mình làm điều gì đó cho bản thân thay vì nhờ người khác làm hộ. => verb + possessive adj + own + noun | H",
+    "other_questions_in_unit": [
+      "I bumped into an old classmate of ______ (me / mine) at the train station.",
+      "Are you going to the concert ______ (by / on) your own, or is someone coming with you?",
+      "Don't worry about me; I can carry this suitcase upstairs ______.",
+      "When they moved to a bigger house, each child finally got ______.",
+      "We are reading a novel written by ______.",
+      "He has always dreamed of (A) starting (B) an own café near (C) the university campus in (D) Hue.",
+      "We borrowed the camping tent from a cousin of ______ (our / ours).",
+      "After graduating, he hopes to open ______ (his own / an own) architecture studio.",
+      "Don't copy my notes; you should write ______ (your own / you own) summary.",
+      "Have you met that tall friend of ______ (their / theirs) who plays professional basketball?",
+      "I'm reading a collection of short stories written by ______.",
+      "Now that she works from home, she really needs ______.",
+      "The elderly man lives ______ in a cottage by the lake, though his daughter visits every weekend.",
+      "Are you sure you can carry those heavy boxes up the stairs ______?",
+      "Yesterday afternoon, I ran into (A) an old classmate of (B) him while waiting for (C) the bus near (D) the park.",
+      "Even though he is only ten, he (A) always insists on (B) packing his suitcase (C) by his own before (D) a trip.",
+      "She has (A) saved enough money to buy (B) an own apartment in (C) the suburbs next (D) spring.",
+      "Some (A) friends of (B) my are planning a (C) cycling trip along (D) the central coast."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "My grandfather still repairs ______ (his own / an own) bicycles in his workshop.",
+        "answer": "his own",
+        "explanation": "Trước 'own' phải dùng tính từ sở hữu ('his own'), không dùng 'a/an'.",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "That leather jacket belongs to ______.",
+        "options": [
+          "A. a friend of Tom",
+          "B. a friend of Tom's",
+          "C. a Tom's friend",
+          "D. friend of Toms'"
+        ],
+        "answer": "B. a friend of Tom's",
+        "explanation": "Sở hữu kép với tên riêng phải thêm -'s ở cuối ('a friend of Tom's').",
+        "out_of_scope": [
+          "toms"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "She felt nervous at first (A) because she had never (B) lived (C) by her own in (D) a foreign country.",
+        "options": [
+          "A. because she had never",
+          "B. lived",
+          "C. by her own",
+          "D. a foreign country"
+        ],
+        "answer": "C. by her own -> on her own",
+        "explanation": "Cụm cố định là 'on her own' hoặc 'by herself', không nói 'by her own'.",
+        "out_of_scope": [
+          "foreign"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Yesterday evening, (A) a neighbour of (B) us brought over (C) a basket of fresh mangoes (D) from her garden.",
+        "options": [
+          "A. a neighbour of",
+          "B. us",
+          "C. a basket of",
+          "D. from her garden"
+        ],
+        "answer": "B. us -> ours",
+        "explanation": "Sau 'of' trong cấu trúc sở hữu kép phải dùng đại từ sở hữu 'ours', không dùng đại từ tân ngữ 'us'.",
+        "out_of_scope": [
+          "neighbour",
+          "mangoes"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "She prefers travelling ______ (on / by) her own because she can change her schedule anytime.",
+        "answer": "on",
+        "explanation": "Cụm cố định mang nghĩa 'một mình' là 'on one's own' (không dùng 'by her own').",
+        "out_of_scope": [
+          "schedule",
+          "anytime"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Nobody helped me assemble this wardrobe; I put it together all by ______ (myself / my own).",
+        "answer": "myself",
+        "explanation": "Cụm cố định mang nghĩa 'tự mình làm, không ai giúp' là 'by myself' (hoặc 'on my own').",
+        "out_of_scope": [
+          "assemble"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "That blue hatchback belongs to a colleague of ______ (Minh / Minh's).",
+        "answer": "Minh's",
+        "explanation": "Cấu trúc sở hữu kép với tên riêng phải có -'s đứng sau 'of': 'a colleague of Minh's'.",
+        "out_of_scope": [
+          "hatchback"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "We decided to grow ______ instead of buying herbs at the supermarket.",
+        "options": [
+          "A. our own vegetables",
+          "B. us own vegetables",
+          "C. own our vegetables",
+          "D. the own vegetables"
+        ],
+        "answer": "A. our own vegetables",
+        "explanation": "Cấu trúc 'tính từ sở hữu + own + danh từ' (our own vegetables).",
+        "out_of_scope": [
+          "decided",
+          "herbs"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "That's ______ parked outside the post office.",
+        "options": [
+          "A. a neighbour of Sara",
+          "B. a neighbour of Sara's",
+          "C. a Sara's neighbour",
+          "D. neighbour of hers Sara"
+        ],
+        "answer": "B. a neighbour of Sara's",
+        "explanation": "Cấu trúc sở hữu kép với tên riêng dùng -'s: 'a neighbour of Sara's'.",
+        "out_of_scope": [
+          "neighbour"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "We are going to (A) stay at (B) a relative of (C) Anna house during (D) the music festival.",
+        "options": [
+          "A. stay at",
+          "B. a relative of",
+          "C. Anna",
+          "D. the music festival"
+        ],
+        "answer": "C. Anna -> Anna's",
+        "explanation": "Trong cấu trúc sở hữu kép với tên người, phải thêm -'s: 'a relative of Anna's' (và lưu ý 'at a relative of Anna's house' hoặc 'at the house of a relative of Anna's').",
+        "out_of_scope": [
+          "relative"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "My brother didn't want any help; he (A) painted the whole (B) living room (C) on himself in (D) two days.",
+        "options": [
+          "A. painted the whole",
+          "B. living room",
+          "C. on himself",
+          "D. two days"
+        ],
+        "answer": "C. on himself -> by himself / on his own",
+        "explanation": "Không dùng 'on himself'; phải dùng 'by himself' hoặc 'on his own'.",
+        "out_of_scope": [
+          "painted"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "They decided to (A) bake (B) them own wedding cake using (C) a recipe from (D) their grandmother.",
+        "options": [
+          "A. bake",
+          "B. them own wedding cake",
+          "C. a recipe from",
+          "D. their grandmother"
+        ],
+        "answer": "B. them own wedding cake -> their own wedding cake",
+        "explanation": "Trước 'own' phải dùng tính từ sở hữu 'their', không dùng đại từ tân ngữ 'them'.",
+        "out_of_scope": [
+          "decided"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 84,
+    "title": "there ... and it ...",
+    "focus": "Unit 84 phân biệt cách dùng 'there' (giới thiệu sự tồn tại lần đầu, kết hợp nhiều thì/động từ khuyết thiếu) và 'it' (chỉ lại đối tượng đã biết, làm chủ ngữ giả, nói về thời tiết, thời gian, khoảng cách). | Dùng '`there`' để giới thiệu sự tồn tại của một người, vật hoặc sự việc lần đầu tiên được nhắc đến; dùng '`it`' để nhắc lại sự vật/địa điểm/tình huống cụ thể đã được biết trước đó. Lưu ý '`there`' còn có nghĩa trạng từ chỉ nơi chốn ('ở đó'). => There + be + noun (mới) | It + be + ... (đã biết) | '`There`' có thể kết hợp với nhiều thì và động từ khuyết thiếu hoặc cụm động từ: `there will be`, `there must/might be`, `there must/should/would have been`, `there is sure/bound/going/likely/supposed to be`, `there used to be`. => There + modal/auxiliary + be (+ noun) | There + is/are + likely/sure/bound/going to be | Dùng '`It`' làm chủ ngữ giả ở đầu câu khi nhận xét về một hành động (`It's +",
+    "other_questions_in_unit": [
+      "______ (There / It) was a sudden power cut during the thunderstorm.",
+      "Look at those dark clouds. ______ a heavy downpour very soon.",
+      "______ a pity that you couldn't join us for the farewell dinner.",
+      "______ (There / It) isn't any milk left in the fridge; could you buy a carton?",
+      "______ (There / It) took us nearly two hours to get through airport security.",
+      "You should leave earlier; ______ (there's / it's) likely to be heavy traffic on the bridge.",
+      "I wanted to take photos of the valley, but ______ (there / it) was too foggy to see anything.",
+      "We couldn't sleep well because ______ (there / it) was a strong wind rattling the windows all night.",
+      "______ (There / It) used to be an old cinema on this corner, didn't there?",
+      "______ essential to back up your important files before updating the operating system.",
+      "The stadium is completely sold out, so ______ thousands of fans waiting outside.",
+      "Waiter, ______ a mistake on our bill — we only ordered two desserts, not three.",
+      "I tried to open the old suitcase, (A) but (B) there was locked and I (C) couldn't find the (D) key.",
+      "According to the weather forecast, (A) it will be (B) heavy snow in (C) the northern mountains (D) tonight.",
+      "How long (A) there takes to travel (B) from Hue to Da Nang (C) by train (D) nowadays?",
+      "(A) It used to be a quiet (B) fishing village here fifty years ago, (C) before the new port (D) was built."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "______ (There / It) is a pharmacy across the street, and it stays open until midnight.",
+        "answer": "There",
+        "explanation": "Giới thiệu sự tồn tại của một hiệu thuốc lần đầu tiên -> dùng 'There is'.",
+        "out_of_scope": [
+          "pharmacy",
+          "midnight"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "How far is ______ (there / it) from your apartment to the nearest metro station?",
+        "answer": "it",
+        "explanation": "Khi hỏi hoặc nói về khoảng cách, dùng chủ ngữ giả 'it' ('How far is it...?').",
+        "out_of_scope": [
+          "metro"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "If the train is delayed, ______ some angry passengers at the information desk.",
+        "options": [
+          "A. it is bound to be",
+          "B. there is bound to be",
+          "C. there are bound to be",
+          "D. it will have"
+        ],
+        "answer": "C. there are bound to be",
+        "explanation": "Danh từ theo sau là số nhiều ('some angry passengers') nên dùng 'there are bound to be'.",
+        "out_of_scope": [
+          "bound"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "We wanted to fly kites at the beach, but ______ calm and there wasn't any wind at all.",
+        "options": [
+          "A. there was",
+          "B. it was",
+          "C. they were",
+          "D. it had"
+        ],
+        "answer": "B. it was",
+        "explanation": "Dùng 'it was + tính từ (calm)' để miêu tả tình trạng thời tiết.",
+        "out_of_scope": [
+          "kites"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) There is very difficult (B) to find an affordable parking space (C) near the central market (D) on weekends.",
+        "options": [
+          "A. There is",
+          "B. to find",
+          "C. near the central market",
+          "D. on weekends"
+        ],
+        "answer": "A. There is -> It is",
+        "explanation": "Nhận xét về một hành động ('to find...') phải dùng chủ ngữ giả 'It is', không dùng 'There is'.",
+        "out_of_scope": [
+          "affordable"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Twenty years ago, (A) it used to be (B) a large rice field where (C) that shopping mall (D) now stands.",
+        "options": [
+          "A. it used to be",
+          "B. a large rice field",
+          "C. that shopping mall",
+          "D. now stands"
+        ],
+        "answer": "A. it used to be -> there used to be",
+        "explanation": "Nói về sự tồn tại của một cánh đồng lúa trước đây dùng 'there used to be'.",
+        "out_of_scope": [
+          "mall"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "I heard a loud noise in the kitchen; (A) there must have been (B) a cat, because (C) there broke a ceramic plate (D) on the counter.",
+        "options": [
+          "A. there must have been",
+          "B. a cat",
+          "C. there broke",
+          "D. on the counter"
+        ],
+        "answer": "C. there broke -> it broke",
+        "explanation": "'There' không đóng vai trò chủ ngữ thực hiện hành động 'broke'; phải dùng 'it' để chỉ lại 'a cat'.",
+        "out_of_scope": [
+          "ceramic"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Look, someone dropped a wallet on the pavement! — Let's pick it up; ______ (there / it) might have an ID card inside.",
+        "answer": "it",
+        "explanation": "Dùng 'it' để nhắc lại đối tượng cụ thể đã được đề cập ngay trước đó (cái ví).",
+        "out_of_scope": [
+          "wallet"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Don't worry about the meeting; ______ plenty of time to review the slides before noon.",
+        "options": [
+          "A. it will be",
+          "B. there will be",
+          "C. there are",
+          "D. it is"
+        ],
+        "answer": "B. there will be",
+        "explanation": "Dùng 'there will be + danh từ' để nói về sự tồn tại trong tương lai.",
+        "out_of_scope": [
+          "slides",
+          "noon"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "______ a surprise that nobody noticed the typo on the front page.",
+        "options": [
+          "A. There was",
+          "B. There is",
+          "C. It was",
+          "D. It has"
+        ],
+        "answer": "C. It was",
+        "explanation": "Dùng chủ ngữ giả 'It' trong cấu trúc 'It was + danh từ + that + mệnh đề'.",
+        "out_of_scope": [
+          "surprise",
+          "typo"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "If you keep leaving your bike unlocked outside, ______ stolen sooner or later.",
+        "options": [
+          "A. there is sure to be",
+          "B. it is sure to be",
+          "C. there is bound to",
+          "D. it is supposed to have"
+        ],
+        "answer": "B. it is sure to be",
+        "explanation": "'It' thay thế cho 'your bike' (đối tượng đã biết), kết hợp cấu trúc 'be sure to be + V3/ed'.",
+        "out_of_scope": [
+          "bound"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "(A) There was (B) very humid yesterday afternoon, so we (C) decided to stay indoors and (D) watch a film.",
+        "options": [
+          "A. There was",
+          "B. very humid",
+          "C. decided to stay indoors and",
+          "D. watch a film"
+        ],
+        "answer": "A. There was -> It was",
+        "explanation": "Dùng 'It was + tính từ' để miêu tả thời tiết (It was very humid), không dùng 'There was'.",
+        "out_of_scope": [
+          "decided",
+          "indoors"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "(A) There is impossible (B) to finish such a complex (C) translation in less than (D) two hours.",
+        "options": [
+          "A. There is",
+          "B. to finish such a complex",
+          "C. translation in less than",
+          "D. two hours"
+        ],
+        "answer": "A. There is -> It is",
+        "explanation": "Cấu trúc nhận xét hành động 'It is + tính từ + to V', phải dùng 'It is'.",
+        "out_of_scope": [
+          "finish",
+          "complex"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "There (A) is supposed to (B) being a shuttle bus (C) to the terminal every (D) fifteen minutes.",
+        "options": [
+          "A. is supposed to",
+          "B. being a shuttle bus",
+          "C. to the terminal every",
+          "D. fifteen minutes"
+        ],
+        "answer": "B. being a shuttle bus -> be a shuttle bus",
+        "explanation": "Sau cấu trúc 'there is supposed to' phải là động từ nguyên mẫu 'be'.",
+        "out_of_scope": [
+          "shuttle"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 85,
+    "title": "some and any",
+    "focus": "Unit 85 hệ thống hóa cách dùng 'some' và 'any' (cũng như somebody/anybody, something/anything...) trong câu khẳng định, phủ định, nghi vấn, mệnh đề điều kiện và nghĩa 'bất kỳ'. | Thông thường, dùng '`some`' (`somebody`/`someone`/`something`) trong câu khẳng định; dùng '`any`' (`anybody`/`anyone`/`anything`) trong câu phủ định và các câu có từ mang nghĩa phủ định như `without`, `refuse`, `hardly`, `never`. => Khẳng định: some... | Phủ định / without / hardly / refuse: any... | Trong câu hỏi, thường dùng '`any`' khi chưa biết đối tượng có tồn tại hay không. Tuy nhiên, dùng '`some`' khi người hỏi biết hoặc nghĩ đối tượng có tồn tại, hoặc khi đưa ra lời mời, đề nghị, xin phép. => Câu hỏi thông thường: any | Lời mời / Đề nghị / Xin phép: some | Dùng '`any`' (`anything`, `anyone`...) sau '`if`' hoặc trong câu mang ý nghĩa điều kiện ngầm. => If + ... + any / anyone / anything / anywhere | Trong",
+    "other_questions_in_unit": [
+      "Could I have ______ (some / any) lemon juice in my iced tea, please?",
+      "There was ______ (hardly some / hardly any) snow on the mountain peak this winter.",
+      "Which bus goes to the central station? — You can take ______ (some / any) bus from this stop; they all go there.",
+      "Would you like ______ to drink while you wait for the manager?",
+      "Someone forgot to lock the back door, didn't ______?",
+      "Has (A) somebody seen my car keys? I've been (B) looking for (C) them everywhere in (D) the house.",
+      "Anyone who (A) want to join the weekend hike (B) should sign (C) their name on the sheet (D) by Thursday.",
+      "Would you like ______ (some / any) freshly baked croissants to go with your coffee?",
+      "There is ______ (somebody / anybody) waiting for you at the reception desk.",
+      "You can sit ______ (somewhere / anywhere) you like; none of these seats are reserved.",
+      "If ______ (someone / anyone) calls while I'm in the lab, please take a message.",
+      "There are ______ (hardly some / hardly any) parking spaces left near the stadium.",
+      "Why are you looking under the sofa? Did you drop ______?",
+      "My grandmother never uses ______ sugar in her herbal tea.",
+      "We knocked on the door for five minutes, but there wasn't ______ at home.",
+      "She left the house in a hurry (A) without taking (B) some money or her (C) identity card with (D) her.",
+      "Someone have left (A) their wet umbrella (B) on the wooden chair (C) near the (D) entrance.",
+      "This library card allows you (A) to borrow (B) some book from (C) any branch in (D) the city.",
+      "We looked everywhere in the drawer, (A) but there weren't (B) some spare batteries (C) for the remote (D) control."
+    ],
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "If you have ______ questions about the contract, please email our legal team.",
+        "options": [
+          "A. some",
+          "B. any",
+          "C. no",
+          "D. anything"
+        ],
+        "answer": "B. any",
+        "explanation": "Sau 'if' thường dùng 'any' ('if you have any questions').",
+        "out_of_scope": [
+          "legal"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "He refused to accept ______ help from his colleagues even though the project was huge.",
+        "options": [
+          "A. some",
+          "B. any",
+          "C. no",
+          "D. many"
+        ],
+        "answer": "B. any",
+        "explanation": "Động từ 'refuse' mang nghĩa phủ định nên dùng 'any'.",
+        "out_of_scope": [
+          "refused",
+          "project"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "I tried to withdraw (A) some money from the ATM, (B) but it didn't have (C) some cash (D) left inside.",
+        "options": [
+          "A. some money",
+          "B. but",
+          "C. some cash",
+          "D. left inside"
+        ],
+        "answer": "C. some cash -> any cash",
+        "explanation": "Trong câu phủ định ('didn't have'), dùng 'any' thay cho 'some'.",
+        "out_of_scope": [
+          "withdraw"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "She managed to solve the puzzle without ______ (some / any) help from her classmates.",
+        "answer": "any",
+        "explanation": "Sau giới từ mang nghĩa phủ định 'without', dùng 'any'.",
+        "out_of_scope": [
+          "solve",
+          "puzzle"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I didn't buy ______ (something / anything) at the night market because everything was overpriced.",
+        "answer": "anything",
+        "explanation": "Trong câu phủ định (didn't buy), dùng 'anything'.",
+        "out_of_scope": [
+          "overpriced"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "If anyone wants to join the volunteer team, ______ should sign up before Friday.",
+        "options": [
+          "A. he",
+          "B. they",
+          "C. we",
+          "D. it"
+        ],
+        "answer": "B. they",
+        "explanation": "Khi quy chiếu lại đại từ bất định 'anyone/someone' ở phía sau câu, dùng 'they/them/their'.",
+        "out_of_scope": [
+          "volunteer"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "What kind of music do you want to listen to? — Oh, ______; I'm not fussy at all.",
+        "options": [
+          "A. something",
+          "B. anything",
+          "C. nothing",
+          "D. some"
+        ],
+        "answer": "B. anything",
+        "explanation": "'Anything' mang nghĩa 'bất cứ thứ gì cũng được, không quan trọng cái nào'.",
+        "out_of_scope": [
+          "fussy"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Could you lend me ______ envelopes? I need to mail these invitation cards.",
+        "options": [
+          "A. any",
+          "B. some",
+          "C. anything",
+          "D. something"
+        ],
+        "answer": "B. some",
+        "explanation": "Dùng 'some' trong câu hỏi mang tính nhờ vả/xin phép (Could you lend me...?).",
+        "out_of_scope": [
+          "invitation"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Did you notice (A) something unusual when you (B) walked past (C) the old warehouse (D) last night?",
+        "options": [
+          "A. something unusual",
+          "B. walked past",
+          "C. the old warehouse",
+          "D. last night"
+        ],
+        "answer": "A. something unusual -> anything unusual",
+        "explanation": "Trong câu hỏi thông thường (chưa biết có tồn tại hay không), dùng 'anything' thay cho 'something'.",
+        "out_of_scope": [
+          "warehouse"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The hotel receptionist (A) refused to give us (B) some information about (C) the other guests' (D) bookings.",
+        "options": [
+          "A. refused to give us",
+          "B. some information",
+          "C. the other guests'",
+          "D. bookings"
+        ],
+        "answer": "B. some information -> any information",
+        "explanation": "Động từ 'refuse' (từ chối) mang nghĩa phủ định nên đi với 'any'.",
+        "out_of_scope": [
+          "refused",
+          "guests"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "If (A) somebody forgets (B) his password, (C) they can reset (D) it via email.",
+        "options": [
+          "A. somebody forgets",
+          "B. his password",
+          "C. they can reset",
+          "D. it via email"
+        ],
+        "answer": "B. his password -> their password",
+        "explanation": "Để đồng nhất với 'they' ở mệnh đề sau khi quy chiếu lại 'somebody', nên dùng 'their password'.",
+        "out_of_scope": [
+          "reset"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 86,
+    "title": "no/none/any  nothing/nobody etc.",
+    "focus": "Unit 86 giải thích cách dùng 'no' và 'none', nguyên tắc không dùng phủ định kép với 'nothing/nobody/nowhere', cách chia động từ với 'none of' và phân biệt 'nobody/nothing' với 'anybody/anything'. | '`no` + danh từ' mang nghĩa phủ định (`not a` / `not any`) và có thể đứng đầu câu; còn '`none`' đứng một mình không kèm danh từ (dùng làm câu trả lời ngắn hoặc dùng '`none of ...`'). => no + noun | none (đứng một mình) | none of + ... | Sau '`none of` + danh từ số nhiều / đại từ số nhiều' (`none of the students`, `none of them`), động từ có thể chia ở số ít hoặc số nhiều. => none of + the/these/my + plural noun / us/you/them + V (số ít hoặc số nhiều) | '`nothing`', '`nobody`/`no-one`', '`nowhere`' có thể đứng đầu câu, đứng một mình trả lời câu hỏi, hoặc đứng sau động từ (nhất là `be`, `have`). Vì chúng đã mang nghĩa phủ định (`not anything/anybody/anywhere`) nên tuyệt đối không đi kèm động từ ",
+    "other_questions_in_unit": [
+      "How much milk is left in the carton? — ______ (No / None). We need to buy more.",
+      "There was ______ (nowhere / anywhere) to sit on the crowded commuter train.",
+      "______ explanation was given for why the flight had been cancelled.",
+      "We wanted to buy (A) some fresh bread, (B) but there was (C) none bread left on (D) the shelves.",
+      "We didn't go ______ (nowhere / anywhere) special during the long weekend; we just stayed home.",
+      "______ (Nothing / Anything) could persuade him to change his mind once he had made a decision.",
+      "I'm sorry, I have ______ time to chat right now; my train leaves in five minutes.",
+      "What did you say to the manager? — ______. I just listened quietly.",
+      "We checked five hotels near the beach, but ______ had any rooms available.",
+      "Nobody wants to miss the final match, ______?",
+      "I looked in the cupboard for (A) some coffee beans, (B) but there were (C) none beans left (D) in the jar.",
+      "There is (A) any reason to worry (B) about the test if you (C) have reviewed all (D) the chapters."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "They searched the entire attic, but they didn't find ______ (nothing / anything) valuable.",
+        "answer": "anything",
+        "explanation": "Vì động từ đã ở dạng phủ định ('didn't find'), không dùng phủ định kép với 'nothing' mà phải dùng 'anything'.",
+        "out_of_scope": [
+          "valuable"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "I asked all my neighbours about the stray dog, but ______ had seen it.",
+        "options": [
+          "A. none of them",
+          "B. no of them",
+          "C. nobody of them",
+          "D. any of them"
+        ],
+        "answer": "A. none of them",
+        "explanation": "Trước đại từ 'them' ta dùng 'none of them', không dùng 'no of' hay 'nobody of'.",
+        "out_of_scope": [
+          "neighbours",
+          "stray"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "What happened at the meeting? — ______, it was postponed until Friday.",
+        "options": [
+          "A. Anything",
+          "B. None",
+          "C. Nothing",
+          "D. No"
+        ],
+        "answer": "C. Nothing",
+        "explanation": "Trả lời ngắn cho 'What happened?' mang nghĩa không có chuyện gì xảy ra -> 'Nothing'.",
+        "out_of_scope": [
+          "happened"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "This software is very intuitive; ______ can learn how to use it in ten minutes.",
+        "options": [
+          "A. nobody",
+          "B. anybody",
+          "C. no-one",
+          "D. none"
+        ],
+        "answer": "B. anybody",
+        "explanation": "Mang nghĩa khẳng định 'bất kỳ ai cũng có thể' -> dùng 'anybody'.",
+        "out_of_scope": [
+          "intuitive"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "I haven't told (A) nobody about my (B) promotion yet because I want to (C) surprise my family (D) at dinner.",
+        "options": [
+          "A. nobody",
+          "B. promotion",
+          "C. surprise",
+          "D. at dinner"
+        ],
+        "answer": "A. nobody -> anybody",
+        "explanation": "Động từ đã phủ định ('haven't told') nên không dùng 'nobody' (tránh phủ định kép); phải đổi thành 'anybody'.",
+        "out_of_scope": [
+          "surprise"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "No-one in the office (A) have received (B) the updated schedule for (C) next month's training (D) sessions.",
+        "options": [
+          "A. have received",
+          "B. the updated schedule",
+          "C. next month's training",
+          "D. sessions"
+        ],
+        "answer": "A. have received -> has received",
+        "explanation": "'No-one' luôn chia động từ ở số ít -> 'has received'.",
+        "out_of_scope": [
+          "schedule",
+          "sessions"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "There was ______ (no / none) bus service after midnight, so we took a taxi.",
+        "answer": "no",
+        "explanation": "'No' đứng trước danh từ (no bus service), còn 'none' đứng một mình không kèm danh từ.",
+        "out_of_scope": [
+          "midnight"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "How many mistakes did you find in the draft? — ______ (No / None); it was completely accurate.",
+        "answer": "None",
+        "explanation": "'None' đứng một mình để trả lời ngắn cho câu hỏi về số lượng.",
+        "out_of_scope": [
+          "draft"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "I rang the doorbell twice, but ______ (nobody / anybody) answered.",
+        "answer": "nobody",
+        "explanation": "Động từ 'answered' ở thể khẳng định, nên chủ ngữ mang nghĩa phủ định phải là 'nobody'.",
+        "out_of_scope": [
+          "doorbell"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The instructions are so clear that ______ (nobody / anybody) can follow them without confusion.",
+        "answer": "anybody",
+        "explanation": "Câu mang nghĩa khẳng định 'bất cứ ai cũng có thể làm theo', nên dùng 'anybody'.",
+        "out_of_scope": [
+          "instructions"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "None of the ______ (guest / guests) knew that the party was a surprise.",
+        "answer": "guests",
+        "explanation": "Sau 'none of the' với danh từ đếm được, danh từ phải ở dạng số nhiều (guests).",
+        "out_of_scope": [
+          "guest",
+          "guests",
+          "surprise"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "There was ______ to park near the concert hall, so we had to take the metro.",
+        "options": [
+          "A. anywhere",
+          "B. nowhere",
+          "C. no",
+          "D. none"
+        ],
+        "answer": "B. nowhere",
+        "explanation": "Động từ 'was' ở dạng khẳng định, dùng 'nowhere' (= not anywhere) với nghĩa 'không có chỗ nào'.",
+        "out_of_scope": [
+          "metro"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "______ of the information in that old brochure is accurate anymore.",
+        "options": [
+          "A. No",
+          "B. None",
+          "C. Nothing",
+          "D. Nobody"
+        ],
+        "answer": "B. None",
+        "explanation": "Trước 'of the + danh từ' phải dùng 'None' (None of the information).",
+        "out_of_scope": [
+          "brochure",
+          "anymore"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The rescue team searched (A) the woods all morning, (B) but they didn't find (C) nothing unusual (D) there.",
+        "options": [
+          "A. the woods all morning",
+          "B. but they didn't find",
+          "C. nothing unusual",
+          "D. there"
+        ],
+        "answer": "C. nothing unusual -> anything unusual",
+        "explanation": "Không dùng phủ định kép ('didn't find nothing'); phải sửa 'nothing' thành 'anything'.",
+        "out_of_scope": [
+          "rescue"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "When the fire alarm rang, (A) nobody didn't know (B) whether it was (C) a real emergency or (D) just a drill.",
+        "options": [
+          "A. nobody didn't know",
+          "B. whether it was",
+          "C. a real emergency or",
+          "D. just a drill"
+        ],
+        "answer": "A. nobody didn't know -> nobody knew",
+        "explanation": "'Nobody' đã mang nghĩa phủ định nên động từ theo sau phải ở thể khẳng định: 'nobody knew'.",
+        "out_of_scope": [
+          "drill"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "(A) No of the applicants (B) had previous experience (C) in managing a (D) retail store.",
+        "options": [
+          "A. No of the applicants",
+          "B. had previous experience",
+          "C. in managing a",
+          "D. retail store"
+        ],
+        "answer": "A. No of the applicants -> None of the applicants",
+        "explanation": "Không dùng 'No of...'; trước 'of' phải dùng 'None of the applicants'.",
+        "out_of_scope": [
+          "applicants",
+          "retail"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "We haven't seen (A) nobody from our (B) high school class (C) since the graduation ceremony (D) five years ago.",
+        "options": [
+          "A. nobody from our",
+          "B. high school class",
+          "C. since the graduation ceremony",
+          "D. five years ago"
+        ],
+        "answer": "A. nobody from our -> anybody from our",
+        "explanation": "Động từ đã chia phủ định (haven't seen) nên không dùng 'nobody'; phải dùng 'anybody'.",
+        "out_of_scope": [
+          "graduation"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "She was so upset that (A) she refused to go (B) nowhere with her friends (C) on Saturday (D) evening.",
+        "options": [
+          "A. she refused to go",
+          "B. nowhere with her friends",
+          "C. on Saturday",
+          "D. evening"
+        ],
+        "answer": "B. nowhere with her friends -> anywhere with her friends",
+        "explanation": "'Refuse' đã mang nghĩa phủ định nên không dùng 'nowhere'; phải dùng 'anywhere'.",
+        "out_of_scope": [
+          "refused"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 87,
+    "title": "much, many, little, few, a lot, plenty",
+    "focus": "Unit 87 phân biệt cách dùng các từ chỉ lượng theo loại danh từ đếm được/không đếm được, ngữ cảnh câu khẳng định/phủ định/nghi vấn, và sự khác biệt sắc thái giữa little/few và a little/a few. | '`much`' và '`little`' đi với danh từ không đếm được; '`many`' và '`few`' đi với danh từ đếm được số nhiều; '`a lot of` / `lots of` / `plenty of`' (`plenty` = nhiều, dư dả hơn mức cần thiết) dùng được cho cả hai loại danh từ. => much/little + N (không đếm được) | many/few + N (số nhiều) | a lot of / plenty of + cả hai | Trong câu khẳng định (đặc biệt trong văn nói), '`much`' ít khi đứng một mình mà thường được thay bằng '`a lot of`' (trừ khi đi với `too much`, `so much`, `as much`). Trong khi đó, '`many`' và '`a lot of`' dùng tự nhiên ở mọi loại câu (riêng với `years`/`weeks`/`days` thường dùng '`many`'). => Khẳng định: a lot of (thay cho much) | too/so/as much | Phân biệt '`little` / `few`' (mang ",
+    "other_questions_in_unit": [
+      "There was very ______ (little / few) traffic on the motorway early on Sunday morning.",
+      "Don't worry about snacks; I bought ______ (plenty / many) of fruit and biscuits for everyone.",
+      "She speaks ______ (a little / little) Spanish, enough to order food and ask for directions.",
+      "We have ______ homework this weekend, so I can't go camping with you.",
+      "There were (A) plenty people at the street festival, and (B) everyone seemed to be (C) enjoying the live (D) folk music.",
+      "There isn't ______ (much / many) sugar left, so I can't bake a cake today.",
+      "We still have ______ (a few / few) apples in the basket — enough to make a small pie.",
+      "Take your time; we have ______ (plenty / much) of time before the ferry departs.",
+      "Hurry up! We have very ______ (little / a little) time left before the gate closes.",
+      "Only ______ (a little / little) rain fell in the desert this spring.",
+      "I haven't seen my cousins for ______ (many / much) years because they live abroad.",
+      "She made ______ (few / a few) friends during her first month because she was very shy.",
+      "Could you add ______ salt to the soup? It tastes slightly bland.",
+      "How ______ luggage are you taking on the two-week trip to Japan?",
+      "______ people can afford to buy a house in the city centre nowadays.",
+      "I'm feeling much better today; I drank ______ herbal tea and got some rest.",
+      "You put ______ pepper in the stir-fry; it's way too spicy for the kids.",
+      "I have (A) a little coins in my pocket, (B) which should be enough (C) to pay for (D) the parking meter.",
+      "There is (A) a lots of useful advice in (B) this guidebook about (C) travelling around (D) northern Vietnam."
+    ],
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Unfortunately, ______ people attended the outdoor lecture because of the heavy rain.",
+        "options": [
+          "A. very few",
+          "B. a few",
+          "C. very little",
+          "D. a little"
+        ],
+        "answer": "A. very few",
+        "explanation": "'People' là danh từ đếm được số nhiều; 'Unfortunately' báo hiệu nghĩa tiêu cực (rất ít người) -> 'very few'.",
+        "out_of_scope": [
+          "unfortunately",
+          "outdoor"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Only ______ students in our class know how to play chess.",
+        "options": [
+          "A. few",
+          "B. a few",
+          "C. a little",
+          "D. little"
+        ],
+        "answer": "B. a few",
+        "explanation": "Sau 'only' bắt buộc phải dùng 'a few' (với danh từ đếm được số nhiều 'students').",
+        "out_of_scope": [
+          "chess"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Which sentence sounds most natural in everyday spoken English?",
+        "options": [
+          "A. We drank much water after the marathon.",
+          "B. We drank a lot of water after the marathon.",
+          "C. We drank many water after the marathon.",
+          "D. We drank a few water after the marathon."
+        ],
+        "answer": "B. We drank a lot of water after the marathon.",
+        "explanation": "Trong câu khẳng định, đặc biệt là văn nói, ta dùng 'a lot of' thay vì 'much' đứng một mình.",
+        "out_of_scope": [
+          "everyday"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "I have (A) only little patience left for people who (B) arrive late without (C) sending a quick (D) message.",
+        "options": [
+          "A. only little",
+          "B. arrive late",
+          "C. sending a quick",
+          "D. message"
+        ],
+        "answer": "A. only little -> only a little",
+        "explanation": "Sau 'only' phải dùng 'a little' ('only a little patience').",
+        "out_of_scope": [
+          "patience"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "How (A) much emails do you usually (B) receive from clients (C) during a typical (D) working week?",
+        "options": [
+          "A. much emails",
+          "B. receive",
+          "C. during a typical",
+          "D. working week"
+        ],
+        "answer": "A. much emails -> many emails",
+        "explanation": "'Emails' là danh từ đếm được số nhiều nên phải dùng 'many', không dùng 'much'.",
+        "out_of_scope": [
+          "typical"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "There's no need to rush to the supermarket; we still have ______ pasta and sauce in the pantry.",
+        "options": [
+          "A. many",
+          "B. a few",
+          "C. a lot of",
+          "D. much"
+        ],
+        "answer": "C. a lot of",
+        "explanation": "Trong câu khẳng định thông thường, dùng 'a lot of' cho cả danh từ không đếm được và đếm được (ít dùng 'much' đứng một mình trong câu khẳng định).",
+        "out_of_scope": [
+          "sauce",
+          "pantry"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Only (A) few passengers remained on (B) the night train after it (C) stopped at the (D) central station.",
+        "options": [
+          "A. few passengers",
+          "B. the night train after it",
+          "C. stopped at the",
+          "D. central station"
+        ],
+        "answer": "A. few passengers -> a few passengers",
+        "explanation": "Sau 'only' bắt buộc phải dùng 'a few' (only a few passengers), không dùng 'only few'.",
+        "out_of_scope": [
+          "remained"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "She doesn't have (A) many experience in (B) graphic design, (C) but she learns (D) remarkably fast.",
+        "options": [
+          "A. many experience",
+          "B. graphic design",
+          "C. but she learns",
+          "D. remarkably fast"
+        ],
+        "answer": "A. many experience -> much experience",
+        "explanation": "'Experience' (kinh nghiệm) là danh từ không đếm được nên phải dùng 'much', không dùng 'many'.",
+        "out_of_scope": [
+          "graphic",
+          "design",
+          "remarkably"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "We spent (A) much money on (B) renovating the kitchen last year, (C) and the result looks (D) fantastic.",
+        "options": [
+          "A. much money",
+          "B. renovating the kitchen last year",
+          "C. and the result looks",
+          "D. fantastic"
+        ],
+        "answer": "A. much money -> a lot of money",
+        "explanation": "Trong câu khẳng định thông thường, 'much' không đứng một mình trước danh từ mà thường được thay bằng 'a lot of'.",
+        "out_of_scope": [
+          "renovating",
+          "fantastic"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Because of the drought, there was (A) very few water in (B) the reservoir to (C) irrigate the (D) rice fields.",
+        "options": [
+          "A. very few water",
+          "B. the reservoir to",
+          "C. irrigate the",
+          "D. rice fields"
+        ],
+        "answer": "A. very few water -> very little water",
+        "explanation": "'Water' là danh từ không đếm được nên phải dùng 'very little', không dùng 'very few'.",
+        "out_of_scope": [
+          "reservoir",
+          "irrigate"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "You don't need to bring (A) extra snacks; there is (B) plenty food and drink (C) already packed in (D) the cooler.",
+        "options": [
+          "A. extra snacks",
+          "B. plenty food and drink",
+          "C. already packed in",
+          "D. the cooler"
+        ],
+        "answer": "B. plenty food and drink -> plenty of food and drink",
+        "explanation": "Trước danh từ phải dùng 'plenty of', không dùng 'plenty' trực tiếp trước danh từ.",
+        "out_of_scope": [
+          "extra"
+        ]
+      }
+    ]
+  }
+]

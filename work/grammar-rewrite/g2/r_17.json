@@ -1,0 +1,166 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "______ you ______ (have) a good time at the night market last night?",
+  "answer": "Did / have",
+  "explanation": "Câu hỏi về sự việc đã xảy ra trong quá khứ dùng Did + chủ ngữ + động từ nguyên mẫu."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "______ your new home ______ a balcony with a view of the park?",
+  "options": [
+   "A. Is / having",
+   "B. Has / got",
+   "C. Do / have",
+   "D. Does / got"
+  ],
+  "answer": "B. Has / got",
+  "explanation": "Has got được dùng để hỏi về việc sở hữu với chủ ngữ ngôi thứ ba số ít."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "What time do you usually ______ dinner?",
+  "options": [
+   "A. have got",
+   "B. having",
+   "C. have",
+   "D. got"
+  ],
+  "answer": "C. have",
+  "explanation": "Sau do you usually cần dùng động từ nguyên mẫu; have dinner có nghĩa là ăn tối."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Did you (A) had got a (B) bike when you (C) lived near the (D) river?",
+  "options": [
+   "A. had got",
+   "B. bike",
+   "C. lived near",
+   "D. river"
+  ],
+  "answer": "A. had got -> have",
+  "explanation": "Sau Did phải dùng động từ nguyên mẫu have, không dùng had."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "I can't read that small word without my glasses; I ______ (have) very poor sight in low light.",
+  "answer": "have / 've got",
+  "explanation": "Have hoặc have got được dùng để diễn tả việc có đặc điểm hoặc tình trạng nào đó."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Did the people next door ______ (have) a barbecue in their garden last Saturday evening?",
+  "answer": "have",
+  "explanation": "Sau Did dùng động từ nguyên mẫu have."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "______ your cousin ______ a car before she moved to Australia?",
+  "options": [
+   "A. Had / got",
+   "B. Has / got",
+   "C. Did / have",
+   "D. Was / having"
+  ],
+  "answer": "C. Did / have",
+  "explanation": "Câu hỏi về việc sở hữu trong quá khứ dùng Did + chủ ngữ + have."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "I ______ any money with me right now, so let's pay by phone.",
+  "options": [
+   "A. haven't got",
+   "B. don't have got",
+   "C. am not having",
+   "D. hasn't got"
+  ],
+  "answer": "A. haven't got",
+  "explanation": "Haven't got diễn tả việc hiện tại không có tiền."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "This old camera ______ a small mark on the glass, though it still takes clear photos.",
+  "options": [
+   "A. is having",
+   "B. have got",
+   "C. has got",
+   "D. having"
+  ],
+  "answer": "C. has got",
+  "explanation": "Chủ ngữ số ít dùng has got để diễn tả đặc điểm hoặc việc sở hữu."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Did you ______ much trouble finding the doctor's office in the rain?",
+  "options": [
+   "A. have got",
+   "B. having",
+   "C. had",
+   "D. have"
+  ],
+  "answer": "D. have",
+  "explanation": "Sau Did dùng động từ nguyên mẫu have."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Our new office (A) is having (B) three meeting rooms and a (C) small garden on the roof (D) for workers.",
+  "options": [
+   "A. is having",
+   "B. three meeting rooms",
+   "C. small garden on the roof",
+   "D. for workers"
+  ],
+  "answer": "A. is having -> has",
+  "explanation": "Have diễn tả sự sở hữu nên không dùng ở thì tiếp diễn trong câu này."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I (A) don't have got (B) enough time to (C) put this shelf together (D) without help.",
+  "options": [
+   "A. don't have got",
+   "B. enough time to",
+   "C. put this shelf together",
+   "D. without help"
+  ],
+  "answer": "A. don't have got -> haven't got",
+  "explanation": "Không dùng đồng thời don't và got trong cấu trúc have got; dạng phủ định là haven't got."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Has (A) your sister (B) got a good time (C) at the summer school (D) in Da Lat?",
+  "options": [
+   "A. Has",
+   "B. got a good time",
+   "C. at the summer school",
+   "D. in Da Lat"
+  ],
+  "answer": "B. got a good time -> had a good time",
+  "explanation": "Cụm từ đúng là have a good time; trong câu hỏi quá khứ dùng Did your sister have a good time."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Do you (A) have got (B) any experience in (C) working with social media (D) for small shops?",
+  "options": [
+   "A. Do you",
+   "B. have got",
+   "C. working with social media",
+   "D. for small shops"
+  ],
+  "answer": "B. have got -> have",
+  "explanation": "Khi câu hỏi đã dùng Do, động từ chính là have, không dùng have got."
+ }
+]

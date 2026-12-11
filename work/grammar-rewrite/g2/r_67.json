@@ -1,0 +1,253 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "We stood by the sea and watched the boat ______ (leave) the town until it was too far away to see.",
+  "answer": "leave",
+  "explanation": "Watch + tân ngữ + động từ nguyên mẫu diễn tả việc chứng kiến toàn bộ hành động."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Can you hear someone ______ (cry) in the next room right now?",
+  "answer": "crying",
+  "explanation": "Hear + tân ngữ + V-ing nhấn mạnh hành động đang diễn ra."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I felt a cold drop of water ______ on my cheek, so I opened my umbrella at once.",
+  "options": [
+   "A. land",
+   "B. to land",
+   "C. landed",
+   "D. lands"
+  ],
+  "answer": "A. land",
+  "explanation": "Feel + tân ngữ + động từ nguyên mẫu diễn tả việc cảm nhận toàn bộ hành động."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "While sleeping in the woods, we could hear birds ______ in the distance all night.",
+  "options": [
+   "A. to call",
+   "B. calling",
+   "C. called",
+   "D. calls"
+  ],
+  "answer": "B. calling",
+  "explanation": "Hear + tân ngữ + V-ing nhấn mạnh hành động đang diễn ra."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "When I opened (A) the kitchen door, (B) I smelled garlic (C) to cook in (D) oil.",
+  "options": [
+   "A. When I opened",
+   "B. the kitchen door",
+   "C. to cook in",
+   "D. oil"
+  ],
+  "answer": "C. to cook in -> cooking in",
+  "explanation": "Smell + danh từ + V-ing diễn tả việc ngửi thấy thứ gì đang được nấu."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "She watched (A) the man (B) to draw a picture (C) with a black pen (D) in ten minutes.",
+  "options": [
+   "A. She watched",
+   "B. the man",
+   "C. to draw a picture",
+   "D. with a black pen"
+  ],
+  "answer": "C. to draw a picture -> draw a picture",
+  "explanation": "Watch + tân ngữ + động từ nguyên mẫu khi chứng kiến toàn bộ hành động."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "From the window, we watched the man ______ (clear) all the leaves from the road.",
+  "answer": "clear",
+  "explanation": "Watch + tân ngữ + động từ nguyên mẫu diễn tả việc chứng kiến toàn bộ hành động."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "As I walked past the music room, I heard someone ______ (practice) a song on the piano.",
+  "answer": "practicing",
+  "explanation": "Hear + tân ngữ + V-ing nhấn mạnh hành động đang diễn ra."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Did you see the goalkeeper ______ (jump) and catch the ball just in time?",
+  "answer": "jump",
+  "explanation": "See + tân ngữ + động từ nguyên mẫu diễn tả việc chứng kiến toàn bộ hành động."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "When I opened the oven door, I could smell the bread ______ (bake) inside.",
+  "answer": "baking",
+  "explanation": "Smell + tân ngữ + V-ing diễn tả việc ngửi thấy thứ gì đang được nướng."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The teacher caught two students ______ (whisper) answers to each other during the test.",
+  "answer": "whispering",
+  "explanation": "Catch + tân ngữ + V-ing: bắt gặp ai đang làm việc gì."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "We sat on the seats and listened to the singers ______ (sing) the whole song from start to end.",
+  "answer": "sing",
+  "explanation": "Listen to + tân ngữ + động từ nguyên mẫu khi nghe trọn vẹn một hành động."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "When I looked out of the café window, I saw two people on bikes ______ past the crossing.",
+  "options": [
+   "A. to ride",
+   "B. riding",
+   "C. rode",
+   "D. are riding"
+  ],
+  "answer": "B. riding",
+  "explanation": "See + tân ngữ + V-ing nhấn mạnh hành động đang diễn ra."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Nobody noticed the cat ______ through the half-open back door and hide under the stairs.",
+  "options": [
+   "A. to move",
+   "B. moving",
+   "C. move",
+   "D. moved"
+  ],
+  "answer": "C. move",
+  "explanation": "Notice + tân ngữ + động từ nguyên mẫu diễn tả việc nhận ra toàn bộ hành động."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "When the firemen arrived, they could already see thick smoke ______ from the roof.",
+  "options": [
+   "A. rising",
+   "B. to rise",
+   "C. rose",
+   "D. risen"
+  ],
+  "answer": "A. rising",
+  "explanation": "See + tân ngữ + V-ing nhấn mạnh hành động đang diễn ra."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "I heard the front gate ______ and then saw my father walk up the garden path.",
+  "options": [
+   "A. making a noise",
+   "B. make a noise",
+   "C. to make a noise",
+   "D. made a noise"
+  ],
+  "answer": "B. make a noise",
+  "explanation": "Hear + tân ngữ + động từ nguyên mẫu diễn tả việc nghe trọn vẹn hành động."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "In the quiet woods, the people could hear small birds ______ in the grass all evening.",
+  "options": [
+   "A. to call",
+   "B. called",
+   "C. calling",
+   "D. call to"
+  ],
+  "answer": "C. calling",
+  "explanation": "Hear + tân ngữ + V-ing nhấn mạnh âm thanh của hành động đang diễn ra."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "I was shocked to find my little brother ______ on the living room wall with blue pens.",
+  "options": [
+   "A. to draw",
+   "B. draw",
+   "C. drawing",
+   "D. drew"
+  ],
+  "answer": "C. drawing",
+  "explanation": "Find + tân ngữ + V-ing: phát hiện ai đang làm việc gì."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "We watched (A) the cook (B) to cut the fresh (C) meat into small pieces (D) for dinner.",
+  "options": [
+   "A. We watched",
+   "B. the cook",
+   "C. to cut the fresh",
+   "D. meat into small pieces"
+  ],
+  "answer": "C. to cut the fresh -> cut the fresh",
+  "explanation": "Watch + tân ngữ + động từ nguyên mẫu khi chứng kiến toàn bộ hành động."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "When I went outside, (A) I felt the cool (B) evening wind (C) to blow (D) through the trees.",
+  "options": [
+   "A. I felt the cool",
+   "B. evening wind",
+   "C. to blow",
+   "D. through the trees"
+  ],
+  "answer": "C. to blow -> blowing",
+  "explanation": "Feel + tân ngữ + V-ing nhấn mạnh cảm giác về hành động đang diễn ra."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The police officer (A) saw a man (B) to climb over (C) the fence and run (D) down the road.",
+  "options": [
+   "A. The police officer",
+   "B. saw a man",
+   "C. to climb over",
+   "D. the fence and run"
+  ],
+  "answer": "C. to climb over -> climb over",
+  "explanation": "See + tân ngữ + động từ nguyên mẫu khi chứng kiến toàn bộ hành động."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "As we drove (A) past the school, (B) we could hear (C) many people (D) to shout loudly.",
+  "options": [
+   "A. As we drove",
+   "B. past the school",
+   "C. we could hear",
+   "D. many people"
+  ],
+  "answer": "D. to shout loudly -> shouting loudly",
+  "explanation": "Hear + tân ngữ + V-ing nhấn mạnh hành động đang diễn ra."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "I walked (A) into the kitchen (B) and smelled (C) the soup (D) to boil on the stove.",
+  "options": [
+   "A. I walked",
+   "B. into the kitchen",
+   "C. and smelled",
+   "D. the soup"
+  ],
+  "answer": "D. to boil on the stove -> boiling on the stove",
+  "explanation": "Smell + tân ngữ + V-ing diễn tả việc ngửi thấy thứ gì đang sôi."
+ }
+]

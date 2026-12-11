@@ -1,0 +1,154 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc (giả định không có thật ở hiện tại): She talks to the little dog as if it ___ (know) every word.",
+  "answer": "knew",
+  "explanation": "'As if' diễn tả điều không có thật ở hiện tại, nên dùng quá khứ đơn 'knew'."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Điền 'as if' hoặc 'tính từ': That soup smells ___. Did you add some fresh fruit to it? (good)",
+  "answer": "good",
+  "explanation": "Sau động từ chỉ giác quan 'smells', dùng tính từ để miêu tả mùi."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Chia động từ 'be' trong ngoặc (giả định): He spends money as though he ___ (be) a very rich man.",
+  "answer": "were",
+  "explanation": "'As though' diễn tả điều không có thật, nên dùng 'were' với chủ ngữ 'he'."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Look at the street. It looks ___ everyone has already gone home.'",
+  "options": [
+   "A. as",
+   "B. like",
+   "C. as though",
+   "D. Cả B và C đều đúng"
+  ],
+  "answer": "D. Cả B và C đều đúng",
+  "explanation": "Cả 'looks like' và 'looks as though' đều có thể đứng trước một mệnh đề."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Kevin (A) acts (B) as if he (C) knows everything about music, (D) though he hardly listens to it.",
+  "options": [
+   "A. acts",
+   "B. as if he",
+   "C. knows",
+   "D. though he hardly listens"
+  ],
+  "answer": "C. knows -> knew",
+  "explanation": "'As if' diễn tả một điều không có thật ở hiện tại nên dùng quá khứ đơn 'knew'."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền 'as if' hoặc 'tính từ': That fresh bread smells _______. (good)",
+  "answer": "good",
+  "explanation": "Sau 'smells' dùng tính từ để miêu tả mùi của bánh mì."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc (giả định): She smiled calmly as if nothing _______ (go) wrong — though the phone was ringing.",
+  "answer": "had gone / was going",
+  "explanation": "Dùng quá khứ hoàn thành nếu sự việc xảy ra trước đó; dùng quá khứ tiếp diễn nếu sự việc đang diễn ra."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. She treats the children as if she were their grandmother, even though she's only thirty.",
+   "B. She treats the children as if she is their grandmother, even though she's only thirty.",
+   "C. She treats the children as she were their grandmother, even though she's only thirty.",
+   "D. She treats the children like she was their grandmother if she's only thirty."
+  ],
+  "answer": "A. She treats the children as if she were their grandmother, even though she's only thirty.",
+  "explanation": "'As if + were' diễn tả một tình huống giả định không có thật ở hiện tại."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "The soft shirt (A) feels (B) like (C) very nice (D) on my skin.",
+  "options": [
+   "A. feels",
+   "B. like",
+   "C. very nice",
+   "D. on my skin"
+  ],
+  "answer": "B. like -> (bỏ 'like')",
+  "explanation": "Sau động từ 'feel' có thể dùng trực tiếp tính từ để miêu tả cảm giác."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "He (A) spends money (B) as if he (C) has a lot of money, (D) though he is actually poor.",
+  "options": [
+   "A. spends money",
+   "B. as if he",
+   "C. has a lot of money",
+   "D. though he is actually poor"
+  ],
+  "answer": "C. has a lot of money -> had a lot of money",
+  "explanation": "'As if' diễn tả điều trái với thực tế hiện tại nên dùng quá khứ đơn 'had'."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Your plan (A) sounds (B) as if (C) a good idea (D) for the holiday.",
+  "options": [
+   "A. sounds",
+   "B. as if",
+   "C. a good idea",
+   "D. for the holiday"
+  ],
+  "answer": "B. as if -> like",
+  "explanation": "'Like' có thể đứng trước cụm danh từ 'a good idea'."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "She (A) looked at me (B) like if (C) she had never seen (D) a camera before.",
+  "options": [
+   "A. looked at me",
+   "B. like if",
+   "C. she had never seen",
+   "D. a camera before"
+  ],
+  "answer": "B. like if -> as if / as though",
+  "explanation": "Cấu trúc đúng là 'as if' hoặc 'as though', không dùng 'like if'."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The old house (A) looks (B) as though (C) very quiet (D) from the outside.",
+  "options": [
+   "A. looks",
+   "B. as though",
+   "C. very quiet",
+   "D. from the outside"
+  ],
+  "answer": "B. as though -> (bỏ 'as though')",
+  "explanation": "Khi theo sau 'looks' là tính từ, không cần dùng 'as though'."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Why does (A) he walk (B) as if he (C) is walking slowly (D) when his leg isn't hurt?",
+  "options": [
+   "A. he walk",
+   "B. as if he",
+   "C. is walking slowly",
+   "D. when his leg isn't hurt?"
+  ],
+  "answer": "C. is walking slowly -> were walking slowly",
+  "explanation": "'As if' diễn tả tình huống giả định trái với thực tế, dùng 'were' trong cấu trúc này."
+ }
+]

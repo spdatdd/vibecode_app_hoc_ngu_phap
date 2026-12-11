@@ -1,0 +1,200 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "If I had more free time during the week, I ________ (join) an evening cooking class.",
+  "answer": "would join / 'd join",
+  "explanation": "Câu điều kiện loại 2: If + quá khứ đơn, would + động từ nguyên mẫu."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "I tried turning my laptop off and on three times, but the screen still ________ (not / turn) on.",
+  "answer": "wouldn't turn",
+  "explanation": "Wouldn't + động từ nguyên mẫu diễn tả máy không chịu hoạt động."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Minh told me yesterday that he ________ help us clean the room this Saturday.",
+  "options": [
+   "A. will",
+   "B. would",
+   "C. shall",
+   "D. is"
+  ],
+  "answer": "B. would",
+  "explanation": "Trong lời nói gián tiếp, will thường đổi thành would khi động từ tường thuật ở quá khứ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I'd love to travel across Europe by train, ________ I don't have enough money this year.",
+  "options": [
+   "A. so",
+   "B. but",
+   "C. because",
+   "D. and"
+  ],
+  "answer": "B. but",
+  "explanation": "But nối hai ý trái ngược nhau."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "We ________ to stay longer at the art show, but the place closed at 5 p.m.",
+  "options": [
+   "A. would like",
+   "B. would have liked",
+   "C. will like",
+   "D. liked would"
+  ],
+  "answer": "B. would have liked",
+  "explanation": "Would have liked diễn tả mong muốn đã không thể thực hiện trong quá khứ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "I (A) will buy that old camera (B) right now (C) if I had (D) enough money.",
+  "options": [
+   "A. will buy",
+   "B. right now",
+   "C. if I had",
+   "D. enough money"
+  ],
+  "answer": "A. will buy -> would buy",
+  "explanation": "Câu điều kiện loại 2 dùng would + động từ nguyên mẫu ở mệnh đề chính."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "I pushed the wooden gate with all my strength, but it ________ (not / move) at all.",
+  "answer": "wouldn't move",
+  "explanation": "Wouldn't + động từ nguyên mẫu diễn tả vật không chịu di chuyển."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "When my grandfather was young, he ________ (sit) outside every evening and tell us old stories.",
+  "answer": "would sit",
+  "explanation": "Would + động từ nguyên mẫu diễn tả thói quen lặp lại trong quá khứ."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Nam promised me last Monday that he ________ (return) my camping things by the weekend.",
+  "answer": "would return",
+  "explanation": "Would được dùng trong lời nói gián tiếp để thay cho will khi động từ tường thuật ở quá khứ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "She tried calling the shop five times, but nobody ________ (answer).",
+  "answer": "would answer",
+  "explanation": "Wouldn't hoặc would có thể diễn tả việc ai đó không chịu hoặc không làm điều được mong đợi."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Whenever my cousin visited our village, we ________ spend hours catching small insects in the fields.",
+  "options": [
+   "A. will",
+   "B. would",
+   "C. would have",
+   "D. used"
+  ],
+  "answer": "B. would",
+  "explanation": "Would + động từ nguyên mẫu diễn tả hành động thường lặp lại trong quá khứ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Thank you for lending me your notes—I ________ passed the test without them.",
+  "options": [
+   "A. wouldn't",
+   "B. wouldn't have",
+   "C. won't have",
+   "D. didn't"
+  ],
+  "answer": "B. wouldn't have",
+  "explanation": "Wouldn't have + quá khứ phân từ diễn tả điều đã không thể xảy ra nếu thiếu một điều kiện."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "My little brother did not want to eat his vegetables; he ________ even touch the green food on his plate.",
+  "options": [
+   "A. won't",
+   "B. wouldn't",
+   "C. shouldn't",
+   "D. mustn't"
+  ],
+  "answer": "B. wouldn't",
+  "explanation": "Wouldn't diễn tả sự không chịu làm một việc trong quá khứ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "If we (A) had a bigger balcony, we (B) will grow (C) some small plants and (D) flowers.",
+  "options": [
+   "A. had",
+   "B. will grow",
+   "C. some small plants and",
+   "D. flowers"
+  ],
+  "answer": "B. will grow -> would grow",
+  "explanation": "Câu điều kiện loại 2 dùng would + động từ nguyên mẫu ở mệnh đề chính."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I tried (A) turning the old key, (B) but the lock (C) won't open (D) at all.",
+  "options": [
+   "A. turning the old key",
+   "B. but the lock",
+   "C. won't open",
+   "D. at all"
+  ],
+  "answer": "C. won't open -> wouldn't open",
+  "explanation": "Wouldn't diễn tả vật không chịu hoạt động trong tình huống quá khứ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Years ago, our family (A) would owned (B) a small shop (C) on Nguyen Hue Street (D).",
+  "options": [
+   "A. Years ago, our family",
+   "B. would owned",
+   "C. a small shop",
+   "D. on Nguyen Hue Street"
+  ],
+  "answer": "B. would owned -> used to own",
+  "explanation": "Used to + động từ nguyên mẫu diễn tả tình trạng hoặc thói quen trong quá khứ."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "She (A) told the woman at the desk (B) that she (C) will wait (D) in the room until 3 p.m.",
+  "options": [
+   "A. told the woman at the desk",
+   "B. that she",
+   "C. will wait",
+   "D. in the room"
+  ],
+  "answer": "C. will wait -> would wait",
+  "explanation": "Trong lời nói gián tiếp, will thường đổi thành would khi động từ tường thuật ở quá khứ."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Every summer when we were kids, my aunt (A) would baked (B) sweet cakes (C) for all of us (D).",
+  "options": [
+   "A. Every summer when we were kids, my aunt",
+   "B. would baked",
+   "C. sweet cakes",
+   "D. for all of us"
+  ],
+  "answer": "B. would baked -> would bake",
+  "explanation": "Sau would dùng động từ nguyên mẫu, không dùng dạng quá khứ."
+ }
+]

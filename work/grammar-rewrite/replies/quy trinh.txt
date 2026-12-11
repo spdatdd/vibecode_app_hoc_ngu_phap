@@ -1,0 +1,223 @@
+Kết quả trước cần điều chỉnh. Có 3 vấn đề chính:
+
+1. **MVP 98 asset quá nhiều** đối với một người mới làm game một mình.
+2. Sáu animation của mỗi loại quái bị tách thành sáu file riêng, làm tăng số lượng file không cần thiết.
+3. Cần xác nhận tên nhân vật, địa danh và boss đều là tên sáng tạo riêng, không lấy từ Dead Cells.
+
+Tôi đề xuất sửa thành **58 asset cho MVP**, vẫn giữ đủ các cơ chế quan trọng.
+
+# **1. Danh mục MVP sau khi tinh gọn**
+
+**MVP – 1 khu vực, 1 boss**
+
+Đạt yêu cầu
+
+# **58 asset**
+
+Nằm trong giới hạn 40–80 asset
+
+## **1.1. Nhân vật chính – 4 asset**
+
+| Tên file                | Nội dung                          | Kích thước | Frame | Ưu tiên |
+| ----------------------- | --------------------------------- | ---------- | ----- | ------- |
+| `player_movement.png`   | Idle, chạy, nhảy, rơi, bám tường  | 48×48      | 25    | Cao     |
+| `player_combat.png`     | Combo 3 đòn, đánh trên không      | 48×48      | 21    | Cao     |
+| `player_reactions.png`  | Né tránh, bị đánh, chết, hồi sinh | 48×48      | 24    | Cao     |
+| `player_upgrade_fx.png` | Hiệu ứng nhận nâng cấp            | 64×64      | 8     | Thấp    |
+
+## **1.2. Vũ khí – 5 asset**
+
+| Tên file                 | Nội dung                     | Kích thước | Frame | Ưu tiên    |
+| ------------------------ | ---------------------------- | ---------- | ----- | ---------- |
+| `weapon_sword.png`       | Kiếm cầm tay                 | 32×32      | 1     | Cao        |
+| `weapon_bomb.png`        | Bom và animation kích hoạt   | 32×32      | 5     | Cao        |
+| `weapon_icons.png`       | Icon kiếm, bom               | 32×32      | 2     | Cao        |
+| `weapon_projectiles.png` | Đạn và vật thể bay           | 16×16      | 4     | Trung bình |
+| `weapon_combat_fx.png`   | Vệt chém, nổ, va chạm vũ khí | 64×64      | 16    | Cao        |
+
+Cung, khiên và bẫy được chuyển sang bản đầy đủ.
+
+## **1.3. Kẻ địch thường – 4 asset**
+
+Bắt buộc đủ 6 trạng thái cho từng quái
+
+| Tên file           | Nội dung                                               | Kích thước | Frame | Ưu tiên |
+| ------------------ | ------------------------------------------------------ | ---------- | ----- | ------- |
+| `enemy_melee.png`  | Idle, đi, báo hiệu, tấn công, bị đánh, chết            | 32×32      | 28    | Cao     |
+| `enemy_ranged.png` | Idle, đi, báo hiệu ngắm bắn, bắn, bị đánh, chết        | 32×32      | 28    | Cao     |
+| `enemy_flying.png` | Idle, bay, báo hiệu lao xuống, tấn công, bị đánh, chết | 32×32      | 28    | Cao     |
+| `enemy_shield.png` | Idle, đi, báo hiệu, tấn công, bị đánh, chết            | 32×32      | 28    | Cao     |
+
+**Điểm chỉnh sửa quan trọng:** Không được bỏ animation báo hiệu tấn công (Telegraph).
+
+Mỗi quái phải có trình tự:
+
+**Chu trình tấn công của quái**
+
+Bắt buộc
+
+[FREE Pixel Art Enemies :MoonRoar Asset Series: General Baddies by Studios SoulAres](https://images.openai.com/static-rsc-4/0KWCUuJnp8jCQnewLgw9sJyIl61f8gaJr-RVJT2zc0rLSA4bqmlVjTX-zGeg2rjZwnQc2I5gxVz4X0KSlvO8IrZ_Otogp9bhiVPiKuUX0BD5IGrNid-eDBMw9HsStrXCQTpyfuOkKWptT3z89zDRBK-6UmLjRrCgATyo6Cu6bzo?purpose=inline)
+
+1\. Idle
+
+[Pixel Art Swamp Monster Attack Animation | AI Art Generator | Easy-Peasy.AI](https://images.openai.com/static-rsc-4/Y75fcR4D_3zDhdg-aqEFpaTMCJDv4JiQLwcMsr3KbHgA9Bb-hnpyRJT2PX9bVTWECN0i9RcSgNBrAm9kem4qMWZ7RA_j0cZUZwjimaUFt3l7vrIMyhl2nFuZGyn6iaCOs0wfpPNKovg5zdKxVVfRxyq0T-FZaF8WrXzMARg3VWk?purpose=inline)
+
+2\. Telegraph
+
+[Pixel Art Swamp Monster Attack Animation | 5-Frame Sprite Sheet | AI Art Generator | Easy-Peasy.AI](https://images.openai.com/static-rsc-4/UMxGmjQDRa5bxLzHVGCL64TXzbxqImTtRww5-UD2CyUmeLFbB-ZyOkVSgiFYHi1rH2g1Jf7jLdXePECXz2f_DKz3cw95nAuLBG-fuFedsgGATnpufM3BwLYEQTSDXherhIoSFgQQ1m5tvqBAKIJjWWXqmPtb__qilXocFht3bE0?purpose=inline)
+
+3\. Attack
+
+Sau đó chuyển sang Hurt hoặc Death tùy kết quả va chạm.
+
+## **1.4. Boss – 3 asset**
+
+| Tên file                        | Nội dung                                         | Kích thước | Frame | Ưu tiên    |
+| ------------------------------- | ------------------------------------------------ | ---------- | ----- | ---------- |
+| `boss_guardian.png`             | Idle, báo hiệu, các đòn đánh, chuyển phase, chết | 128×128    | 48    | Cao        |
+| `boss_guardian_effects.png`     | Sóng xung kích, đập đất, hiệu ứng chuyển phase   | 128×128    | 20    | Cao        |
+| `boss_guardian_projectiles.png` | Đạn và vật thể boss triệu hồi                    | 32×32      | 8     | Trung bình |
+
+## **1.5. Môi trường – 12 asset**
+
+| Tên file                    | Nội dung                       | Kích thước | Frame | Ưu tiên    |
+| --------------------------- | ------------------------------ | ---------- | ----- | ---------- |
+| `tileset_forest.png`        | Đất, đá, cỏ, tường             | 16×16/tile | 1     | Cao        |
+| `background_far.png`        | Nền xa                         | 320×180    | 1     | Cao        |
+| `background_mid.png`        | Nền giữa                       | 320×180    | 1     | Cao        |
+| `background_foreground.png` | Nền gần                        | 320×180    | 1     | Trung bình |
+| `environment_objects.png`   | Cửa, rương, bệ thờ, checkpoint | 48×48      | 20    | Cao        |
+| `environment_traps.png`     | Gai và bẫy môi trường          | 32×32      | 8     | Cao        |
+| `environment_decor.png`     | Rêu, nấm, hoa, dây leo         | 16×16      | 1     | Trung bình |
+| `room_combat_01.png`        | Phòng chiến đấu mẫu            | 320×180    | 1     | Cao        |
+| `room_combat_02.png`        | Phòng chiến đấu biến thể       | 320×180    | 1     | Cao        |
+| `room_treasure.png`         | Phòng kho báu                  | 320×180    | 1     | Trung bình |
+| `room_rest.png`             | Phòng nghỉ                     | 320×180    | 1     | Trung bình |
+| `rooms_forest.json`         | Cấu hình ghép phòng ngẫu nhiên | JSON       | 1     | Cao        |
+
+## **1.6. Vật phẩm – 4 asset**
+
+| Tên file                | Nội dung                              | Kích thước | Frame | Ưu tiên    |
+| ----------------------- | ------------------------------------- | ---------- | ----- | ---------- |
+| `items_common.png`      | Tiền, bình máu, chìa khóa             | 16×16      | 12    | Cao        |
+| `items_upgrades.png`    | Cuộn nâng cấp, vật phẩm tăng sức mạnh | 32×32      | 8     | Cao        |
+| `items_permanent.png`   | Di vật tăng máu, sát thương           | 32×32      | 8     | Cao        |
+| `items_boss_reward.png` | Phần thưởng boss                      | 32×32      | 6     | Trung bình |
+
+## **1.7. UI – 6 asset**
+
+| Tên file             | Nội dung                    | Kích thước | Frame | Ưu tiên    |
+| -------------------- | --------------------------- | ---------- | ----- | ---------- |
+| `ui_hud.png`         | Thanh máu, ô vũ khí, tiền   | 128×32     | 1     | Cao        |
+| `ui_icons.png`       | Icon vật phẩm và trạng thái | 16×16      | 1     | Cao        |
+| `ui_menu.png`        | Nền menu và bảng điều khiển | 320×180    | 1     | Cao        |
+| `ui_death.png`       | Màn hình chết               | 320×180    | 1     | Cao        |
+| `ui_shop.png`        | Bảng cửa hàng               | 160×120    | 1     | Trung bình |
+| `ui_boss_health.png` | Thanh máu boss              | 256×16     | 1     | Cao        |
+
+Bản đồ nhỏ có thể được vẽ bằng code, chưa cần tạo texture riêng.
+
+## **1.8. VFX – 4 asset**
+
+| Tên file           | Nội dung                             | Kích thước | Frame | Ưu tiên    |
+| ------------------ | ------------------------------------ | ---------- | ----- | ---------- |
+| `fx_combat.png`    | Tia lửa, máu, hiệu ứng trúng đòn     | 32×32      | 15    | Cao        |
+| `fx_movement.png`  | Bụi chân, bụi nhảy, bóng mờ né tránh | 48×48      | 15    | Cao        |
+| `fx_healing.png`   | Hiệu ứng hồi máu                     | 48×48      | 8     | Trung bình |
+| `fx_explosion.png` | Nổ và khói                           | 64×64      | 8     | Cao        |
+
+Rung màn hình và chớp màn hình xử lý bằng code.
+
+## **1.9. Âm thanh – 10 asset**
+
+| Tên file              | Nội dung                             | Ưu tiên |
+| --------------------- | ------------------------------------ | ------- |
+| `sfx_sword.wav`       | Chém kiếm                            | Cao     |
+| `sfx_hit.wav`         | Trúng đòn                            | Cao     |
+| `sfx_player_hurt.wav` | Nhân vật bị đánh                     | Cao     |
+| `sfx_footstep.wav`    | Bước chân                            | Cao     |
+| `sfx_jump_dodge.wav`  | Nhảy và né tránh                     | Cao     |
+| `sfx_pickup.wav`      | Nhặt đồ                              | Cao     |
+| `sfx_enemy_death.wav` | Quái chết                            | Cao     |
+| `sfx_boss.wav`        | Tiếng gầm boss và âm thanh chiến đấu | Cao     |
+| `bgm_menu.ogg`        | Nhạc menu                            | Cao     |
+| `bgm_forest_boss.ogg` | Nhạc khu vực và boss                 | Cao     |
+
+Các âm thanh được phân loại riêng bên trong file nếu dùng chung một asset atlas âm thanh; những âm thanh cần phát độc lập vẫn phải là các file WAV riêng.
+
+## **Tổng kết số lượng mới**
+
+| Nhóm         | Số asset                    |
+| ------------ | --------------------------- |
+| Nhân vật     | 4                           |
+| Vũ khí       | 5                           |
+| Kẻ địch      | 4                           |
+| Boss         | 3                           |
+| Môi trường   | 12                          |
+| Vật phẩm     | 4                           |
+| UI           | 6                           |
+| VFX          | 4                           |
+| Âm thanh     | 10                          |
+| Nhạc         | Đã tính trong nhóm âm thanh |
+| **Tổng MVP** | **52**                      |
+
+Có một điều chỉnh trong phép đếm: bảng âm thanh gồm 8 SFX và 2 BGM, vì vậy tổng chính xác theo các bảng là **52 asset**.
+
+# **2. Bản đầy đủ – 3 khu vực, 3 boss**
+
+Các asset bổ sung dự kiến:
+
+| Nhóm                                    | Asset bổ sung |
+| --------------------------------------- | ------------- |
+| Nhân vật và animation bổ sung           | 2             |
+| Cung, khiên, bẫy và hiệu ứng            | 7             |
+| Kẻ địch mới                             | 8             |
+| Hai boss mới                            | 6             |
+| Tileset, background, phòng và trang trí | 12            |
+| Vật phẩm và di vật                      | 4             |
+| UI bản đồ, cửa hàng nâng cao            | 2             |
+| VFX bổ sung                             | 3             |
+| SFX và BGM mới                          | 4             |
+| **Tổng bổ sung**                        | **48**        |
+
+**Quy mô dự kiến**
+
+# **100 asset**
+
+MVP
+
+**52**
+
+Nội dung bổ sung
+
+**48**
+
+# **3. Kiểm tra tính nguyên bản**
+
+Các tên dưới đây là tên dự án đề xuất, không phải tên lấy từ Dead Cells:
+
+| Thành phần | Tên đề xuất          |
+| ---------- | -------------------- |
+| Nhân vật   | The Cursed Wanderer  |
+| Khu vực 1  | Verdant Sanctum      |
+| Khu vực 2  | Ashen Depths         |
+| Khu vực 3  | Hollow Dominion      |
+| Boss 1     | Mossbound Sentinel   |
+| Boss 2     | Ashen Warden         |
+| Boss 3     | The Hollow Sovereign |
+
+Đây là tên sáng tạo mới, không có chủ ý sử dụng tên nhân vật, khu vực hoặc boss của Dead Cells. Tuy nhiên, nếu cần xác nhận pháp lý về nhãn hiệu hoặc mức độ trùng tên trên thị trường thì cần tra cứu riêng.
+
+# **4. Kết luận và thứ tự thực hiện**
+
+Tôi khuyến nghị chốt giới hạn như sau:
+
+- MVP: 52 asset.
+- Bản đầy đủ: 100 asset.
+- Mỗi kẻ địch có đủ 6 trạng thái, đặc biệt bắt buộc có Telegraph.
+- Mỗi sprite sheet có thể chứa nhiều animation nhưng phải có metadata phân chia rõ ràng.
+- Không sản xuất cung, khiên và quái bổ sung trước khi hoàn thiện vòng chơi MVP.
+
+**Thứ tự ưu tiên:** Nhân vật → Combat → 4 quái → Tileset → Phòng ngẫu nhiên → Boss → Nâng cấp vĩnh viễn → UI và âm thanh.
+
+Điểm cần nhớ: 52 asset là số file logic, không phải chỉ 52 hình vẽ. Một sprite sheet có thể chứa hàng chục frame và nhiều trạng thái animation.

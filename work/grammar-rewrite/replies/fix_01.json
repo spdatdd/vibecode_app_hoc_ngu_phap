@@ -1,0 +1,496 @@
+{
+ "2": [
+  {
+   "id": 21,
+   "type": "multiple_choice",
+   "question": "The wind ______ the leaves around the garden.",
+   "options": [
+    "A. move",
+    "B. moves",
+    "C. moving",
+    "D. is move"
+   ],
+   "answer": "B. moves",
+   "explanation": "Diễn tả một sự thật chung ở hiện tại đơn; chủ ngữ số ít nên động từ thêm -s."
+  },
+  {
+   "id": 26,
+   "type": "find_error",
+   "question": "I (A) am needing (B) some help with (C) this job (D) today.",
+   "options": [
+    "A. am needing",
+    "B. some help with",
+    "C. this job",
+    "D. today"
+   ],
+   "answer": "A. am needing -> need",
+   "explanation": "Need thường dùng ở thì hiện tại đơn để diễn tả nhu cầu."
+  }
+ ],
+ "5": [
+  {
+   "id": 26,
+   "type": "find_error",
+   "question": "(A) Did you (B) finished (C) all the reading homework (D) before 12?",
+   "options": [
+    "A. Did you",
+    "B. finished",
+    "C. all the reading homework",
+    "D. before 12"
+   ],
+   "answer": "B. finished -> finish",
+   "explanation": "Sau did, động từ chính phải ở dạng nguyên mẫu."
+  }
+ ],
+ "7": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "The driver has ______ brought your parcel; it's sitting by the front door.",
+   "options": [
+    "A. yet",
+    "B. just",
+    "C. ever",
+    "D. since"
+   ],
+   "answer": "B. just",
+   "explanation": "Just diễn tả hành động vừa mới xảy ra, dùng trong thì hiện tại hoàn thành."
+  }
+ ],
+ "8": [
+  {
+   "id": 11,
+   "type": "fill_in_blank",
+   "question": "Have you ever ______ (eat) rice cake?",
+   "answer": "eaten",
+   "explanation": "Ever thường dùng trong câu hỏi trải nghiệm; sau have dùng quá khứ phân từ eaten."
+  }
+ ],
+ "10": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "Look at the floor! My dad ______ the kitchen floor, and it's finally dry.",
+   "options": [
+    "A. has been washing",
+    "B. has washed",
+    "C. is washing",
+    "D. washes"
+   ],
+   "answer": "B. has washed",
+   "explanation": "Công việc đã hoàn thành và có kết quả ở hiện tại nên dùng hiện tại hoàn thành đơn."
+  },
+  {
+   "id": 11,
+   "type": "fill_in_blank",
+   "question": "Lan ______ (study) for her exam all evening, and she ______ (already / read) ten pages.",
+   "answer": "has been studying / has already read",
+   "explanation": "Hành động học kéo dài dùng hiện tại hoàn thành tiếp diễn; kết quả đã đạt được dùng hiện tại hoàn thành đơn."
+  },
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "We ______ to fix the broken roof all week, and now the rain can't get in.",
+   "options": [
+    "A. have been trying",
+    "B. have tried",
+    "C. tried",
+    "D. are trying"
+   ],
+   "answer": "A. have been trying",
+   "explanation": "For all week diễn tả hành động kéo dài trong một khoảng thời gian đến hiện tại."
+  },
+  {
+   "id": 25,
+   "type": "find_error",
+   "question": "How many (A) books (B) have you (C) been reading (D) this morning?",
+   "options": [
+    "A. books",
+    "B. have you",
+    "C. been reading",
+    "D. this morning"
+   ],
+   "answer": "C. been reading -> read",
+   "explanation": "How many books hỏi số lượng đã đọc, nhấn mạnh kết quả nên dùng hiện tại hoàn thành đơn."
+  }
+ ],
+ "13": [
+  {
+   "id": 8,
+   "type": "find_error",
+   "question": "My grandfather (A) has built (B) this house in (C) the early 1980s (D) with his friends.",
+   "options": [
+    "A. has built",
+    "B. this house in",
+    "C. the early 1980s",
+    "D. with his friends"
+   ],
+   "answer": "A. has built -> built",
+   "explanation": "Early 1980s là thời gian trong quá khứ đã kết thúc nên dùng quá khứ đơn."
+  },
+  {
+   "id": 20,
+   "type": "multiple_choice",
+   "question": "Look at the garden! The storm ______ two branches off the tree.",
+   "options": [
+    "A. broke",
+    "B. has broken",
+    "C. breaks",
+    "D. was breaking"
+   ],
+   "answer": "B. has broken",
+   "explanation": "Cành cây bị gãy có kết quả rõ ràng ở hiện tại nên dùng hiện tại hoàn thành."
+  },
+  {
+   "id": 25,
+   "type": "find_error",
+   "question": "A: I've bought a new car! — B: It looks great! What colour (A) have you (B) choose (C) for the (D) seats?",
+   "options": [
+    "A. have you",
+    "B. choose",
+    "C. for the",
+    "D. seats"
+   ],
+   "answer": "B. choose -> chosen",
+   "explanation": "Sau have phải dùng quá khứ phân từ; choose có dạng quá khứ phân từ là chosen."
+  }
+ ],
+ "15": [
+  {
+   "id": 6,
+   "type": "multiple_choice",
+   "question": "When I called Tuan yesterday, he was still at work, though he ______ his report to the boss soon afterwards.",
+   "options": [
+    "A. had sent",
+    "B. sent",
+    "C. has sent",
+    "D. sends"
+   ],
+   "answer": "B. sent",
+   "explanation": "Soon afterwards chỉ hành động xảy ra sau cuộc gọi trong quá khứ nên dùng quá khứ đơn."
+  },
+  {
+   "id": 30,
+   "type": "find_error",
+   "question": "They didn't need (A) a map in Hoi An (B) because they (C) have visited the old town (D) twice before.",
+   "options": [
+    "A. a map in Hoi An",
+    "B. because they",
+    "C. have visited the old town",
+    "D. twice before"
+   ],
+   "answer": "C. have visited the old town -> had visited the old town",
+   "explanation": "Những lần thăm trước đó xảy ra trước thời điểm họ không cần bản đồ nên dùng quá khứ hoàn thành."
+  }
+ ],
+ "16": [
+  {
+   "id": 17,
+   "type": "fill_in_blank",
+   "question": "Everything in the room was dirty because the man ______ (cut) wood for hours.",
+   "answer": "had been cutting",
+   "explanation": "Dùng quá khứ hoàn thành tiếp diễn để diễn tả hành động kéo dài và để lại kết quả trong quá khứ."
+  },
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "The children finally reached the top of the hill; they ______ up the hill since early morning.",
+   "options": [
+    "A. were walking",
+    "B. has been walking",
+    "C. walked",
+    "D. had been walking"
+   ],
+   "answer": "D. had been walking",
+   "explanation": "Dùng quá khứ hoàn thành tiếp diễn để nhấn mạnh hành động đi bộ kéo dài trước khi đến nơi."
+  }
+ ],
+ "17": [
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "______ your cousin ______ a car before she moved to Australia?",
+   "options": [
+    "A. Had / got",
+    "B. Has / got",
+    "C. Did / have",
+    "D. Was / having"
+   ],
+   "answer": "C. Did / have",
+   "explanation": "Câu hỏi về việc sở hữu trong quá khứ dùng Did + chủ ngữ + have."
+  },
+  {
+   "id": 26,
+   "type": "find_error",
+   "question": "I (A) don't have got (B) enough time to (C) put this shelf together (D) without help.",
+   "options": [
+    "A. don't have got",
+    "B. enough time to",
+    "C. put this shelf together",
+    "D. without help"
+   ],
+   "answer": "A. don't have got -> haven't got",
+   "explanation": "Không dùng đồng thời don't và got trong cấu trúc have got; dạng phủ định là haven't got."
+  }
+ ],
+ "22": [
+  {
+   "id": 14,
+   "type": "fill_in_blank",
+   "question": "There's someone at the back door—that ______ (be) the man I called to fix the sink.",
+   "answer": "will be / 'll be",
+   "explanation": "Will be được dùng để suy đoán về người hoặc sự việc ở hiện tại."
+  }
+ ],
+ "23": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "\"Do you have a plan for Father's Day?\" — \"Yes, I ________ Dad a new bag.\"",
+   "options": [
+    "A. will buy",
+    "B. am going to buy",
+    "C. buy",
+    "D. bought"
+   ],
+   "answer": "B. am going to buy",
+   "explanation": "Dùng be going to để diễn tả kế hoạch đã có từ trước."
+  },
+  {
+   "id": 14,
+   "type": "fill_in_blank",
+   "question": "\"Do you have a plan for the holiday?\" — \"Yes, we ______ (visit) my grandparents in Can Tho.\"",
+   "answer": "are going to visit / 're going to visit",
+   "explanation": "Dùng be going to để diễn tả kế hoạch đã có từ trước."
+  }
+ ],
+ "24": [
+  {
+   "id": 2,
+   "type": "fill_in_blank",
+   "question": "By next July, Linh ________ (complete) all six parts of her course.",
+   "answer": "will have completed / 'll have completed",
+   "explanation": "Dùng tương lai hoàn thành để diễn tả việc sẽ hoàn tất trước một thời điểm trong tương lai."
+  }
+ ],
+ "27": [
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "Look how close that motorbike came to the river—the rider ______ fallen into it!",
+   "options": [
+    "A. could",
+    "B. could have",
+    "C. can have",
+    "D. couldn't"
+   ],
+   "answer": "B. could have",
+   "explanation": "Could have fallen diễn tả một việc nguy hiểm suýt xảy ra trong quá khứ."
+  },
+  {
+   "id": 25,
+   "type": "find_error",
+   "question": "Where is my notebook? It (A) can be (B) in the meeting room, (C) or I left it (D) in the car.",
+   "options": [
+    "A. can be",
+    "B. in the meeting room",
+    "C. or I left it",
+    "D. in the car"
+   ],
+   "answer": "A. can be -> could be",
+   "explanation": "Could be diễn tả một khả năng phỏng đoán ở hiện tại."
+  }
+ ],
+ "29": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "________ the train was late because of the bad weather, so let's wait another ten minutes.",
+   "options": [
+    "A. May be",
+    "B. It could be that",
+    "C. Might be",
+    "D. Could be"
+   ],
+   "answer": "B. It could be that",
+   "explanation": "It could be that + mệnh đề diễn tả một khả năng."
+  },
+  {
+   "id": 7,
+   "type": "multiple_choice",
+   "question": "This key ________ belong to the small house, though I'm not completely sure.",
+   "options": [
+    "A. must",
+    "B. may",
+    "C. can't",
+    "D. may to"
+   ],
+   "answer": "B. may",
+   "explanation": "May + động từ nguyên mẫu diễn tả một khả năng ở hiện tại."
+  },
+  {
+   "id": 18,
+   "type": "multiple_choice",
+   "question": "I haven't chosen where to go for the long weekend. I ______ visit my uncle in Buon Ma Thuot.",
+   "options": [
+    "A. might",
+    "B. must",
+    "C. can't",
+    "D. may to"
+   ],
+   "answer": "A. might",
+   "explanation": "Might + động từ nguyên mẫu diễn tả một dự định chưa chắc chắn."
+  },
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "________ the bakery ran out of bread early today, so let's check the shop across the street.",
+   "options": [
+    "A. May be",
+    "B. Might be",
+    "C. It could be that",
+    "D. May"
+   ],
+   "answer": "C. It could be that",
+   "explanation": "It could be that + mệnh đề diễn tả một khả năng."
+  },
+  {
+   "id": 20,
+   "type": "multiple_choice",
+   "question": "Lan looks very tired today; she ______ well last night.",
+   "options": [
+    "A. might not sleep",
+    "B. may not have slept",
+    "C. couldn't sleep have",
+    "D. may not slept"
+   ],
+   "answer": "B. may not have slept",
+   "explanation": "May not have + quá khứ phân từ diễn tả khả năng một việc đã không xảy ra trong quá khứ."
+  },
+  {
+   "id": 21,
+   "type": "multiple_choice",
+   "question": "Wait a few minutes before going into his room; he ______ on the phone.",
+   "options": [
+    "A. might be",
+    "B. might been",
+    "C. might have",
+    "D. may to be"
+   ],
+   "answer": "A. might be",
+   "explanation": "Might be diễn tả khả năng một người đang ở trong một tình huống nào đó."
+  },
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "Be careful walking on the path—the ground ______ slippery after the rain.",
+   "options": [
+    "A. can to be",
+    "B. may be",
+    "C. might have",
+    "D. may to be"
+   ],
+   "answer": "B. may be",
+   "explanation": "May be diễn tả khả năng mặt đất trơn ở hiện tại."
+  },
+  {
+   "id": 8,
+   "type": "find_error",
+   "question": "The museum (A) may is closed (B) on Mondays (C) so we should check (D) its website before leaving.",
+   "options": [
+    "A. may is closed",
+    "B. on Mondays",
+    "C. so we should check",
+    "D. its website before leaving"
+   ],
+   "answer": "A. may is closed -> may be closed",
+   "explanation": "Sau may phải dùng động từ nguyên mẫu be, không dùng is."
+  },
+  {
+   "id": 24,
+   "type": "find_error",
+   "question": "This bottle (A) may is old (B) already (C) so let's check the date (D) on the bottom.",
+   "options": [
+    "A. may is old",
+    "B. already",
+    "C. so let's check the date",
+    "D. on the bottom"
+   ],
+   "answer": "A. may is old -> may be old",
+   "explanation": "Sau may phải dùng động từ nguyên mẫu be, không dùng is."
+  }
+ ],
+ "30": [
+  {
+   "id": 5,
+   "type": "multiple_choice",
+   "question": "We haven't booked a room yet, so we ________ staying with my cousin in Da Lat.",
+   "options": [
+    "A. might be",
+    "B. might been",
+    "C. might as well",
+    "D. may to be"
+   ],
+   "answer": "A. might be",
+   "explanation": "Might be + V-ing diễn tả một khả năng có thể xảy ra."
+  },
+  {
+   "id": 11,
+   "type": "fill_in_blank",
+   "question": "If I had a bigger balcony, I ______ (grow) tomatoes and flowers.",
+   "answer": "might grow",
+   "explanation": "Câu điều kiện loại 2 dùng might + động từ nguyên mẫu để diễn tả kết quả có thể xảy ra."
+  },
+  {
+   "id": 26,
+   "type": "find_error",
+   "question": "I (A) may be (B) work from home (C) next Wednesday (D) while the workers fix the kitchen sink.",
+   "options": [
+    "A. may be",
+    "B. work from home",
+    "C. next Wednesday",
+    "D. while the workers fix the kitchen sink"
+   ],
+   "answer": "B. work from home -> working from home",
+   "explanation": "Sau may be trong cấu trúc diễn tả khả năng một hành động đang diễn ra, dùng V-ing."
+  }
+ ],
+ "31": [
+  {
+   "id": 3,
+   "type": "fill_in_blank",
+   "question": "________ you ________ (work) late last Saturday to write the report?",
+   "answer": "Did / have to work",
+   "explanation": "Câu hỏi về sự cần thiết trong quá khứ dùng Did + chủ ngữ + have to + động từ nguyên mẫu."
+  },
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "You ________ touch that hot oven; it's very dangerous!",
+   "options": [
+    "A. don't have to",
+    "B. mustn't",
+    "C. didn't have to",
+    "D. haven't got to"
+   ],
+   "answer": "B. mustn't",
+   "explanation": "Mustn't diễn tả sự cấm đoán hoặc điều không được phép làm."
+  }
+ ],
+ "32": [
+  {
+   "id": 1,
+   "type": "fill_in_blank",
+   "question": "You ________ (not / bring) a tent; the hotel has small rooms for people to stay in.",
+   "answer": "needn't bring / don't need to bring",
+   "explanation": "Needn't hoặc don't need to + động từ nguyên mẫu diễn tả việc không cần làm."
+  },
+  {
+   "id": 16,
+   "type": "fill_in_blank",
+   "question": "He ________ (needn't / print) all fifty pages—the person who asked for them only wanted to read them on a computer.",
+   "answer": "needn't have printed",
+   "explanation": "Needn't have + quá khứ phân từ diễn tả việc đã làm nhưng không cần thiết."
+  }
+ ]
+}

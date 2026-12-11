@@ -1,0 +1,160 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "______ (when / how long) did the people next door move into the flat upstairs?",
+  "answer": "When",
+  "explanation": "When hỏi thời điểm xảy ra hành động trong quá khứ."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "They've been practising the school song ______.",
+  "options": [
+   "A. for all afternoon",
+   "B. all afternoon",
+   "C. since all afternoon",
+   "D. during all afternoon"
+  ],
+  "answer": "B. all afternoon",
+  "explanation": "All afternoon chỉ khoảng thời gian kéo dài; không dùng giới từ for hoặc since trước cụm này."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "We have been (A) waiting for the (B) bus (C) since forty-five (D) minutes.",
+  "options": [
+   "A. waiting for the",
+   "B. bus",
+   "C. since",
+   "D. minutes"
+  ],
+  "answer": "C. since -> for",
+  "explanation": "For đi với khoảng thời gian; since đi với thời điểm bắt đầu."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "When (A) have you (B) bought that (C) new coat (D) with the hood?",
+  "options": [
+   "A. have you",
+   "B. bought that",
+   "C. new coat",
+   "D. with the hood"
+  ],
+  "answer": "A. have you -> did you",
+  "explanation": "When hỏi thời điểm cụ thể trong quá khứ nên dùng did you."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "My cousin has been working at a place by the sea ______ 2019.",
+  "answer": "since",
+  "explanation": "Since đi với mốc thời gian bắt đầu."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "______ (when / how long) did you buy that old film camera?",
+  "answer": "When",
+  "explanation": "When hỏi thời điểm mua trong quá khứ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "It's been six months since I last ______ (visit) my old town.",
+  "answer": "visited",
+  "explanation": "Sau since trong cấu trúc It's been ... since, dùng quá khứ đơn."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "______ did your brother start his new job at the building company?",
+  "options": [
+   "A. How long",
+   "B. Since when",
+   "C. When",
+   "D. For how long"
+  ],
+  "answer": "C. When",
+  "explanation": "When hỏi thời điểm bắt đầu một hành động."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "People have been clearing fallen tree branches from the park path ______.",
+  "options": [
+   "A. for all day",
+   "B. since all day",
+   "C. all day",
+   "D. all day ago"
+  ],
+  "answer": "C. all day",
+  "explanation": "All day có thể đứng cuối câu để chỉ khoảng thời gian hành động kéo dài."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "My aunt has owned that small shop ______ ages.",
+  "options": [
+   "A. since",
+   "B. for",
+   "C. from",
+   "D. during"
+  ],
+  "answer": "B. for",
+  "explanation": "For đi với khoảng thời gian như ages."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "They have been (A) fixing the old bus station (B) since (C) eight months, and it (D) will open again in June.",
+  "options": [
+   "A. fixing",
+   "B. the old bus station",
+   "C. since",
+   "D. will open again in June"
+  ],
+  "answer": "C. since -> for",
+  "explanation": "Eight months là khoảng thời gian nên dùng for."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "How long (A) did you (B) buy that small bike (C) that you ride (D) to work?",
+  "options": [
+   "A. How long",
+   "B. did you",
+   "C. buy that small bike",
+   "D. that you ride"
+  ],
+  "answer": "A. How long -> When",
+  "explanation": "Buy là hành động xảy ra tại một thời điểm, vì vậy dùng When thay vì How long."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "She has been (A) learning to write beautifully (B) for (C) she was a teenager (D) in Hue.",
+  "options": [
+   "A. learning to write beautifully",
+   "B. for",
+   "C. she was a teenager",
+   "D. in Hue"
+  ],
+  "answer": "B. for -> since",
+  "explanation": "Since đi với mệnh đề chỉ thời điểm bắt đầu."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "We haven't (A) had a family party (B) at the beach (C) for (D) last summer.",
+  "options": [
+   "A. had a family party",
+   "B. at the beach",
+   "C. for",
+   "D. last summer"
+  ],
+  "answer": "C. for -> since",
+  "explanation": "Last summer là mốc thời gian nên dùng since."
+ }
+]

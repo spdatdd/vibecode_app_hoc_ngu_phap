@@ -1,0 +1,187 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "The news about the new road ______ (was / were) good for people in the town.",
+  "answer": "was",
+  "explanation": "“News” có hình thức số nhiều nhưng là danh từ không đếm được, nên dùng động từ số ít."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "These scissors ______ (is / are) not sharp enough to cut this paper.",
+  "answer": "are",
+  "explanation": "“Scissors” là danh từ luôn có hình thức số nhiều nên dùng “are”."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "I need to buy ______ before we go on our trip.",
+  "options": [
+   "A. a new trousers",
+   "B. a pair of trousers",
+   "C. new trouser",
+   "D. one trousers"
+  ],
+  "answer": "B. a pair of trousers",
+  "explanation": "Trousers chỉ có dạng số nhiều; dùng a pair of trousers để chỉ một cái."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The police ______ looking into how the fire started in the shop.",
+  "options": [
+   "A. is",
+   "B. are",
+   "C. has",
+   "D. was"
+  ],
+  "answer": "B. are",
+  "explanation": "“Police” là danh từ tập hợp luôn đi với động từ số nhiều."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "______ the subject I liked most when I was at school.",
+  "options": [
+   "A. Maths were",
+   "B. Math was",
+   "C. Maths was",
+   "D. The maths were"
+  ],
+  "answer": "C. Maths was",
+  "explanation": "Tên môn học tận cùng -s vẫn đi với động từ số ít."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Forty thousand pounds (A) were spent on (B) buying a new house (C) in the town (D) last year.",
+  "options": [
+   "A. were spent",
+   "B. buying a new house",
+   "C. in the town",
+   "D. last year"
+  ],
+  "answer": "A. were spent -> was spent",
+  "explanation": "Một số tiền được xem là một tổng thể nên dùng động từ số ít."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Physics ______ (is / are) a subject I like because I enjoy learning about nature.",
+  "answer": "is",
+  "explanation": "Tên môn học “Physics” dùng động từ số ít."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Fifty miles ______ (is / are) too far to walk in this hot weather.",
+  "answer": "is",
+  "explanation": "Khoảng cách được xem là một đơn vị nên dùng is."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "A new ______ (series / serieses) of films about life in the sea starts tonight.",
+  "answer": "series",
+  "explanation": "“Series” có cùng hình thức ở số ít và số nhiều; sau “a new” dùng dạng số ít."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Can you lend me ______ (a / a pair of) trousers? Mine got wet in the rain.",
+  "answer": "a pair of",
+  "explanation": "“Trousers” là danh từ luôn có hình thức số nhiều nên dùng “a pair of”."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Which sentence is grammatically correct?",
+  "options": [
+   "A. The news were good for the people in town.",
+   "B. Gymnastics require a lot of practice.",
+   "C. Several animals live in this park.",
+   "D. I need to buy a new pyjamas for winter."
+  ],
+  "answer": "C. Several animals live in this park.",
+  "explanation": "“Animals” là danh từ số nhiều và đi với động từ “live”; các câu còn lại sai về sự hòa hợp chủ ngữ - động từ hoặc cách dùng danh từ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The group ______ unable to choose a day for the concert, so they changed the date.",
+  "options": [
+   "A. were",
+   "B. is",
+   "C. was",
+   "D. has"
+  ],
+  "answer": "A. were",
+  "explanation": "Trong cách dùng Anh-Anh, danh từ tập hợp có thể đi với động từ số nhiều khi nhấn mạnh các thành viên."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Cycling is ______ of transport that is good for the environment.",
+  "options": [
+   "A. a mean",
+   "B. a means",
+   "C. means",
+   "D. one mean"
+  ],
+  "answer": "B. a means",
+  "explanation": "“Means” có nghĩa là phương tiện hoặc cách thức; dùng “a means” ở dạng số ít."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Although (A) politics are not (B) a subject everyone likes, (C) it affects our (D) daily lives.",
+  "options": [
+   "A. politics are",
+   "B. a subject everyone likes",
+   "C. it affects our",
+   "D. daily lives"
+  ],
+  "answer": "A. politics are -> politics is",
+  "explanation": "“Politics” khi chỉ môn học hoặc lĩnh vực chính trị thường dùng động từ số ít."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Two million dollars (A) are a lot (B) of money to spend on (C) one new (D) house.",
+  "options": [
+   "A. are a lot",
+   "B. of money to spend on",
+   "C. one new",
+   "D. house"
+  ],
+  "answer": "A. are a lot -> is a lot",
+  "explanation": "Một số tiền được xem là một tổng thể nên dùng động từ số ít."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "These (A) binoculars is very (B) good; you can (C) see things far away on (D) that hill.",
+  "options": [
+   "A. binoculars is",
+   "B. good; you can",
+   "C. see things far away on",
+   "D. that hill"
+  ],
+  "answer": "A. binoculars is -> binoculars are",
+  "explanation": "“Binoculars” là danh từ luôn có hình thức số nhiều nên dùng “are”."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "(A) Athletics has always been (B) popular at our school, with (C) many students taking part in (D) sports.",
+  "options": [
+   "A. Athletics has",
+   "B. popular at our school, with",
+   "C. many students taking part in",
+   "D. sports"
+  ],
+  "answer": "A. Athletics has -> Athletics have",
+  "explanation": "“Athletics” chỉ các môn điền kinh và dùng động từ số nhiều."
+ }
+]

@@ -1,0 +1,199 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "I ______ (have) this small bag since my birthday.",
+  "answer": "have had",
+  "explanation": "Have chỉ trạng thái sở hữu nên dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Look at the floor! My dad ______ the kitchen floor, and it's finally dry.",
+  "options": [
+   "A. has been washing",
+   "B. has washed",
+   "C. is washing",
+   "D. washes"
+  ],
+  "answer": "B. has washed",
+  "explanation": "Công việc đã hoàn thành và có kết quả ở hiện tại nên dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "How long ______ your sister ______ cups?",
+  "options": [
+   "A. has / made",
+   "B. has / been making",
+   "C. is / making",
+   "D. did / make"
+  ],
+  "answer": "B. has / been making",
+  "explanation": "How long hỏi hành động kéo dài đến hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "How much money ______ the local group ______ for people who need a warm place to stay?",
+  "options": [
+   "A. has / been raising",
+   "B. has / raised",
+   "C. is / raising",
+   "D. did / raise"
+  ],
+  "answer": "B. has / raised",
+  "explanation": "Hỏi số tiền đã gây quỹ được đến hiện tại, dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "They (A) have been having that (B) family car (C) for nearly (D) twelve years.",
+  "options": [
+   "A. have been having",
+   "B. family car",
+   "C. for nearly",
+   "D. twelve years"
+  ],
+  "answer": "A. have been having -> have had",
+  "explanation": "Have chỉ trạng thái sở hữu nên không dùng ở thì hiện tại hoàn thành tiếp diễn."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Lan ______ (study) for her exam all evening, and she ______ (already / read) ten pages.",
+  "answer": "has been studying / has already read",
+  "explanation": "Hành động học kéo dài dùng hiện tại hoàn thành tiếp diễn; kết quả đã đạt được dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Look! The street artist ______ (draw) a big picture on the road; it looks complete now.",
+  "answer": "has drawn",
+  "explanation": "Bức tranh đã hoàn thành và có kết quả ở hiện tại nên dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "My aunt ______ (bake) all morning for the school fair; she's still in the kitchen.",
+  "answer": "has been baking",
+  "explanation": "Hành động kéo dài suốt buổi sáng và vẫn đang tiếp diễn dùng hiện tại hoàn thành tiếp diễn."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "How long ______ your cousin ______ for that delivery company?",
+  "options": [
+   "A. has / been working",
+   "B. has / been worked",
+   "C. did / work",
+   "D. is / working"
+  ],
+  "answer": "A. has / been working",
+  "explanation": "How long hỏi khoảng thời gian làm việc kéo dài đến hiện tại."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "I ______ this pair of walking shoes for five years, and they are still very good.",
+  "options": [
+   "A. have been having",
+   "B. am having",
+   "C. have had",
+   "D. had"
+  ],
+  "answer": "C. have had",
+  "explanation": "Have chỉ trạng thái sở hữu nên dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "How many times ______ you ______ that film about sea life?",
+  "options": [
+   "A. have / been watching",
+   "B. have / watched",
+   "C. are / watching",
+   "D. did / watched"
+  ],
+  "answer": "B. have / watched",
+  "explanation": "How many times hỏi số lần trải nghiệm, dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Someone ______ my cake! There's only half a piece left in the fridge.",
+  "options": [
+   "A. has eaten",
+   "B. has been eating",
+   "C. ate",
+   "D. eats"
+  ],
+  "answer": "B. has been eating",
+  "explanation": "Hành động ăn vừa diễn ra và để lại kết quả ở hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "We ______ to fix the broken roof all week, and now the rain can't get in.",
+  "options": [
+   "A. have been trying",
+   "B. have tried",
+   "C. tried",
+   "D. are trying"
+  ],
+  "answer": "A. have been trying",
+  "explanation": "For all week diễn tả hành động kéo dài trong một khoảng thời gian đến hiện tại."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "How long (A) have you (B) been believing (C) in that old local (D) story?",
+  "options": [
+   "A. have you",
+   "B. been believing",
+   "C. in that old local",
+   "D. story"
+  ],
+  "answer": "B. been believing -> believed",
+  "explanation": "Believe là động từ chỉ trạng thái nên thường dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "How many (A) books (B) have you (C) been reading (D) this morning?",
+  "options": [
+   "A. books",
+   "B. have you",
+   "C. been reading",
+   "D. this morning"
+  ],
+  "answer": "C. been reading -> read",
+  "explanation": "How many books hỏi số lượng đã đọc, nhấn mạnh kết quả nên dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Look! Someone (A) has been breaking (B) the wooden chair (C) in the park; one leg is (D) completely broken.",
+  "options": [
+   "A. has been breaking",
+   "B. the wooden chair",
+   "C. in the park",
+   "D. completely broken"
+  ],
+  "answer": "A. has been breaking -> has broken",
+  "explanation": "Hành động làm gãy đã xảy ra và có kết quả rõ ràng ở hiện tại nên dùng hiện tại hoàn thành đơn."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "How much money (A) have the people (B) been collecting (C) for people after the flood (D) this week?",
+  "options": [
+   "A. have the people",
+   "B. been collecting",
+   "C. for people after the flood",
+   "D. this week"
+  ],
+  "answer": "B. been collecting -> collected",
+  "explanation": "How much money hỏi số tiền đã thu được, nhấn mạnh kết quả nên dùng hiện tại hoàn thành đơn."
+ }
+]

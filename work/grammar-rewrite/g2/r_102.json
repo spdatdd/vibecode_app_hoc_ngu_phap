@@ -1,0 +1,168 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Why did it take _______ long to get the email?",
+  "answer": "so",
+  "explanation": "Dùng so trước trạng từ long để nhấn mạnh mức độ."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "There is no _______ word in this book; please check the spelling again.",
+  "answer": "such",
+  "explanation": "Dùng such trước danh từ để nhấn mạnh loại hoặc mức độ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I didn't expect the house to be _______ from the main road.",
+  "options": [
+   "A. such far",
+   "B. so a long way",
+   "C. such a long way",
+   "D. so way"
+  ],
+  "answer": "C. such a long way",
+  "explanation": "Dùng such a long way vì phía sau such là cụm danh từ."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "We got _______ calls after the TV ad that our phones stopped working.",
+  "options": [
+   "A. such many",
+   "B. so a lot of",
+   "C. so many",
+   "D. such much"
+  ],
+  "answer": "C. so many",
+  "explanation": "Dùng so many trước danh từ đếm được số nhiều."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "We waited (A) for so a long time (B) at the bus stop (C) that we missed (D) the last bus.",
+  "options": [
+   "A. for so a long time",
+   "B. at the bus stop",
+   "C. that we missed",
+   "D. the last bus"
+  ],
+  "answer": "A. for so a long time -> for such a long time",
+  "explanation": "Dùng such a trước cụm danh từ số ít."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The water was _______ deep that we couldn't see the bottom.",
+  "answer": "so",
+  "explanation": "Dùng so trước tính từ deep trong cấu trúc so...that."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "I didn't know the road had _______ many turns.",
+  "answer": "so",
+  "explanation": "Dùng so many trước danh từ đếm được số nhiều."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "There is no _______ person in this office; you may have called the wrong place.",
+  "answer": "such",
+  "explanation": "Dùng such trước danh từ person."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "They brought _______ good food that everything was gone in ten minutes.",
+  "answer": "such",
+  "explanation": "Dùng such trước cụm danh từ good food."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The children sang _______ well that everyone stopped to listen.",
+  "answer": "so",
+  "explanation": "Dùng so trước trạng từ well trong cấu trúc so...that."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "She has _______ a nice smile that new students feel happy around her.",
+  "options": [
+   "A. so",
+   "B. such",
+   "C. very",
+   "D. too"
+  ],
+  "answer": "B. such",
+  "explanation": "Dùng such a trước cụm danh từ số ít."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "It was (A) a such nice (B) day that we sat (C) in the garden (D) until evening.",
+  "options": [
+   "A. a such nice",
+   "B. day that we sat",
+   "C. in the garden",
+   "D. until evening"
+  ],
+  "answer": "A. a such nice -> such a nice",
+  "explanation": "Trật tự đúng là such + a + tính từ + danh từ."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The shop (A) made such (B) good food (C) until I stayed awake (D) past two a.m.",
+  "options": [
+   "A. made such",
+   "B. good food",
+   "C. until I stayed awake",
+   "D. past two a.m."
+  ],
+  "answer": "C. until I stayed awake -> that I stayed awake",
+  "explanation": "Dùng that để nối kết quả trong cấu trúc such...that."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "We packed (A) such many (B) clothes for the trip (C) that our bag (D) was too full.",
+  "options": [
+   "A. such many",
+   "B. clothes for the trip",
+   "C. that our bag",
+   "D. was too full"
+  ],
+  "answer": "A. such many -> so many",
+  "explanation": "Dùng so many trước danh từ đếm được số nhiều."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "He spoke (A) with such quiet (B) voice that the (C) people could not hear (D) his words.",
+  "options": [
+   "A. with such quiet",
+   "B. voice that the",
+   "C. people could not hear",
+   "D. his words"
+  ],
+  "answer": "A. with such quiet -> with such a quiet",
+  "explanation": "Dùng such a trước cụm tính từ và danh từ số ít."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "She made (A) so good (B) cakes that everyone (C) asked for (D) another one.",
+  "options": [
+   "A. made",
+   "B. so good",
+   "C. cakes that everyone",
+   "D. asked for"
+  ],
+  "answer": "B. so good -> such good",
+  "explanation": "Dùng such trước cụm tính từ và danh từ số nhiều."
+ }
+]

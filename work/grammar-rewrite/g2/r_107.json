@@ -1,0 +1,212 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Please send the form back _______ soon as you can.",
+  "answer": "as",
+  "explanation": "Cấu trúc as soon as có nghĩa là sớm nhất có thể."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Her bicycle is the same as _______ I saw in the shop.",
+  "answer": "the one",
+  "explanation": "The same as dùng để so sánh hai thứ giống nhau."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The film wasn't _______ good as the first one.",
+  "options": [
+   "A. more",
+   "B. as",
+   "C. than",
+   "D. like"
+  ],
+  "answer": "B. as",
+  "explanation": "Cấu trúc so sánh bằng ở câu phủ định là not as + tính từ + as."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "We spent _______ money on food this month as we did last month.",
+  "options": [
+   "A. as much",
+   "B. so much",
+   "C. as many",
+   "D. more"
+  ],
+  "answer": "A. as much",
+  "explanation": "Money là danh từ không đếm được nên dùng as much as."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The new printer works _______ than the old one.",
+  "options": [
+   "A. less noisy",
+   "B. not as noisy",
+   "C. less noisily",
+   "D. as noisily"
+  ],
+  "answer": "C. less noisily",
+  "explanation": "Less + trạng từ dùng để diễn tả mức độ ít hơn; noisily bổ nghĩa cho động từ works."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "My winter coat (A) is the (B) same colour like (C) the scarf (D) you made.",
+  "options": [
+   "A. is the",
+   "B. same colour like",
+   "C. the scarf",
+   "D. you made"
+  ],
+  "answer": "B. same colour like -> same colour as",
+  "explanation": "Cấu trúc đúng là the same ... as, không dùng the same ... like."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "This cup isn't _______ large as the one you bought yesterday.",
+  "answer": "as / so",
+  "explanation": "Trong câu phủ định, có thể dùng not as ... as hoặc not so ... as."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "The film was _______ (interesting) than the book.",
+  "answer": "less interesting",
+  "explanation": "Less + tính từ diễn tả mức độ ít hơn."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The afternoon class wasn't _______ good as the morning class.",
+  "options": [
+   "A. more",
+   "B. so",
+   "C. than",
+   "D. like"
+  ],
+  "answer": "B. so",
+  "explanation": "Cấu trúc so sánh bằng ở câu phủ định là not so + tính từ + as."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Even though we're twins, my sister doesn't look the same _______.",
+  "options": [
+   "A. like me",
+   "B. as me",
+   "C. than me",
+   "D. to me"
+  ],
+  "answer": "B. as me",
+  "explanation": "Cấu trúc the same as dùng để nói hai người hoặc vật giống nhau."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "She speaks English _______ than anyone else in our class.",
+  "options": [
+   "A. as clearly",
+   "B. less careful",
+   "C. less carefully",
+   "D. not so clear"
+  ],
+  "answer": "C. less carefully",
+  "explanation": "Less + trạng từ carefully dùng để diễn tả cách nói kém cẩn thận hơn."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "We didn't invite _______ people to the party as we had planned.",
+  "options": [
+   "A. as much",
+   "B. as many",
+   "C. so much",
+   "D. the same"
+  ],
+  "answer": "B. as many",
+  "explanation": "People là danh từ đếm được số nhiều nên dùng as many as."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Her bag (A) is the (B) same kind (C) than the one (D) I lost last week.",
+  "options": [
+   "A. is the",
+   "B. same kind",
+   "C. than the one",
+   "D. I lost last week"
+  ],
+  "answer": "C. than the one -> as the one",
+  "explanation": "Cấu trúc đúng là the same kind as."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "This bike (A) costs twice (B) as many as (C) a normal (D) car.",
+  "options": [
+   "A. This bike",
+   "B. costs twice",
+   "C. as many as",
+   "D. a normal"
+  ],
+  "answer": "C. as many as -> as much as",
+  "explanation": "Money hoặc giá tiền là lượng không đếm được nên dùng as much as."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The train (A) is so comfortable (B) as the bus, (C) though it takes (D) a little longer.",
+  "options": [
+   "A. The train",
+   "B. is so comfortable",
+   "C. as the bus",
+   "D. though it takes"
+  ],
+  "answer": "B. is so comfortable -> is as comfortable",
+  "explanation": "So sánh bằng trong câu khẳng định dùng as + tính từ + as."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Nobody in the class (A) can sing (B) songs as well (C) like Maria (D) can.",
+  "options": [
+   "A. Nobody in the class",
+   "B. can sing",
+   "C. songs as well",
+   "D. like Maria"
+  ],
+  "answer": "D. like Maria -> as Maria",
+  "explanation": "Cấu trúc so sánh bằng dùng as ... as, không dùng as ... like."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "You should take (A) as fewer (B) heavy bags (C) as you can (D) on the trip.",
+  "options": [
+   "A. You should take",
+   "B. as fewer",
+   "C. heavy bags",
+   "D. as you can"
+  ],
+  "answer": "B. as fewer -> as few",
+  "explanation": "Few dùng với danh từ đếm được số nhiều; cấu trúc as ... as giữ nguyên dạng few."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "My writing (A) isn't as clear (B) as my sister, (C) so I prefer (D) using a computer.",
+  "options": [
+   "A. My writing",
+   "B. isn't as clear",
+   "C. as my sister",
+   "D. so I prefer"
+  ],
+  "answer": "C. as my sister -> as my sister's",
+  "explanation": "Cần dùng sở hữu cách my sister's để thay cho my sister's writing."
+ }
+]

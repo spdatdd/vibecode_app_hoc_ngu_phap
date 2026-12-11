@@ -1,0 +1,155 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "We'll start packing the boxes as soon as the people who move them ________ (arrive).",
+  "answer": "arrive / have arrived",
+  "explanation": "Trong mệnh đề thời gian với as soon as, dùng hiện tại đơn hoặc hiện tại hoàn thành để nói về tương lai."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "If the printer ________ (run) out of paper again, call the IT desk immediately.",
+  "answer": "runs",
+  "explanation": "Trong mệnh đề điều kiện loại 1, dùng hiện tại đơn sau if."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "________ it rains heavily tomorrow morning, the market will not open.",
+  "options": [
+   "A. When",
+   "B. If",
+   "C. Until",
+   "D. While"
+  ],
+  "answer": "B. If",
+  "explanation": "If diễn tả điều kiện có thể xảy ra trong tương lai."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "I'll send you the new money plan as soon as the manager ______ (check) it.",
+  "answer": "checks / has checked",
+  "explanation": "Sau as soon as, dùng hiện tại đơn hoặc hiện tại hoàn thành để nói về hành động trong tương lai."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Let's wait under the roof until the heavy rain ______ (stop).",
+  "answer": "stops / has stopped",
+  "explanation": "Sau until, dùng hiện tại đơn hoặc hiện tại hoàn thành để diễn tả hành động trong tương lai."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "______ (When / If) you see Mai at the meeting later, please remind her about Friday's practice. (you might see her, or might not)",
+  "answer": "If",
+  "explanation": "Dùng if vì việc gặp Mai chưa chắc chắn xảy ra."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Once you ______ (peel) the potatoes, put them into a bowl of salted water.",
+  "answer": "have peeled / peel",
+  "explanation": "Sau once, có thể dùng hiện tại hoàn thành hoặc hiện tại đơn để nói về hành động xảy ra trước."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "If the boat ______ (be) late because of fog tomorrow, we'll take the bus instead.",
+  "answer": "is",
+  "explanation": "Trong mệnh đề if của câu điều kiện loại 1, dùng hiện tại đơn."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Please turn off all the lights before you ______ the room.",
+  "options": [
+   "A. will leave",
+   "B. leave",
+   "C. left",
+   "D. are going to leave"
+  ],
+  "answer": "B. leave",
+  "explanation": "Sau before trong mệnh đề thời gian chỉ tương lai, dùng hiện tại đơn."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "______ we don't water the young plants this afternoon, they will die in the heat.",
+  "options": [
+   "A. When",
+   "B. If",
+   "C. After",
+   "D. While"
+  ],
+  "answer": "B. If",
+  "explanation": "If diễn tả điều kiện có thể xảy ra và kết quả trong tương lai."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "While Nam ______ the vegetables, I'll heat the oil in the pan.",
+  "options": [
+   "A. will cut",
+   "B. cut",
+   "C. cuts",
+   "D. is cutting"
+  ],
+  "answer": "D. is cutting",
+  "explanation": "Dùng hiện tại tiếp diễn sau while để diễn tả hai hoạt động đang diễn ra cùng lúc."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "If the printer (A) will stop (B) again, press the red button (C) on the right side (D) of the machine.",
+  "options": [
+   "A. will stop",
+   "B. again",
+   "C. on the right side",
+   "D. of the machine"
+  ],
+  "answer": "A. will stop -> stops",
+  "explanation": "Trong mệnh đề if của câu điều kiện loại 1, không dùng will; dùng hiện tại đơn."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "After I (A) will have finished (B) this chapter, I'll (C) make a cup (D) of tea.",
+  "options": [
+   "A. will have finished",
+   "B. this chapter",
+   "C. make a cup",
+   "D. of tea"
+  ],
+  "answer": "A. will have finished -> have finished",
+  "explanation": "Sau after trong mệnh đề thời gian chỉ tương lai, dùng hiện tại hoàn thành hoặc hiện tại đơn, không dùng will."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "If it (A) will rain (B) tomorrow, the school will move (C) the sports day into (D) the big hall.",
+  "options": [
+   "A. will rain",
+   "B. tomorrow",
+   "C. the sports day into",
+   "D. the big hall"
+  ],
+  "answer": "A. will rain -> rains",
+  "explanation": "Trong mệnh đề if của câu điều kiện loại 1, dùng hiện tại đơn thay vì will."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Before the people (A) will reach (B) the restaurant, make sure (C) all the lights (D) are on.",
+  "options": [
+   "A. will reach",
+   "B. the restaurant",
+   "C. all the lights",
+   "D. are on"
+  ],
+  "answer": "A. will reach -> reach",
+  "explanation": "Sau before trong mệnh đề thời gian chỉ tương lai, dùng hiện tại đơn."
+ }
+]

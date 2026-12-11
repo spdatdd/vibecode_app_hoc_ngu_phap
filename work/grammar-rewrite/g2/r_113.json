@@ -1,0 +1,206 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Điền 'although' hoặc 'despite': ___ the cold weather, they ate lunch outside.",
+  "answer": "Despite",
+  "explanation": "'Despite' đứng trước cụm danh từ 'the cold weather', không đứng trực tiếp trước một mệnh đề."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. Despite of the rain, everyone stayed at home.",
+   "B. In spite of the rain, everyone stayed at home.",
+   "C. Although the rain, everyone stayed at home.",
+   "D. Despite the rain was heavy, everyone stayed at home."
+  ],
+  "answer": "B. In spite of the rain, everyone stayed at home.",
+  "explanation": "'In spite of' đi với danh từ hoặc cụm danh từ. Không dùng 'of' sau 'despite'."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '___ having a lot of work, Tom always calls his parents on Sundays.'",
+  "options": [
+   "A. Although",
+   "B. Even though",
+   "C. In spite of",
+   "D. Because of"
+  ],
+  "answer": "C. In spite of",
+  "explanation": "'In spite of' đứng trước V-ing để diễn tả sự tương phản."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Chọn từ phù hợp nhất: '___ he said sorry, she still felt sad.'",
+  "options": [
+   "A. Despite",
+   "B. In spite of",
+   "C. Even though",
+   "D. Because"
+  ],
+  "answer": "C. Even though",
+  "explanation": "'Even though' đứng trước một mệnh đề có chủ ngữ và động từ."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "(A) Although (B) his bad leg, (C) he walked (D) to the park.",
+  "options": [
+   "A. Although",
+   "B. his bad leg",
+   "C. he walked",
+   "D. to the park"
+  ],
+  "answer": "A. Although -> Despite / In spite of",
+  "explanation": "'Although' phải đi với một mệnh đề. Trước cụm danh từ 'his bad leg', dùng 'despite' hoặc 'in spite of'."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền 'although' hoặc 'despite': _______ having no training, he can fix old clocks very well.",
+  "answer": "Despite",
+  "explanation": "'Despite' đi với V-ing 'having', không đi trực tiếp với một mệnh đề."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền 'in spite of' hoặc 'even though': We enjoyed the picnic _______ the strong wind.",
+  "answer": "in spite of",
+  "explanation": "'In spite of' đứng trước cụm danh từ 'the strong wind'."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền 'although' hoặc 'despite': She took the new job _______ the fact that it took nearly an hour to get there.",
+  "answer": "despite",
+  "explanation": "'Despite the fact that' là cấu trúc đúng, có nghĩa là mặc dù."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Điền 'despite' hoặc 'though': _______ all our plans, the TV stopped working during the show.",
+  "answer": "Despite",
+  "explanation": "'Despite' đứng trước cụm danh từ 'all our plans'."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. Despite she was tired, Lan stayed up to read.",
+   "B. Although the long day, Lan stayed up to read.",
+   "C. In spite of being tired, Lan stayed up to read.",
+   "D. Despite of being tired, Lan stayed up to read."
+  ],
+  "answer": "C. In spite of being tired, Lan stayed up to read.",
+  "explanation": "'In spite of' đi với V-ing. Không dùng 'despite of' hoặc 'although' trực tiếp trước cụm danh từ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '_______ the long walk, the old people reached the top of the hill before lunch.'",
+  "options": [
+   "A. Although",
+   "B. Even though",
+   "C. Despite",
+   "D. Though"
+  ],
+  "answer": "C. Despite",
+  "explanation": "'Despite' đứng trước cụm danh từ 'the long walk'."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'I knew my old friend at once _______ the fact that we hadn't met for ten years.'",
+  "options": [
+   "A. although",
+   "B. in spite of",
+   "C. though",
+   "D. even though"
+  ],
+  "answer": "B. in spite of",
+  "explanation": "'In spite of the fact that' là cấu trúc đúng trước một mệnh đề."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "(A) In spite (B) the heavy rain, (C) the buses (D) arrived on time.",
+  "options": [
+   "A. In spite",
+   "B. the heavy rain",
+   "C. the buses",
+   "D. arrived on time"
+  ],
+  "answer": "A. In spite -> In spite of",
+  "explanation": "'In spite' phải có 'of' khi đứng trước danh từ hoặc cụm danh từ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "(A) Despite of (B) having a small problem, (C) she finished (D) the long walk.",
+  "options": [
+   "A. Despite of",
+   "B. having a small problem",
+   "C. she finished",
+   "D. the long walk"
+  ],
+  "answer": "A. Despite of -> Despite",
+  "explanation": "'Despite' không đi với 'of'. Dùng 'despite + V-ing'."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "(A) Although (B) the loud music (C) next door, the baby (D) slept well.",
+  "options": [
+   "A. Although",
+   "B. the loud music",
+   "C. next door, the baby",
+   "D. slept well"
+  ],
+  "answer": "A. Although -> Despite / In spite of",
+  "explanation": "'Although' cần một mệnh đề theo sau. Trước cụm danh từ dùng 'despite' hoặc 'in spite of'."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Even though (A) the food looked bad, (B) but (C) it was very (D) good to eat.",
+  "options": [
+   "A. the food looked bad",
+   "B. but",
+   "C. it was very",
+   "D. good to eat"
+  ],
+  "answer": "B. but -> (bỏ 'but')",
+  "explanation": "Không dùng đồng thời 'even though' và 'but' để nối hai mệnh đề tương phản."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Despite (A) he said sorry (B) two times, his friend (C) did not want to (D) listen to him.",
+  "options": [
+   "A. he said sorry",
+   "B. two times, his friend",
+   "C. did not want to",
+   "D. listen to him"
+  ],
+  "answer": "A. he said sorry -> the fact that he said sorry",
+  "explanation": "'Despite' không đứng trực tiếp trước một mệnh đề. Dùng 'despite the fact that + mệnh đề'."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The new phone (A) is not very costly. (B) Its screen (C) is not very clear, (D) although.",
+  "options": [
+   "A. is not very costly",
+   "B. Its screen",
+   "C. is not very clear",
+   "D. although"
+  ],
+  "answer": "D. although -> though",
+  "explanation": "'Though' có thể đứng ở cuối câu để diễn tả sự tương phản. 'Although' thường đứng đầu mệnh đề."
+ }
+]

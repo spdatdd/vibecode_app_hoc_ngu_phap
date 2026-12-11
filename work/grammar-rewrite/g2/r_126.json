@@ -1,0 +1,75 @@
+[
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (to / in / at): Our plane finally arrived ___ Singapore just after 12 o'clock at night.",
+  "answer": "in",
+  "explanation": "Dùng 'arrive in' trước tên thành phố hoặc quốc gia."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (into / out of / onto): The cat jumped ___ the open box and fell asleep.",
+  "answer": "into",
+  "explanation": "Dùng 'into' để diễn tả chuyển động từ ngoài vào trong một vật."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (into / out of / off): She opened the door, got ___ the taxi, and paid the driver.",
+  "answer": "out of",
+  "explanation": "Dùng 'out of' để diễn tả việc đi ra khỏi một chiếc xe."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+  "options": [
+   "A. Have you ever been in South Korea?",
+   "B. Have you ever been at South Korea?",
+   "C. Have you ever been to South Korea?",
+   "D. Have you ever gone in South Korea?"
+  ],
+  "answer": "C. Have you ever been to South Korea?",
+  "explanation": "Dùng 'been to' để hỏi về trải nghiệm đã từng đến một địa điểm."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'He walked ___ the big room and said hello to everyone.'",
+  "options": [
+   "A. into",
+   "B. at",
+   "C. on",
+   "D. onto"
+  ],
+  "answer": "A. into",
+  "explanation": "Dùng 'into' để diễn tả chuyển động đi từ ngoài vào trong căn phòng."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "When did (A) the people (B) arrive (C) at (D) Hanoi for the big meeting?",
+  "options": [
+   "A. the people",
+   "B. arrive",
+   "C. at",
+   "D. Hanoi"
+  ],
+  "answer": "C. at -> in",
+  "explanation": "Dùng 'arrive in' trước tên thành phố."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "After school, (A) he wanted (B) to go back (C) at (D) his home town.",
+  "options": [
+   "A. After school",
+   "B. to go back",
+   "C. at",
+   "D. his home town"
+  ],
+  "answer": "C. at -> to",
+  "explanation": "Dùng 'go back to' khi nói về việc trở lại một địa điểm."
+ }
+]

@@ -1,0 +1,4552 @@
+[
+  {
+    "book": "grammar_3",
+    "unit_number": 63,
+    "title": "Do so; such",
+    "focus": "Cách dùng do so (các dạng chia thì, sắc thái trang trọng, chỉ dùng cho động từ hành động) và cách dùng such + (a/an) + noun trong văn phong trang trọng. | Dùng `do so` (chia theo thì/dạng: `does so`, `did so`, `doing so`, `done so`; văn rất trang trọng có thể đảo thành `so doing`) để thay thế cho cả cụm động từ (động từ + tân ngữ/bổ ngữ) nhằm tránh lặp lại. => do / does / did / doing / done + so | `Do so` mang sắc thái trang trọng; trong văn nói thân mật thường thay bằng `do it`, `do that`, hoặc chỉ dùng trợ động từ `do` đứng sau động từ khuyết thiếu hay thì hoàn thành (`It should do`, `I have done`). => do so (trang trọng) vs do it / do that / modal + do / have + done (thân mật) | Chỉ dùng `do so` để thay cho các động từ chỉ hành động, tránh dùng với động từ chỉ trạng thái hoặc thói quen lặp lại (khi đó phải dùng trợ động từ `do / does / did`). => action verb -> do so | state / habitual",
+    "other_questions_in_unit": [
+      "We rarely visit the coast now, whereas we frequently ________ when the children were young.",
+      "Dr. Morales speaks four languages fluently, and her twin sister ________.",
+      "My father (A) enjoys gardening (B) on weekends, and (C) my uncle (D) does so too.",
+      "If anyone (A) notices a leak in the roof, they (B) should report it immediately, (C) though nobody (D) did such.",
+      "Students wishing to appeal their exam grades must ________ in writing within five working days.",
+      "By ________, the museum hopes to attract younger audiences to its classical sculpture wing.",
+      "The (A) regulations permit staff to (B) work remotely, and (C) many employees have (D) did so since May.",
+      "Although (A) the coach advised them to (B) rest before the final, (C) none of the athletes (D) did such.",
+      "My (A) grandparents live in a (B) quiet fishing village, (C) and my aunt (D) does so as well."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Delegates who wish to propose an amendment may ________ at the end of the session.",
+        "answer": "do so",
+        "explanation": "Trong ngữ cảnh trang trọng, dùng `do so` để thay thế cho cụm động từ chỉ hành động `propose an amendment`.",
+        "out_of_scope": [
+          "propose",
+          "session"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Several rumours circulated about a sudden merger, though ________ speculation proved entirely baseless.",
+        "answer": "such",
+        "explanation": "Danh từ không đếm được `speculation` đi với `such` (`such speculation`) mang nghĩa 'những suy đoán như vậy'.",
+        "out_of_scope": [
+          "rumours",
+          "proved",
+          "baseless"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The committee urged residents to conserve water, and most households ________.",
+        "options": [
+          "A. did so",
+          "B. did",
+          "C. were so",
+          "D. made so"
+        ],
+        "answer": "A. did so",
+        "explanation": "`Conserve water` là hành động cụ thể ở quá khứ, nên dùng `did so` để thay thế cho cả cụm động từ.",
+        "out_of_scope": [
+          "residents",
+          "conserve"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The company promised to reimburse travel expenses, but ________ policy was never put in writing.",
+        "options": [
+          "A. such",
+          "B. such a",
+          "C. a such",
+          "D. so a"
+        ],
+        "answer": "B. such a",
+        "explanation": "`Policy` là danh từ đếm được số ít nên phải dùng `such a policy` (không bỏ `a` và không đặt `a` trước `such`).",
+        "out_of_scope": [
+          "reimburse"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "By ________, the regulator hoped to restore investor confidence overnight.",
+        "options": [
+          "A. do so",
+          "B. doing so",
+          "C. did so",
+          "D. done so"
+        ],
+        "answer": "B. doing so",
+        "explanation": "Sau giới từ `By`, động từ phải chia ở dạng danh động từ `doing so`.",
+        "out_of_scope": [
+          "regulator",
+          "restore",
+          "investor"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Installing (A) an underwater cable is expensive, and (B) such project requires (C) years of (D) environmental testing.",
+        "options": [
+          "A. an underwater cable",
+          "B. such project",
+          "C. years of",
+          "D. environmental testing"
+        ],
+        "answer": "B. such project -> such a project",
+        "explanation": "`Project` là danh từ đếm được số ít, nên bắt buộc phải có mạo từ `a` (`such a project`).",
+        "out_of_scope": [
+          "underwater",
+          "cable",
+          "expensive"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The report warned of severe coastal erosion, yet ________ warnings were largely ignored by developers.",
+        "answer": "such",
+        "explanation": "Dùng `such + danh từ số nhiều` (`such warnings`) trong văn phong trang trọng để quy chiếu về điều vừa nêu.",
+        "out_of_scope": [
+          "coastal",
+          "erosion",
+          "ignored",
+          "developers"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Elena rarely drinks espresso after dinner now, though she frequently ________ during her university years.",
+        "answer": "did",
+        "explanation": "Với thói quen lặp lại/trạng thái ở quá khứ, dùng trợ động từ `did` thay vì `did so`.",
+        "out_of_scope": [
+          "espresso"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Constructing a high-speed rail tunnel through granite is costly, and ________ an undertaking demands cross-border funding.",
+        "answer": "such",
+        "explanation": "Trước danh từ đếm được số ít bắt đầu bằng nguyên âm (`an undertaking`), dùng `such` (`such an undertaking`).",
+        "out_of_scope": [
+          "constructing",
+          "granite",
+          "border"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The board asked the treasurer to resign, and she reluctantly ________ at the end of the meeting.",
+        "answer": "did so",
+        "explanation": "Dùng `did so` (chia thì quá khứ đơn) để thay cho động từ hành động `resigned`.",
+        "out_of_scope": [
+          "treasurer"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Several witnesses reported seeing a bright meteor, and ________ testimony helped astronomers trace its trajectory.",
+        "answer": "such",
+        "explanation": "`Testimony` ở đây là danh từ không đếm được nên dùng `such testimony` (không có `a/an`).",
+        "out_of_scope": [
+          "meteor",
+          "testimony",
+          "astronomers",
+          "trace",
+          "trajectory"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. Anyone wishing to leave early may do so quietly.",
+          "B. My sister adores classical opera, and my mother does so too.",
+          "C. The council voted to ban single-use plastics, and neighbouring towns soon did so.",
+          "D. In so doing, the agency set a new benchmark for transparency."
+        ],
+        "answer": "B. My sister adores classical opera, and my mother does so too.",
+        "explanation": "`Adore` là động từ chỉ trạng thái/cảm xúc, không phải hành động, nên không dùng `do so`; phải dùng `does too`.",
+        "out_of_scope": [
+          "neighbouring",
+          "benchmark",
+          "transparency"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The city plans to subsidise electric buses, and ________ initiative could cut urban emissions sharply.",
+        "options": [
+          "A. such",
+          "B. such a",
+          "C. such an",
+          "D. so an"
+        ],
+        "answer": "C. such an",
+        "explanation": "`Initiative` là danh từ đếm được số ít bắt đầu bằng nguyên âm, nên phải dùng `such an initiative`.",
+        "out_of_scope": [
+          "subsidise"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "She had promised to donate a tenth of her royalties to charity, and she has now ________.",
+        "options": [
+          "A. done so",
+          "B. did so",
+          "C. doing so",
+          "D. done such"
+        ],
+        "answer": "A. done so",
+        "explanation": "Sau `has now` (hiện tại hoàn thành), chia `do so` thành `done so`.",
+        "out_of_scope": [
+          "royalties",
+          "charity"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "In formal academic prose, which phrase can replace 'By doing so'?",
+        "options": [
+          "A. By so doing",
+          "B. In so doing",
+          "C. Both A and B are formal alternatives",
+          "D. So to do"
+        ],
+        "answer": "C. Both A and B are formal alternatives",
+        "explanation": "Trong văn phong rất trang trọng, có thể đảo `doing so` thành `in so doing` hoặc `by so doing`.",
+        "out_of_scope": [
+          "prose"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The chemist warned that the solvent might corrode aluminium, and ________ proved to be the case.",
+        "options": [
+          "A. so",
+          "B. such",
+          "C. do so",
+          "D. that such"
+        ],
+        "answer": "B. such",
+        "explanation": "Trong văn viết trang trọng, `such` có thể đứng làm chủ ngữ (`such proved to be the case` = điều đó đã được chứng minh là đúng).",
+        "out_of_scope": [
+          "solvent",
+          "corrode",
+          "aluminium",
+          "proved"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Why is 'do so' avoided in 'He resembles his grandfather, and his brother does so too'?",
+        "options": [
+          "A. Because 'resemble' is a state verb, not an action verb.",
+          "B. Because 'do so' cannot be used in the present simple.",
+          "C. Because 'too' cannot follow 'do so' in any context.",
+          "D. Because 'brother' is a singular subject."
+        ],
+        "answer": "A. Because 'resemble' is a state verb, not an action verb.",
+        "explanation": "`Do so` chỉ thay thế cho động từ chỉ hành động, không dùng cho động từ chỉ trạng thái như `resemble`.",
+        "out_of_scope": [
+          "resembles",
+          "resemble",
+          "singular"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Most (A) residents believe the (B) park should remain open, (C) and the mayor (D) does so too.",
+        "options": [
+          "A. residents believe the",
+          "B. park should remain open",
+          "C. and the mayor",
+          "D. does so too"
+        ],
+        "answer": "D. does so too -> does too",
+        "explanation": "`Believe` là động từ trạng thái nên không dùng `does so`; phải dùng trợ động từ `does too`.",
+        "out_of_scope": [
+          "residents",
+          "remain",
+          "mayor"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Relocating (A) an entire coastal village (B) is complex, and (C) such operation requires (D) careful planning.",
+        "options": [
+          "A. an entire coastal village",
+          "B. is complex",
+          "C. such operation requires",
+          "D. careful planning"
+        ],
+        "answer": "C. such operation requires -> such an operation requires",
+        "explanation": "`Operation` là danh từ đếm được số ít nên cần mạo từ `an` sau `such` (`such an operation`).",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "We (A) encountered heavy snowfall (B) near the pass, and (C) such a weather forced us (D) to turn back.",
+        "options": [
+          "A. encountered heavy snowfall",
+          "B. near the pass",
+          "C. such a weather forced us",
+          "D. to turn back"
+        ],
+        "answer": "C. such a weather forced us -> such weather forced us",
+        "explanation": "`Weather` là danh từ không đếm được nên không dùng mạo từ `a` sau `such` (`such weather`).",
+        "out_of_scope": [
+          "encountered",
+          "snowfall"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Whenever (A) a violin string snaps, (B) the concertmaster must (C) replace it, and she (D) is doing such right now.",
+        "options": [
+          "A. a violin string snaps",
+          "B. the concertmaster must",
+          "C. replace it",
+          "D. is doing such right now"
+        ],
+        "answer": "D. is doing such right now -> is doing so right now",
+        "explanation": "Dạng tiếp diễn thay thế cho hành động `replace it` phải là `is doing so`, không dùng `doing such`.",
+        "out_of_scope": [
+          "string",
+          "snaps",
+          "concertmaster"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 64,
+    "title": "More on ellipsis after auxiliary verbs",
+    "focus": "Cách lược bỏ cụm động từ sau trợ động từ (giữ một hoặc nhiều trợ động từ, dùng do/be/have), và khi nào có thể thêm done/do/be hoặc lược bỏ be trong văn nói và văn viết. | Dùng trợ động từ (`be`, `have`, `can`, `will`, `would`...) để thay thế cụm động từ ở mệnh đề trước. Nếu có nhiều trợ động từ, có thể chỉ giữ trợ động từ đầu tiên hoặc giữ từ hai trợ động từ trở lên. => auxiliary 1 (+ auxiliary 2) (+ auxiliary 3) | Khi mệnh đề trước dùng động từ thường không có trợ động từ, dùng `do / does / did`. Nếu động từ chính là `be` thì lặp lại `be`. Nếu là `have / have got` có thể dùng `do` hoặc `have`, nhưng với cụm `have + noun` chỉ hành động (`have a shower`, `have dinner`) thì ưu tiên dùng `do`. => main verb -> do/does/did | be -> be | have + noun (action) -> do | Trong văn nói, sau trợ động từ `have` có thể thêm `done` để thay cho động từ chính (trừ nội động từ như `go`: không nói `has done`",
+    "other_questions_in_unit": [
+      "I didn't think the orchestra would perform an encore, but they ________.",
+      "A: 'Have you submitted the quarterly tax forms?' B: 'No, I haven't, but I ________ tomorrow.'",
+      "He (A) promised to (B) have a word with the landlord, (C) and he assured me he (D) had had.",
+      "A: 'Are the botanical gardens open on Mondays?' B: 'They weren't last winter, but they ________ this year.'",
+      "A: 'Have you backed up the server logs yet?' B: 'Not yet, but I ________ after lunch.' (future)",
+      "Which response is grammatically INCORRECT?",
+      "A: 'Do you think they'll accept our counter-offer?' B: 'They ________; it's very competitive.'",
+      "A: 'Has (A) Clara moved to (B) the Zurich office?' B: 'Yes, I (C) heard she (D) has done.'",
+      "The (A) old clock tower (B) wasn't repaired in spring, (C) although it may well (D) do this autumn.",
+      "She (A) promised to (B) have a look at the draft, (C) and she told me she (D) had had.",
+      "A: 'Are (A) the trainees ready for the (B) safety drill?' B: 'They (C) weren't an hour ago, (D) but they do now.'",
+      "He (A) hasn't submitted his (B) expense receipts yet, (C) though he really (D) ought have by now.",
+      "A: 'Will (A) the committee be reviewing (B) new applications tomorrow?' B: 'Yes, (C) they will (D) reviewing.'"
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "A: 'Are the archives open to visiting scholars?' B: 'They weren't last year, but they ________ now.'",
+        "answer": "are",
+        "explanation": "Động từ chính ở mệnh đề trước là `be` (`weren't`), nên ở vế sau dùng dạng hiện tại tương ứng của `be` là `are`.",
+        "out_of_scope": [
+          "scholars"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "A: 'Did Maya have a good time at the symposium?' B: 'Yes, she said she ________.'",
+        "answer": "did",
+        "explanation": "Với cụm `have + noun` chỉ hành động/trải nghiệm (`have a good time`), ta ưu tiên dùng trợ động từ `did` để thay thế.",
+        "out_of_scope": [
+          "symposium"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The treaty has not yet been ratified, although it is expected that it soon will ________.",
+        "answer": "be",
+        "explanation": "Trong văn trang trọng với câu bị động (`been ratified`), bắt buộc phải giữ lại `be` sau động từ khuyết thiếu `will`.",
+        "out_of_scope": [
+          "ratified"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "A: 'Could someone have tampered with the lock?' B: 'Yes, someone ________.'",
+        "options": [
+          "A. could have",
+          "B. could do",
+          "C. did have",
+          "D. had"
+        ],
+        "answer": "A. could have",
+        "explanation": "Câu hỏi dùng hai trợ động từ `Could ... have`, nên câu trả lời rút gọn giữ lại `could have` (hoặc `could`).",
+        "out_of_scope": [
+          "tampered"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "A: 'Has the courier already left for the airport?' B: '________.'",
+        "options": [
+          "A. Yes, he has done",
+          "B. Yes, he has",
+          "C. Yes, he did have",
+          "D. Yes, he is"
+        ],
+        "answer": "B. Yes, he has",
+        "explanation": "`Leave` là nội động từ chỉ sự di chuyển (tương tự `go`), nên không dùng `has done` để thay thế; chỉ dùng `Yes, he has`.",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "A: 'Has Dr. Novak (A) gone to the conference (B) in Lisbon?' B: 'Yes, I (C) believe she (D) has done.'",
+        "options": [
+          "A. gone to",
+          "B. in Lisbon",
+          "C. believe she",
+          "D. has done"
+        ],
+        "answer": "D. has done -> has",
+        "explanation": "Không dùng `has done` để thay cho nội động từ `go` (`has gone`); chỉ dùng `has`.",
+        "out_of_scope": [
+          "novak"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The (A) old warehouse (B) wasn't demolished last winter, (C) though it may well (D) do next spring.",
+        "options": [
+          "A. old warehouse",
+          "B. wasn't demolished",
+          "C. may well",
+          "D. do next spring"
+        ],
+        "answer": "D. do next spring -> be next spring",
+        "explanation": "Mệnh đề trước ở thể bị động (`wasn't demolished`), nên sau động từ khuyết thiếu `may well` phải dùng `be` chứ không dùng `do`.",
+        "out_of_scope": [
+          "warehouse"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "A: 'Could the manuscript have been forged in the nineteenth century?' B: 'Yes, it certainly ________ have.'",
+        "answer": "could",
+        "explanation": "Khi rút gọn cụm động từ có nhiều trợ động từ, có thể giữ lại trợ động từ đầu tiên hoặc hai trợ động từ (`could have`).",
+        "out_of_scope": [
+          "forged",
+          "nineteenth"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The bridge has not yet been reinforced, although engineers say it soon will ________.",
+        "answer": "be",
+        "explanation": "Khi mệnh đề trước ở thể bị động có `be`, cần giữ lại `be` sau động từ khuyết thiếu (`will be`).",
+        "out_of_scope": [
+          "reinforced"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "A: 'Did Professor Lin attend the symposium in Oslo?' B: 'No, she said she ________.' (negative)",
+        "answer": "didn't",
+        "explanation": "Mệnh đề trước dùng động từ thường ở quá khứ đơn (`attend`), nên dùng trợ động từ phủ định `didn't`.",
+        "out_of_scope": [
+          "symposium"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "She hasn't finished calibrating the telescope yet, but she ________ have by sunset.",
+        "answer": "should",
+        "explanation": "Giữ lại động từ khuyết thiếu và trợ động từ `have` (`should have`) để diễn tả kỳ vọng hoàn thành trước thời điểm tương lai.",
+        "out_of_scope": [
+          "calibrating",
+          "telescope"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "A: 'Should the faulty sensors be replaced immediately?' B: 'Yes, they ________ be.'",
+        "answer": "should",
+        "explanation": "Trong câu bị động rút gọn, giữ lại `should be` để tránh hiểu nhầm thành câu chủ động.",
+        "out_of_scope": [
+          "sensors"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "A: 'Has the courier already delivered the legal briefs?' B: '________.'",
+        "options": [
+          "A. Yes, he has done.",
+          "B. Yes, he has.",
+          "C. Yes, he did.",
+          "D. Yes, he is."
+        ],
+        "answer": "B. Yes, he has.",
+        "explanation": "Trong câu hỏi hiện tại hoàn thành (`Has ... delivered?`), câu trả lời ngắn chuẩn là `Yes, he has` (không thêm `done` khi đứng một mình với `have`).",
+        "out_of_scope": [
+          "courier",
+          "legal",
+          "briefs"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "I didn't expect the chamber choir to sing an encore, but they ________.",
+        "options": [
+          "A. did",
+          "B. were",
+          "C. had",
+          "D. do"
+        ],
+        "answer": "A. did",
+        "explanation": "Thay cho động từ thường ở quá khứ (`sang an encore`) bằng trợ động từ `did`.",
+        "out_of_scope": [
+          "choir"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "A: 'Could the signal have been blocked by the mountain range?' B: 'Yes, it ________.'",
+        "options": [
+          "A. could have been",
+          "B. could been",
+          "C. have been",
+          "D. was"
+        ],
+        "answer": "A. could have been",
+        "explanation": "Có thể giữ lại nhiều trợ động từ (`could have been`) để giữ rõ ý bị động và thì quá khứ.",
+        "out_of_scope": [
+          "signal"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The historic lighthouse wasn't restored last decade, though it probably ________ next year.",
+        "options": [
+          "A. will do",
+          "B. will be",
+          "C. does",
+          "D. is"
+        ],
+        "answer": "B. will be",
+        "explanation": "Mệnh đề trước ở thể bị động (`wasn't restored`), nên mệnh đề sau phải giữ `be` (`will be`), không dùng `will do`.",
+        "out_of_scope": [
+          "lighthouse",
+          "restored"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Nobody (A) thought the remote station (B) would survive the blizzard, (C) yet somehow it (D) was.",
+        "options": [
+          "A. thought the remote station",
+          "B. would survive the blizzard",
+          "C. yet somehow it",
+          "D. was"
+        ],
+        "answer": "D. was -> did",
+        "explanation": "Động từ chính được thay thế là `survive` (động từ thường ở quá khứ), nên phải dùng `did` thay vì `was`.",
+        "out_of_scope": [
+          "survive",
+          "blizzard",
+          "somehow"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 65,
+    "title": "Ellipsis of to-infinitives",
+    "focus": "Cách dùng to thay cho cả cụm to-infinitive, trường hợp phải giữ to be, khi nào được bỏ cả to sau danh từ/tính từ/động từ, và quy tắc đặc biệt với want, like, would like trong mệnh đề if/wh- và câu phủ định. | Có thể dùng `to` thay cho cả cụm `to-infinitive` khi ngữ cảnh đã rõ. Tuy nhiên, nếu mệnh đề trước dùng động từ `be` thì bắt buộc giữ lại `to be` thay vì chỉ dùng `to`. => verb / adj / noun + to | verb / adj + to be (khi thay cho be) | Sau đa số danh từ (`plans`, `chance`, `idea`), tính từ (`willing`, `afraid`, `determined`) và một số động từ (`promise`, `forget`, `agree`, `try`), có thể bỏ cả cụm `to-infinitive` hoặc chỉ giữ `to`. Nhưng với các động từ bắt buộc có bổ ngữ (`mean`, `advise`, `afford`, `expect`, `want`), không được bỏ `to`. => agree / try / chance / willing (+ to) | expect / afford / want + to (bắt buộc giữ to) | Sau `would like` và `want` trong mệnh đề `if` và mệnh đề",
+    "other_questions_in_unit": [
+      "You don't have to stay for the entire reception if you don't want ________.",
+      "She asked me to review the contract, even though she knew I ________.",
+      "Please (A) don't feel obliged to (B) join the excursion (C) if you wouldn't (D) like.",
+      "They (A) invited me to (B) speak at the summit, (C) and I really (D) want.",
+      "She forgot to lock the greenhouse door, even though I had reminded her ________.",
+      "He isn't as confident speaking in public as he seems ________.",
+      "Which sentence is grammatically INCORRECT?",
+      "We invited Dr. Gomez to chair the panel, and she is willing ________.",
+      "Please (A) don't feel pressured to (B) join the late-night tour (C) if you wouldn't (D) like.",
+      "They (A) offered me a (B) seat on the steering committee, (C) and I really (D) want.",
+      "He (A) told his assistant to (B) cancel the flight, (C) although he later regretted (D) to."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "He isn't as patient with beginners as he used ________.",
+        "answer": "to be",
+        "explanation": "Mệnh đề trước dùng động từ `be` (`isn't`), nên khi lược bỏ ở vế sau bắt buộc phải giữ lại `to be`.",
+        "out_of_scope": [
+          "beginners"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "I would love to buy a grand piano, but I simply cannot afford ________ at the moment.",
+        "answer": "to",
+        "explanation": "`Afford` là động từ bắt buộc có bổ ngữ theo sau, nên không được lược bỏ `to`.",
+        "out_of_scope": [
+          "simply"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Did you manage to repair the vintage clock? — No, I tried, but I wasn't able ________.",
+        "options": [
+          "A. Ø (no word needed)",
+          "B. to",
+          "C. to be",
+          "D. it"
+        ],
+        "answer": "B. to",
+        "explanation": "Sau tính từ `able`, dùng `to` để thay thế cho cụm `to repair the vintage clock`.",
+        "out_of_scope": [
+          "vintage"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "We can take the scenic coastal route on our way back ________.",
+        "options": [
+          "A. if you like to",
+          "B. if you like",
+          "C. if you don't like",
+          "D. if you wouldn't like"
+        ],
+        "answer": "B. if you like",
+        "explanation": "Trong mệnh đề `if` khẳng định, sau `like` thường bỏ luôn `to` (`if you like`). Các phương án C và D là phủ định nên không được bỏ `to`.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "A: 'Are you going to resign?' B: 'No, I've decided ________.'",
+        "options": [
+          "A. not to",
+          "B. to not",
+          "C. not",
+          "D. to don't"
+        ],
+        "answer": "A. not to",
+        "explanation": "Dạng phủ định của `to-infinitive` rút gọn là `not to` (`decided not to`).",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The (A) coastal cliffs look (B) far more dramatic today than they (C) used (D) to.",
+        "options": [
+          "A. coastal cliffs",
+          "B. far more dramatic",
+          "C. used",
+          "D. to"
+        ],
+        "answer": "D. to -> to be",
+        "explanation": "Động từ nối `look` (tương đương `be` ở đây) đòi hỏi phải giữ lại `to be` (`than they used to be`) thay vì chỉ `to`.",
+        "out_of_scope": [
+          "coastal",
+          "dramatic"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The harbour isn't as tranquil in summer as it used ________ thirty years ago.",
+        "answer": "to be",
+        "explanation": "Khi mệnh đề trước dùng động từ `be`, bắt buộc giữ lại `to be` sau `used` thay vì chỉ dùng `to`.",
+        "out_of_scope": [
+          "tranquil"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "I wanted to attend the evening concert, but I simply wasn't able ________.",
+        "answer": "to",
+        "explanation": "Dùng `to` thay cho cả cụm `to attend the evening concert` sau tính từ `able`.",
+        "out_of_scope": [
+          "simply"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "You don't have to proofread the appendix tonight if you don't want ________.",
+        "answer": "to",
+        "explanation": "Trong câu phủ định (`if you don't want to`), bắt buộc giữ lại `to` sau `want` (không được lược bỏ `to`).",
+        "out_of_scope": [
+          "proofread"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "A: 'Are you going to withdraw your application?' B: 'No, I've decided ________.' (negative)",
+        "answer": "not to",
+        "explanation": "Dạng phủ định rút gọn của `decide to-infinitive` là `decided not to`.",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "We can stop by the botanical conservatory on our way back if you ________ (like).",
+        "answer": "like",
+        "explanation": "Sau `like` / `want` trong mệnh đề `if` khẳng định, thường bỏ luôn `to` (`if you like`).",
+        "out_of_scope": [
+          "conservatory"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Did you manage to fix the espresso machine? — No, I tried, but I wasn't able ________.",
+        "options": [
+          "A. to",
+          "B. to be",
+          "C. Ø (nothing)",
+          "D. doing"
+        ],
+        "answer": "A. to",
+        "explanation": "Sau `able`, dùng `to` để thay cho cả cụm `to fix the espresso machine`.",
+        "out_of_scope": [
+          "espresso"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "You may borrow any reference book from the shelf ________.",
+        "options": [
+          "A. you want to",
+          "B. you want",
+          "C. Both A and B are acceptable",
+          "D. you wanting"
+        ],
+        "answer": "C. Both A and B are acceptable",
+        "explanation": "Trong mệnh đề khẳng định rút gọn sau `want` (như `if you want` hoặc mệnh đề quan hệ `any ... you want`), có thể dùng `want` hoặc `want to`.",
+        "out_of_scope": [
+          "acceptable"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "She offended the host, even though she genuinely ________.",
+        "options": [
+          "A. didn't mean",
+          "B. didn't mean to",
+          "C. meant not",
+          "D. didn't mean to be"
+        ],
+        "answer": "B. didn't mean to",
+        "explanation": "Động từ `mean` (có ý định) không thể bỏ `to` khi rút gọn; phải dùng `didn't mean to`.",
+        "out_of_scope": [
+          "offended"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "A: 'Why didn't you call the technician?' B: 'I ________, but his line was busy all morning.'",
+        "options": [
+          "A. meant",
+          "B. tried to",
+          "C. tried",
+          "D. Both B and C are acceptable"
+        ],
+        "answer": "D. Both B and C are acceptable",
+        "explanation": "Sau một số động từ như `try`, `agree`, `forget`, `promise`, có thể giữ `to` (`tried to`) hoặc lược bỏ `to` (`tried`).",
+        "out_of_scope": [
+          "acceptable"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The (A) mountain village looks (B) far more commercialised today than it (C) used (D) to.",
+        "options": [
+          "A. mountain village looks",
+          "B. far more commercialised today",
+          "C. used",
+          "D. to"
+        ],
+        "answer": "D. to -> to be",
+        "explanation": "Tính từ `commercialised` đi với động từ nối (`looks` / `be`), nên sau `used` phải giữ `to be`.",
+        "out_of_scope": [
+          "commercialised"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "She (A) is determined to (B) finish the marathon, (C) even if her coach advises her (D) not.",
+        "options": [
+          "A. is determined to",
+          "B. finish the marathon",
+          "C. even if her coach advises her",
+          "D. not"
+        ],
+        "answer": "D. not -> not to",
+        "explanation": "Khi rút gọn phủ định sau `advise + O`, phải giữ lại `to`: `advises her not to`.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The (A) gallery isn't as (B) crowded on weekdays (C) as it ought (D) to.",
+        "options": [
+          "A. gallery isn't as",
+          "B. crowded on weekdays",
+          "C. as it ought",
+          "D. to"
+        ],
+        "answer": "D. to -> to be",
+        "explanation": "Mệnh đề trước dùng động từ `be` (`isn't as crowded`), nên sau `ought` phải giữ `to be`.",
+        "out_of_scope": [
+          "weekdays"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "I (A) asked my neighbour to (B) water the orchids, (C) and she (D) was happy.",
+        "options": [
+          "A. asked my neighbour to",
+          "B. water the orchids",
+          "C. and she",
+          "D. was happy"
+        ],
+        "answer": "D. was happy -> was happy to",
+        "explanation": "Sau tính từ `happy`, cần có `to` để thay cho cụm `to water the orchids` (`she was happy to`).",
+        "out_of_scope": [
+          "neighbour",
+          "orchids"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 66,
+    "title": "Position of adjectives",
+    "focus": "Vị trí của tính từ: nhóm chỉ đứng sau động từ nối (tính từ a-, sức khỏe), nhóm hiếm khi đứng sau động từ nối (nhấn mạnh, phân loại), và nhóm đứng ngay sau danh từ (mệnh đề quan hệ rút gọn, từ đổi nghĩa theo vị trí). | Một số tính từ hầu như chỉ đứng sau động từ nối (`be`, `seem`, `feel`, `become`...), không đứng trước danh từ: nhóm tính từ bắt đầu bằng `a-` (`afraid`, `alive`, `alone`, `asleep`, `awake`, `aware` — thay bằng `frightened`, `living`, `lone`, `sleeping` khi đứng trước danh từ) và một số tính từ sức khỏe/cảm xúc (`ill`, `unwell`, `well`, `glad`, `sorry`, `upset`). => linking verb + afraid/alive/alone/ill | frightened/living/lone + noun | Tính từ nhấn mạnh (`absolute`, `complete`, `entire`, `mere`, `sheer`, `total`, `utter`) và tính từ phân loại (`chemical`, `digital`, `domestic`, `environmental`, `nuclear`) hiếm khi đứng sau động từ nối, trừ khi phân loại mang nghĩa mô tả tín",
+    "other_questions_in_unit": [
+      "The nurse checked on the ________ (asleep / sleeping) patients every two hours.",
+      "The (A) manager's mistake (B) was utter, (C) costing the firm (D) thousands of dollars.",
+      "We reserved the last ________ (available) cabin on the overnight ferry to Corsica.",
+      "The ________ (ill / sick) violinist was forced to withdraw from the Vienna tour.",
+      "We (A) visited the (B) opposite house (C) to the town hall (D) to collect the permit.",
+      "She (A) is a (B) very well (C) athlete who trains (D) six days a week."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "A ________ (alone / lone) hiker spotted the rare snow leopard near the ridge.",
+        "answer": "lone",
+        "explanation": "Tính từ bắt đầu bằng `a-` (`alone`) không đứng trước danh từ; phải dùng `lone` (`a lone hiker`).",
+        "out_of_scope": [
+          "lone"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The committee will interview the candidates ________ (responsible) for managing the coastal reserve.",
+        "answer": "responsible",
+        "explanation": "Tính từ đi kèm cụm giới từ (`responsible for ...`) đứng ngay sau danh từ `candidates`.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. The sheer scale of the glacier amazed the visitors.",
+          "B. The scale of the glacier was sheer.",
+          "C. The terrified child refused to enter the cave.",
+          "D. The child looked terrified."
+        ],
+        "answer": "B. The scale of the glacier was sheer.",
+        "explanation": "`Sheer` là tính từ nhấn mạnh chỉ đứng trước danh từ, không đứng sau động từ nối `be`.",
+        "out_of_scope": [
+          "scale",
+          "visitors",
+          "terrified",
+          "refused"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "In 'the students present at the lecture', what does 'present' mean?",
+        "options": [
+          "A. current",
+          "B. in attendance",
+          "C. gifted",
+          "D. anxious"
+        ],
+        "answer": "B. in attendance",
+        "explanation": "Khi đứng sau danh từ (`the students present`), `present` có nghĩa là 'có mặt / tham dự' (`in attendance`), khác với `present` đứng trước danh từ (hiện tại).",
+        "out_of_scope": [
+          "attendance"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "We booked the cheapest cabin ________ for the overnight crossing.",
+        "options": [
+          "A. afraid",
+          "B. available",
+          "C. alone",
+          "D. unwell"
+        ],
+        "answer": "B. available",
+        "explanation": "Sau `the + superlative + noun` (`the cheapest cabin`), tính từ đuôi `-able` (`available`) có thể đứng ngay sau danh từ.",
+        "out_of_scope": [
+          "cheapest",
+          "unwell"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The ________ villagers gathered in the square after hearing the false alarm.",
+        "options": [
+          "A. afraid",
+          "B. frightened",
+          "C. aware",
+          "D. glad"
+        ],
+        "answer": "B. frightened",
+        "explanation": "`Afraid`, `aware`, `glad` không đứng trước danh từ; phải dùng `frightened`.",
+        "out_of_scope": [
+          "villagers"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "An (A) alive specimen of the (B) deep-sea coelacanth was (C) photographed by (D) marine biologists.",
+        "options": [
+          "A. alive specimen",
+          "B. deep-sea coelacanth",
+          "C. photographed by",
+          "D. marine biologists"
+        ],
+        "answer": "A. alive specimen -> living specimen",
+        "explanation": "`Alive` là tính từ bắt đầu bằng `a-` chỉ đứng sau động từ nối; đứng trước danh từ phải dùng `living` (`a living specimen`).",
+        "out_of_scope": [
+          "specimen",
+          "coelacanth",
+          "marine",
+          "biologists"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The (A) ill chef (B) was replaced by his (C) deputy during the (D) banquet.",
+        "options": [
+          "A. ill chef",
+          "B. was replaced",
+          "C. deputy",
+          "D. banquet"
+        ],
+        "answer": "A. ill chef -> sick chef (hoặc: chef, who was ill,)",
+        "explanation": "`Ill` hiếm khi đứng trước danh từ chỉ người; dùng `sick` hoặc chuyển thành `who was ill`.",
+        "out_of_scope": [
+          "deputy",
+          "banquet"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "A ________ (alone / lone) fisherman steered his wooden boat through the morning mist.",
+        "answer": "lone",
+        "explanation": "`Alone` chỉ đứng sau động từ nối; khi đứng trước danh từ, phải dùng `lone` (hoặc `solitary`).",
+        "out_of_scope": [
+          "lone",
+          "fisherman",
+          "steered",
+          "mist"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The paramedics checked on the ________ (awake / waking) passengers first to gather details about the collision.",
+        "answer": "waking",
+        "explanation": "`Awake` không đứng trước danh từ; dùng `waking` hoặc đổi vị trí ra sau danh từ/động từ nối.",
+        "out_of_scope": [
+          "paramedics"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The board will interview all applicants ________ (eligible) for the research fellowship next Tuesday.",
+        "answer": "eligible",
+        "explanation": "Tính từ `eligible` khi đi kèm cụm giới từ (`for the research fellowship`) đứng ngay sau danh từ (`all applicants eligible for...`).",
+        "out_of_scope": [
+          "fellowship"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The marine biologist gently returned the ________ (alive / live) lobster to the tide pool.",
+        "answer": "live",
+        "explanation": "`Alive` là tính từ bắt đầu bằng `a-` chỉ đứng sau động từ nối; đứng trước danh từ chỉ động vật phải dùng `live` (hoặc `living`).",
+        "out_of_scope": [
+          "marine",
+          "biologist",
+          "gently",
+          "lobster"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Rescuers calmed the ________ (afraid / frightened) hikers after locating them near the canyon rim.",
+        "answer": "frightened",
+        "explanation": "`Afraid` không đứng trước danh từ; dùng `frightened` để bổ nghĩa đứng trước danh từ `hikers`.",
+        "out_of_scope": [
+          "rescuers",
+          "hikers",
+          "locating",
+          "canyon",
+          "rim"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Identify the sentence that is grammatically INCORRECT because of an adjective's position:",
+        "options": [
+          "A. The sheer scale of the canyon left the tourists speechless.",
+          "B. The difficulty of the climb was sheer.",
+          "C. An entire chapter was devoted to medieval navigation.",
+          "D. The festival was a complete success."
+        ],
+        "answer": "B. The difficulty of the climb was sheer.",
+        "explanation": "Tính từ nhấn mạnh như `sheer` chỉ đứng trước danh từ (`sheer difficulty`), không đứng sau động từ nối (`was sheer`).",
+        "out_of_scope": [
+          "identify",
+          "scale",
+          "canyon"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "In 'the officials responsible', what does 'responsible' mean?",
+        "options": [
+          "A. trustworthy and conscientious",
+          "B. in charge / to blame for something",
+          "C. legally immune",
+          "D. newly appointed"
+        ],
+        "answer": "B. in charge / to blame for something",
+        "explanation": "`Responsible` đứng trước danh từ (`responsible officials`) nghĩa là 'đáng tin cậy, có trách nhiệm'; đứng ngay sau danh từ (`the officials responsible`) nghĩa là 'người chịu trách nhiệm/gây ra việc gì'.",
+        "out_of_scope": [
+          "legally"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "In 'the concerned parents', what does 'concerned' mean?",
+        "options": [
+          "A. worried",
+          "B. involved in the matter",
+          "C. absent from the meeting",
+          "D. legally represented"
+        ],
+        "answer": "A. worried",
+        "explanation": "`Concerned` đứng trước danh từ (`the concerned parents`) nghĩa là 'lo lắng'; đứng sau danh từ (`the parents concerned`) nghĩa là 'có liên quan'.",
+        "out_of_scope": [
+          "concerned",
+          "legally"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Which sentence uses a classifying adjective INCORRECTLY?",
+        "options": [
+          "A. The region relies heavily on agricultural exports.",
+          "B. The problem is primarily financial.",
+          "C. The laboratory's new equipment is atomic.",
+          "D. They discussed the environmental impact of the dam."
+        ],
+        "answer": "C. The laboratory's new equipment is atomic.",
+        "explanation": "Tính từ phân loại như `atomic` (hoặc `nuclear`, `digital` trong nhiều ngữ cảnh) hiếm khi đứng sau động từ nối; nên nói `atomic equipment`.",
+        "out_of_scope": [
+          "classifying",
+          "agricultural",
+          "atomic",
+          "dam"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The museum acquired the only ________ portrait of the sixteenth-century astronomer.",
+        "options": [
+          "A. alike",
+          "B. known",
+          "C. ashamed",
+          "D. aware"
+        ],
+        "answer": "B. known",
+        "explanation": "`Alike`, `ashamed`, `aware` là nhóm tính từ `a-` chỉ đứng sau động từ nối; chỉ có `known` đứng được trước danh từ `portrait`.",
+        "out_of_scope": [
+          "sixteenth",
+          "astronomer",
+          "alike",
+          "ashamed"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "In 'the present situation', what does 'present' mean?",
+        "options": [
+          "A. in attendance",
+          "B. current / existing now",
+          "C. given as a gift",
+          "D. opposite"
+        ],
+        "answer": "B. current / existing now",
+        "explanation": "`Present` đứng trước danh từ (`the present situation`) nghĩa là 'hiện tại'; đứng sau danh từ (`the members present`) nghĩa là 'có mặt'.",
+        "out_of_scope": [
+          "attendance"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "An (A) asleep child (B) was carried gently (C) from the train (D) by his father.",
+        "options": [
+          "A. asleep child",
+          "B. was carried gently",
+          "C. from the train",
+          "D. by his father"
+        ],
+        "answer": "A. asleep child -> sleeping child",
+        "explanation": "`Asleep` là tính từ bắt đầu bằng `a-` chỉ đứng sau động từ nối; trước danh từ phải dùng `sleeping child`.",
+        "out_of_scope": [
+          "gently"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The (A) delay caused by (B) the signal failure (C) was mere, (D) lasting only three minutes.",
+        "options": [
+          "A. delay caused by",
+          "B. the signal failure",
+          "C. was mere",
+          "D. lasting only three minutes"
+        ],
+        "answer": "C. was mere -> was a mere three minutes (hoặc: was minimal)",
+        "explanation": "`Mere` là tính từ nhấn mạnh chỉ đứng trước danh từ (`a mere delay`), không đứng sau động từ nối `was`.",
+        "out_of_scope": [
+          "signal",
+          "failure",
+          "mere"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The (A) alike twins (B) fooled everyone at (C) the costume party (D) last Saturday.",
+        "options": [
+          "A. alike twins",
+          "B. fooled everyone at",
+          "C. the costume party",
+          "D. last Saturday"
+        ],
+        "answer": "A. alike twins -> identical twins (hoặc: twins, who look alike,)",
+        "explanation": "`Alike` không đứng trước danh từ; dùng `identical twins` hoặc đặt `alike` sau động từ nối (`look alike`).",
+        "out_of_scope": [
+          "alike",
+          "fooled"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Every (A) involved student (B) in the theatre production (C) received a certificate (D) of merit.",
+        "options": [
+          "A. involved student",
+          "B. in the theatre production",
+          "C. received a certificate",
+          "D. of merit"
+        ],
+        "answer": "A. involved student -> student involved",
+        "explanation": "Khi đi với cụm giới từ chỉ sự tham gia (`in the theatre production`), `involved` phải đứng sau danh từ (`Every student involved in...`).",
+        "out_of_scope": [
+          "merit"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The (A) glad tourists (B) applauded when (C) the fog lifted (D) over the fjord.",
+        "options": [
+          "A. glad tourists",
+          "B. applauded when",
+          "C. the fog lifted",
+          "D. over the fjord"
+        ],
+        "answer": "A. glad tourists -> delighted tourists (hoặc: happy tourists)",
+        "explanation": "`Glad` thuộc nhóm tính từ cảm xúc hiếm khi đứng trước danh từ; dùng `delighted` hoặc `happy`.",
+        "out_of_scope": [
+          "applauded",
+          "fjord"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 67,
+    "title": "Gradable and non-gradable adjectives: using adjectives with adverbs",
+    "focus": "Phân biệt tính từ phân độ (gradable) và không phân độ (non-gradable), cách kết hợp với trạng từ chỉ mức độ hoặc tuyệt đối, và ngoại lệ với fairly, really, pretty. | Tính từ phân độ (`rich`, `busy`, `friendly`, `important`) diễn tả mức độ nên đi với trạng từ chỉ mức độ (`very`, `extremely`, `slightly`, `reasonably`, `a bit`). => very / extremely / slightly / reasonably + gradable adjective | Tính từ không phân độ (`awful`, `excellent`, `huge`, `impossible`, `wrong`, hoặc tính từ phân loại `domestic`, `agricultural`) không đi với `very` hay `extremely` mà đi với trạng từ nhấn mạnh tính tuyệt đối hoặc phạm vi (`absolutely`, `completely`, `totally`, `virtually`, `almost`, `largely`, `mainly`). => absolutely / completely / virtually / largely + non-gradable adjective | Không phải mọi trạng từ không phân độ đều kết hợp tùy ý với mọi tính từ không phân độ (ví dụ nói `absolutely huge`, không nói",
+    "other_questions_in_unit": [
+      "The committee's decision was ________ based on financial projections from the previous decade.",
+      "The (A) laboratory's equipment is (B) extremely digital, allowing (C) instant data transfer (D) to headquarters.",
+      "Although the hotel room was ________ (reasonably / absolutely) quiet, the air conditioner hummed faintly.",
+      "The cathedral's vaulted ceiling is ________.",
+      "The (A) two reports are (B) completely huge (C) in scope, covering (D) fifty years of data.",
+      "Their (A) approach to urban (B) planning is (C) very digital (D) and data-driven.",
+      "The (A) answer she gave (B) was somewhat (C) wrong, costing the team (D) two bonus points."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The ferry schedule was ________ (very / completely) disrupted by the sudden gale.",
+        "answer": "completely",
+        "explanation": "`Disrupted` ở đây mang nghĩa hoàn toàn bị gián đoạn (tuyệt đối), kết hợp tự nhiên với `completely`.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Although the manuscript was ________ (reasonably / absolutely) intact, several pages were faded.",
+        "answer": "reasonably",
+        "explanation": "`Reasonably` (tương đối) phù hợp với ngữ cảnh vế sau cho thấy vẫn có một vài trang bị phai mờ.",
+        "out_of_scope": [
+          "intact"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The coastal valley is ________ (almost / very) uninhabited during the harsh winter months.",
+        "answer": "almost",
+        "explanation": "`Uninhabited` (không có người ở) là tính từ không phân độ, không đi với `very` mà đi với `almost`.",
+        "out_of_scope": [
+          "coastal",
+          "uninhabited"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which adverb CANNOT naturally modify the adjective 'essential'?",
+        "options": [
+          "A. absolutely",
+          "B. really",
+          "C. fairly",
+          "D. totally"
+        ],
+        "answer": "C. fairly",
+        "explanation": "Không dùng `fairly` (hay `very`) trước các tính từ không phân độ mang nghĩa rất tốt hoặc thiết yếu như `essential`, `perfect`, `wonderful`.",
+        "out_of_scope": [
+          "modify"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The sculptor's latest installation in the courtyard is ________.",
+        "options": [
+          "A. completely huge",
+          "B. absolutely huge",
+          "C. very huge",
+          "D. slightly huge"
+        ],
+        "answer": "B. absolutely huge",
+        "explanation": "`Huge` là tính từ không phân độ; kết hợp chuẩn là `absolutely huge` (không dùng `completely huge` hay `very huge`).",
+        "out_of_scope": [
+          "installation",
+          "courtyard"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "In informal speech, the concert was ________ brilliant, despite the brief power outage.",
+        "options": [
+          "A. pretty",
+          "B. fairly",
+          "C. slightly",
+          "D. reasonably"
+        ],
+        "answer": "A. pretty",
+        "explanation": "`Pretty` (khá/thật sự) trong văn nói thân mật dùng được với tính từ không phân độ như `brilliant`, còn `fairly` không dùng với tính từ mang nghĩa xuất sắc.",
+        "out_of_scope": [
+          "outage"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The (A) violinist's performance of the concerto (B) was very (C) superb, earning a (D) standing ovation.",
+        "options": [
+          "A. violinist's performance",
+          "B. was very",
+          "C. superb",
+          "D. standing ovation"
+        ],
+        "answer": "B. was very -> was absolutely (hoặc: was truly)",
+        "explanation": "`Superb` là tính từ không phân độ mang nghĩa tuyệt vời, không được đi với `very`.",
+        "out_of_scope": [
+          "concerto"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Waterproof boots are (A) fairly essential (B) if you plan to (C) hike through the (D) marshlands.",
+        "options": [
+          "A. fairly essential",
+          "B. if you plan to",
+          "C. hike through",
+          "D. marshlands"
+        ],
+        "answer": "A. fairly essential -> absolutely essential",
+        "explanation": "Không dùng `fairly` với tính từ không phân độ mang nghĩa thiết yếu (`essential`).",
+        "out_of_scope": [
+          "marshlands"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The northernmost island is ________ (very / virtually) uninhabited except for a few lighthouse keepers.",
+        "answer": "virtually",
+        "explanation": "`Uninhabited` là tính từ không phân độ nên không đi với `very`; dùng trạng từ không phân độ `virtually` (gần như).",
+        "out_of_scope": [
+          "northernmost",
+          "uninhabited",
+          "lighthouse",
+          "keepers"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The curator's restoration of the fresco was ________ (extremely / completely) successful.",
+        "answer": "extremely",
+        "explanation": "`Successful` là tính từ phân độ nên kết hợp tự nhiên với `extremely`.",
+        "out_of_scope": [
+          "curator",
+          "restoration",
+          "fresco"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "It is ________ (very / utterly) impossible to cross the alpine pass during a January blizzard.",
+        "answer": "utterly",
+        "explanation": "`Impossible` là tính từ không phân độ nên không dùng `very`; dùng `utterly` (hoặc `completely`).",
+        "out_of_scope": [
+          "blizzard"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The film's climax was ________ (pretty / completely) brilliant, even if the opening act dragged slightly.",
+        "answer": "pretty",
+        "explanation": "`Pretty` (trong văn nói thân mật) dùng được với tính từ không phân độ như `brilliant`.",
+        "out_of_scope": [
+          "climax"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The new tax policy is ________ (largely / very) symbolic and will not affect small businesses.",
+        "answer": "largely",
+        "explanation": "`Symbolic` là tính từ phân loại/không phân độ, nên dùng trạng từ như `largely` (phần lớn), không dùng `very`.",
+        "out_of_scope": [
+          "symbolic"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "That porcelain vase looks ________ (totally / slightly) priceless; handle it with extreme care.",
+        "answer": "totally",
+        "explanation": "`Priceless` là tính từ không phân độ nên không đi với `slightly`; dùng `totally`.",
+        "out_of_scope": [
+          "porcelain"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which adverb CANNOT naturally modify the non-gradable adjective 'freezing'?",
+        "options": [
+          "A. absolutely",
+          "B. really",
+          "C. fairly",
+          "D. pretty"
+        ],
+        "answer": "C. fairly",
+        "explanation": "Không dùng `fairly` (hay `very`) trước tính từ cực hạn như `freezing`; `really`, `pretty`, `absolutely` đều dùng được.",
+        "out_of_scope": [
+          "modify",
+          "gradable"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which collocation is natural in standard English?",
+        "options": [
+          "A. completely furious",
+          "B. very furious",
+          "C. absolutely furious",
+          "D. fairly furious"
+        ],
+        "answer": "C. absolutely furious",
+        "explanation": "`Furious` là tính từ cực hạn, đi tự nhiên với `absolutely` (hoặc `totally`), không đi với `very` hay `fairly`.",
+        "out_of_scope": [
+          "standard"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The archipelago is ________ volcanic, with dozens of active craters.",
+        "options": [
+          "A. very",
+          "B. predominantly",
+          "C. fairly",
+          "D. slightly"
+        ],
+        "answer": "B. predominantly",
+        "explanation": "`Volcanic` là tính từ phân loại nên dùng trạng từ chỉ tỷ lệ/mức độ bao phủ như `predominantly` (chủ yếu), không dùng `very`, `fairly`, `slightly`.",
+        "out_of_scope": [
+          "archipelago",
+          "volcanic",
+          "craters"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Why is 'quite' ambiguous in 'The lecture was quite interesting' vs 'The lecture was quite brilliant'?",
+        "options": [
+          "A. With 'interesting' (gradable), 'quite' means 'fairly'; with 'brilliant' (non-gradable), 'quite' means 'completely'.",
+          "B. With 'interesting', 'quite' means 'completely'; with 'brilliant', 'quite' means 'slightly'.",
+          "C. 'Quite' cannot modify non-gradable adjectives.",
+          "D. 'Quite' only modifies adverbs in formal English."
+        ],
+        "answer": "A. With 'interesting' (gradable), 'quite' means 'fairly'; with 'brilliant' (non-gradable), 'quite' means 'completely'.",
+        "explanation": "Trạng từ `quite` mang nghĩa 'khá' khi đi với tính từ phân độ (`interesting`), và mang nghĩa 'hoàn toàn' khi đi với tính từ không phân độ (`brilliant`).",
+        "out_of_scope": [
+          "gradable",
+          "modify",
+          "modifies"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Which sentence uses an adverb + adjective combination INCORRECTLY?",
+        "options": [
+          "A. The manuscript is almost identical to the 14th-century copy.",
+          "B. Her argument was entirely logical.",
+          "C. The dessert was very delicious.",
+          "D. The harbour is really crowded this weekend."
+        ],
+        "answer": "C. The dessert was very delicious.",
+        "explanation": "`Delicious` là tính từ không phân độ (cực hạn), không dùng `very delicious`; phải dùng `absolutely/really delicious`.",
+        "out_of_scope": [
+          "identical",
+          "logical"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The (A) violinist's encore (B) was very (C) magnificent, leaving the audience (D) spellbound.",
+        "options": [
+          "A. violinist's encore",
+          "B. was very",
+          "C. magnificent",
+          "D. spellbound"
+        ],
+        "answer": "B. was very -> was absolutely (hoặc: was truly)",
+        "explanation": "`Magnificent` là tính từ không phân độ nên không đi với `very`; dùng `absolutely` hoặc `truly`.",
+        "out_of_scope": [
+          "spellbound"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "A (A) reliable compass is (B) fairly vital (C) when trekking across (D) unmarked moorland.",
+        "options": [
+          "A. reliable compass is",
+          "B. fairly vital",
+          "C. when trekking across",
+          "D. unmarked moorland"
+        ],
+        "answer": "B. fairly vital -> absolutely vital",
+        "explanation": "Không dùng `fairly` trước tính từ không phân độ mang nghĩa tuyệt đối như `vital`.",
+        "out_of_scope": [
+          "compass",
+          "unmarked",
+          "moorland"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "After (A) climbing twelve flights (B) of stairs, the hikers (C) felt slightly (D) exhausted.",
+        "options": [
+          "A. climbing twelve flights",
+          "B. of stairs",
+          "C. felt slightly",
+          "D. exhausted"
+        ],
+        "answer": "C. felt slightly -> felt completely (hoặc: felt utterly)",
+        "explanation": "`Exhausted` là tính từ cực hạn (không phân độ) nên không đi với `slightly`; dùng `completely` hoặc `utterly` (hoặc đổi sang `slightly tired`).",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "In (A) the arid plateau, (B) rainfall is (C) very nonexistent (D) between May and September.",
+        "options": [
+          "A. the arid plateau",
+          "B. rainfall is",
+          "C. very nonexistent",
+          "D. between May and September"
+        ],
+        "answer": "C. very nonexistent -> virtually nonexistent",
+        "explanation": "`Nonexistent` là tính từ không phân độ nên không đi với `very`; dùng `virtually` hoặc `almost`.",
+        "out_of_scope": [
+          "plateau",
+          "nonexistent"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 68,
+    "title": "Gradable and non-gradable adjectives: differences in meaning",
+    "focus": "Các tính từ thay đổi hoàn toàn nghĩa hoặc chuyển từ chỉ phẩm chất sang phân loại khi dùng ở dạng phân độ và không phân độ; cấu trúc nhấn mạnh good/lovely/nice and + adj; và so sánh kép tăng tiến. | Một số tính từ (`common`, `old`, `civil`, `clean`, `critical`, `electric`, `empty`, `false`, `late`, `odd`, `original`, `particular`, `straight`) mang hai nghĩa hoàn toàn khác nhau tùy thuộc vào việc dùng ở dạng phân độ hay không phân độ. => very common (phổ biến) vs common interests (chung) | very old (già/cũ) vs old colleague (cũ/trước đây) | Nhiều tính từ (`academic`, `adult`, `average`, `diplomatic`, `foreign`, `genuine`, `professional`, `public`, `scientific`, `true`, `wild`) dùng ở dạng phân độ để chỉ phẩm chất (qualitative) và ở dạng không phân độ để chỉ phân loại (classifying). => very professional (chuyên nghiệp - phẩm chất) vs professional advice (thuộc nghề nghiệp - phân loại) | Tro",
+    "other_questions_in_unit": [
+      "As the mountain trail climbed higher, the air became ________ (thin) and ________.",
+      "Make sure the soup is ________ and hot before serving it to the guests.",
+      "I won't leave for the station until I am ________ ready.",
+      "He (A) felt (B) well and relaxed after spending (C) a quiet afternoon (D) by the lake.",
+      "Let's wait inside the café until the pavement is ________ and dry after the downpour.",
+      "Don't rush out the door; make sure your boots are ________ and tight before hiking.",
+      "We'll set off for the harbour as soon as the engine is ________.",
+      "The (A) queue outside the box office (B) grew more long and long (C) as opening time (D) approached.",
+      "Make (A) sure the camping stove (B) is (C) fine and steady (D) before boiling the water."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "We are becoming ________ and more reliant on satellite navigation for maritime shipping.",
+        "answer": "more",
+        "explanation": "Với tính từ dài `reliant`, dùng cấu trúc `more and more + adjective`.",
+        "out_of_scope": [
+          "reliant",
+          "maritime"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "In 'a very academic lecture', what does 'academic' mean?",
+        "options": [
+          "A. relating to a university",
+          "B. theoretical and not practical",
+          "C. funded by the government",
+          "D. taught by a professor"
+        ],
+        "answer": "B. theoretical and not practical",
+        "explanation": "Khi đi với `very` (dạng phân độ chỉ phẩm chất), `academic` mang nghĩa 'mang tính lý thuyết, hàn lâm'. Khi không phân độ (`academic staff`), nó chỉ phân loại 'thuộc về trường học/đại học'.",
+        "out_of_scope": [
+          "theoretical",
+          "funded"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which phrase uses 'late' as a non-gradable classifying adjective?",
+        "options": [
+          "A. a very late arrival",
+          "B. the late prime minister",
+          "C. an extremely late dinner",
+          "D. a slightly late train"
+        ],
+        "answer": "B. the late prime minister",
+        "explanation": "`The late prime minister` có nghĩa là 'cố thủ tướng' (đã qua đời) — đây là nghĩa không phân độ, không thể nói `very late prime minister`.",
+        "out_of_scope": [
+          "gradable",
+          "classifying"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "In 'She has a very original style', 'original' is gradable and means:",
+        "options": [
+          "A. existing from the beginning",
+          "B. creative and novel",
+          "C. copied from the first draft",
+          "D. belonging to the first edition"
+        ],
+        "answer": "B. creative and novel",
+        "explanation": "Khi dùng ở dạng phân độ (`very original`), `original` mang nghĩa 'độc đáo, sáng tạo'. Nghĩa 'ban đầu/nguyên bản' (`the original plan`) là nghĩa không phân độ.",
+        "out_of_scope": [
+          "gradable"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The (A) coastal wind grew (B) more strong and strong (C) as the storm (D) moved inland.",
+        "options": [
+          "A. coastal wind",
+          "B. more strong and strong",
+          "C. as the storm",
+          "D. moved inland"
+        ],
+        "answer": "B. more strong and strong -> stronger and stronger",
+        "explanation": "`Strong` là tính từ một âm tiết, nên dạng so sánh tăng tiến phải là `stronger and stronger`.",
+        "out_of_scope": [
+          "coastal",
+          "inland"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The (A) archaeologists discovered (B) a very original (C) mural painted in (D) 1200 BCE.",
+        "options": [
+          "A. archaeologists",
+          "B. a very original",
+          "C. mural painted",
+          "D. 1200 BCE"
+        ],
+        "answer": "B. a very original -> an original",
+        "explanation": "Bức tranh tường có từ năm 1200 TCN mang nghĩa 'nguyên bản/ban đầu' (non-gradable), không dùng trạng từ chỉ mức độ `very`.",
+        "out_of_scope": [
+          "discovered",
+          "mural"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "As the ferry approached the fjord, the cliffs loomed ________ (tall) and ________.",
+        "answer": "taller ... taller",
+        "explanation": "Dùng cấu trúc so sánh kép tăng tiến với tính từ ngắn: `taller and taller` (ngày càng cao hơn).",
+        "out_of_scope": [
+          "fjord",
+          "loomed"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Wrap the sourdough loaf in a clean towel so it stays ________ and warm until dinner.",
+        "answer": "nice",
+        "explanation": "Trong văn nói, dùng cụm cố định `nice and + adjective` (`nice and warm`) để nhấn mạnh.",
+        "out_of_scope": [
+          "sourdough"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Urban planners are growing ________ and more concerned about rising summer temperatures.",
+        "answer": "more",
+        "explanation": "Với tính từ dài (`concerned`), cấu trúc tăng tiến là `more and more + adjective`.",
+        "out_of_scope": [
+          "planners",
+          "concerned"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "As dusk settled over the valley, the mountain air turned ________ (cold) and ________.",
+        "answer": "colder ... colder",
+        "explanation": "Dùng `colder and colder` để diễn tả sự thay đổi tăng dần theo thời gian.",
+        "out_of_scope": [
+          "dusk"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Coastal wetlands are becoming ________ and more fragmented due to port expansion.",
+        "answer": "more",
+        "explanation": "Dùng `more and more + fragmented` cho tính từ phân từ dài.",
+        "out_of_scope": [
+          "coastal",
+          "wetlands",
+          "fragmented",
+          "expansion"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "In 'a very diplomatic refusal', what does 'diplomatic' mean?",
+        "options": [
+          "A. relating to embassies and foreign policy",
+          "B. tactful and careful not to offend",
+          "C. legally binding",
+          "D. officially signed by an ambassador"
+        ],
+        "answer": "B. tactful and careful not to offend",
+        "explanation": "Khi dùng ở dạng phân độ (`very diplomatic`), `diplomatic` mang nghĩa phẩm chất: 'khéo léo, tế nhị', khác với nghĩa phân loại 'thuộc về ngoại giao'.",
+        "out_of_scope": [
+          "diplomatic",
+          "refusal",
+          "embassies",
+          "foreign",
+          "tactful",
+          "offend",
+          "legally",
+          "binding"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Which phrase uses 'civil' as a non-gradable classifying adjective?",
+        "options": [
+          "A. He was very civil to the reporters.",
+          "B. She gave a remarkably civil reply.",
+          "C. They studied civil engineering at university.",
+          "D. Try to be more civil during the debate."
+        ],
+        "answer": "C. They studied civil engineering at university.",
+        "explanation": "`Civil engineering` (kỹ thuật dân dụng) dùng `civil` với nghĩa phân loại (không phân độ); các câu còn lại dùng `civil` ở dạng phân độ nghĩa là 'lịch sự'.",
+        "out_of_scope": [
+          "gradable",
+          "classifying",
+          "remarkably",
+          "debate"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "In 'an extremely wild guess', what does 'wild' mean?",
+        "options": [
+          "A. living in nature, not domesticated",
+          "B. uncontrolled / based on no evidence",
+          "C. native to tropical forests",
+          "D. endangered"
+        ],
+        "answer": "B. uncontrolled / based on no evidence",
+        "explanation": "Khi phân độ (`extremely wild`), `wild` mang nghĩa 'ngông cuồng / đoán mò thiếu căn cứ', khác với nghĩa phân loại `wild animals` (động vật hoang dã).",
+        "out_of_scope": [
+          "guess"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Which sentence uses 'particular' with its gradable meaning ('fussy / hard to please')?",
+        "options": [
+          "A. We need to discuss this particular clause.",
+          "B. She is very particular about the roast of her coffee.",
+          "C. On that particular morning, the train was delayed.",
+          "D. He had no particular reason for leaving early."
+        ],
+        "answer": "B. She is very particular about the roast of her coffee.",
+        "explanation": "`Very particular about` là dạng phân độ mang nghĩa 'kỹ tính, cầu kỳ'; các câu khác là nghĩa xác định/phân loại ('cụ thể, đó').",
+        "out_of_scope": [
+          "gradable"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "In 'a rather odd remark', 'odd' is gradable and means:",
+        "options": [
+          "A. not divisible by two",
+          "B. strange or unusual",
+          "C. leftover / unmatched",
+          "D. occasional"
+        ],
+        "answer": "B. strange or unusual",
+        "explanation": "`Rather odd` là dạng phân độ mang nghĩa 'kỳ lạ, khác thường' (khác với `odd numbers` - số lẻ, là nghĩa phân loại).",
+        "out_of_scope": [
+          "remark",
+          "gradable",
+          "divisible",
+          "strange",
+          "leftover",
+          "unmatched"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The (A) museum displayed (B) a very genuine (C) Roman amphora recovered (D) from a shipwreck.",
+        "options": [
+          "A. museum displayed",
+          "B. a very genuine",
+          "C. Roman amphora recovered",
+          "D. from a shipwreck"
+        ],
+        "answer": "B. a very genuine -> a genuine",
+        "explanation": "Khi mang nghĩa phân loại 'hàng thật, nguyên bản (không phải đồ giả)', `genuine` là tính từ không phân độ nên không đi với `very`.",
+        "out_of_scope": [
+          "amphora",
+          "shipwreck"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "After (A) hiking in the rain, (B) they sat by the hearth (C) until they were (D) well and dry.",
+        "options": [
+          "A. hiking in the rain",
+          "B. they sat by the hearth",
+          "C. until they were",
+          "D. well and dry"
+        ],
+        "answer": "D. well and dry -> good and dry (hoặc: nice and dry)",
+        "explanation": "Cấu trúc nhấn mạnh là `good/nice/lovely and + adj`, không dùng `well and + adj`.",
+        "out_of_scope": [
+          "hearth"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "With (A) every passing decade, (B) satellite imagery becomes (C) sharp and sharper (D) for climate scientists.",
+        "options": [
+          "A. every passing decade",
+          "B. satellite imagery becomes",
+          "C. sharp and sharper",
+          "D. for climate scientists"
+        ],
+        "answer": "C. sharp and sharper -> sharper and sharper",
+        "explanation": "Cấu trúc tăng tiến phải lặp lại dạng so sánh hơn ở cả hai vế (`sharper and sharper`).",
+        "out_of_scope": [
+          "imagery"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The (A) embassy's press release (B) used a (C) very foreign (D) policy term.",
+        "options": [
+          "A. embassy's press release",
+          "B. used a",
+          "C. very foreign",
+          "D. policy term"
+        ],
+        "answer": "C. very foreign -> foreign",
+        "explanation": "`Foreign policy` là cụm phân loại (chính sách đối ngoại), không dùng `very` để phân độ.",
+        "out_of_scope": [
+          "embassy",
+          "foreign"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The (A) soloist's tone (B) sounded (C) more rich and rich (D) in the renovated hall.",
+        "options": [
+          "A. soloist's tone",
+          "B. sounded",
+          "C. more rich and rich",
+          "D. in the renovated hall"
+        ],
+        "answer": "C. more rich and rich -> richer and richer",
+        "explanation": "`Rich` là tính từ 1 âm tiết nên so sánh kép tăng tiến phải là `richer and richer`.",
+        "out_of_scope": [
+          "soloist",
+          "tone",
+          "renovated"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 69,
+    "title": "Participle adjectives and compound adjectives",
+    "focus": "Cách dùng phân từ -ing và -ed làm tính từ (trước danh từ, sau động từ nối, sau danh từ), dùng that/those trước tính từ phân từ, và cấu tạo tính từ ghép. | Phân từ hiện tại (`-ing`) và phân từ quá khứ (`-ed`) của nhiều động từ có thể dùng như tính từ, đứng trước danh từ hoặc sau động từ nối. => V-ing / V-ed + noun | linking verb + V-ing / V-ed | Nhiều tính từ phân từ đứng ngay sau danh từ như mệnh đề quan hệ xác định rút gọn. Một số từ hiếm khi đứng trước danh từ (`taken`, `applying`, `caused`, `found`, `included`, `provided`), còn một số khác đứng trước hay sau đều được (`affected`, `broken`, `chosen`, `remaining`, `stolen`). => noun + taken/found/provided/included (chỉ sau) | affected/stolen + noun hoặc noun + affected/stolen | Trong tiếng Anh trang trọng, dùng `that` (số ít/không đếm được) và `those` (số nhiều/người) đứng trước tính từ phân từ để thay thế cho danh từ đã nêu hoặc ngụ ý.",
+    "other_questions_in_unit": [
+      "All candidates ________ for the scholarship must submit two academic references.",
+      "The awards ceremony is open to ________ (those / them) nominated by their regional chapters.",
+      "Please sign only on the ________ (dotted / dotting) line at the bottom of the agreement.",
+      "All passengers ________ for the delayed Rome flight should proceed to Gate 14.",
+      "That (A) documentary had a (B) bored ending, (C) so half the audience (D) left early."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The olive oil pressed in this valley has a richer flavour than ________ imported from abroad.",
+        "answer": "that",
+        "explanation": "Dùng đại từ `that` thay cho danh từ không đếm được `olive oil` đứng trước tính từ phân từ `imported`.",
+        "out_of_scope": [
+          "olive"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Every single ________ (well-behaved / behaved) dog was allowed inside the outdoor café.",
+        "answer": "well-behaved",
+        "explanation": "`Behaved` không đứng một mình trước danh từ mà phải kết hợp thành tính từ ghép `well-behaved`.",
+        "out_of_scope": [
+          "outdoor"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The workshop is specifically designed for ________ (those / them) wishing to refine their editing skills.",
+        "answer": "those",
+        "explanation": "Trong văn trang trọng, dùng `those` (không dùng `them`) đứng trước phân từ hiện tại `wishing` để chỉ nhóm người.",
+        "out_of_scope": [
+          "workshop",
+          "specifically",
+          "refine",
+          "editing"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which participle adjective CANNOT normally be placed before the noun it modifies?",
+        "options": [
+          "A. stolen (e.g. stolen jewels)",
+          "B. remaining (e.g. remaining tickets)",
+          "C. found (e.g. found coins)",
+          "D. broken (e.g. broken glass)"
+        ],
+        "answer": "C. found (e.g. found coins)",
+        "explanation": "`Found` (cũng như `taken`, `caused`, `included`, `provided`) hiếm khi đứng trước danh từ mà thường đứng sau danh từ (`the coins found`).",
+        "out_of_scope": [
+          "participle",
+          "modifies",
+          "jewels",
+          "remaining"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The museum's ________ exhibition attracted over fifty thousand visitors in its opening month.",
+        "options": [
+          "A. wide-acclaimed",
+          "B. widely-acclaimed",
+          "C. acclaiming-wide",
+          "D. acclaimed-widely"
+        ],
+        "answer": "B. widely-acclaimed",
+        "explanation": "Tính từ ghép kết hợp trạng từ `widely` + phân từ quá khứ `acclaimed` (`widely-acclaimed` = được ca ngợi rộng rãi).",
+        "out_of_scope": [
+          "exhibition",
+          "visitors",
+          "acclaiming"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The mayor proposed a ________ solution to ease traffic congestion until the new metro line opens.",
+        "options": [
+          "A. short-term",
+          "B. short-termed",
+          "C. shortly-term",
+          "D. term-short"
+        ],
+        "answer": "A. short-term",
+        "explanation": "`Short-term` là tính từ ghép không chứa phân từ, mang nghĩa 'ngắn hạn'.",
+        "out_of_scope": [
+          "mayor",
+          "proposed",
+          "metro"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The (A) teacher praised the (B) behaved students (C) for their focus during the (D) science fair.",
+        "options": [
+          "A. teacher praised",
+          "B. behaved students",
+          "C. for their focus",
+          "D. science fair"
+        ],
+        "answer": "B. behaved students -> well-behaved students",
+        "explanation": "`Behaved` không thể đứng một mình trước danh từ; phải dùng tính từ ghép như `well-behaved`.",
+        "out_of_scope": [
+          "focus"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The (A) provided instructions (B) in the manual (C) were unclear to most (D) first-time users.",
+        "options": [
+          "A. provided instructions",
+          "B. in the manual",
+          "C. were unclear",
+          "D. first-time users"
+        ],
+        "answer": "A. provided instructions -> instructions provided",
+        "explanation": "`Provided` hiếm khi đứng trước danh từ; phải đặt sau danh từ (`The instructions provided in the manual`).",
+        "out_of_scope": [
+          "instructions",
+          "unclear",
+          "users"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The (A) data collected by the probe (B) differed sharply from (C) them gathered by (D) earlier missions.",
+        "options": [
+          "A. data collected",
+          "B. differed sharply",
+          "C. them gathered",
+          "D. earlier missions"
+        ],
+        "answer": "C. them gathered -> that gathered",
+        "explanation": "Trước tính từ phân từ `gathered`, phải dùng `that` (hoặc `those` nếu số nhiều), không dùng đại từ tân ngữ `them`.",
+        "out_of_scope": [
+          "missions"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The honey harvested in this mountain valley is far more aromatic than ________ sold in supermarkets.",
+        "answer": "that",
+        "explanation": "Trong văn viết trang trọng, dùng `that` (thay cho danh từ không đếm được `honey`) đứng trước tính từ phân từ (`sold in supermarkets`).",
+        "out_of_scope": [
+          "honey",
+          "harvested"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Only ________ (well-trained / trained) rescue dogs are permitted on the avalanche patrol.",
+        "answer": "well-trained",
+        "explanation": "Một số quá khứ phân từ như `trained` hiếm khi đứng trơ trọi trước danh từ mà cần kết hợp thành tính từ ghép (`well-trained`).",
+        "out_of_scope": [
+          "avalanche",
+          "patrol"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The coastal town is famous for its ________-lined (tree) boulevards and cafés.",
+        "answer": "tree",
+        "explanation": "Cấu tạo tính từ ghép `noun + -ed participle`: `tree-lined` (rợp bóng cây).",
+        "out_of_scope": [
+          "coastal",
+          "boulevards"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The regulations governing freshwater fishing differ from ________ (that / those) applying to coastal waters.",
+        "answer": "those",
+        "explanation": "Danh từ được thay thế là `regulations` (số nhiều), nên dùng `those` trước phân từ `applying`.",
+        "out_of_scope": [
+          "freshwater",
+          "coastal"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The orchestra gave a ________-deserved (well) encore after the standing ovation.",
+        "answer": "well",
+        "explanation": "Tính từ ghép `adverb + -ed participle`: `well-deserved` (xứng đáng).",
+        "out_of_scope": [
+          "deserved"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which participle adjective CANNOT normally stand alone before the noun it modifies?",
+        "options": [
+          "A. broken (e.g. a broken vase)",
+          "B. caused (e.g. the caused damage)",
+          "C. fallen (e.g. fallen leaves)",
+          "D. glowing (e.g. glowing embers)"
+        ],
+        "answer": "B. caused (e.g. the caused damage)",
+        "explanation": "`Caused` hiếm khi đứng trước danh từ; phải đặt sau danh từ như mệnh đề quan hệ rút gọn (`the damage caused`).",
+        "out_of_scope": [
+          "participle",
+          "modifies",
+          "embers"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The architectural firm is looking for a ________ solution that avoids heavy steel beams.",
+        "options": [
+          "A. cost-effective",
+          "B. cost-effecting",
+          "C. effective-cost",
+          "D. costing-effective"
+        ],
+        "answer": "A. cost-effective",
+        "explanation": "Tính từ ghép chuẩn là `cost-effective` (hiệu quả về chi phí).",
+        "out_of_scope": [
+          "architectural",
+          "steel",
+          "effective"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The climate models used in this study are more accurate than ________ published a decade ago.",
+        "options": [
+          "A. that",
+          "B. those",
+          "C. them",
+          "D. ones"
+        ],
+        "answer": "B. those",
+        "explanation": "Trong văn viết trang trọng, thay cho danh từ số nhiều (`climate models`) trước phân từ `published`, dùng `those`.",
+        "out_of_scope": [
+          "models"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which compound adjective is formed INCORRECTLY?",
+        "options": [
+          "A. a fast-growing economy",
+          "B. a hand-crafted violin",
+          "C. a widely-reading novel",
+          "D. a newly-built observatory"
+        ],
+        "answer": "C. a widely-reading novel",
+        "explanation": "Tiểu thuyết được nhiều người đọc phải mang nghĩa bị động (`-ed`): `a widely-read novel`, không dùng `widely-reading`.",
+        "out_of_scope": [
+          "compound",
+          "crafted",
+          "observatory"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The ________ (frighten) look on the child's face convinced us to turn back.",
+        "options": [
+          "A. frightening",
+          "B. frightened",
+          "C. frighten",
+          "D. fright"
+        ],
+        "answer": "B. frightened",
+        "explanation": "Nét mặt thể hiện cảm giác sợ hãi của đứa trẻ nên dùng phân từ `-ed` (`a frightened look`).",
+        "out_of_scope": [
+          "fright"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The (A) taken photographs (B) during the expedition (C) were exhibited at (D) the Royal Geographical Society.",
+        "options": [
+          "A. taken photographs",
+          "B. during the expedition",
+          "C. were exhibited at",
+          "D. the Royal Geographical Society"
+        ],
+        "answer": "A. taken photographs -> photographs taken",
+        "explanation": "`Taken` đứng trơ trọi hiếm khi đứng trước danh từ; phải đặt sau danh từ (`the photographs taken during...`).",
+        "out_of_scope": [
+          "expedition",
+          "exhibited"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The (A) coach praised the (B) prepared athletes (C) for arriving ahead of (D) schedule.",
+        "options": [
+          "A. coach praised the",
+          "B. prepared athletes",
+          "C. for arriving ahead of",
+          "D. schedule"
+        ],
+        "answer": "B. prepared athletes -> well-prepared athletes",
+        "explanation": "`Prepared` thường cần trạng từ ghép đi kèm khi đứng trước danh từ chỉ người (`well-prepared athletes`).",
+        "out_of_scope": [
+          "prepared",
+          "schedule"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The (A) water samples tested (B) in the lab were cleaner than (C) them collected (D) near the estuary.",
+        "options": [
+          "A. water samples tested",
+          "B. in the lab",
+          "C. them collected",
+          "D. near the estuary"
+        ],
+        "answer": "C. them collected -> those collected",
+        "explanation": "Trước tính từ phân từ `collected` thay cho `water samples`, phải dùng `those` chứ không dùng `them`.",
+        "out_of_scope": [
+          "samples",
+          "estuary"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The (A) found artefacts (B) inside the cave (C) dated back to (D) the Bronze Age.",
+        "options": [
+          "A. found artefacts",
+          "B. inside the cave",
+          "C. dated back to",
+          "D. the Bronze Age"
+        ],
+        "answer": "A. found artefacts -> artefacts found",
+        "explanation": "`Found` không đứng trước danh từ mà phải đặt sau danh từ (`the artefacts found inside the cave`).",
+        "out_of_scope": [
+          "artefacts"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "We (A) stayed in a (B) charm-filled, (C) sun-drenching cottage (D) overlooking the bay.",
+        "options": [
+          "A. stayed in a",
+          "B. charm-filled",
+          "C. sun-drenching cottage",
+          "D. overlooking the bay"
+        ],
+        "answer": "C. sun-drenching cottage -> sun-drenched cottage",
+        "explanation": "Ngôi nhà được nắng chan hòa (bị động) nên phải dùng `sun-drenched`, không dùng `sun-drenching`.",
+        "out_of_scope": [
+          "charm",
+          "drenching",
+          "overlooking"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The (A) silk produced in Lyon (B) was finer than (C) those woven in (D) neighbouring towns.",
+        "options": [
+          "A. silk produced in Lyon",
+          "B. was finer than",
+          "C. those woven in",
+          "D. neighbouring towns"
+        ],
+        "answer": "C. those woven in -> that woven in",
+        "explanation": "`Silk` là danh từ không đếm được số ít, nên phải thay bằng `that`, không dùng `those`.",
+        "out_of_scope": [
+          "woven",
+          "neighbouring"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 70,
+    "title": "Adjective + to-infinitive, -ing, that-clause, wh-clause",
+    "focus": "Các cấu trúc bổ ngữ theo sau tính từ (to-infinitive, -ing, that-clause, wh-clause), nhóm tính từ dùng được nhiều cấu trúc, cấu trúc chủ ngữ giả It và đánh giá hành vi It + be + adj + of + sb + to-infinitive. | Sau `linking verb + adjective`, dùng `+ to-infinitive` (`free`, `easy`, `willing`), `+ -ing` (`busy`, `crazy`, hoặc sau `feel` như `feel awful/guilty`), `+ that-clause` (`worried`, `certain`, `afraid`), hoặc `+ wh-clause` (`not certain`, `unsure`, `doubtful`). => S + linking verb + adj + to-V / V-ing / that-clause / wh-clause | Một số tính từ dùng được nhiều cấu trúc tương đương: nhóm cảm xúc (`afraid`, `glad`, `sorry`) dùng `to-infinitive` hoặc `that-clause` (trừ `aware`, `confident`, `positive` chỉ dùng `that-clause`); `crazy/foolish/mad/stupid` dùng `to-infinitive` hoặc `-ing`; sau `feel` với `awful/awkward/bad/good/guilty/terrible` dùng `-ing` hoặc `that-clause`. => glad/sorry ",
+    "other_questions_in_unit": [
+      "It made the coach ________ (pride / proud) to watch the junior squad win their first regional title.",
+      "The volunteers were ________ helping clear the trails after the autumn storm.",
+      "It ________ me sad to see the historic cinema boarded up."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "It was very thoughtful ________ you to bring warm thermoses for everyone on the hike.",
+        "answer": "of",
+        "explanation": "Tính từ đánh giá hành vi (`thoughtful`) đi với giới từ `of` trước đối tượng thực hiện (`It was thoughtful of you to...`).",
+        "out_of_scope": [
+          "thoughtful",
+          "thermoses"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The archaeologists are busy ________ (catalogue) the pottery fragments discovered yesterday.",
+        "answer": "cataloguing",
+        "explanation": "Tính từ `busy` luôn đi kèm động từ dạng `-ing` (`busy cataloguing`).",
+        "out_of_scope": [
+          "catalogue",
+          "fragments",
+          "discovered",
+          "cataloguing"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "It made the curator ________ (pride / proud) to see so many schoolchildren sketching in the gallery.",
+        "answer": "proud",
+        "explanation": "Cấu trúc `It + make + object + adjective + to-infinitive` đòi hỏi tính từ `proud`.",
+        "out_of_scope": [
+          "curator",
+          "schoolchildren",
+          "sketching"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which adjective CANNOT be followed directly by a 'to-infinitive'?",
+        "options": [
+          "A. afraid",
+          "B. glad",
+          "C. aware",
+          "D. sorry"
+        ],
+        "answer": "C. aware",
+        "explanation": "`Aware` (cũng như `confident`, `positive`) chỉ đi với `that-clause` (hoặc `of + noun/-ing`), không đi trực tiếp với `to-infinitive`.",
+        "out_of_scope": [
+          "infinitive"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "She felt guilty ________ the meeting early while her colleagues were still debating.",
+        "options": [
+          "A. to leaving",
+          "B. leaving",
+          "C. for leave",
+          "D. leave"
+        ],
+        "answer": "B. leaving",
+        "explanation": "Sau `feel guilty` (cũng như `feel awful/bad/good`), dùng dạng `-ing` (`leaving`) hoặc `that-clause`.",
+        "out_of_scope": [
+          "debating"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "He was foolish ________ across the frozen lake without testing the thickness of the ice.",
+        "options": [
+          "A. to walk",
+          "B. that walked",
+          "C. of walking",
+          "D. walk"
+        ],
+        "answer": "A. to walk",
+        "explanation": "Tính từ `foolish` (cùng `crazy`, `mad`, `stupid`) đi với `to-infinitive` hoặc `-ing` (`foolish to walk` / `foolish walking`).",
+        "out_of_scope": [
+          "thickness"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The committee is still ________ which candidate best meets the linguistic criteria.",
+        "options": [
+          "A. unsure",
+          "B. willing",
+          "C. busy",
+          "D. foolish"
+        ],
+        "answer": "A. unsure",
+        "explanation": "`Unsure` (cũng như `not certain`, `doubtful`) thường đi với mệnh đề `wh-` (`which candidate...`).",
+        "out_of_scope": [
+          "unsure"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The (A) expedition leader was (B) positive to reach (C) the summit before (D) nightfall.",
+        "options": [
+          "A. expedition leader",
+          "B. positive to reach",
+          "C. the summit",
+          "D. nightfall"
+        ],
+        "answer": "B. positive to reach -> positive that they would reach",
+        "explanation": "`Positive` không đi với `to-infinitive`; phải dùng `that-clause` (`positive that ...`).",
+        "out_of_scope": [
+          "expedition",
+          "nightfall"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "It was (A) extremely kind (B) for the neighbours (C) to water our garden (D) during August.",
+        "options": [
+          "A. extremely kind",
+          "B. for the neighbours",
+          "C. to water our garden",
+          "D. during August"
+        ],
+        "answer": "B. for the neighbours -> of the neighbours",
+        "explanation": "Với tính từ đánh giá hành vi (`kind`), phải dùng giới từ `of` (`kind of the neighbours`), không dùng `for`.",
+        "out_of_scope": [
+          "neighbours"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "They (A) were (B) busy to pack the fragile (C) glassware into (D) wooden crates.",
+        "options": [
+          "A. were",
+          "B. busy to pack",
+          "C. glassware",
+          "D. wooden crates"
+        ],
+        "answer": "B. busy to pack -> busy packing",
+        "explanation": "Tính từ `busy` đi với danh động từ `-ing` (`busy packing`), không đi với `to-infinitive`.",
+        "out_of_scope": [
+          "glassware"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "It was remarkably generous ________ you to donate your rare atlas collection to the school library.",
+        "answer": "of",
+        "explanation": "Với tính từ đánh giá hành vi (`generous`), dùng cấu trúc `It + be + adj + of + sb + to-infinitive`.",
+        "out_of_scope": [
+          "remarkably"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The restorers are busy ________ (clean) the blackened marble statues in the courtyard.",
+        "answer": "cleaning",
+        "explanation": "Sau tính từ `busy`, bắt buộc dùng động từ dạng `-ing` (`busy cleaning`).",
+        "out_of_scope": [
+          "restorers",
+          "blackened",
+          "marble",
+          "courtyard"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "She felt awful ________ (interrupt) the conductor during the final rehearsal.",
+        "answer": "interrupting",
+        "explanation": "Sau `feel + adjective` (`felt awful`), dùng dạng `-ing` để diễn tả cảm giác khi làm việc gì.",
+        "out_of_scope": [
+          "interrupt",
+          "interrupting"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I am completely confident ________ the observatory will reopen before the meteor shower.",
+        "answer": "that",
+        "explanation": "`Confident` không đi trực tiếp với `to-infinitive`; dùng `that-clause` (`confident that...`).",
+        "out_of_scope": [
+          "observatory",
+          "reopen",
+          "meteor"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "He was careless ________ (leave) the laboratory window unlatched overnight.",
+        "answer": "to leave",
+        "explanation": "Tính từ đánh giá hành vi (`careless`) có thể dùng `Subject + be + adj + to-infinitive` (`He was careless to leave...`).",
+        "out_of_scope": [
+          "unlatched"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The committee remains uncertain ________ (whether / that) the grant covers travel expenses.",
+        "answer": "whether",
+        "explanation": "Sau `uncertain` diễn tả sự phân vân hai khả năng, dùng mệnh đề `wh-` (`whether`), không dùng `that`.",
+        "out_of_scope": [
+          "remains",
+          "uncertain"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which adjective is used INCORRECTLY in the pattern 'be + adjective + to-infinitive'?",
+        "options": [
+          "A. The committee was reluctant to postpone the vote.",
+          "B. The hikers were eager to reach the ridge.",
+          "C. The engineer was positive to finish the inspection.",
+          "D. The volunteers were willing to stay overnight."
+        ],
+        "answer": "C. The engineer was positive to finish the inspection.",
+        "explanation": "`Positive` (chắc chắn) đi với `that-clause` (`positive that he would finish`), không đi trực tiếp với `to-infinitive` như `reluctant`, `eager`, `willing`.",
+        "out_of_scope": [
+          "pattern",
+          "infinitive",
+          "hikers",
+          "finish"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "It was foolish ________ her to cycle down the icy hill without wearing a helmet.",
+        "options": [
+          "A. for",
+          "B. of",
+          "C. to",
+          "D. with"
+        ],
+        "answer": "B. of",
+        "explanation": "`Foolish` là tính từ đánh giá hành vi của người nói/chủ thể, nên dùng giới từ `of` (`foolish of her to...`).",
+        "out_of_scope": [
+          "cycle"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. We were delighted to hear about your promotion.",
+          "B. She was aware that the deadline had been moved.",
+          "C. They are confident to win the championship.",
+          "D. It is essential to calibrate the sensors daily."
+        ],
+        "answer": "C. They are confident to win the championship.",
+        "explanation": "`Confident` không đi trực tiếp với `to-infinitive`; phải dùng `confident that they will win` hoặc `confident of winning`.",
+        "out_of_scope": [
+          "calibrate",
+          "sensors"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The archaeologists are still ________ which route the ancient caravan followed.",
+        "options": [
+          "A. glad",
+          "B. unsure",
+          "C. afraid",
+          "D. proud"
+        ],
+        "answer": "B. unsure",
+        "explanation": "Tính từ `unsure` thường đi với mệnh đề `wh-` (`unsure which route...`).",
+        "out_of_scope": [
+          "ancient",
+          "caravan",
+          "unsure"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The (A) interns were (B) busy to sort the archival (C) photographs by (D) decade.",
+        "options": [
+          "A. interns were",
+          "B. busy to sort",
+          "C. photographs by",
+          "D. decade"
+        ],
+        "answer": "B. busy to sort -> busy sorting",
+        "explanation": "Sau `busy`, phải dùng động từ đuôi `-ing` (`busy sorting`), không dùng `to-infinitive`.",
+        "out_of_scope": [
+          "interns",
+          "archival"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "It was (A) terribly rude (B) for the guest (C) to interrupt the (D) keynote speaker.",
+        "options": [
+          "A. terribly rude",
+          "B. for the guest",
+          "C. to interrupt the",
+          "D. keynote speaker"
+        ],
+        "answer": "B. for the guest -> of the guest",
+        "explanation": "`Rude` là tính từ đánh giá hành vi nên phải dùng `of` (`rude of the guest to...`), không dùng `for`.",
+        "out_of_scope": [
+          "interrupt",
+          "keynote"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The (A) expedition team was (B) aware to face (C) severe weather near (D) the summit.",
+        "options": [
+          "A. expedition team was",
+          "B. aware to face",
+          "C. severe weather near",
+          "D. the summit"
+        ],
+        "answer": "B. aware to face -> aware that they would face (hoặc: aware of facing)",
+        "explanation": "`Aware` không đi trực tiếp với `to-infinitive`; dùng `aware that...` hoặc `aware of + V-ing`.",
+        "out_of_scope": [
+          "expedition"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "She (A) felt (B) guiltily leaving (C) her colleague alone to finish (D) the inventory.",
+        "options": [
+          "A. felt",
+          "B. guiltily leaving",
+          "C. her colleague alone to finish",
+          "D. the inventory"
+        ],
+        "answer": "B. guiltily leaving -> guilty leaving",
+        "explanation": "`Feel` là động từ nối nên theo sau là tính từ `guilty`, không dùng trạng từ `guiltily`.",
+        "out_of_scope": [
+          "finish",
+          "inventory"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "He (A) is (B) crazy to collect (C) vintage mechanical (D) typewriters.",
+        "options": [
+          "A. is",
+          "B. crazy to collect",
+          "C. vintage mechanical",
+          "D. typewriters"
+        ],
+        "answer": "B. crazy to collect -> crazy about collecting",
+        "explanation": "`Crazy` khi nói về sở thích say mê dùng `crazy about + V-ing` (hoặc `busy/crazy + V-ing` trong văn nói, không dùng `crazy to collect` với nghĩa sở thích).",
+        "out_of_scope": [
+          "crazy",
+          "vintage",
+          "typewriters"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "It (A) made the director (B) delight (C) to hear that ticket sales (D) had doubled.",
+        "options": [
+          "A. made the director",
+          "B. delight",
+          "C. to hear that ticket sales",
+          "D. had doubled"
+        ],
+        "answer": "B. delight -> delighted",
+        "explanation": "Cấu trúc `It made + O + adjective + to-infinitive` yêu cầu tính từ `delighted`, không dùng danh từ/động từ `delight`.",
+        "out_of_scope": [
+          "delight"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The (A) sailors were (B) positive to spot (C) the lighthouse before (D) midnight.",
+        "options": [
+          "A. sailors were",
+          "B. positive to spot",
+          "C. the lighthouse before",
+          "D. midnight"
+        ],
+        "answer": "B. positive to spot -> positive that they would spot",
+        "explanation": "`Positive` không đi trực tiếp với `to-infinitive`; phải dùng `positive that...`.",
+        "out_of_scope": [
+          "lighthouse",
+          "midnight"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 71,
+    "title": "Adjectives and adverbs",
+    "focus": "Cách cấu tạo trạng từ với tính từ tận cùng bằng -ly và tính từ phân từ -ed; các trạng từ có hai dạng (có và không có -ly) cùng nghĩa; và các cặp trạng từ có và không có -ly mang nghĩa hoàn toàn khác nhau. | Trạng từ chỉ cách thức thường cấu tạo bằng `adjective + -ly`. Nếu tính từ đã tận cùng bằng `-ly` (`friendly`, `lively`, `lonely`, `cowardly`), không thêm `-ly` mà dùng cụm giới từ với `way`, `manner`, `fashion`. => adj + -ly | adj(-ly) -> in a + adj(-ly) + way / manner / fashion | Đa số tính từ phân từ đuôi `-ed` không có dạng trạng từ `-ly`, nên phải dùng cụm giới từ (`in a subdued manner`) hoặc giới từ + danh từ cùng gốc (`in amazement`). Một số ngoại lệ có dạng `-ly` gồm `unexpectedly`, `allegedly`, `excitedly`, `hurriedly`, `repeatedly`, `supposedly`, `worriedly`. => in a + V-ed + manner / in + noun | ngoại lệ: unexpectedly / excitedly / hurriedly... | Một số trạng từ có hai dạng ",
+    "other_questions_in_unit": [
+      "The airline flies ________ to Reykjavik twice a week without any stopovers.",
+      "The (A) exhausted passengers (B) quick collected their luggage (C) and hurried (D) toward the exit.",
+      "Have you (A) visited the (B) newly opened botanical gardens (C) late? They look (D) magnificent.",
+      "The panel spoke very ________ (high / highly) of the young cellist's interpretation of Bach.",
+      "The ferry departs ________ (direct / directly) from Bergen to the outer islands without any stops.",
+      "The (A) tired commuters (B) quick boarded the (C) evening train before the (D) doors closed.",
+      "The (A) exhausted mountaineers (B) could hard stand (C) against the (D) freezing wind.",
+      "She (A) spoke (B) frustratedly about the (C) repeated delays in (D) approving the grant."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The committee thinks very ________ (high / highly) of your proposal for urban reforestation.",
+        "answer": "highly",
+        "explanation": "`Think highly of` mang nghĩa 'đánh giá cao', khác với `high` (ở độ cao vật lý).",
+        "out_of_scope": [
+          "proposal",
+          "reforestation"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Please remain seated; the keynote speaker will join us ________ (short / shortly).",
+        "answer": "shortly",
+        "explanation": "`Shortly` có nghĩa là 'sắp sửa, chẳng bao lâu nữa', khác với `short` (ngắn/đột ngột).",
+        "out_of_scope": [
+          "remain",
+          "keynote"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The windows of the conservatory were thrown ________ (wide / widely) open to let in the spring breeze.",
+        "answer": "wide",
+        "explanation": "Cụm cố định `wide open` (mở toang), khác với `widely` (rộng rãi, phổ biến).",
+        "out_of_scope": [
+          "conservatory"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically correct?",
+        "options": [
+          "A. He greeted the visitors friendlily.",
+          "B. He greeted the visitors in a friendly way.",
+          "C. She slow walked down the marble staircase.",
+          "D. They answered the questions surprisedly."
+        ],
+        "answer": "B. He greeted the visitors in a friendly way.",
+        "explanation": "Tính từ tận cùng bằng `-ly` (`friendly`) không thêm `-ly` thành `friendlily` mà dùng `in a friendly way`. Câu C sai vì đứng trước động từ bắt buộc dùng `slowly`; câu D sai vì `surprised` không có dạng `-ly`.",
+        "out_of_scope": [
+          "visitors",
+          "marble",
+          "staircase"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The hikers dug ________ into the snow to build an emergency shelter.",
+        "options": [
+          "A. deeply",
+          "B. deep",
+          "C. depth",
+          "D. deepen"
+        ],
+        "answer": "B. deep",
+        "explanation": "`Deep` dùng để chỉ khoảng cách vật lý đi sâu vào bên trong, còn `deeply` chỉ mức độ cảm xúc/tinh thần sâu sắc.",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The delegation consisted ________ of marine biologists and oceanographers.",
+        "options": [
+          "A. most",
+          "B. mostly",
+          "C. almost",
+          "D. at most"
+        ],
+        "answer": "B. mostly",
+        "explanation": "`Mostly` mang nghĩa 'chủ yếu là', khác với `most` (nhất/hầu hết).",
+        "out_of_scope": [
+          "delegation",
+          "marine",
+          "biologists",
+          "oceanographers"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Although (A) the new library card is (B) available freely to all residents, (C) few people have (D) applied yet.",
+        "options": [
+          "A. the new library card",
+          "B. available freely",
+          "C. few people",
+          "D. applied yet"
+        ],
+        "answer": "B. available freely -> available free",
+        "explanation": "Ý ở đây là thẻ thư viện được cấp miễn phí (`free`), không phải 'một cách tự nguyện/tự do' (`freely`).",
+        "out_of_scope": [
+          "residents"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The museum's rare manuscript collection is open ________ (free / freely) to accredited researchers.",
+        "answer": "free",
+        "explanation": "`Free` nghĩa là 'miễn phí'; còn `freely` nghĩa là 'một cách tự do, thoải mái'.",
+        "out_of_scope": [
+          "accredited"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Have you visited the restored botanical conservatory ________ (late / lately)?",
+        "answer": "lately",
+        "explanation": "`Lately` nghĩa là 'gần đây' (thường đi với thì hiện tại hoàn thành); `late` nghĩa là 'muộn'.",
+        "out_of_scope": [
+          "restored",
+          "conservatory"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The archival team worked ________ (hard / hardly) through the night to digitise the flood-damaged ledgers.",
+        "answer": "hard",
+        "explanation": "`Hard` nghĩa là 'chăm chỉ, nỗ lực'; `hardly` mang nghĩa phủ định 'hầu như không'.",
+        "out_of_scope": [
+          "archival",
+          "digitise",
+          "ledgers"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The alpine rescue helicopter hovered ________ (close / closely) above the rocky ridge.",
+        "answer": "close",
+        "explanation": "`Close` nghĩa là 'gần về khoảng cách không gian'; `closely` nghĩa là 'kỹ lưỡng, chặt chẽ'.",
+        "out_of_scope": [
+          "hovered"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Please remain in the foyer; the curator will be with you ________ (short / shortly).",
+        "answer": "shortly",
+        "explanation": "`Shortly` nghĩa là 'chẳng bao lâu nữa / ngay sau đây'.",
+        "out_of_scope": [
+          "remain",
+          "foyer",
+          "curator"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Identify the sentence that uses an adverbial expression for a '-ly' adjective correctly:",
+        "options": [
+          "A. The host welcomed us very friendly.",
+          "B. The host welcomed us in a friendly manner.",
+          "C. The host welcomed us friendlily.",
+          "D. The host welcomed us in a friendliness way."
+        ],
+        "answer": "B. The host welcomed us in a friendly manner.",
+        "explanation": "Tính từ tận cùng bằng `-ly` (`friendly`) không thêm `-ly` để thành trạng từ; phải dùng cụm giới từ `in a friendly manner / way`.",
+        "out_of_scope": [
+          "identify",
+          "adverbial",
+          "expression",
+          "ly"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The archaeologists dug ________ beneath the courtyard to uncover the Roman mosaic.",
+        "options": [
+          "A. deeply",
+          "B. deep",
+          "C. depth",
+          "D. deepen"
+        ],
+        "answer": "B. deep",
+        "explanation": "Dùng `deep` khi chỉ khoảng cách vật lý đi sâu vào trong lòng đất; `deeply` thường dùng cho cảm xúc hoặc mức độ trừu tượng.",
+        "out_of_scope": [
+          "courtyard",
+          "uncover",
+          "mosaic"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The documentary focuses ________ on traditional boat-building techniques in northern Norway.",
+        "options": [
+          "A. most",
+          "B. mostly",
+          "C. almost",
+          "D. nearly"
+        ],
+        "answer": "B. mostly",
+        "explanation": "`Mostly` mang nghĩa 'chủ yếu, phần lớn'; `most` không mang nghĩa này khi đứng trước cụm giới từ `on ...`.",
+        "out_of_scope": [
+          "focuses",
+          "techniques"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Which sentence uses an `-ed` participle adverbial expression naturally?",
+        "options": [
+          "A. She stared at the painting amazedly.",
+          "B. She stared at the painting in amazement.",
+          "C. She stared at the painting amazed.",
+          "D. Both B and C are acceptable, though B is the prepositional noun phrase."
+        ],
+        "answer": "B. She stared at the painting in amazement.",
+        "explanation": "Đa số tính từ phân từ `-ed` (`amazed`) không có dạng trạng từ `-ly` (`amazedly` không chuẩn); dùng cụm giới từ `in amazement`.",
+        "out_of_scope": [
+          "participle",
+          "adverbial",
+          "expression",
+          "acceptable",
+          "prepositional"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The double doors of the conservatory were pushed ________ open to air out the greenhouse.",
+        "options": [
+          "A. wide",
+          "B. widely",
+          "C. width",
+          "D. widen"
+        ],
+        "answer": "A. wide",
+        "explanation": "Cụm cố định chỉ trạng thái mở rộng hết cỡ về vật lý là `wide open` (không dùng `widely open`).",
+        "out_of_scope": [
+          "conservatory"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Which pair of adverbs has almost the SAME meaning, with the `-ly` form preferred in formal writing?",
+        "options": [
+          "A. late / lately",
+          "B. hard / hardly",
+          "C. slow / slowly",
+          "D. free / freely"
+        ],
+        "answer": "C. slow / slowly",
+        "explanation": "`Slow` và `slowly` có nghĩa tương đương nhau (với `slowly` chuẩn mực hơn trong văn viết), trong khi các cặp còn lại khác hẳn nghĩa.",
+        "out_of_scope": [
+          "ly"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The (A) new bridge is (B) accessible freely (C) to cyclists and pedestrians (D) all year round.",
+        "options": [
+          "A. new bridge is",
+          "B. accessible freely",
+          "C. to cyclists and pedestrians",
+          "D. all year round"
+        ],
+        "answer": "B. accessible freely -> accessible free",
+        "explanation": "Nếu mang nghĩa 'miễn phí', phải dùng `free`; nếu mang nghĩa 'không bị cản trở', đặt `freely` hợp lý hơn, nhưng ở ngữ cảnh cầu mở cho người đi bộ/xe đạp thì `free` là chuẩn xác nhất cho nghĩa miễn phí.",
+        "out_of_scope": [
+          "accessible"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "He (A) behaved (B) very cowardly (C) when the alarm (D) sounded during the drill.",
+        "options": [
+          "A. behaved",
+          "B. very cowardly",
+          "C. when the alarm",
+          "D. sounded during the drill"
+        ],
+        "answer": "B. very cowardly -> in a very cowardly way",
+        "explanation": "`Cowardly` là tính từ tận cùng bằng `-ly`, không thể dùng trực tiếp làm trạng từ bổ nghĩa cho động từ `behaved`; phải dùng `in a cowardly way/manner`.",
+        "out_of_scope": [
+          "cowardly"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The (A) journalist watched (B) close as the (C) technicians assembled the (D) telescope mirror.",
+        "options": [
+          "A. journalist watched",
+          "B. close as the",
+          "C. technicians assembled the",
+          "D. telescope mirror"
+        ],
+        "answer": "B. close as the -> closely as the",
+        "explanation": "Mang nghĩa 'chăm chú, kỹ lưỡng' (không phải khoảng cách vật lý), phải dùng trạng từ `closely`.",
+        "out_of_scope": [
+          "telescope"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The (A) eagle soared (B) highly above the (C) pine forest in search of (D) prey.",
+        "options": [
+          "A. eagle soared",
+          "B. highly above the",
+          "C. pine forest in search of",
+          "D. prey"
+        ],
+        "answer": "B. highly above the -> high above the",
+        "explanation": "Chỉ độ cao vật lý trong không gian phải dùng `high`, không dùng `highly`.",
+        "out_of_scope": [
+          "eagle",
+          "pine"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 72,
+    "title": "Adjectives and adverbs: comparative and superlative forms",
+    "focus": "Quy tắc so sánh hơn và so sánh nhất cho tính từ 1-2 âm tiết (kể cả ngoại lệ như phân từ 1 âm tiết, fun, real, right, wrong, so sánh hai tính chất); cách dùng/bỏ the trước so sánh nhất; và most không có the. | Tính từ/trạng từ 1 âm tiết thường thêm `-er`, nhưng bắt buộc dùng `more` với tính từ phân từ quá khứ 1 âm tiết (`more bored`, `more creased`), các từ `fun`, `real`, `right`, `wrong`, và khi so sánh hai tính chất của cùng một đối tượng (`more mad than brave`). => more + bored/creased/fun/real/right/wrong | more + adj1 + than + adj2 | Đa số tính từ 2 âm tiết dùng `more / less` (nhất là phân từ như `worried`, `boring` và đuôi `-ful/-less`, cùng `active`, `afraid`, `modern`). Tính từ 2 âm tiết tận cùng bằng `-y`, `-ow`, `-er`, `-ure` dùng được cả `-er` lẫn `more` (`-er` phổ biến hơn). Tính từ tuyệt đối (`complete`, `ideal`, `perfect`, `unique`) ít khi so sánh. => more/less + worried/car",
+    "other_questions_in_unit": [
+      "Camping by the lake was far ________ (fun) than staying at the crowded resort.",
+      "His (A) explanation sounded (B) much realer (C) than the version (D) reported earlier.",
+      "She is (A) the tallest (B) in all the players (C) on the national (D) basketball squad.",
+      "Cycling along the canal was far ________ (fun) than sitting in motorway traffic.",
+      "She is easily the fastest sprinter ________ all the athletes on the regional team.",
+      "The passengers grew ________ (bored) as the fog delayed boarding for another hour.",
+      "After (A) three hours of waiting, (B) the commuters looked (C) boreder and more impatient (D) than ever.",
+      "This (A) new bridge is (B) moderner than the (C) iron viaduct built (D) in 1895.",
+      "Lake Superior is (A) the largest (B) of the North America (C) in terms of (D) surface area."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Lake Baikal is the deepest freshwater lake ________ the world.",
+        "answer": "in",
+        "explanation": "Sau so sánh nhất, dùng giới từ `in` trước danh từ số ít chỉ địa điểm/phạm vi (`in the world`).",
+        "out_of_scope": [
+          "freshwater"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The linen shirt looked even ________ (creased) after sitting in the suitcase all day.",
+        "answer": "more creased",
+        "explanation": "`Creased` là tính từ phân từ quá khứ 1 âm tiết, nên bắt buộc dùng `more creased`.",
+        "out_of_scope": [
+          "linen",
+          "creased"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which comparative form is used when comparing two qualities of the same person or thing?",
+        "options": [
+          "A. He is braver than wise.",
+          "B. He is more brave than wise.",
+          "C. He is brave than wiser.",
+          "D. He is most brave than wise."
+        ],
+        "answer": "B. He is more brave than wise.",
+        "explanation": "Khi so sánh hai tính chất của cùng một đối tượng, bắt buộc dùng `more + adj1 + than + adj2` kể cả với tính từ một âm tiết như `brave`.",
+        "out_of_scope": [
+          "comparative",
+          "comparing",
+          "braver",
+          "wise",
+          "brave",
+          "wiser"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "In formal prose, what does 'The soloist played most expressively' mean?",
+        "options": [
+          "A. She played more expressively than anyone else.",
+          "B. She played very expressively.",
+          "C. She played slightly expressively.",
+          "D. She played too expressively."
+        ],
+        "answer": "B. She played very expressively.",
+        "explanation": "`Most + adjective/adverb` không có `the` mang nghĩa tương đương `very` (hết sức, rất) trong văn phong trang trọng.",
+        "out_of_scope": [
+          "prose",
+          "soloist",
+          "expressively"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. Of all the violins in the collection, this one is the oldest.",
+          "B. This violin is oldest one in the collection.",
+          "C. This violin was cheapest.",
+          "D. It is my favourite piece of all."
+        ],
+        "answer": "B. This violin is oldest one in the collection.",
+        "explanation": "Không được bỏ `the` trước so sánh nhất khi theo sau nó có danh từ hoặc đại từ `one` (`the oldest one`).",
+        "out_of_scope": [
+          "cheapest",
+          "favourite"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The new regional trains are ________ than the diesel models they replaced.",
+        "options": [
+          "A. moderner",
+          "B. more modern",
+          "C. most modern",
+          "D. modernest"
+        ],
+        "answer": "B. more modern",
+        "explanation": "`Modern` là tính từ 2 âm tiết không tận cùng bằng `-y/-ow/-er/-ure`, nên phải dùng `more modern`.",
+        "out_of_scope": [
+          "diesel",
+          "models"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The (A) coastal highway is (B) carefuller to navigate (C) in dry weather than (D) during monsoon season.",
+        "options": [
+          "A. coastal highway",
+          "B. carefuller",
+          "C. in dry weather",
+          "D. during monsoon season"
+        ],
+        "answer": "B. carefuller -> easier / safer (hoặc: more carefully navigated)",
+        "explanation": "Tính từ 2 âm tiết tận cùng bằng `-ful` (`careful`) không thêm `-er`; hơn nữa cấu trúc ở đây cần tính từ phù hợp ngữ nghĩa hoặc `more careful`.",
+        "out_of_scope": [
+          "coastal",
+          "highway",
+          "monsoon"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The cotton tablecloth looked even ________ (creased) after we unpacked the crate.",
+        "answer": "more creased",
+        "explanation": "Tính từ phân từ quá khứ 1 âm tiết (`creased`) luôn dùng `more` (`more creased`), không thêm `-er`.",
+        "out_of_scope": [
+          "tablecloth",
+          "creased"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "This canyon is the deepest sandstone gorge ________ the entire continent.",
+        "answer": "in",
+        "explanation": "Sau so sánh nhất với danh từ chỉ nơi chốn/tổ chức (`the entire continent`), dùng giới từ `in`.",
+        "out_of_scope": [
+          "canyon",
+          "sandstone"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Of all the violinists in the audition, Clara played ________ (most) expressively.",
+        "answer": "most",
+        "explanation": "Có thể dùng `most` (hoặc `the most`) với trạng từ trong so sánh nhất.",
+        "out_of_scope": [
+          "expressively"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The threat felt far ________ (real) once the storm surge reached the sea wall.",
+        "answer": "more real",
+        "explanation": "`Real` là ngoại lệ 1 âm tiết bắt buộc dùng `more real` thay vì `realer`.",
+        "out_of_scope": [
+          "surge"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence correctly compares two qualities of the same person?",
+        "options": [
+          "A. He is stubborner than patient.",
+          "B. He is more stubborn than patient.",
+          "C. He is stubbornest than patient.",
+          "D. He is most stubborn than patient."
+        ],
+        "answer": "B. He is more stubborn than patient.",
+        "explanation": "Khi so sánh hai tính chất của cùng một người/vật, luôn dùng `more + adj 1 + than + adj 2`.",
+        "out_of_scope": [
+          "compares"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "In formal prose, what does 'The ambassador responded most tactfully' mean?",
+        "options": [
+          "A. She responded more tactfully than any other ambassador.",
+          "B. She responded very tactfully.",
+          "C. She responded slightly tactfully.",
+          "D. She responded less tactfully than expected."
+        ],
+        "answer": "B. She responded very tactfully.",
+        "explanation": "Trong văn phong trang trọng, `most + adj/adv` không có `the` mang nghĩa tương đương `very` (rất).",
+        "out_of_scope": [
+          "prose",
+          "responded",
+          "tactfully"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Identify the sentence that omits or misuses 'the' with a superlative INCORRECTLY:",
+        "options": [
+          "A. That telescope is the oldest one in the observatory.",
+          "B. That telescope is oldest one in the observatory.",
+          "C. The harbour is calmest at dawn.",
+          "D. Her latest essay is her finest work."
+        ],
+        "answer": "B. That telescope is oldest one in the observatory.",
+        "explanation": "Không được bỏ `the` trước so sánh nhất khi có danh từ hoặc đại từ `one` theo sau (`the oldest one`).",
+        "out_of_scope": [
+          "identify",
+          "superlative",
+          "telescope",
+          "observatory"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The new electric ferries are considerably ________ than the older diesel vessels.",
+        "options": [
+          "A. quieter",
+          "B. more quiet",
+          "C. Both A and B are acceptable",
+          "D. quietest"
+        ],
+        "answer": "C. Both A and B are acceptable",
+        "explanation": "`Quiet` là tính từ 2 âm tiết có thể dùng cả `-er` (`quieter`) và `more` (`more quiet`).",
+        "out_of_scope": [
+          "considerably",
+          "diesel",
+          "acceptable"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which 1-syllable adjective MUST form its comparative with 'more' rather than '-er'?",
+        "options": [
+          "A. sharp",
+          "B. wrong",
+          "C. bright",
+          "D. narrow"
+        ],
+        "answer": "B. wrong",
+        "explanation": "`Wrong` (cùng với `fun`, `real`, `right`) là tính từ 1 âm tiết bắt buộc dùng `more` (`more wrong`).",
+        "out_of_scope": [
+          "comparative"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The coastal trail becomes ________ in autumn, when fewer tourists visit.",
+        "options": [
+          "A. peacefuler",
+          "B. more peaceful",
+          "C. most peaceful",
+          "D. peacefuller"
+        ],
+        "answer": "B. more peaceful",
+        "explanation": "Tính từ 2 âm tiết tận cùng bằng `-ful` (`peaceful`) bắt buộc dùng `more`.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "His (A) theory sounded (B) much righter (C) than the explanation (D) offered last week.",
+        "options": [
+          "A. theory sounded",
+          "B. much righter",
+          "C. than the explanation",
+          "D. offered last week"
+        ],
+        "answer": "B. much righter -> much more right",
+        "explanation": "`Right` là ngoại lệ 1 âm tiết phải dùng `more right`, không thêm `-er`.",
+        "out_of_scope": [
+          "theory"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "This (A) cedar tree is (B) tallest one (C) in the entire (D) botanical garden.",
+        "options": [
+          "A. cedar tree is",
+          "B. tallest one",
+          "C. in the entire",
+          "D. botanical garden"
+        ],
+        "answer": "B. tallest one -> the tallest one",
+        "explanation": "Khi có `one` hoặc danh từ theo sau so sánh nhất, bắt buộc phải có `the` (`the tallest one`).",
+        "out_of_scope": [
+          "cedar"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "She (A) is (B) the most experienced (C) in all the curators (D) at the museum.",
+        "options": [
+          "A. is",
+          "B. the most experienced",
+          "C. in all the curators",
+          "D. at the museum"
+        ],
+        "answer": "C. in all the curators -> of all the curators",
+        "explanation": "Trước danh từ số nhiều chỉ nhóm người (`all the curators`), dùng giới từ `of`, không dùng `in`.",
+        "out_of_scope": [
+          "curators"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The (A) younger engineer is (B) cleverer than (C) experienced, though she learns (D) remarkably fast.",
+        "options": [
+          "A. younger engineer is",
+          "B. cleverer than",
+          "C. experienced",
+          "D. remarkably fast"
+        ],
+        "answer": "B. cleverer than -> more clever than",
+        "explanation": "Khi so sánh hai tính chất của cùng một người (`clever` vs `experienced`), bắt buộc dùng `more + adj 1 + than + adj 2`.",
+        "out_of_scope": [
+          "remarkably"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 73,
+    "title": "Comparative phrases and clauses",
+    "focus": "Unit 73 hướng dẫn cách sử dụng các cụm từ và mệnh đề so sánh như as ... as, cấu trúc chen danh từ đếm được số ít (as/so/too/how + adj + a/an + N), so sánh số lượng (as much/many/little/few as), cấu trúc enough / too, và so ... that / so ... as to. | Dùng `as + tính từ/trạng từ + as` để so sánh ngang bằng. Dạng phủ định dùng `not as / not so ... as`, hoặc `less + tính từ + than` trong văn phong trang trọng. => S + V + as + adj/adv + as + ... | S + V (not) + as/so + adj/adv + as + ... | S + V + less + adj + than + ... | Khi có danh từ đếm được số ít chen vào giữa, phải đặt mạo từ `a/an` ngay trước danh từ: `as + adj + a/an + noun + as` (phủ định: `not as ... a/an ... as` hoặc `not such a/an + adj + noun + as`). Quy tắc đặt `a/an` sau tính từ này cũng áp dụng với `so`, `too`, `how`. => as/so/too/how + adj + a/an + singular countable noun (+ as/that ...) | Dùng `as much/many as` hoặc `as lit",
+    "other_questions_in_unit": [
+      "During the peak season, the ferry carries as ___ as three hundred passengers per trip.",
+      "Would you be _____ to check whether the parcel has arrived at reception?",
+      "I have never (A) stayed in (B) a so peaceful (C) seaside village (D) before."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "She hopes to build as successful ___ career in robotics as her mentor did.",
+        "answer": "a",
+        "explanation": "Với cấu trúc 'as + adj + a/an + danh từ đếm được số ít + as', ta phải đặt 'a' trước 'career'.",
+        "out_of_scope": [
+          "mentor"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The committee went so ___ as to propose banning plastic bottles on campus.",
+        "answer": "far",
+        "explanation": "Cụm cố định 'go so/as far as + to-infinitive' mang nghĩa 'thậm chí còn làm điều gây ngạc nhiên/thái quá'.",
+        "out_of_scope": [
+          "propose"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "It was _____ decision for the young director to make without consulting the board.",
+        "options": [
+          "A. too risky a",
+          "B. a too risky",
+          "C. too a risky",
+          "D. risky too a"
+        ],
+        "answer": "A. too risky a",
+        "explanation": "Cấu trúc đúng là 'too + tính từ + a/an + danh từ đếm được số ít': 'too risky a decision'.",
+        "out_of_scope": [
+          "consulting",
+          "risky"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The museum receives _____ three thousand visitors on rainy weekdays.",
+        "options": [
+          "A. as little as",
+          "B. as few as",
+          "C. so few as",
+          "D. as less as"
+        ],
+        "answer": "B. as few as",
+        "explanation": "Trước con số đếm được ('three thousand visitors') để nhấn mạnh số lượng ít hơn dự kiến, dùng 'as few as'.",
+        "out_of_scope": [
+          "visitors",
+          "weekdays"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The instructions are _____ for beginners to follow without any outside help.",
+        "options": [
+          "A. enough clear",
+          "B. sufficiently clear",
+          "C. clear sufficiently",
+          "D. too clear"
+        ],
+        "answer": "B. sufficiently clear",
+        "explanation": "'Sufficiently' đứng trước tính từ ('sufficiently clear') mang sắc thái trang trọng tương đương 'clear enough'.",
+        "out_of_scope": [
+          "instructions",
+          "beginners",
+          "sufficiently"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "No one expected (A) the storm to cause (B) as much as (C) twenty power outages (D) across the valley.",
+        "options": [
+          "A. expected",
+          "B. to cause",
+          "C. as much as",
+          "D. outages"
+        ],
+        "answer": "C. as much as -> as many as",
+        "explanation": "'Twenty power outages' là danh từ đếm được số nhiều nên phải dùng 'as many as' thay cho 'as much as'.",
+        "out_of_scope": [
+          "outages"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The coffee machine (A) is not (B) enough hot (C) to brew espresso (D) properly.",
+        "options": [
+          "A. coffee machine",
+          "B. is not",
+          "C. enough hot",
+          "D. properly"
+        ],
+        "answer": "C. enough hot -> hot enough",
+        "explanation": "'Enough' phải đứng sau tính từ hoặc trạng từ: 'hot enough'.",
+        "out_of_scope": [
+          "brew",
+          "espresso"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "It is rare to encounter as gifted ________ pianist as Elena at such a young age.",
+        "answer": "a",
+        "explanation": "Cấu trúc chen danh từ đếm được số ít: `as + adj + a/an + singular noun + as` (`as gifted a pianist as`).",
+        "out_of_scope": [
+          "encounter"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "During winter storms, waves can rise as ________ as twelve metres above the breakwater.",
+        "answer": "high",
+        "explanation": "So sánh ngang bằng với tính từ/trạng từ: `as high as twelve metres`.",
+        "out_of_scope": [
+          "breakwater"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The city council went so ________ as to ban delivery vans from the historic quarter before noon.",
+        "answer": "far",
+        "explanation": "Cụm cố định `go so far as to-infinitive` (đi xa đến mức làm gì).",
+        "out_of_scope": [
+          "noon"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Some rare seabirds lay as ________ as one or two eggs per breeding season.",
+        "answer": "few",
+        "explanation": "`Eggs` là danh từ đếm được số nhiều nên dùng `as few as` để nhấn mạnh số lượng nhỏ.",
+        "out_of_scope": [
+          "seabirds"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "That restoration project proved too ambitious ________ budget for a small municipality.",
+        "answer": "a",
+        "explanation": "Cấu trúc `too + adj + a/an + singular noun` (`too ambitious a budget`).",
+        "out_of_scope": [
+          "restoration",
+          "proved",
+          "municipality"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Tickets for the midnight screening cost as ________ as five euros for students.",
+        "answer": "little",
+        "explanation": "Trước lượng tiền (`five euros` tính như một khoản tiền tổng), dùng `as little as` để nhấn mạnh số lượng ít.",
+        "out_of_scope": [
+          "midnight"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Would you be ________ kind as to forward the revised itinerary to all delegates?",
+        "answer": "so",
+        "explanation": "Cấu trúc trang trọng `Would you be so kind as to + V` (xin vui lòng làm gì).",
+        "out_of_scope": [
+          "itinerary"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "It was ________ gamble for the expedition leader to attempt the crossing without a satellite phone.",
+        "options": [
+          "A. a too reckless",
+          "B. too reckless a",
+          "C. reckless too a",
+          "D. so reckless"
+        ],
+        "answer": "B. too reckless a",
+        "explanation": "Khi danh từ đếm được số ít (`gamble`) đi sau `too + adj`, mạo từ `a` đặt giữa tính từ và danh từ: `too reckless a gamble`.",
+        "out_of_scope": [
+          "gamble",
+          "expedition"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The alpine hut is ________ to shelter twenty-five hikers during a sudden squall.",
+        "options": [
+          "A. enough spacious",
+          "B. spaciously enough",
+          "C. spacious enough",
+          "D. too spacious"
+        ],
+        "answer": "C. spacious enough",
+        "explanation": "`Enough` luôn đứng sau tính từ (`spacious enough to...`), không đứng trước.",
+        "out_of_scope": [
+          "hut",
+          "hikers",
+          "squall"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which formal sentence correctly uses 'sufficiently'?",
+        "options": [
+          "A. The ice was sufficiently thick to support the sledges.",
+          "B. The ice was thick sufficiently to support the sledges.",
+          "C. The ice was sufficiently thickly to support the sledges.",
+          "D. Sufficiently the ice was thick to support the sledges."
+        ],
+        "answer": "A. The ice was sufficiently thick to support the sledges.",
+        "explanation": "Khác với `enough` đứng sau tính từ, `sufficiently` (trang trọng) đứng trước tính từ (`sufficiently thick`).",
+        "out_of_scope": [
+          "sufficiently",
+          "sledges"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The drought was ________ severe that three reservoirs dropped below ten percent capacity.",
+        "options": [
+          "A. such",
+          "B. so",
+          "C. too",
+          "D. as"
+        ],
+        "answer": "B. so",
+        "explanation": "Trước tính từ đứng một mình theo sau bởi mệnh đề `that`, dùng `so + adj + that`.",
+        "out_of_scope": [
+          "reservoirs",
+          "percent",
+          "capacity"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "At peak harvest, the orchard employs ________ sixty seasonal pickers.",
+        "options": [
+          "A. as much as",
+          "B. as many as",
+          "C. so much as",
+          "D. as little as"
+        ],
+        "answer": "B. as many as",
+        "explanation": "`Pickers` là danh từ đếm được số nhiều nên phải dùng `as many as`.",
+        "out_of_scope": [
+          "harvest",
+          "orchard",
+          "seasonal",
+          "pickers"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Which negative comparison is grammatically INCORRECT?",
+        "options": [
+          "A. It wasn't as steep a climb as we had feared.",
+          "B. It wasn't such a steep climb as we had feared.",
+          "C. It wasn't a so steep climb as we had feared.",
+          "D. It was less steep than we had feared."
+        ],
+        "answer": "C. It wasn't a so steep climb as we had feared.",
+        "explanation": "Không đặt `a` trước `so`; phải viết `not so steep a climb as` hoặc `not such a steep climb as`.",
+        "out_of_scope": [
+          "comparison",
+          "steep"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "We (A) have never (B) navigated (C) a so treacherous (D) mountain pass before.",
+        "options": [
+          "A. have never",
+          "B. navigated",
+          "C. a so treacherous",
+          "D. mountain pass before"
+        ],
+        "answer": "C. a so treacherous -> so treacherous a",
+        "explanation": "Với `so + adj + noun`, mạo từ `a/an` phải đứng sau tính từ (`so treacherous a mountain pass`).",
+        "out_of_scope": [
+          "treacherous"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Nobody (A) expected the blizzard (B) to bring (C) as much as (D) forty flight cancellations.",
+        "options": [
+          "A. expected the blizzard",
+          "B. to bring",
+          "C. as much as",
+          "D. forty flight cancellations"
+        ],
+        "answer": "C. as much as -> as many as",
+        "explanation": "`Flight cancellations` là danh từ đếm được số nhiều nên phải dùng `as many as`, không dùng `as much as`.",
+        "out_of_scope": [
+          "blizzard"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The (A) timber beams (B) were not (C) enough strong (D) to hold the tiled roof.",
+        "options": [
+          "A. timber beams",
+          "B. were not",
+          "C. enough strong",
+          "D. to hold the tiled roof"
+        ],
+        "answer": "C. enough strong -> strong enough",
+        "explanation": "`Enough` phải đứng sau tính từ (`strong enough`), không đứng trước.",
+        "out_of_scope": [
+          "timber",
+          "tiled"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Some (A) remote villages (B) receive (C) as few as (D) two hours of sunlight in December.",
+        "options": [
+          "A. remote villages",
+          "B. receive",
+          "C. as few as",
+          "D. two hours of sunlight"
+        ],
+        "answer": "C. as few as -> as little as",
+        "explanation": "Khoảng thời gian (`two hours`) được xem như một lượng đo lường liên tục, nên dùng `as little as`.",
+        "out_of_scope": [
+          "sunlight"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "She (A) is (B) too dedicated a (C) researcher as to ignore (D) anomalous readings.",
+        "options": [
+          "A. is",
+          "B. too dedicated a",
+          "C. researcher as to ignore",
+          "D. anomalous readings"
+        ],
+        "answer": "C. researcher as to ignore -> researcher to ignore",
+        "explanation": "Sau `too + adj + a + noun`, dùng trực tiếp `to-infinitive` (`to ignore`), không chen `as`.",
+        "out_of_scope": [
+          "ignore",
+          "anomalous"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The (A) manuscript was (B) fragile sufficiently (C) to require (D) climate-controlled storage.",
+        "options": [
+          "A. manuscript was",
+          "B. fragile sufficiently",
+          "C. to require",
+          "D. climate-controlled storage"
+        ],
+        "answer": "B. fragile sufficiently -> sufficiently fragile",
+        "explanation": "`Sufficiently` đứng trước tính từ (`sufficiently fragile`), ngược với vị trí của `enough`.",
+        "out_of_scope": [
+          "sufficiently",
+          "storage"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The (A) critic went (B) as far so (C) to call the symphony (D) a modern masterpiece.",
+        "options": [
+          "A. critic went",
+          "B. as far so",
+          "C. to call the symphony",
+          "D. a modern masterpiece"
+        ],
+        "answer": "B. as far so -> so far as (hoặc: as far as)",
+        "explanation": "Cụm chuẩn là `go so far as to-infinitive` hoặc `go as far as to-infinitive`, không dùng `as far so`.",
+        "out_of_scope": [
+          "symphony"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 74,
+    "title": "Position of adverbs: end position",
+    "focus": "Unit 74 trình bày ba vị trí chính của trạng từ (đầu, giữa, cuối câu) và tập trung vào quy tắc đặt trạng từ ở vị trí cuối câu, tránh chen giữa động từ và tân ngữ hoặc động từ nguyên mẫu/V-ing, cũng như trật tự chuẩn Manner - Place - Time. | Trạng từ bổ nghĩa cho động từ có ba vị trí: đầu câu (`front`), giữa câu (`mid` — giữa chủ ngữ và động từ, ngay sau '`be`' chính, hoặc sau trợ động từ đầu tiên) và cuối câu (`end`). => Front: Adv, S + V... | Mid: S + (aux) + Adv + V | End: S + V (+ O) + Adv | Ở cuối câu, trạng từ thường đứng sau tân ngữ chứ không chen giữa động từ và tân ngữ, trừ khi tân ngữ quá dài. Tránh đặt trạng từ giữa động từ chính và `V-ing` hoặc `to-infinitive` theo sau để không gây mơ hồ hoặc thiếu tự nhiên. => V + Object + Adv (trừ khi Object quá dài) | Thay đổi vị trí trạng từ có thể làm thay đổi nghĩa của câu (ví dụ: bổ nghĩa cho hành động nhớ hay hành động được nhắc tới). =",
+    "other_questions_in_unit": [
+      "The students worked ___ in the library all afternoon. (quietly / all afternoon / in the library)",
+      "Choose the most natural sentence:",
+      "The chef (A) sliced swiftly (B) the fresh vegetables (C) before heating the pan (D).",
+      "The orchestra (A) played at the festival (B) last night (C) brilliantly (D).",
+      "The cyclists rode ________ before stopping for water.",
+      "The (A) delegates arrived (B) yesterday morning (C) at the conference centre (D) in Vienna.",
+      "We (A) met (B) last week (C) outside the gallery (D) briefly.",
+      "The (A) ferry (B) crosses hourly (C) the strait (D) during summer."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The courier placed the fragile vase ___ the counter. (carefully / on)",
+        "answer": "carefully on",
+        "explanation": "Trạng từ chỉ cách thức (carefully) đứng trước trạng ngữ chỉ nơi chốn (on the counter).",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Our team inspects the solar panels ___ to ensure peak efficiency. (month)",
+        "answer": "monthly",
+        "explanation": "Trạng từ tần suất xác định 'monthly' (hằng tháng) đứng tự nhiên ở vị trí cuối câu.",
+        "out_of_scope": [
+          "ensure",
+          "efficiency"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The hikers walked _____ before setting up camp.",
+        "options": [
+          "A. along the ridge steadily for two hours",
+          "B. for two hours steadily along the ridge",
+          "C. steadily along the ridge for two hours",
+          "D. steadily for two hours along the ridge"
+        ],
+        "answer": "C. steadily along the ridge for two hours",
+        "explanation": "Áp dụng trật tự Cách thức (steadily) -> Nơi chốn (along the ridge) -> Thời gian (for two hours).",
+        "out_of_scope": [
+          "hikers",
+          "camp"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Which sentence means 'I have a clear memory of telling them'?",
+        "options": [
+          "A. I remember telling them clearly about the schedule change.",
+          "B. I clearly remember telling them about the schedule change.",
+          "C. I remember telling them about the schedule change clearly.",
+          "D. I remember clearly about the schedule change telling them."
+        ],
+        "answer": "B. I clearly remember telling them about the schedule change.",
+        "explanation": "Khi 'clearly' đứng trước 'remember', nó bổ nghĩa cho hành động 'nhớ' (nhớ rõ ràng).",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The rescue team _____ to reach the stranded climbers.",
+        "options": [
+          "A. climbed to the cabin up",
+          "B. climbed up to the cabin",
+          "C. up climbed to the cabin",
+          "D. to the cabin climbed up"
+        ],
+        "answer": "B. climbed up to the cabin",
+        "explanation": "Trạng từ đơn chỉ hướng ('up') đứng trước cụm giới từ cùng chức năng ('to the cabin').",
+        "out_of_scope": [
+          "stranded",
+          "climbers"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "They arrived (A) yesterday (B) at the harbor (C) after a calm voyage (D).",
+        "options": [
+          "A. arrived",
+          "B. yesterday",
+          "C. at the harbor",
+          "D. calm voyage"
+        ],
+        "answer": "B. yesterday -> at the harbor yesterday",
+        "explanation": "Trạng ngữ chỉ nơi chốn ('at the harbor') đứng trước trạng ngữ chỉ thời gian ('yesterday').",
+        "out_of_scope": [
+          "harbor"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The violinist rehearsed ___ before the evening gala. (intensively / in the studio / all afternoon)",
+        "answer": "intensively in the studio all afternoon",
+        "explanation": "Thứ tự chuẩn của trạng ngữ ở cuối câu là: Cách thức (`intensively`) -> Nơi chốn (`in the studio`) -> Thời gian (`all afternoon`).",
+        "out_of_scope": [
+          "rehearsed",
+          "gala"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The archivist set the brittle parchment ___ the glass case. (gently / inside)",
+        "answer": "gently inside",
+        "explanation": "Đặt trạng từ cách thức (`gently`) trước cụm giới từ chỉ nơi chốn (`inside the glass case`) sau tân ngữ.",
+        "out_of_scope": [
+          "archivist",
+          "brittle",
+          "parchment",
+          "gently"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Inspectors check the suspension cables ___ to guarantee commuter safety. (week)",
+        "answer": "weekly",
+        "explanation": "Trạng từ tần suất xác định (`weekly`) thường đặt ở cuối câu (sau tân ngữ).",
+        "out_of_scope": [
+          "suspension",
+          "cables"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The children ran ___ when the bell rang. (excitedly / across the courtyard)",
+        "answer": "excitedly across the courtyard",
+        "explanation": "Trạng từ cách thức (`excitedly`) đứng trước trạng ngữ nơi chốn (`across the courtyard`).",
+        "out_of_scope": [
+          "courtyard"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The committee publishes its environmental audit ___ in October. (annual)",
+        "answer": "annually",
+        "explanation": "Trạng từ tần suất xác định `annually` đứng ở cuối câu trước trạng ngữ thời gian xác định (`in October`).",
+        "out_of_scope": [
+          "publishes"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "She folded the silk scarf ___ the cedar drawer. (neatly / into)",
+        "answer": "neatly into",
+        "explanation": "Trạng từ cách thức (`neatly`) đứng sau tân ngữ và trước giới từ chỉ nơi chốn (`into`).",
+        "out_of_scope": [
+          "cedar",
+          "neatly"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "They arrived ___ after a turbulent flight. (at the terminal / around midnight)",
+        "answer": "at the terminal around midnight",
+        "explanation": "Đặt trạng ngữ nơi chốn (`at the terminal`) trước trạng ngữ thời gian (`around midnight`).",
+        "out_of_scope": [
+          "turbulent",
+          "midnight"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Choose the sentence with the most natural adverb placement:",
+        "options": [
+          "A. She translated accurately the medieval Latin charter.",
+          "B. She translated the medieval Latin charter accurately.",
+          "C. Accurately she translated the medieval Latin charter.",
+          "D. She accurately translated the medieval Latin charter yesterday."
+        ],
+        "answer": "B. She translated the medieval Latin charter accurately.",
+        "explanation": "Không chen trạng từ cách thức ngắn (`accurately`) vào giữa động từ và tân ngữ (`translated ... the charter`); đặt ở cuối câu sau tân ngữ là tự nhiên nhất.",
+        "out_of_scope": [
+          "placement"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which sentence means 'I have no doubt that I locked the studio'?",
+        "options": [
+          "A. I remember locking the studio clearly.",
+          "B. I clearly remember locking the studio.",
+          "C. I remember clearly locking the studio.",
+          "D. Both A and B convey a clear memory."
+        ],
+        "answer": "B. I clearly remember locking the studio.",
+        "explanation": "Đặt `clearly` trước `remember` bổ nghĩa trực tiếp cho động từ `remember` (nhớ một cách rõ ràng).",
+        "out_of_scope": [
+          "convey"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Which sentence places the adverb INCORRECTLY?",
+        "options": [
+          "A. The pianist played the sonata brilliantly.",
+          "B. He opened carefully the envelope containing the verdict.",
+          "C. We visit our cousins in Edinburgh annually.",
+          "D. They waited patiently in the arrival hall."
+        ],
+        "answer": "B. He opened carefully the envelope containing the verdict.",
+        "explanation": "Tránh chen trạng từ (`carefully`) giữa động từ (`opened`) và tân ngữ (`the envelope`); nên đặt cuối câu hoặc trước động từ.",
+        "out_of_scope": [
+          "sonata",
+          "containing"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The ferry docked ________ despite the crosswind.",
+        "options": [
+          "A. at dawn smoothly at the pier",
+          "B. smoothly at the pier at dawn",
+          "C. at the pier smoothly at dawn",
+          "D. smoothly at dawn at the pier"
+        ],
+        "answer": "B. smoothly at the pier at dawn",
+        "explanation": "Đúng trật tự Cách thức (`smoothly`) -> Nơi chốn (`at the pier`) -> Thời gian (`at dawn`).",
+        "out_of_scope": [
+          "docked",
+          "crosswind"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "When can an adverbial of manner or place naturally come BEFORE a time adverbial or at the very end after a long object?",
+        "options": [
+          "A. When the object is very long, the adverb can precede the object to keep it close to the verb.",
+          "B. Manner adverbs always precede the verb in English.",
+          "C. Time adverbs must always come before place adverbs.",
+          "D. Frequency adverbs like 'daily' can never go at the end."
+        ],
+        "answer": "A. When the object is very long, the adverb can precede the object to keep it close to the verb.",
+        "explanation": "Khi tân ngữ quá dài, có thể đặt trạng từ trước tân ngữ để tránh việc trạng từ bị đẩy quá xa động từ.",
+        "out_of_scope": [
+          "adverbial",
+          "precede",
+          "frequency"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The (A) curator (B) examined carefully (C) the cracked porcelain bowl (D) under the lamp.",
+        "options": [
+          "A. curator",
+          "B. examined carefully",
+          "C. the cracked porcelain bowl",
+          "D. under the lamp"
+        ],
+        "answer": "B. examined carefully -> carefully examined (hoặc: examined the cracked porcelain bowl carefully)",
+        "explanation": "Không đặt trạng từ cách thức (`carefully`) chen giữa động từ (`examined`) và tân ngữ ngắn/vừa (`the cracked porcelain bowl`).",
+        "out_of_scope": [
+          "curator",
+          "examined",
+          "porcelain"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The (A) choir (B) sang at the cathedral (C) last Sunday (D) magnificently.",
+        "options": [
+          "A. choir",
+          "B. sang at the cathedral",
+          "C. last Sunday",
+          "D. magnificently"
+        ],
+        "answer": "D. magnificently -> sang magnificently at the cathedral last Sunday",
+        "explanation": "Trạng từ cách thức (`magnificently`) phải đứng trước nơi chốn (`at the cathedral`) và thời gian (`last Sunday`).",
+        "out_of_scope": [
+          "choir"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "She (A) enjoys (B) very much (C) painting landscapes (D) in watercolour.",
+        "options": [
+          "A. enjoys",
+          "B. very much",
+          "C. painting landscapes",
+          "D. in watercolour"
+        ],
+        "answer": "B. very much -> painting landscapes in watercolour very much",
+        "explanation": "Không chen `very much` vào giữa động từ chính (`enjoys`) và V-ing (`painting landscapes`); đặt ở cuối câu.",
+        "out_of_scope": [
+          "watercolour"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "He (A) placed (B) on the desk (C) quietly (D) the sealed dossier.",
+        "options": [
+          "A. placed",
+          "B. on the desk",
+          "C. quietly",
+          "D. the sealed dossier"
+        ],
+        "answer": "B. on the desk -> the sealed dossier quietly on the desk",
+        "explanation": "Tân ngữ (`the sealed dossier`) đứng ngay sau động từ `placed`, tiếp theo là cách thức (`quietly`) và nơi chốn (`on the desk`).",
+        "out_of_scope": [
+          "dossier"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 75,
+    "title": "Position of adverbs front and mid position",
+    "focus": "Unit 75 giải thích cách dùng trạng từ ở đầu câu (front position) để liên kết hoặc bình luận, và ở giữa câu (mid position) cho trạng từ mức độ, thứ tự, tần suất bất định, đồng thời lưu ý các cụm trạng ngữ dài không chen vào giữa câu. | Vị trí đầu câu thường dùng cho trạng từ liên kết (`As a result`, `However`), trạng từ thời gian/nơi chốn nối tiếp mạch văn (`Tomorrow`), và trạng từ bình luận (`Presumably`). Một số từ như `naturally`, `frankly`, `honestly`, `hopefully` đứng đầu câu là trạng từ bình luận, nhưng đứng cuối câu lại là trạng từ chỉ cách thức. => Front: Linking/Comment Adv, S + V | End: S + V + Manner Adv | Các trạng ngữ thường đứng giữa hoặc cuối câu vẫn có thể đưa lên đầu câu để nhấn mạnh hoặc tạo tiêu điểm. => Adverbial (for emphasis), S + V ... | Vị trí giữa câu (`mid position`) thường dành cho trạng từ mức độ (`almost`, `hardly`, `nearly`, `quite`, `rather`, `scarcely`), tr",
+    "other_questions_in_unit": [
+      "___, the gallery closes early on public holidays. (As a rule)",
+      "The regional manager _____ attends the Monday morning briefings.",
+      "My brother (A) takes on many occasions (B) the early ferry (C) to the island (D).",
+      "The passengers had ___ settled into their seats when the announcement came. (scarcely)",
+      "The museum's rare book room ________ opens to the general public.",
+      "My (A) uncle (B) takes from time to time (C) the night train (D) to Edinburgh.",
+      "The (A) committee (B) in spite of the delay (C) approved (D) the revised budget.",
+      "He (A) has (B) been never (C) late for a rehearsal (D) in his entire career."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "___, the flight will depart on schedule despite the light rain. (Hopefully)",
+        "answer": "Hopefully",
+        "explanation": "Đặt trạng từ bình luận 'Hopefully' ở đầu câu để thể hiện thái độ hy vọng cho cả mệnh đề.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The new intern has ___ missed a single deadline since joining. (never)",
+        "answer": "never",
+        "explanation": "Trạng từ tần suất bất định 'never' đứng ở vị trí giữa câu, ngay sau trợ động từ 'has'.",
+        "out_of_scope": [
+          "intern"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Choose the sentence where the adverb is placed most naturally:",
+        "options": [
+          "A. The technician has from time to time checked the backup generator.",
+          "B. The technician checks from time to time the backup generator.",
+          "C. From time to time, the technician checks the backup generator.",
+          "D. The technician is from time to time checking the backup generator."
+        ],
+        "answer": "C. From time to time, the technician checks the backup generator.",
+        "explanation": "Cụm trạng ngữ dài 'from time to time' không nên chen vào vị trí giữa câu mà nên đứng ở đầu hoặc cuối câu.",
+        "out_of_scope": [
+          "generator"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "In which sentence does 'naturally' function as a comment adverb meaning 'of course'?",
+        "options": [
+          "A. The actor spoke his lines naturally on stage.",
+          "B. Naturally, we were relieved to hear that everyone was safe.",
+          "C. Her hair curls naturally in humid weather.",
+          "D. The stream flows naturally toward the valley."
+        ],
+        "answer": "B. Naturally, we were relieved to hear that everyone was safe.",
+        "explanation": "Khi 'naturally' đứng ở đầu câu (ngăn cách bằng dấu phẩy), nó là trạng từ bình luận mang nghĩa 'dĩ nhiên là'.",
+        "out_of_scope": [
+          "relieved",
+          "curls"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The bridge _____ damaged during the coastal storm last winter.",
+        "options": [
+          "A. almost was",
+          "B. was almost",
+          "C. was damaged almost",
+          "D. almost damaged was"
+        ],
+        "answer": "B. was almost",
+        "explanation": "Trạng từ mức độ 'almost' đứng ngay sau động từ 'be' (was) ở vị trí giữa câu.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The trainees (A) always are (B) eager to learn (C) new laboratory techniques (D).",
+        "options": [
+          "A. The trainees",
+          "B. always are",
+          "C. eager to learn",
+          "D. techniques"
+        ],
+        "answer": "B. always are -> are always",
+        "explanation": "Với động từ chính là 'be', trạng từ tần suất 'always' phải đứng sau 'be': 'are always'.",
+        "out_of_scope": [
+          "techniques"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "She has (A) finished almost (B) painting the mural (C) in the hallway (D).",
+        "options": [
+          "A. She has",
+          "B. finished almost",
+          "C. painting",
+          "D. in the hallway"
+        ],
+        "answer": "B. finished almost -> almost finished",
+        "explanation": "Trạng từ mức độ 'almost' đứng trước động từ chính ('almost finished'), sau trợ động từ 'has'.",
+        "out_of_scope": [
+          "mural"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "___, the alpine pass will reopen by Friday once the snowploughs finish clearing the drift. (Presumably)",
+        "answer": "Presumably",
+        "explanation": "Trạng từ bình luận (`Presumably` - có lẽ) thường đứng ở đầu câu (front position) để thể hiện đánh giá của người nói.",
+        "out_of_scope": [
+          "reopen",
+          "snowploughs",
+          "finish",
+          "presumably"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The senior archivist has ___ misplaced a single manuscript in twenty years. (never)",
+        "answer": "never",
+        "explanation": "Trạng từ tần suất bất định (`never`) đứng ở giữa câu (mid position), ngay sau trợ động từ đầu tiên (`has`).",
+        "out_of_scope": [
+          "senior",
+          "archivist"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "___, the ferry operators suspend evening crossings whenever gale warnings are issued. (As a rule)",
+        "answer": "As a rule",
+        "explanation": "Cụm trạng ngữ tần suất dài (`As a rule`) đứng ở đầu câu (hoặc cuối câu), không chen vào giữa câu.",
+        "out_of_scope": [
+          "operators",
+          "suspend"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The observatory's main lens ___ needs recalibrating after extreme temperature swings. (often)",
+        "answer": "often",
+        "explanation": "Trạng từ tần suất bất định (`often`) đứng ở vị trí giữa câu, trước động từ thường (`needs`).",
+        "out_of_scope": [
+          "observatory",
+          "recalibrating"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "___, the committee decided to fund both coastal restoration proposals. (Consequently)",
+        "answer": "Consequently",
+        "explanation": "Trạng từ liên kết (`Consequently`) đứng ở đầu câu để nối kết quả với câu trước.",
+        "out_of_scope": [
+          "decided",
+          "coastal",
+          "restoration",
+          "proposals"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "___, we were delighted to hear that the historic lighthouse would be preserved. (Naturally)",
+        "answer": "Naturally",
+        "explanation": "Trạng từ bình luận (`Naturally` - dĩ nhiên là) đứng ở đầu câu để nêu thái độ của người nói.",
+        "out_of_scope": [
+          "lighthouse",
+          "preserved"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Choose the sentence where the adverbial is placed most naturally:",
+        "options": [
+          "A. The botanist visits on many occasions the greenhouse after midnight.",
+          "B. The botanist on many occasions visits the greenhouse after midnight.",
+          "C. On many occasions, the botanist visits the greenhouse after midnight.",
+          "D. The botanist visits the greenhouse on many occasions after midnight."
+        ],
+        "answer": "C. On many occasions, the botanist visits the greenhouse after midnight.",
+        "explanation": "Cụm trạng ngữ tần suất dài (`on many occasions`) nên đặt ở đầu câu (hoặc cuối câu), không chen vào giữa câu.",
+        "out_of_scope": [
+          "adverbial",
+          "botanist",
+          "midnight"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "In which sentence does 'clearly' function as a comment adverb at the front of the sentence?",
+        "options": [
+          "A. She explained the theorem clearly to the freshmen.",
+          "B. Clearly, the committee underestimated the cost of repairs.",
+          "C. He could see the lighthouse clearly through the binoculars.",
+          "D. Please print your surname clearly on the form."
+        ],
+        "answer": "B. Clearly, the committee underestimated the cost of repairs.",
+        "explanation": "`Clearly` đứng ở đầu câu tách bằng dấu phẩy đóng vai trò trạng từ bình luận mang nghĩa 'rõ ràng là'.",
+        "out_of_scope": [
+          "theorem",
+          "lighthouse",
+          "surname"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The ancient aqueduct ________ collapsed during the winter earthquake.",
+        "options": [
+          "A. almost was",
+          "B. was almost",
+          "C. nearly has",
+          "D. has been almost"
+        ],
+        "answer": "B. was almost",
+        "explanation": "Khi `be` là động từ chính (`was`), trạng từ mức độ (`almost`) đứng ngay sau `be` (`was almost` / trong cụm bị động cũng đứng sau trợ động từ đầu tiên).",
+        "out_of_scope": [
+          "ancient",
+          "aqueduct"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Where does an adverb in mid position go when there are TWO auxiliary verbs (e.g. 'would have')?",
+        "options": [
+          "A. Before the subject",
+          "B. After the first auxiliary verb ('would never have')",
+          "C. After the main verb",
+          "D. Only at the very end of the sentence"
+        ],
+        "answer": "B. After the first auxiliary verb ('would never have')",
+        "explanation": "Ở vị trí giữa câu, trạng từ đứng ngay sau trợ động từ đầu tiên (`would never have`).",
+        "out_of_scope": [
+          "auxiliary"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Which adverb is LEAST natural in front position without special emphasis or inversion?",
+        "options": [
+          "A. However",
+          "B. Fortunately",
+          "C. Hardly",
+          "D. Tomorrow"
+        ],
+        "answer": "C. Hardly",
+        "explanation": "`Hardly` là trạng từ mức độ thường đứng ở giữa câu (`mid position`); nếu đưa lên đầu câu phải dùng đảo ngữ trang trọng (`Hardly had...`).",
+        "out_of_scope": [
+          "emphasis",
+          "inversion"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The (A) lab assistants (B) always are (C) meticulous about sterilising (D) the glassware.",
+        "options": [
+          "A. lab assistants",
+          "B. always are",
+          "C. meticulous about sterilising",
+          "D. the glassware"
+        ],
+        "answer": "B. always are -> are always",
+        "explanation": "Khi `be` là động từ chính, trạng từ tần suất (`always`) phải đứng sau `be` (`are always`), trừ trường hợp nhấn mạnh đặc biệt.",
+        "out_of_scope": [
+          "meticulous",
+          "sterilising",
+          "glassware"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The (A) restoration crew has (B) finished nearly (C) repainting the vaulted ceiling (D) of the hall.",
+        "options": [
+          "A. restoration crew has",
+          "B. finished nearly",
+          "C. repainting the vaulted ceiling",
+          "D. of the hall"
+        ],
+        "answer": "B. finished nearly -> nearly finished",
+        "explanation": "Trạng từ mức độ (`nearly`) đứng ở vị trí giữa câu, sau trợ động từ đầu tiên (`has`) và trước động từ chính (`finished`).",
+        "out_of_scope": [
+          "restoration",
+          "repainting"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "She (A) would (B) have probably (C) accepted the fellowship if the stipend (D) had been higher.",
+        "options": [
+          "A. would",
+          "B. have probably",
+          "C. accepted the fellowship if the stipend",
+          "D. had been higher"
+        ],
+        "answer": "B. have probably -> probably have",
+        "explanation": "Trong cụm động từ có nhiều trợ động từ (`would have accepted`), trạng từ đứng sau trợ động từ đầu tiên (`would probably have`).",
+        "out_of_scope": [
+          "fellowship",
+          "stipend"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "We (A) seldomly (B) encounter snow leopards (C) at such low (D) altitudes.",
+        "options": [
+          "A. seldomly",
+          "B. encounter snow leopards",
+          "C. at such low",
+          "D. altitudes"
+        ],
+        "answer": "A. seldomly -> seldom",
+        "explanation": "`Seldom` bản thân đã là trạng từ tần suất, không thêm đuôi `-ly` thành `seldomly`.",
+        "out_of_scope": [
+          "encounter",
+          "altitudes"
+        ]
+      }
+    ]
+  }
+]

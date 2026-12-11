@@ -1,0 +1,226 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The film was so slow that I fell asleep ___ in the middle of the second part.",
+  "answer": "off",
+  "explanation": "Doze off: ngủ thiếp đi."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Don't mind him; he's just showing ___ in front of the new workers.",
+  "answer": "off",
+  "explanation": "Show off: khoe khoang hoặc thể hiện để gây chú ý."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The cold weather ___ me ___ going for a walk this morning.",
+  "options": [
+   "A. told ... off",
+   "B. put ... off",
+   "C. finished ... off",
+   "D. got ... on"
+  ],
+  "answer": "B. put ... off",
+  "explanation": "Put someone off doing something: khiến ai không muốn làm việc gì."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "There are only two toys left on the floor, so let's ___ them ___ before lunch.",
+  "options": [
+   "A. pick ... up",
+   "B. carry ... on",
+   "C. show ... off",
+   "D. turn ... down"
+  ],
+  "answer": "A. pick ... up",
+  "explanation": "Pick something up: nhặt thứ gì lên."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Although it was noisy outside, the piano player ___ playing the song.",
+  "options": [
+   "A. got off",
+   "B. went off",
+   "C. carried on",
+   "D. told off"
+  ],
+  "answer": "C. carried on",
+  "explanation": "Carry on + V-ing: tiếp tục làm việc gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The fire alarm (A) suddenly went on (B) during the science class, (C) so everyone left (D) the building calmly.",
+  "options": [
+   "A. suddenly went on",
+   "B. during the science class",
+   "C. so everyone left",
+   "D. the building calmly"
+  ],
+  "answer": "A. suddenly went on -> suddenly went off",
+  "explanation": "Go off: chuông báo động kêu."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "I'm happy (A) because I (B) get on well to (C) all the people I work with (D) every day.",
+  "options": [
+   "A. I'm happy",
+   "B. because I",
+   "C. get on well to",
+   "D. all the people I work with"
+  ],
+  "answer": "C. get on well to -> get on well with",
+  "explanation": "Get on well with someone: hòa thuận với ai."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "After a short break (A) to drink some water, (B) the teacher carried on (C) to read (D) from her notes.",
+  "options": [
+   "A. After a short break",
+   "B. to drink some water",
+   "C. the teacher carried on",
+   "D. to read"
+  ],
+  "answer": "D. to read -> reading",
+  "explanation": "Carry on + V-ing: tiếp tục làm việc gì."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "My alarm clock didn't go ___ at six this morning, so I missed the early bus.",
+  "answer": "off",
+  "explanation": "Go off: chuông báo thức reo."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The teacher told the two children ___ for throwing a ball at the school window.",
+  "answer": "off",
+  "explanation": "Tell someone off: mắng ai vì làm điều sai."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "There is only one piece of cake left—would you like to eat it ___?",
+  "answer": "up",
+  "explanation": "Eat something up: ăn hết phần còn lại."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "I was so tired after working at night that I nodded ___ on the sofa while watching the news.",
+  "answer": "off",
+  "explanation": "Nod off: ngủ gật."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "People often feel they are ___ when shops near the old building ask them to pay three times the normal price.",
+  "options": [
+   "A. told off",
+   "B. ripped off",
+   "C. put off",
+   "D. finished off"
+  ],
+  "answer": "B. ripped off",
+  "explanation": "Rip someone off: lừa hoặc lấy quá nhiều tiền của ai."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "He only bought that new car to ___ in front of his old school friends.",
+  "options": [
+   "A. go off",
+   "B. take off",
+   "C. show off",
+   "D. carry on"
+  ],
+  "answer": "C. show off",
+  "explanation": "Show off: khoe khoang để gây chú ý."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "We didn't stop at the first road; we ___ for another twenty miles until we found a place to buy petrol.",
+  "options": [
+   "A. drove on",
+   "B. drove off",
+   "C. went off",
+   "D. nodded off"
+  ],
+  "answer": "A. drove on",
+  "explanation": "Drive on: tiếp tục lái xe."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "A loud noise (A) suddenly went on (B) in the garden, (C) waking up all the birds (D) in the trees.",
+  "options": [
+   "A. suddenly went on",
+   "B. in the garden",
+   "C. waking up all the birds",
+   "D. in the trees"
+  ],
+  "answer": "A. suddenly went on -> suddenly went off",
+  "explanation": "Go off: phát ra tiếng nổ hoặc tiếng động lớn."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The angry man (A) told off to the child (B) for dropping (C) a pile of food boxes (D) in the shop.",
+  "options": [
+   "A. told off to the child",
+   "B. for dropping",
+   "C. a pile of food boxes",
+   "D. in the shop"
+  ],
+  "answer": "A. told off to the child -> told the child off",
+  "explanation": "Tell someone off: tell + người + off, không dùng to."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "That taxi driver (A) definitely ripped off us (B) by taking (C) a very long way (D) from the airport.",
+  "options": [
+   "A. definitely ripped off us",
+   "B. by taking",
+   "C. a very long way",
+   "D. from the airport"
+  ],
+  "answer": "A. definitely ripped off us -> definitely ripped us off",
+  "explanation": "Với đại từ tân ngữ, rip off phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The high price (A) put many people (B) away from visiting (C) the garden (D) last summer.",
+  "options": [
+   "A. The high price",
+   "B. put many people",
+   "C. away from visiting",
+   "D. the garden"
+  ],
+  "answer": "C. away from visiting -> off visiting",
+  "explanation": "Put someone off doing something: khiến ai không muốn làm việc gì."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "After the man (A) moved his hand, (B) the music group (C) went on to play (D) the next song without a break.",
+  "options": [
+   "A. After the man",
+   "B. moved his hand",
+   "C. the music group",
+   "D. went on to play"
+  ],
+  "answer": "D. went on to play -> went on playing",
+  "explanation": "Go on + V-ing: tiếp tục hoạt động đang làm."
+ }
+]

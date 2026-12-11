@@ -1,0 +1,1657 @@
+[
+  {
+    "book": "grammar_3",
+    "unit_number": 102,
+    "title": "Expressing and reporting opinions: it-clauses",
+    "focus": "Unit 102 hướng dẫn cách dùng cấu trúc it-clauses trong văn phong học thuật để nêu quan điểm khách quan, tường thuật nghiên cứu, giữ khoảng cách với nhận định cũ và nhượng bộ khi phản biện. | Văn phong học thuật ưu tiên tính khách quan, phi cá nhân nên thường dùng `it-clauses` để đánh giá hoặc nêu quan điểm: '`it + be + (trạng từ) + tính từ + to-infinitive / that-clause`'. Lưu ý quy tắc kết hợp từ: hay dùng '`quite possible/clear`', nhưng hiếm khi dùng '`quite doubtful/essential`'. => It + be + (Adv) + Adj + that-clause / to-V | Khi tường thuật ý kiến hoặc kết quả nghiên cứu của người khác một cách khách quan, thường dùng cấu trúc bị động '`It + be + P2 + (trích dẫn) + that-clause`' với các động từ như `argue`, `claim`, `contend`, `demonstrate`, `estimate`, `maintain`, `note`, `propose`, `report`, `show`, `suggest`. => It + is/has been/was + P2 (argued, shown, noted...) + that-clause | Dù",
+    "other_questions_in_unit": [
+      "It was formerly _____ that sleep deprivation only affected short-term memory, but newer trials show broader effects.",
+      "It is (A) claiming (B) in the latest policy brief (C) that congestion charges reduce (D) peak-hour traffic."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "It has been widely _____ that bilingual education enhances executive control in young children.",
+        "answer": "argued",
+        "explanation": "Cấu trúc bị động tường thuật học thuật 'It has been (widely) argued/shown/suggested that...'.",
+        "out_of_scope": [
+          "enhances"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "_____ it is true that renewable energy costs have fallen sharply, grid storage remains a challenge.",
+        "answer": "While",
+        "explanation": "Dùng 'While' (hoặc 'Although') đứng đầu câu để thừa nhận một phần đúng trước khi nêu hạn chế/phản biện.",
+        "out_of_scope": [
+          "grid",
+          "storage",
+          "remains"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which adverb collocates most naturally in the academic sentence: 'It is _____ possible that the sample size skewed the results'?",
+        "options": [
+          "A. quite",
+          "B. deeply",
+          "C. strongly",
+          "D. heavily"
+        ],
+        "answer": "A. quite",
+        "explanation": "Trạng từ 'quite' kết hợp tự nhiên với 'possible' ('quite possible') trong văn học thuật.",
+        "out_of_scope": [
+          "collocates",
+          "sample",
+          "skewed"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "_____ that the medieval canal was constructed primarily for grain transport, not defence.",
+        "options": [
+          "A. There is argued",
+          "B. It is contended",
+          "C. That is claimed",
+          "D. What is noted"
+        ],
+        "answer": "B. It is contended",
+        "explanation": "Cấu trúc bị động tường thuật chuẩn với chủ ngữ giả 'It': 'It is contended that...'.",
+        "out_of_scope": [
+          "constructed",
+          "grain",
+          "defence",
+          "contended"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Which verb is LEAST likely to signal that the writer distances themselves from an unverified claim?",
+        "options": [
+          "A. It is claimed that...",
+          "B. It has been alleged that...",
+          "C. It has been demonstrated that...",
+          "D. It is sometimes suggested that..."
+        ],
+        "answer": "C. It has been demonstrated that...",
+        "explanation": "'Demonstrated' (đã được chứng minh) thể hiện mức độ xác thực cao, không phải giữ khoảng cách như 'claimed', 'alleged' hay 'suggested'.",
+        "out_of_scope": [
+          "signal",
+          "unverified"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "In an informal academic seminar, a speaker might replace 'It is often assumed that...' with:",
+        "options": [
+          "A. There is often assumed that...",
+          "B. We often assume that...",
+          "C. It assumes often that...",
+          "D. Assumed is it that..."
+        ],
+        "answer": "B. We often assume that...",
+        "explanation": "Trong văn nói học thuật ít trang trọng hơn, người nói thường chuyển cấu trúc bị động 'It is...' sang chủ động 'We often assume that...'.",
+        "out_of_scope": [
+          "assumed",
+          "assume",
+          "assumes"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "It is (A) quite essential (B) that all survey responses (C) remain anonymous (D) throughout the study.",
+        "options": [
+          "A. quite essential",
+          "B. that all survey responses",
+          "C. remain anonymous",
+          "D. throughout the study"
+        ],
+        "answer": "A. quite essential -> absolutely essential / essential",
+        "explanation": "Tính từ cực cấp như 'essential' không kết hợp tự nhiên với 'quite' theo nghĩa 'hơi/khá' trong văn học thuật chuẩn; nên dùng 'absolutely essential' hoặc bỏ 'quite'.",
+        "out_of_scope": [
+          "survey",
+          "remain",
+          "anonymous"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "There has been (A) repeatedly noted (B) that rural clinics face (C) severe shortages of (D) diagnostic equipment.",
+        "options": [
+          "A. There has been",
+          "B. repeatedly noted",
+          "C. severe shortages of",
+          "D. diagnostic equipment"
+        ],
+        "answer": "A. There has been -> It has been",
+        "explanation": "Cấu trúc bị động tường thuật với mệnh đề 'that-' phải dùng chủ ngữ giả 'It' ('It has been repeatedly noted that...'), không dùng 'There'.",
+        "out_of_scope": [
+          "diagnostic"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "It is (A) claiming (B) by several historians (C) that the treaty was signed (D) under diplomatic pressure.",
+        "options": [
+          "A. It is",
+          "B. claiming",
+          "C. by several historians",
+          "D. under diplomatic pressure"
+        ],
+        "answer": "B. claiming -> claimed",
+        "explanation": "Sau 'It is...' trong cấu trúc tường thuật ('by several historians'), phải dùng phân từ quá khứ bị động 'claimed', không dùng 'claiming'.",
+        "out_of_scope": [
+          "historians",
+          "diplomatic"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "It has been _____ demonstrated that early childhood nutrition influences cognitive development.",
+        "answer": "widely / clearly / conclusively",
+        "explanation": "Trong văn phong học thuật, các trạng từ như 'widely / clearly / conclusively' thường kết hợp tự nhiên với 'demonstrated' trong câu bị động với 'It'.",
+        "out_of_scope": [
+          "influences",
+          "cognitive",
+          "conclusively"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "It is _____ possible that the discrepancy arose from a calibration error rather than human mistake.",
+        "answer": "quite",
+        "explanation": "Trong văn phong học thuật, 'quite' kết hợp tự nhiên với 'possible' ('It is quite possible that...'), nhưng không dùng với 'essential' hay 'doubtful'.",
+        "out_of_scope": [
+          "calibration",
+          "error"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "_____ it may be argued that remote lectures increase flexibility, they can also reduce peer interaction.",
+        "answer": "While / Although",
+        "explanation": "Cấu trúc nhượng bộ học thuật 'While / Although it may be argued that...' dùng để thừa nhận một quan điểm trước khi phản biện.",
+        "out_of_scope": [
+          "flexibility",
+          "interaction"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "It was once _____ believed that stomach ulcers were caused solely by stress and spicy food.",
+        "answer": "widely / commonly / generally",
+        "explanation": "Cụm 'It was once widely/commonly/generally believed that...' dùng để giữ khoảng cách với một quan niệm cũ đã lỗi thời.",
+        "out_of_scope": [
+          "ulcers"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "It is _____ that the manuscript dates back to the early fourteenth century, though radiocarbon testing is still underway.",
+        "answer": "thought / believed / assumed / estimated",
+        "explanation": "Dùng 'It is thought / believed / assumed / estimated that...' khi thông tin chưa được kiểm chứng hoàn toàn.",
+        "out_of_scope": [
+          "fourteenth",
+          "radiocarbon",
+          "underway",
+          "assumed"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "It is _____ clear from the longitudinal data that urban noise levels have risen steadily.",
+        "answer": "abundantly / quite / entirely",
+        "explanation": "Các trạng từ 'abundantly / quite / entirely' kết hợp tự nhiên với 'clear' trong mệnh đề 'It is ... clear that...'.",
+        "out_of_scope": [
+          "longitudinal",
+          "abundantly"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "It has been _____ by several marine ecologists that artificial reefs can accelerate coral recovery.",
+        "answer": "suggested / argued / proposed / noted",
+        "explanation": "Cấu trúc 'It has been suggested/argued/proposed + by + tác giả + that...' dùng để tường thuật quan điểm nghiên cứu một cách khách quan.",
+        "out_of_scope": [
+          "marine",
+          "ecologists",
+          "reefs",
+          "proposed"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which adverb collocates LEAST naturally with 'doubtful' in the academic frame 'It is _____ doubtful whether...'?",
+        "options": [
+          "A. highly",
+          "B. very",
+          "C. quite",
+          "D. extremely"
+        ],
+        "answer": "C. quite",
+        "explanation": "Trong văn viết học thuật chuẩn, người ta dùng 'highly/very/extremely doubtful', nhưng hiếm khi kết hợp 'quite doubtful'.",
+        "out_of_scope": [
+          "collocates"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "_____ that the trade route declined primarily due to shifting river channels.",
+        "options": [
+          "A. It is contended",
+          "B. There is contended",
+          "C. It contends",
+          "D. That is contended"
+        ],
+        "answer": "A. It is contended",
+        "explanation": "Dùng cấu trúc bị động với chủ ngữ giả 'It is contended that...' để nêu một lập luận học thuật một cách khách quan.",
+        "out_of_scope": [
+          "declined",
+          "contended",
+          "contends"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which opening signals that the writer considers the following claim unverified or potentially inaccurate?",
+        "options": [
+          "A. It has been proven that...",
+          "B. It is alleged that...",
+          "C. It has been demonstrated that...",
+          "D. It is well established that..."
+        ],
+        "answer": "B. It is alleged that...",
+        "explanation": "'It is alleged that...' (người ta cáo buộc/cho rằng) thể hiện sự giữ khoảng cách rõ rệt với một tuyên bố chưa được chứng minh.",
+        "out_of_scope": [
+          "signals",
+          "unverified",
+          "inaccurate"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "In a spoken seminar, which is the most natural informal equivalent of 'It has been widely assumed that...'?",
+        "options": [
+          "A. People have generally assumed that...",
+          "B. It is contended by the populace that...",
+          "C. There has been an assumption of...",
+          "D. One is assuming that..."
+        ],
+        "answer": "A. People have generally assumed that...",
+        "explanation": "Trong văn nói học thuật thân mật, người nói thường thay cấu trúc bị động 'It has been...' bằng chủ ngữ 'People / We'.",
+        "out_of_scope": [
+          "equivalent",
+          "assumed",
+          "contended",
+          "populace",
+          "assumption",
+          "assuming"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "_____ it is undeniable that automation boosts factory output, concerns about job displacement persist.",
+        "options": [
+          "A. Despite",
+          "B. While",
+          "C. However",
+          "D. Owing to"
+        ],
+        "answer": "B. While",
+        "explanation": "'While it is + adj + that...' là cấu trúc nhượng bộ phổ biến để mở đầu câu phản biện trong văn viết học thuật.",
+        "out_of_scope": [
+          "undeniable",
+          "automation",
+          "concerns",
+          "displacement",
+          "persist"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "It is _____ imperative that the ethics committee review all amended questionnaires.",
+        "options": [
+          "A. absolutely",
+          "B. quite",
+          "C. fairly",
+          "D. rather"
+        ],
+        "answer": "A. absolutely",
+        "explanation": "'Imperative' là tính từ cực hạn (extreme/non-gradable adjective), nên kết hợp với 'absolutely' chứ không dùng 'quite / fairly / rather'.",
+        "out_of_scope": [
+          "imperative",
+          "ethics",
+          "questionnaires"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "It is (A) quite vital (B) that every participant (C) completes the consent form (D) prior to the interview.",
+        "options": [
+          "A. It is",
+          "B. quite vital",
+          "C. completes",
+          "D. prior to the interview"
+        ],
+        "answer": "B. quite vital -> absolutely vital / vital",
+        "explanation": "Không dùng 'quite' trước các tính từ mang nghĩa tuyệt đối/cấp thiết như 'vital' hoặc 'essential' trong văn phong học thuật.",
+        "out_of_scope": [
+          "consent"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "There has been (A) widely reported (B) that coastal erosion is accelerating (C) along the eastern peninsula (D).",
+        "options": [
+          "A. There has been",
+          "B. widely reported",
+          "C. is accelerating",
+          "D. along the eastern peninsula"
+        ],
+        "answer": "A. There has been -> It has been",
+        "explanation": "Trong cấu trúc tường thuật bị động với mệnh đề 'that', phải dùng chủ ngữ giả 'It has been', không dùng 'There has been'.",
+        "out_of_scope": [
+          "coastal",
+          "erosion",
+          "eastern",
+          "peninsula"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Despite (A) it is true that (B) solar panels require initial investment, (C) they lower electricity bills (D) over time.",
+        "options": [
+          "A. Despite",
+          "B. it is true that",
+          "C. require initial investment",
+          "D. over time"
+        ],
+        "answer": "A. Despite -> While / Although",
+        "explanation": "'Despite' là giới từ không đi trực tiếp với mệnh đề; cần dùng liên từ nhượng bộ 'While' hoặc 'Although'.",
+        "out_of_scope": [
+          "initial",
+          "electricity"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "It was (A) formerly assuming (B) that all deep-sea organisms (C) depended directly on (D) sunlight.",
+        "options": [
+          "A. It was",
+          "B. formerly assuming",
+          "C. depended directly on",
+          "D. sunlight"
+        ],
+        "answer": "B. formerly assuming -> formerly assumed",
+        "explanation": "Cần dùng bị động quá khứ phân từ 'assumed' trong cấu trúc 'It was formerly assumed that...'.",
+        "out_of_scope": [
+          "assuming",
+          "organisms",
+          "sunlight"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "It is (A) quite doubtful (B) whether the pilot scheme (C) can be scaled up (D) without extra funding.",
+        "options": [
+          "A. It is",
+          "B. quite doubtful",
+          "C. can be scaled up",
+          "D. without extra funding"
+        ],
+        "answer": "B. quite doubtful -> highly doubtful / very doubtful",
+        "explanation": "Trong văn viết học thuật, tránh dùng 'quite doubtful'; thay bằng 'highly doubtful' hoặc 'very doubtful'.",
+        "out_of_scope": [
+          "scheme",
+          "scaled"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "That (A) has been suggested (B) by several linguists (C) that bilingualism delays (D) cognitive decline.",
+        "options": [
+          "A. That",
+          "B. has been suggested",
+          "C. by several linguists",
+          "D. cognitive decline"
+        ],
+        "answer": "A. That -> It",
+        "explanation": "Phải dùng chủ ngữ giả 'It' trong cấu trúc 'It has been suggested that...', không dùng 'That'.",
+        "out_of_scope": [
+          "linguists",
+          "bilingualism",
+          "cognitive",
+          "decline"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 103,
+    "title": "Linking ideas in academic writing and speech",
+    "focus": "Unit 103 phân loại các phương tiện liên kết ý tưởng trong văn viết và văn nói học thuật (từ nối câu, liên từ, từ thay thế pro-forms) và cách chuyển đổi giữa văn phong trang trọng và thân mật. | Trong văn viết và nói học thuật, ý tưởng được liên kết qua ba nhóm chính: từ nối câu (`sentence connectors` — nối hai câu riêng biệt như `In sum`, `Furthermore`, `As well`), liên từ (`conjunctions` — nối hai mệnh đề trong cùng một câu như `in that`, `Given that`, `whereas`), và từ thay thế (`pro-forms` — quy chiếu lại ý trước để tránh lặp như `The former`, `as such`). => Sentence connectors (nối câu) | Conjunctions (nối mệnh đề) | Pro-forms (quy chiếu lại ý trước) | Nhiều phương tiện liên kết trang trọng trong văn viết học thuật có cụm từ tương đương tự nhiên hơn trong thuyết trình hoặc văn nói: `In sum` ↔ `To put it briefly`; `in that` ↔ `The reason for this is that`; `Furthermore` ↔ `On top of t",
+    "other_questions_in_unit": [
+      "The main findings can be summarised as _____: first, costs fell; second, output rose.",
+      "_____, the pilot project reduced household water consumption by eighteen per cent over six months.",
+      "Given (A) the archive closes at five, (B) researchers must request (C) rare manuscripts (D) before three."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The new regulation is unusual in _____ it applies equally to both public and private hospitals.",
+        "answer": "that",
+        "explanation": "Liên từ học thuật 'in that' mang nghĩa 'ở chỗ là / bởi vì' dùng để giải thích khía cạnh cụ thể.",
+        "out_of_scope": [
+          "regulation"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The hotel offered a quiet atmosphere, _____ at a slightly higher nightly rate.",
+        "answer": "albeit",
+        "explanation": "'Albeit' (mặc dù) là liên từ trang trọng đứng trước cụm tính từ/giới từ không có động từ chia thì.",
+        "out_of_scope": [
+          "albeit"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The wetland acts as a natural flood barrier and, as _____, must be preserved.",
+        "answer": "such",
+        "explanation": "'As such' (vì lẽ đó / với tư cách đó) là pro-form quy chiếu lại danh từ/ý vừa nêu phía trước.",
+        "out_of_scope": [
+          "wetland",
+          "preserved"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "_____ that the archive is closed for digitisation, researchers will need to consult the online catalogue.",
+        "options": [
+          "A. Given",
+          "B. Albeit",
+          "C. Whereas",
+          "D. Furthermore"
+        ],
+        "answer": "A. Given",
+        "explanation": "Liên từ 'Given that...' (xét thấy rằng...) dùng để nêu cơ sở/lý do cho mệnh đề chính.",
+        "out_of_scope": [
+          "digitisation",
+          "consult",
+          "catalogue",
+          "albeit"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which linking expression is a sentence connector rather than a conjunction?",
+        "options": [
+          "A. whereas",
+          "B. in that",
+          "C. furthermore",
+          "D. given that"
+        ],
+        "answer": "C. furthermore",
+        "explanation": "'Furthermore' là từ nối câu (sentence connector) nối giữa hai câu độc lập, còn 'whereas', 'in that', 'given that' là liên từ nối mệnh đề.",
+        "out_of_scope": [
+          "expression",
+          "connector"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "In a spoken presentation, which phrase is the most natural equivalent of the formal written connector 'In sum'?",
+        "options": [
+          "A. In the light of",
+          "B. To put it briefly",
+          "C. As such",
+          "D. As follows"
+        ],
+        "answer": "B. To put it briefly",
+        "explanation": "'To put it briefly' là cách diễn đạt tự nhiên trong thuyết trình nói tương đương với 'In sum' trong văn viết.",
+        "out_of_scope": [
+          "presentation",
+          "equivalent",
+          "connector"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "We compared two teaching methods: flipped classrooms and traditional lectures. _____ produced higher engagement scores.",
+        "options": [
+          "A. The former",
+          "B. As follows",
+          "C. Albeit",
+          "D. In that"
+        ],
+        "answer": "A. The former",
+        "explanation": "'The former' (cái thứ nhất — flipped classrooms) là pro-form dùng để chỉ đối tượng được nhắc đến trước trong hai đối tượng.",
+        "out_of_scope": [
+          "methods",
+          "flipped",
+          "classrooms",
+          "albeit"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The coastal town relies heavily on tourism, (A) furthermore, (B) it has recently invested in (C) marine research (D) facilities.",
+        "options": [
+          "A. furthermore",
+          "B. it has recently invested",
+          "C. marine research",
+          "D. facilities"
+        ],
+        "answer": "A. furthermore -> ; furthermore, (hoặc tách thành câu mới)",
+        "explanation": "'Furthermore' là từ nối câu (sentence connector), không phải liên từ, nên không thể nối hai mệnh đề độc lập chỉ bằng dấu phẩy (lỗi comma splice); cần dấu chấm phẩy hoặc tách câu.",
+        "out_of_scope": [
+          "coastal",
+          "marine"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Albeit (A) the budget was tight, (B) the museum managed to curate (C) an impressive exhibition (D) of ceramics.",
+        "options": [
+          "A. Albeit",
+          "B. the museum managed",
+          "C. an impressive exhibition",
+          "D. of ceramics"
+        ],
+        "answer": "A. Albeit -> Although",
+        "explanation": "'Albeit' không đứng trước một mệnh đề đầy đủ có chủ-vị ('the budget was tight'); trong trường hợp có mệnh đề đầy đủ phải dùng 'Although'.",
+        "out_of_scope": [
+          "albeit",
+          "curate",
+          "exhibition"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The procedure (A) is structured (B) as following: (C) first, samples are weighed; second, they are heated (D) for ten minutes.",
+        "options": [
+          "A. The procedure",
+          "B. is structured",
+          "C. as following",
+          "D. for ten minutes"
+        ],
+        "answer": "C. as following -> as follows",
+        "explanation": "Cụm cố định mang nghĩa 'như sau' luôn là 'as follows' (chia số ít), không dùng 'as following'.",
+        "out_of_scope": [
+          "procedure",
+          "samples"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The study is innovative in _____ it combines archival diaries with satellite rainfall data.",
+        "answer": "that",
+        "explanation": "Liên từ 'in that' mang nghĩa 'ở chỗ là / bởi vì' dùng để giải thích khía cạnh cụ thể.",
+        "out_of_scope": [
+          "archival"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The lecture offered a clear overview of the theory, _____ with somewhat outdated examples.",
+        "answer": "albeit",
+        "explanation": "'Albeit' mang nghĩa 'mặc dù' và chỉ đứng trước cụm tính từ, trạng từ hoặc cụm giới từ (không đứng trước mệnh đề đầy đủ).",
+        "out_of_scope": [
+          "overview",
+          "theory",
+          "outdated",
+          "albeit"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "_____ that the laboratory is undergoing renovation, all chemistry tutorials will be held online.",
+        "answer": "Given",
+        "explanation": "Liên từ 'Given that...' mang nghĩa 'xét thấy rằng / vì rằng...'.",
+        "out_of_scope": [
+          "undergoing",
+          "renovation"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Two methods were tested: acoustic monitoring and visual transects. The _____ proved far less intrusive.",
+        "answer": "former",
+        "explanation": "Từ thay thế 'The former' quy chiếu về đối tượng thứ nhất được nhắc đến trước đó ('acoustic monitoring').",
+        "out_of_scope": [
+          "methods",
+          "acoustic",
+          "transects",
+          "proved",
+          "intrusive"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Mangroves protect shorelines from storm surges and, as _____, are vital for coastal resilience.",
+        "answer": "such",
+        "explanation": "Cụm 'as such' quy chiếu lại danh từ/vai trò vừa nêu ('với tư cách là thứ bảo vệ bờ biển như vậy').",
+        "out_of_scope": [
+          "mangroves",
+          "shorelines",
+          "surges",
+          "coastal",
+          "resilience"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Northern districts experienced heavy snowfall, _____ southern coastal towns remained mild and dry.",
+        "answer": "whereas / while",
+        "explanation": "Liên từ 'whereas / while' nối hai mệnh đề tương phản trong cùng một câu.",
+        "out_of_scope": [
+          "snowfall",
+          "coastal",
+          "remained"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which linking word is a conjunction (joining two clauses in one sentence) rather than a sentence connector?",
+        "options": [
+          "A. moreover",
+          "B. nevertheless",
+          "C. whereas",
+          "D. consequently"
+        ],
+        "answer": "C. whereas",
+        "explanation": "'Whereas' là liên từ phụ thuộc nối hai mệnh đề trong cùng một câu; 'moreover, nevertheless, consequently' là từ nối câu (sentence connectors).",
+        "out_of_scope": [
+          "clauses",
+          "connector"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "In an informal spoken presentation, which phrase is the most natural equivalent of the formal connector 'Furthermore'?",
+        "options": [
+          "A. On top of that",
+          "B. In sum",
+          "C. Conversely",
+          "D. Albeit"
+        ],
+        "answer": "A. On top of that",
+        "explanation": "'On top of that' (hoặc 'What's more') là cách diễn đạt tự nhiên trong văn nói tương đương với 'Furthermore'.",
+        "out_of_scope": [
+          "presentation",
+          "equivalent",
+          "connector",
+          "albeit"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The committee reviewed both proposals—a ferry expansion and a light-rail link—and ultimately endorsed _____.",
+        "options": [
+          "A. the latter",
+          "B. the latest",
+          "C. as such",
+          "D. as follows"
+        ],
+        "answer": "A. the latter",
+        "explanation": "'The latter' là từ thay thế quy chiếu về đối tượng thứ hai trong hai đối tượng vừa được nhắc đến ('a light-rail link').",
+        "out_of_scope": [
+          "proposals",
+          "expansion"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The sample size was relatively small. _____, the statistical trends were consistent across all age groups.",
+        "options": [
+          "A. Even though",
+          "B. Nevertheless",
+          "C. Whereas",
+          "D. Albeit"
+        ],
+        "answer": "B. Nevertheless",
+        "explanation": "Đứng đầu một câu mới sau dấu chấm để nối hai câu độc lập, phải dùng từ nối câu 'Nevertheless' (không dùng liên từ 'Even though / Whereas / Albeit').",
+        "out_of_scope": [
+          "sample",
+          "statistical",
+          "consistent",
+          "albeit"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Students wishing to apply for the fieldwork grant should _____ by Friday at 5 p.m.",
+        "options": [
+          "A. do so",
+          "B. make it",
+          "C. as such",
+          "D. do that of"
+        ],
+        "answer": "A. do so",
+        "explanation": "Từ thay thế 'do so' thay cho cụm động từ đã nêu trước đó ('apply for the fieldwork grant') giúp tránh lặp từ.",
+        "out_of_scope": [
+          "fieldwork"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The museum's budget was halved, (A) moreover, (B) it managed to host (C) three major international exhibitions (D).",
+        "options": [
+          "A. moreover",
+          "B. it managed to host",
+          "C. three major",
+          "D. international exhibitions"
+        ],
+        "answer": "A. moreover -> ; however, / . Nevertheless,",
+        "explanation": "Thứ nhất, 'moreover' là từ nối câu không thể nối hai mệnh đề chỉ bằng dấu phẩy (cần dấu chấm phẩy hoặc tách câu); thứ hai, ngữ nghĩa ở đây là tương phản nên cần 'however / nevertheless'.",
+        "out_of_scope": [
+          "halved",
+          "exhibitions"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Albeit (A) the software was expensive, (B) it drastically reduced (C) data-processing time (D) for the research team.",
+        "options": [
+          "A. Albeit",
+          "B. it drastically reduced",
+          "C. data-processing time",
+          "D. for the research team"
+        ],
+        "answer": "A. Albeit -> Although",
+        "explanation": "'Albeit' không thể đứng trước một mệnh đề đầy đủ có chủ ngữ và động từ ('the software was expensive'); phải dùng 'Although'.",
+        "out_of_scope": [
+          "albeit",
+          "expensive",
+          "drastically"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The experiment's three stages (A) are outlined (B) as following: (C) preparation, incubation, and (D) measurement.",
+        "options": [
+          "A. three stages",
+          "B. are outlined",
+          "C. as following",
+          "D. measurement"
+        ],
+        "answer": "C. as following -> as follows",
+        "explanation": "Cụm từ cố định là 'as follows' (luôn có 's', không dùng 'as following').",
+        "out_of_scope": [
+          "incubation",
+          "measurement"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "We compared wind turbines and tidal generators; (A) the latest (B) proved more reliable (C) during winter calms (D).",
+        "options": [
+          "A. We compared",
+          "B. the latest",
+          "C. proved more reliable",
+          "D. during winter calms"
+        ],
+        "answer": "B. the latest -> the latter",
+        "explanation": "Để quy chiếu về đối tượng thứ hai trong hai đối tượng vừa nêu, phải dùng 'the latter', không dùng 'the latest' (mới nhất).",
+        "out_of_scope": [
+          "turbines",
+          "generators",
+          "proved"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Whereas (A). The northern estuary is shallow, (B) the southern bay (C) is deep enough (D) for cargo vessels.",
+        "options": [
+          "A. Whereas",
+          "B. the southern bay",
+          "C. is deep enough",
+          "D. for cargo vessels"
+        ],
+        "answer": "A. Whereas -> By contrast, / On the other hand, (hoặc bỏ dấu chấm)",
+        "explanation": "'Whereas' là liên từ, không thể đứng một mình làm từ nối câu với dấu chấm ngay sau nó như một sentence connector.",
+        "out_of_scope": [
+          "estuary",
+          "cargo"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The scholarship is unusual (A) in which (B) it covers both tuition fees (C) and fieldwork travel (D) expenses.",
+        "options": [
+          "A. The scholarship is unusual",
+          "B. in which",
+          "C. both tuition fees",
+          "D. expenses"
+        ],
+        "answer": "B. in which -> in that",
+        "explanation": "Liên từ giải thích khía cạnh ('ở chỗ là') là 'in that', không dùng 'in which'.",
+        "out_of_scope": [
+          "fieldwork"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 104,
+    "title": "Referring to other work and sections in academic writing and speaking",
+    "focus": "Unit 104 hướng dẫn cách trích dẫn nghiên cứu của tác giả khác bằng cấu trúc 'as + bị động / phân từ' so với động từ chủ động, và phân biệt cách dẫn chiếu phần khác trong văn viết (above, below) với bài thuyết trình nói (earlier, later on). | Khi trích dẫn công trình nghiên cứu khác, có thể dùng mệnh đề '`as + bị động`' (`as is argued in...`, `as has been shown...` — lưu ý không thêm chủ ngữ '`it`') hoặc phổ biến hơn là dạng rút gọn '`as + past participle`' (`As noted by...`, `as demonstrated in...`). => as + (is/was/has been) + P2 + (by + tác giả / in + tài liệu) — KHÔNG dùng 'it' | Dùng cấu trúc bị động hoặc bị động rút gọn với '`as`' thường hàm ý người viết đồng tình một cách khách quan với tác giả được trích dẫn. Ngược lại, dùng động từ chủ động (`Park (2018) suggests that...`) mang tính trung lập hơn, cho phép người viết tiếp nối bằng sự đồng tình hoặc phản biện. => As demonstrated b",
+    "other_questions_in_unit": [
+      "_____ I'd like to move on to next is the cost breakdown for the second phase.",
+      "As _____ in Table 2, average literacy rates rose by fourteen percentage points over the decade.",
+      "As _____ by Patel (2022), community gardens can significantly lower summer surface temperatures.",
+      "As I mentioned _____, we will return to the question of funding in the second half of today's seminar.",
+      "In a journal article, how should a writer refer forward to a detailed breakdown in Section 4?",
+      "As it is (A) shown in Figure 3, (B) household recycling rates (C) doubled between 2015 and (D) 2022."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "As _____ by several urban planners, pedestrian-only zones often boost local retail sales.",
+        "answer": "noted",
+        "explanation": "Dạng rút gọn bị động phổ biến khi trích dẫn là 'As noted / shown / argued by...'.",
+        "out_of_scope": [
+          "planners",
+          "retail"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "As is _____ in Figure 4, carbon emissions declined steadily after 2018.",
+        "answer": "shown",
+        "explanation": "Dẫn chiếu hình ảnh/bảng biểu trong văn viết dùng 'As (is) shown / seen in Figure...'.",
+        "out_of_scope": [
+          "declined"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically CORRECT in academic writing?",
+        "options": [
+          "A. As it was argued in Chapter 1, the model has three limitations.",
+          "B. As was argued in Chapter 1, the model has three limitations.",
+          "C. As it argued in Chapter 1, the model has three limitations.",
+          "D. As arguing in Chapter 1, the model has three limitations."
+        ],
+        "answer": "B. As was argued in Chapter 1, the model has three limitations.",
+        "explanation": "Trong mệnh đề 'as + bị động', tuyệt đối không thêm chủ ngữ giả 'it' ('As was argued...', không viết 'As it was argued...').",
+        "out_of_scope": [
+          "model"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "During a spoken lecture, which expression is inappropriate for referring to a point you will explain in a few minutes?",
+        "options": [
+          "A. as I will explain later on",
+          "B. as we'll see in a moment",
+          "C. as will be discussed below",
+          "D. what I'll come to next"
+        ],
+        "answer": "C. as will be discussed below",
+        "explanation": "Trạng từ chỉ vị trí 'below' (và 'above') chỉ dùng trong văn bản viết, không dùng trong bài thuyết trình nói.",
+        "out_of_scope": [
+          "expression"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "If a writer wants to remain neutral before criticising a study, which opening is most suitable?",
+        "options": [
+          "A. As proven by Lee (2020), ...",
+          "B. Lee (2020) suggests that ..., however...",
+          "C. As is clearly shown by Lee (2020), ...",
+          "D. As demonstrated by Lee (2020), ..."
+        ],
+        "answer": "B. Lee (2020) suggests that ..., however...",
+        "explanation": "Động từ chủ động ('Lee (2020) suggests that...') mang tính trung lập hơn và dễ nối tiếp bằng ý phản biện.",
+        "out_of_scope": [
+          "remain"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "_____ to the survey results I showed you previously, let's examine the regional breakdown.",
+        "options": [
+          "A. Coming back",
+          "B. Came back",
+          "C. Come back",
+          "D. To come back"
+        ],
+        "answer": "A. Coming back",
+        "explanation": "Trong thuyết trình nói, thường dùng cụm phân từ '-ing' ('Coming back to...') để quay lại ý đã trình bày.",
+        "out_of_scope": [
+          "survey",
+          "examine"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "As it has been (A) demonstrated in recent trials (B), shorter intervals between doses (C) improve patient compliance (D).",
+        "options": [
+          "A. As it has been",
+          "B. in recent trials",
+          "C. between doses",
+          "D. improve patient compliance"
+        ],
+        "answer": "A. As it has been -> As has been",
+        "explanation": "Không dùng chủ ngữ 'it' trong cấu trúc 'as + bị động' ('As has been demonstrated...').",
+        "out_of_scope": [
+          "intervals",
+          "compliance"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "In today's talk, (A) as I mentioned above (B) five minutes ago, (C) we will focus on (D) coastal erosion.",
+        "options": [
+          "A. In today's talk",
+          "B. as I mentioned above",
+          "C. five minutes ago",
+          "D. coastal erosion"
+        ],
+        "answer": "B. as I mentioned above -> as I mentioned earlier",
+        "explanation": "Trong bài nói ('In today's talk'), không dùng trạng từ chỉ vị trí văn bản 'above' mà phải dùng trạng từ chỉ thời gian 'earlier' hoặc 'before'.",
+        "out_of_scope": [
+          "focus",
+          "coastal",
+          "erosion"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "As noting (A) in the appendix, (B) all temperature readings (C) were calibrated against (D) a mercury standard.",
+        "options": [
+          "A. As noting",
+          "B. in the appendix",
+          "C. were calibrated",
+          "D. a mercury standard"
+        ],
+        "answer": "A. As noting -> As noted",
+        "explanation": "Cấu trúc rút gọn bị động với 'as' phải dùng quá khứ phân từ 'noted', không dùng 'noting'.",
+        "out_of_scope": [
+          "calibrated",
+          "mercury",
+          "standard"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "As _____ be discussed in Chapter 5, regional dialects often preserve older grammatical forms.",
+        "answer": "will",
+        "explanation": "Cấu trúc 'As will be + P2 + in Chapter 5' dẫn chiếu nội dung sẽ được trình bày ở phần sau của văn bản.",
+        "out_of_scope": [
+          "preserve"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "_____ back to the slide I showed at the start of the lecture, notice the sharp dip in 2020.",
+        "answer": "Going / Coming",
+        "explanation": "Trong văn nói học thuật, dùng 'Going / Coming back to...' để quay lại một ý hoặc hình ảnh đã trình bày trước đó.",
+        "out_of_scope": [
+          "slide"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "We will examine the environmental impact of the dam later _____ in this presentation.",
+        "answer": "on",
+        "explanation": "Trong bài nói, dùng 'later on' (không dùng 'below') để chỉ phần sẽ nói sau.",
+        "out_of_scope": [
+          "examine",
+          "dam",
+          "presentation"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "As _____ been demonstrated in previous trials, shorter intervals improve patient adherence.",
+        "answer": "has",
+        "explanation": "Cấu trúc 'As has been + P2' dùng bị động không có chủ ngữ giả 'it' sau 'As'.",
+        "out_of_scope": [
+          "intervals"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically CORRECT in formal academic writing?",
+        "options": [
+          "A. As it was noted in Section 2, the sample was predominantly urban.",
+          "B. As was noted in Section 2, the sample was predominantly urban.",
+          "C. As noting in Section 2, the sample was predominantly urban.",
+          "D. As it noted in Section 2, the sample was predominantly urban."
+        ],
+        "answer": "B. As was noted in Section 2, the sample was predominantly urban.",
+        "explanation": "Trong mệnh đề 'as + bị động' trích dẫn phần khác, KHÔNG thêm chủ ngữ giả 'it' và phải dùng quá khứ phân từ 'noted'.",
+        "out_of_scope": [
+          "sample"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "During a spoken conference talk, which phrase is INAPPROPRIATE for referring to a graph you showed ten minutes ago?",
+        "options": [
+          "A. as I showed you earlier",
+          "B. coming back to the graph I mentioned",
+          "C. as illustrated in the graph above",
+          "D. going back to my earlier point"
+        ],
+        "answer": "C. as illustrated in the graph above",
+        "explanation": "'Above' và 'below' chỉ dùng trong văn bản viết (theo vị trí trang giấy), không dùng trong bài thuyết trình nói.",
+        "out_of_scope": [
+          "graph"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which reporting sentence presents an author's finding neutrally before introducing a limitation?",
+        "options": [
+          "A. Chen (2021) proves beyond doubt that..., however...",
+          "B. Chen (2021) suggests that..., however...",
+          "C. Chen (2021) wrongly claims that..., however...",
+          "D. Chen (2021) fabricates the idea that..., however..."
+        ],
+        "answer": "B. Chen (2021) suggests that..., however...",
+        "explanation": "Động từ 'suggests' mang sắc thái trung lập, thận trọng khi trích dẫn nghiên cứu trước khi đưa ra phản biện.",
+        "out_of_scope": [
+          "proves",
+          "fabricates"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "_____ I'd like to turn to now is the methodology we used to interview local artisans.",
+        "options": [
+          "A. That",
+          "B. Which",
+          "C. What",
+          "D. As"
+        ],
+        "answer": "C. What",
+        "explanation": "Cụm chuyển ý trong bài thuyết trình nói: 'What I'd like to turn to / move on to now is...'.",
+        "out_of_scope": [
+          "methodology",
+          "artisans"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "As _____ in Appendix B, all interviews were transcribed verbatim before coding.",
+        "options": [
+          "A. explained",
+          "B. explaining",
+          "C. to explain",
+          "D. explain"
+        ],
+        "answer": "A. explained",
+        "explanation": "Cấu trúc rút gọn 'As + quá khứ phân từ' ('As explained in Appendix B').",
+        "out_of_scope": [
+          "transcribed",
+          "verbatim"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "In today's lecture, (A) as we will see below (B) in a few moments, (C) glacier retreat affects (D) downstream agriculture.",
+        "options": [
+          "A. In today's lecture",
+          "B. as we will see below",
+          "C. glacier retreat affects",
+          "D. downstream agriculture"
+        ],
+        "answer": "B. as we will see below -> as we will see later (on)",
+        "explanation": "Trong bài giảng nói ('In today's lecture... in a few moments'), dùng 'later (on)', không dùng 'below' (chỉ dùng cho văn bản viết).",
+        "out_of_scope": [
+          "retreat",
+          "downstream",
+          "agriculture"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "As arguing (A) by Gomez (2019), (B) small-scale irrigation projects (C) require strong local governance (D) to succeed.",
+        "options": [
+          "A. As arguing",
+          "B. by Gomez (2019)",
+          "C. require",
+          "D. to succeed"
+        ],
+        "answer": "A. As arguing -> As argued",
+        "explanation": "Cấu trúc rút gọn trích dẫn dùng quá khứ phân từ bị động 'As argued by...', không dùng V-ing 'arguing'.",
+        "out_of_scope": [
+          "scale",
+          "irrigation",
+          "governance"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "As I noted (A) above (B) at the beginning of this talk, (C) our survey covered (D) twelve coastal districts.",
+        "options": [
+          "A. As I noted",
+          "B. above",
+          "C. at the beginning of this talk",
+          "D. twelve coastal districts"
+        ],
+        "answer": "B. above -> earlier",
+        "explanation": "Trong bài nói ('this talk'), không dùng 'above' để nhắc lại ý trước; phải dùng 'earlier'.",
+        "out_of_scope": [
+          "survey",
+          "coastal"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "That (A) I would like to focus on (B) next is the budget (C) for laboratory equipment (D).",
+        "options": [
+          "A. That",
+          "B. I would like to focus on",
+          "C. for laboratory equipment",
+          "D. next is the budget"
+        ],
+        "answer": "A. That -> What",
+        "explanation": "Cấu trúc chuyển ý dùng mệnh đề 'What': 'What I would like to focus on next is...'.",
+        "out_of_scope": [
+          "focus"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "As it has (A) been pointed out in (B) the introduction, (C) historical records from that decade (D) are incomplete.",
+        "options": [
+          "A. As it has",
+          "B. been pointed out in",
+          "C. the introduction",
+          "D. are incomplete"
+        ],
+        "answer": "A. As it has -> As has",
+        "explanation": "Bỏ đại từ 'it' trong mệnh đề 'As has been pointed out...'.",
+        "out_of_scope": [
+          "incomplete"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "As outline (A) in the previous chapter, (B) soil salinity poses (C) a major challenge (D) to rice farmers.",
+        "options": [
+          "A. As outline",
+          "B. in the previous chapter",
+          "C. poses",
+          "D. a major challenge"
+        ],
+        "answer": "A. As outline -> As outlined",
+        "explanation": "Phải dùng quá khứ phân từ 'outlined' trong cấu trúc 'As outlined in the previous chapter'.",
+        "out_of_scope": [
+          "salinity"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 105,
+    "title": "Academic discussion: lead-in phrases",
+    "focus": "Unit 105 tổng hợp các cụm từ dẫn (lead-in phrases) và cấu trúc tường thuật thận trọng giúp điều phối thảo luận học thuật: nêu ý kiến dè dặt, mời người khác phát biểu, làm rõ ý, xác nhận và phản biện lịch sự. | Trong thảo luận học thuật, để nêu quan điểm một cách thận trọng hoặc phản biện lịch sự, thường dùng mệnh đề dẫn tường thuật như '`I should / would think that...`', '`I shouldn't / wouldn't think that...`', hoặc thận trọng hơn nữa là '`I should(n't) / would(n't) have thought that...`' (lưu ý tránh dùng hai phủ định trong cùng một câu). => I should(n't) / would(n't) (have) thought that + mệnh đề khẳng định | Để mời người khác nêu ý kiến hoặc làm rõ quan điểm, thường dùng câu hỏi có `wh-clause` kết hợp với các động từ tường thuật như `think`, `anticipate`, `feel`, `imagine`, `reckon`, `recommend`, `suggest`, `suppose` (theo sau bởi `that`), hoặc `consider`, `expect`, `intend`, `propos",
+    "other_questions_in_unit": [
+      "We could extend the library hours; _____, we don't have enough evening staff yet.",
+      "I wouldn't (A) have thought that (B) the department wouldn't approve (C) such a modest (D) travel budget.",
+      "What do you (A) suppose to happen (B) if the server crashes (C) during the online exam (D) tomorrow?",
+      "The campus library is quiet; (A) then more, (B) it closes at 6 p.m. (C) on Fridays during (D) the summer term."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "I _____ your point about saving time, but skipping the pilot phase could be risky.",
+        "answer": "take",
+        "explanation": "Cụm từ dẫn lịch sự dùng để thừa nhận ý đối phương trước khi phản biện là 'I take your point (about...), but...'.",
+        "out_of_scope": [
+          "risky"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "As _____ as I can tell, none of the previous studies examined rural households.",
+        "answer": "far",
+        "explanation": "Cụm 'As far as I can tell / see / judge' dùng để đưa ra nhận xét thận trọng khi chưa có bằng chứng tuyệt đối.",
+        "out_of_scope": [
+          "examined"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The new lab is well equipped; _____ again, it is quite far from the main campus.",
+        "answer": "then",
+        "explanation": "Cụm 'Then again' (hoặc 'There again') dùng để nêu một khía cạnh trái chiều hoặc nhược điểm cân nhắc lại.",
+        "out_of_scope": [
+          "equipped"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence expresses a tentative opinion WITHOUT an awkward double negative?",
+        "options": [
+          "A. I wouldn't have thought that the proposal wasn't viable.",
+          "B. I wouldn't have thought that the proposal was viable.",
+          "C. I shouldn't think that nobody won't attend.",
+          "D. I wouldn't think that it isn't unlikely."
+        ],
+        "answer": "B. I wouldn't have thought that the proposal was viable.",
+        "explanation": "Với 'I wouldn't have thought that...', nên giữ mệnh đề phía sau ở thể khẳng định để tránh hai phủ định gây rối nghĩa.",
+        "out_of_scope": [
+          "tentative",
+          "proposal",
+          "viable"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which reporting verb typically takes a to-infinitive in a wh-question inviting someone's plan?",
+        "options": [
+          "A. reckon",
+          "B. suppose",
+          "C. intend",
+          "D. imagine"
+        ],
+        "answer": "C. intend",
+        "explanation": "'Intend' (cùng với consider, expect, propose, want) thường đi với to-infinitive ('When do you intend to publish?').",
+        "out_of_scope": [
+          "typically",
+          "infinitive",
+          "wh"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "_____ is that we shouldn't rely solely on self-reported questionnaires.",
+        "options": [
+          "A. What I'm saying",
+          "B. So you mean",
+          "C. For one thing",
+          "D. In a way"
+        ],
+        "answer": "A. What I'm saying",
+        "explanation": "'What I'm saying is that...' (hoặc 'What I mean is that...') dùng để làm rõ hoặc nhấn mạnh lại luận điểm của mình.",
+        "out_of_scope": [
+          "questionnaires"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "As far as (A) I can look, (B) the second graph (C) omits the data from (D) the control group.",
+        "options": [
+          "A. As far as",
+          "B. I can look",
+          "C. omits the data from",
+          "D. the control group"
+        ],
+        "answer": "B. I can look -> I can see / tell / judge",
+        "explanation": "Cụm từ dẫn cố định là 'As far as I can see / tell / judge', không dùng 'look'.",
+        "out_of_scope": [
+          "graph"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "I _____ your point about reducing printing costs, though some students still prefer paper handouts.",
+        "answer": "take / see",
+        "explanation": "Cụm từ dẫn lịch sự 'I take/see your point about...' dùng để thừa nhận lập luận của người khác trước khi nêu ý kiến bổ sung.",
+        "out_of_scope": [
+          "handouts"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "As _____ as I can judge, the control group and the experimental group were evenly matched.",
+        "answer": "far",
+        "explanation": "Cụm từ dẫn thận trọng 'As far as I can judge / see / tell' có nghĩa là 'theo như tôi đánh giá / nhận thấy'.",
+        "out_of_scope": [
+          "experimental"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The new software is intuitive; _____ again, it lacks some of the advanced statistical tools we need.",
+        "answer": "then",
+        "explanation": "Cụm 'then again' dùng để đưa ra một khía cạnh cân bằng hoặc đối lập nhẹ với nhận xét vừa nêu.",
+        "out_of_scope": [
+          "statistical"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "What I'm _____ at is that we need a larger sample before drawing firm conclusions.",
+        "answer": "getting",
+        "explanation": "Cụm 'What I'm getting at is that...' (Ý tôi muốn nói là...) dùng để làm rõ trọng tâm lập luận trong thảo luận.",
+        "out_of_scope": [
+          "sample"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I wouldn't have _____ that a two-week delay would affect the entire publication schedule.",
+        "answer": "thought",
+        "explanation": "Cấu trúc 'I wouldn't have thought that...' diễn đạt quan điểm một cách rất thận trọng và lịch sự.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "We could hold the workshop in July; the only _____ is that many faculty members will be away.",
+        "answer": "problem / drawback / difficulty",
+        "explanation": "Cụm 'the only problem/drawback is that...' dùng để nêu một trở ngại thực tế một cách nhã nhặn.",
+        "out_of_scope": [
+          "workshop",
+          "faculty"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "To _____ it another way, higher attendance does not automatically guarantee better exam scores.",
+        "answer": "put",
+        "explanation": "Cụm từ dẫn 'To put it another way' (Nói cách khác) dùng để diễn giải lại ý cho rõ hơn.",
+        "out_of_scope": [
+          "attendance",
+          "automatically"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "In a seminar discussion, which tentative statement avoids an awkward double negative?",
+        "options": [
+          "A. I shouldn't think that the committee won't reject the draft.",
+          "B. I wouldn't have thought that the committee would reject the draft.",
+          "C. I don't think that the committee wouldn't reject the draft.",
+          "D. I wouldn't think that the committee wouldn't reject the draft."
+        ],
+        "answer": "B. I wouldn't have thought that the committee would reject the draft.",
+        "explanation": "Câu B chỉ dùng một phủ định ở mệnh đề dẫn ('I wouldn't have thought that...') nên tự nhiên, tránh lỗi hai phủ định gây rối nghĩa.",
+        "out_of_scope": [
+          "tentative"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Which reporting verb typically takes a 'to-infinitive' in a wh-question asking about someone's plans?",
+        "options": [
+          "A. suppose",
+          "B. imagine",
+          "C. plan",
+          "D. reckon"
+        ],
+        "answer": "C. plan",
+        "explanation": "Động từ 'plan' (cũng như 'intend, hope, expect') đi với 'to-infinitive' ('When do you plan to submit...?'); 'suppose, imagine, reckon' không dùng với 'to-infinitive' trong mẫu này.",
+        "out_of_scope": [
+          "typically",
+          "infinitive",
+          "wh"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "_____ is that we shouldn't dismiss the qualitative interviews too quickly.",
+        "options": [
+          "A. What I'm saying",
+          "B. That I'm saying",
+          "C. Which I'm saying",
+          "D. How I'm saying"
+        ],
+        "answer": "A. What I'm saying",
+        "explanation": "'What I'm saying is that...' là cụm từ dẫn chuẩn để tóm lược hoặc nhấn mạnh quan điểm cá nhân.",
+        "out_of_scope": [
+          "dismiss",
+          "qualitative"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "How do you _____ we should handle late submissions during the final week of term?",
+        "options": [
+          "A. suggest",
+          "B. intend to",
+          "C. hope to",
+          "D. plan to"
+        ],
+        "answer": "A. suggest",
+        "explanation": "Trước mệnh đề có chủ ngữ + động từ ('we should handle...'), dùng 'suggest'; các động từ còn lại có 'to' nên không phù hợp.",
+        "out_of_scope": [
+          "submissions"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "_____, the proposed timetable looks realistic, provided the lab equipment arrives on time.",
+        "options": [
+          "A. As far as I can see",
+          "B. As far as I can look",
+          "C. So long as I can watch",
+          "D. As near as I can tell"
+        ],
+        "answer": "A. As far as I can see",
+        "explanation": "Cụm từ dẫn chuẩn là 'As far as I can see / tell / judge', không dùng 'look' hay 'watch'.",
+        "out_of_scope": [
+          "proposed",
+          "realistic"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Which phrase is best for politely inviting a colleague's opinion during an academic seminar?",
+        "options": [
+          "A. What do you make of the revised methodology?",
+          "B. You must agree that the methodology is flawed.",
+          "C. Tell me immediately why you dislike this.",
+          "D. It is obvious that you have nothing to add."
+        ],
+        "answer": "A. What do you make of the revised methodology?",
+        "explanation": "'What do you make of...?' là cách hỏi ý kiến lịch sự và tự nhiên trong thảo luận học thuật.",
+        "out_of_scope": [
+          "methodology",
+          "obvious"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "I shouldn't (A) have thought that (B) the external examiner wouldn't approve (C) such a well-documented (D) dissertation.",
+        "options": [
+          "A. I shouldn't",
+          "B. have thought that",
+          "C. wouldn't approve",
+          "D. dissertation"
+        ],
+        "answer": "C. wouldn't approve -> would approve",
+        "explanation": "Tránh dùng hai phủ định ('shouldn't have thought' + 'wouldn't approve') trong cùng một câu; mệnh đề sau cần để khẳng định 'would approve'.",
+        "out_of_scope": [
+          "external",
+          "examiner"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "As far as (A) I can look, (B) the third column in the spreadsheet (C) contains outdated currency (D) exchange rates.",
+        "options": [
+          "A. As far as",
+          "B. I can look",
+          "C. contains outdated",
+          "D. exchange rates"
+        ],
+        "answer": "B. I can look -> I can see / tell / judge",
+        "explanation": "Cụm cố định là 'As far as I can see / tell / judge', không dùng 'look'.",
+        "out_of_scope": [
+          "contains",
+          "outdated"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "When do you (A) imagine to finish (B) analysing the interview transcripts (C) for the second chapter (D)?",
+        "options": [
+          "A. When do you",
+          "B. imagine to finish",
+          "C. interview transcripts",
+          "D. for the second chapter"
+        ],
+        "answer": "B. imagine to finish -> expect / plan / intend to finish (hoặc imagine you will finish)",
+        "explanation": "Động từ 'imagine' không đi với 'to-infinitive' trong câu hỏi kế hoạch; cần dùng 'expect / plan / intend to finish' hoặc 'imagine you will finish'.",
+        "out_of_scope": [
+          "finish",
+          "transcripts"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "I catch (A) your point about fieldwork costs, (B) but cutting the trip short (C) could compromise (D) data quality.",
+        "options": [
+          "A. I catch",
+          "B. your point",
+          "C. cutting the trip short",
+          "D. data quality"
+        ],
+        "answer": "A. I catch -> I take / I see",
+        "explanation": "Thành ngữ chuẩn để thừa nhận lập luận của người khác là 'I take / see your point', không dùng 'I catch your point'.",
+        "out_of_scope": [
+          "fieldwork"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "What I'm (A) getting on (B) is that we ought to test (C) the survey questions on a smaller group (D) first.",
+        "options": [
+          "A. What I'm",
+          "B. getting on",
+          "C. ought to test",
+          "D. first"
+        ],
+        "answer": "B. getting on -> getting at",
+        "explanation": "Cụm từ dẫn mang nghĩa 'ý tôi muốn nói là' là 'What I'm getting at is that...', không dùng 'getting on'.",
+        "out_of_scope": [
+          "survey"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "To tell (A) it another way, (B) correlation between two variables (C) does not prove (D) causation.",
+        "options": [
+          "A. To tell",
+          "B. it another way",
+          "C. between two variables",
+          "D. causation"
+        ],
+        "answer": "A. To tell -> To put",
+        "explanation": "Cụm từ dẫn chuẩn là 'To put it another way' (nói cách khác), không dùng 'To tell it another way'.",
+        "out_of_scope": [
+          "prove",
+          "causation"
+        ]
+      }
+    ]
+  }
+]

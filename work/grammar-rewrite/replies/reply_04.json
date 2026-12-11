@@ -1,0 +1,663 @@
+{
+  "20": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "I ________ (apply) for a scholarship next year, so I've started writing my essays.",
+      "answer": "am going to apply",
+      "explanation": "Dùng be going to để diễn tả dự định đã có từ trước."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "My legs feel so weak after that long walk. I think I ________.",
+      "options": [
+        "A. am going to fall down",
+        "B. fall down",
+        "C. was going to fall down",
+        "D. fell down"
+      ],
+      "answer": "A. am going to fall down",
+      "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên tình trạng hiện tại."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "The sky (A) has turned completely dark and the wind (B) is very strong; it (C) is rain (D) any minute now.",
+      "options": [
+        "A. has turned",
+        "B. is very strong",
+        "C. is rain",
+        "D. any minute now"
+      ],
+      "answer": "C. is rain -> is going to rain",
+      "explanation": "Dùng is going to rain để dự đoán trời sắp mưa dựa trên dấu hiệu hiện tại."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Watch out! That pile of plates near the table ______ (fall) off!",
+      "answer": "is going to fall",
+      "explanation": "Dùng is going to để dự đoán việc sắp xảy ra dựa trên dấu hiệu nhìn thấy."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "My cousin has saved enough money and ______ (open) an online book shop next month.",
+      "answer": "is going to open",
+      "explanation": "Dùng be going to để diễn tả kế hoạch đã được chuẩn bị."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "We ______ (plant) fruit trees in the garden last Sunday, but it rained all day.",
+      "answer": "were going to plant",
+      "explanation": "Dùng was/were going to để diễn tả dự định trong quá khứ nhưng không thực hiện được."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "What ______ you ______ (do) with all those glass jars you washed this morning?",
+      "answer": "are / going to do",
+      "explanation": "Câu hỏi về dự định dùng cấu trúc am/is/are + going to + động từ nguyên mẫu."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "\"Why are you putting on your work gloves?\" — \"I ______ the plants near the gate.\"",
+      "options": [
+        "A. clean",
+        "B. am going to clean",
+        "C. was going to clean",
+        "D. cleaned"
+      ],
+      "answer": "B. am going to clean",
+      "explanation": "Dùng be going to để diễn tả kế hoạch đã có trước khi nói."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "The cyclist is riding too fast on that wet road. He ______!",
+      "options": [
+        "A. is going to fall",
+        "B. was going to fall",
+        "C. falls",
+        "D. has fallen"
+      ],
+      "answer": "A. is going to fall",
+      "explanation": "Dùng is going to để dự đoán một việc sắp xảy ra dựa trên dấu hiệu hiện tại."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Look at the water under the sink! It (A) is going to flooding (B) the whole kitchen floor (C) if we don't turn off (D) the water.",
+      "options": [
+        "A. is going to flooding",
+        "B. the whole kitchen floor",
+        "C. if we don't turn off",
+        "D. the water"
+      ],
+      "answer": "A. is going to flooding -> is going to flood",
+      "explanation": "Sau going to phải dùng động từ nguyên mẫu, không thêm -ing."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Minh (A) is going (B) make his bedroom (C) pale green during the (D) next holiday.",
+      "options": [
+        "A. is going",
+        "B. make his bedroom",
+        "C. pale green during the",
+        "D. next holiday"
+      ],
+      "answer": "A. is going -> is going to",
+      "explanation": "Cấu trúc be going to + động từ nguyên mẫu cần có từ to."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "I (A) am going to (B) studied art (C) after I leave (D) high school this summer.",
+      "options": [
+        "A. am going to",
+        "B. studied art",
+        "C. after I leave",
+        "D. high school this summer"
+      ],
+      "answer": "B. studied art -> study art",
+      "explanation": "Sau going to phải dùng động từ nguyên mẫu."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "They (A) were going to (B) booked a small house near the river, (C) but all the rooms (D) were already full.",
+      "options": [
+        "A. were going to",
+        "B. booked a small house near the river",
+        "C. but all the rooms",
+        "D. were already full"
+      ],
+      "answer": "B. booked a small house near the river -> book a small house near the river",
+      "explanation": "Sau were going to phải dùng động từ nguyên mẫu."
+    }
+  ],
+  "21": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Someone is at the front door. Wait here—I ________ (see) who it is.",
+      "answer": "'ll see / will see",
+      "explanation": "Dùng will để diễn tả quyết định được đưa ra ngay lúc nói."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "________ you please close the window? The wind is blowing my papers everywhere.",
+      "options": [
+        "A. Shall",
+        "B. Do",
+        "C. Will",
+        "D. Are"
+      ],
+      "answer": "C. Will",
+      "explanation": "Will you...? được dùng để đưa ra lời yêu cầu lịch sự."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "I promise I ________ anyone about your birthday party for Lan.",
+      "options": [
+        "A. won't tell",
+        "B. don't tell",
+        "C. am not telling",
+        "D. shan't telling"
+      ],
+      "answer": "A. won't tell",
+      "explanation": "Won't diễn tả lời hứa không làm một việc trong tương lai."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "(A) Shall you (B) help me (C) check this letter (D) before I send it?",
+      "options": [
+        "A. Shall you",
+        "B. help me",
+        "C. check this letter",
+        "D. before I send it"
+      ],
+      "answer": "A. Shall you -> Will you",
+      "explanation": "Dùng Will you...? để yêu cầu người khác giúp đỡ; không dùng Shall you."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "\"These bags look heavy!\" — \"Wait, I ______ (help) you carry them upstairs.\"",
+      "answer": "'ll help / will help",
+      "explanation": "Dùng will để diễn tả lời đề nghị giúp đỡ ngay lúc nói."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "I've tried turning the key twice, but the old lock ______ (not / open).",
+      "answer": "won't open / will not open",
+      "explanation": "Won't có thể diễn tả một vật không chịu hoạt động hoặc không thể thực hiện hành động."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "We've finished all the work. Where ______ we ______ (go) for lunch to celebrate?",
+      "answer": "shall / go",
+      "explanation": "Shall we...? dùng để hỏi ý kiến hoặc đưa ra lời đề nghị."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "\"Did you remember to send the message to the shop?\" — \"Oh, no! I forgot. I ______ (send) it right away.\"",
+      "answer": "'ll send / will send",
+      "explanation": "Dùng will để diễn tả quyết định vừa được đưa ra."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "\"I left my money at home.\" — \"That's okay, I ______ for your bus ticket.\"",
+      "options": [
+        "A. pay",
+        "B. 'll pay",
+        "C. am paying",
+        "D. shall paying"
+      ],
+      "answer": "B. 'll pay",
+      "explanation": "Dùng will để đưa ra lời đề nghị giúp đỡ ngay lúc nói."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "My cat ______ eat dry food now; she only wants fresh fish.",
+      "options": [
+        "A. shall not",
+        "B. isn't",
+        "C. won't",
+        "D. doesn't will"
+      ],
+      "answer": "C. won't",
+      "explanation": "Won't diễn tả việc con mèo không chịu ăn loại thức ăn đó."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "______ we take the road by the sea instead of the main road?",
+      "options": [
+        "A. Shall",
+        "B. Will",
+        "C. Are",
+        "D. Did"
+      ],
+      "answer": "A. Shall",
+      "explanation": "Shall we...? dùng để đưa ra lời đề nghị hoặc hỏi ý kiến."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Don't worry about the broken chair—I ______ it as soon as I find my tools.",
+      "options": [
+        "A. fix",
+        "B. am fixing",
+        "C. shall to fix",
+        "D. 'll fix"
+      ],
+      "answer": "D. 'll fix",
+      "explanation": "Dùng will để diễn tả quyết định hoặc lời hứa thực hiện việc gì trong tương lai."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "(A) Shall you (B) pass me the bottle (C) at the end (D) of the table, please?",
+      "options": [
+        "A. Shall you",
+        "B. pass me the bottle",
+        "C. at the end",
+        "D. of the table, please"
+      ],
+      "answer": "A. Shall you -> Will you",
+      "explanation": "Dùng Will you...? để đưa ra lời yêu cầu lịch sự."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "My printer (A) doesn't will (B) connect to the home Wi-Fi, (C) even though I turned it off and on (D) twice.",
+      "options": [
+        "A. doesn't will",
+        "B. connect to the home Wi-Fi",
+        "C. even though I turned it off and on",
+        "D. twice"
+      ],
+      "answer": "A. doesn't will -> won't",
+      "explanation": "Dạng phủ định của will là won't; không dùng doesn't will."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "The soup (A) tastes a bit plain; (B) shall I (C) adding some (D) black pepper?",
+      "options": [
+        "A. tastes a bit plain",
+        "B. shall I",
+        "C. adding some",
+        "D. black pepper"
+      ],
+      "answer": "C. adding some -> add some",
+      "explanation": "Sau Shall I cần dùng động từ nguyên mẫu."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "\"I can't open (A) this glass jar.\" — \"Give it (B) to me; I (C) am going to try (D) opening it for you.\"",
+      "options": [
+        "A. this glass jar",
+        "B. to me",
+        "C. am going to try",
+        "D. opening it for you"
+      ],
+      "answer": "C. am going to try -> 'll try",
+      "explanation": "Dùng will để diễn tả quyết định thử giúp đỡ được đưa ra ngay lúc nói."
+    }
+  ],
+  "22": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Don't call Grandma right now; it's very late, so she ________ (sleep).",
+      "answer": "will be sleeping / 'll be sleeping",
+      "explanation": "Dùng tương lai tiếp diễn để diễn tả hành động sẽ đang xảy ra tại một thời điểm trong tương lai."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "We ________ never forget the kind things the people in the village did for us during the trip.",
+      "options": [
+        "A. shall",
+        "B. are",
+        "C. were",
+        "D. have"
+      ],
+      "answer": "A. shall",
+      "explanation": "Shall được dùng với chủ ngữ we để diễn tả ý tương lai."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Someone is at the door! It ________ probably be the man bringing my new keyboard.",
+      "options": [
+        "A. is",
+        "B. will",
+        "C. shall",
+        "D. does"
+      ],
+      "answer": "B. will",
+      "explanation": "Will diễn tả dự đoán hoặc suy đoán về một sự việc trong tương lai."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "I'm sure (A) she (B) shan't mind (C) waiting a few minutes (D) while you talk on the phone.",
+      "options": [
+        "A. she",
+        "B. shan't mind",
+        "C. waiting",
+        "D. while you talk on the phone"
+      ],
+      "answer": "B. shan't mind -> won't mind",
+      "explanation": "Dùng won't mind để diễn tả dự đoán rằng cô ấy sẽ không phiền."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Who do you think ______ (win) the big school game next month?",
+      "answer": "will win",
+      "explanation": "Dùng will + động từ nguyên mẫu để dự đoán về tương lai."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "There's someone at the back door—that ______ (be) the man who fixes water pipes I called earlier.",
+      "answer": "will be / 'll be",
+      "explanation": "Will be được dùng để suy đoán về người hoặc sự việc ở hiện tại."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "In the coming years, bikes ______ (probably / replace) many short car trips.",
+      "answer": "will probably replace",
+      "explanation": "Dùng will + động từ nguyên mẫu để dự đoán về tương lai; probably đứng sau will."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "I ______ Lan gets the money for her studies; she has worked so hard.",
+      "options": [
+        "A. hope",
+        "B. shall",
+        "C. will hope",
+        "D. am hoping to"
+      ],
+      "answer": "A. hope",
+      "explanation": "Hope diễn tả hy vọng hoặc mong muốn; không cần dùng will trước động từ này trong câu."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "We ______ probably need another table if all twelve family members come for dinner.",
+      "options": [
+        "A. shall",
+        "B. are",
+        "C. do",
+        "D. were"
+      ],
+      "answer": "A. shall",
+      "explanation": "Shall có thể dùng với we để diễn tả dự đoán về tương lai."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "I wonder what kind of work our family members ______ in fifty years.",
+      "options": [
+        "A. shall do",
+        "B. did",
+        "C. are doing",
+        "D. will do"
+      ],
+      "answer": "D. will do",
+      "explanation": "Dùng will + động từ nguyên mẫu để nói về hoạt động trong tương lai."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "I (A) don't think (B) the man (C) won't bring (D) the box before 12 o'clock.",
+      "options": [
+        "A. don't think",
+        "B. the man",
+        "C. won't bring",
+        "D. the box before 12 o'clock"
+      ],
+      "answer": "C. won't bring -> will bring",
+      "explanation": "Sau don't think, ý phủ định đã nằm ở don't; mệnh đề sau cần dùng will bring để tránh phủ định kép."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "I'm sure (A) you (B) shan't regret (C) spending one more day (D) in Ninh Binh.",
+      "options": [
+        "A. you",
+        "B. shan't regret",
+        "C. spending one more day",
+        "D. in Ninh Binh"
+      ],
+      "answer": "B. shan't regret -> won't regret",
+      "explanation": "Dùng won't regret để diễn tả dự đoán rằng bạn sẽ không hối tiếc."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Do you think (A) the new train (B) is reducing (C) the number of cars in the city (D) next year?",
+      "options": [
+        "A. the new train",
+        "B. is reducing",
+        "C. the number of cars in the city",
+        "D. next year"
+      ],
+      "answer": "B. is reducing -> will reduce",
+      "explanation": "Next year chỉ thời gian tương lai nên dùng will + động từ nguyên mẫu."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Listen to that sound (A) outside! Wait—no, (B) it's the wind, because I (C) haven't opened the window yet; it probably (D) shall be a bird outside.",
+      "options": [
+        "A. outside",
+        "B. it's the wind",
+        "C. haven't opened the window yet",
+        "D. shall be"
+      ],
+      "answer": "D. shall be -> will be",
+      "explanation": "Will be dùng để suy đoán về một sự việc; shall be không phù hợp trong câu này."
+    }
+  ],
+  "23": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Look at that little dog climbing onto the wet wall; it ________ (slip)!",
+      "answer": "is going to slip",
+      "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên dấu hiệu hiện tại."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "\"Have you decided what to get Dad for Father's Day?\" — \"Yes, I ________ him a new bag.\"",
+      "options": [
+        "A. will buy",
+        "B. am going to buy",
+        "C. buy",
+        "D. bought"
+      ],
+      "answer": "B. am going to buy",
+      "explanation": "Dùng be going to để diễn tả kế hoạch đã được quyết định trước."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "\"We don't have (A) enough chairs for all the people.\" — \"No problem, I (B) am going to get (C) three more chairs (D) from the next room right now.\"",
+      "options": [
+        "A. enough chairs",
+        "B. am going to get",
+        "C. three more chairs",
+        "D. from the next room right now"
+      ],
+      "answer": "B. am going to get -> 'll get",
+      "explanation": "Dùng will để diễn tả quyết định giúp đỡ được đưa ra ngay lúc nói."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "\"Why did you buy three new chairs?\" — \"I ______ (put) them in the garden this weekend.\"",
+      "answer": "am going to put / 'm going to put",
+      "explanation": "Dùng be going to để diễn tả kế hoạch đã có từ trước."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Look at how high the water is in the pot—it ______ (boil) over in a second!",
+      "answer": "is going to boil",
+      "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên dấu hiệu hiện tại."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "\"Have you decided where to spend the holiday?\" — \"Yes, we ______ (visit) my grandparents in Can Tho.\"",
+      "answer": "are going to visit / 're going to visit",
+      "explanation": "Dùng be going to để diễn tả kế hoạch đã được quyết định trước."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "That small child is sitting too close to the side of the sofa; he ______ (fall) onto the floor!",
+      "answer": "is going to fall",
+      "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên tình huống hiện tại."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "\"Why are you packing your sleeping bag?\" — \"I ______ at Bach Ma National Park with my club.\"",
+      "options": [
+        "A. will sleep there",
+        "B. am going to sleep there",
+        "C. sleep there",
+        "D. was sleeping there"
+      ],
+      "answer": "B. am going to sleep there",
+      "explanation": "Dùng be going to để diễn tả kế hoạch đã có từ trước."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Look at the crack in that glass vase. If you pour hot water into it, it ______.",
+      "options": [
+        "A. is going to break",
+        "B. was breaking",
+        "C. breaks",
+        "D. has broken"
+      ],
+      "answer": "A. is going to break",
+      "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên dấu hiệu nhìn thấy."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Lan has already bought two notebooks and a new pen because she ______ writing in a diary every night.",
+      "options": [
+        "A. will start",
+        "B. starts",
+        "C. started",
+        "D. is going to start"
+      ],
+      "answer": "D. is going to start",
+      "explanation": "Dùng be going to để diễn tả dự định đã được chuẩn bị trước."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "\"Why did you (A) take out the machine?\" — \"I (B) will make (C) a fruit drink (D) for breakfast.\"",
+      "options": [
+        "A. take out the machine",
+        "B. will make",
+        "C. a fruit drink",
+        "D. for breakfast"
+      ],
+      "answer": "B. will make -> am going to make",
+      "explanation": "Dùng be going to vì việc làm đồ uống là kế hoạch đã có trước, thể hiện qua hành động lấy máy ra."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Look at that (A) small dog running (B) across the busy road—a motorbike (C) will hit (D) it!",
+      "options": [
+        "A. small dog running",
+        "B. across the busy road",
+        "C. will hit",
+        "D. it"
+      ],
+      "answer": "C. will hit -> is going to hit",
+      "explanation": "Dùng is going to hit để dự đoán dựa trên dấu hiệu rõ ràng ở hiện tại."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "A: \"Someone left the (A) garden tap running!\" B: \"I (B) am going to turn (C) it off (D) right now.\"",
+      "options": [
+        "A. garden tap running",
+        "B. am going to turn",
+        "C. it off",
+        "D. right now"
+      ],
+      "answer": "B. am going to turn -> 'll turn",
+      "explanation": "Dùng will để diễn tả quyết định được đưa ra ngay lúc nói."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "My brother (A) has joined a night class; he (B) will learn (C) Japanese (D) starting next month.",
+      "options": [
+        "A. has joined a night class",
+        "B. will learn",
+        "C. Japanese",
+        "D. starting next month"
+      ],
+      "answer": "B. will learn -> is going to learn",
+      "explanation": "Dùng be going to để diễn tả kế hoạch học đã được sắp xếp trước."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Look at the thermometer—it's 39 degrees already; today (A) will be (B) a very hot (C) afternoon (D) for everyone.",
+      "options": [
+        "A. will be",
+        "B. a very hot",
+        "C. afternoon",
+        "D. for everyone"
+      ],
+      "answer": "A. will be -> is going to be",
+      "explanation": "Dùng be going to để dự đoán dựa trên dấu hiệu hiện tại là nhiệt độ cao."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "\"I'm too tired to (A) walk to the station.\" — \"Stay here, I (B) am going to give (C) you a lift (D) on my bike.\"",
+      "options": [
+        "A. walk to the station",
+        "B. am going to give",
+        "C. you a lift",
+        "D. on my bike"
+      ],
+      "answer": "B. am going to give -> 'll give",
+      "explanation": "Dùng will để diễn tả lời đề nghị giúp đỡ được đưa ra ngay lúc nói."
+    }
+  ]
+}

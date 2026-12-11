@@ -1,0 +1,194 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Hoàn thành câu với 'even' và dạng so sánh hơn của 'small': This second-hand bike is ___ than the one we saw in the shop. (small)",
+  "answer": "even smaller",
+  "explanation": "'Even' đứng trước tính từ so sánh hơn để nhấn mạnh mức độ so sánh."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Chọn câu có nghĩa phù hợp: 'I'm going to buy that shirt ___ it costs a lot of money.'",
+  "options": [
+   "A. even",
+   "B. even if",
+   "C. even when",
+   "D. not even"
+  ],
+  "answer": "B. even if",
+  "explanation": "'Even if' có nghĩa là ngay cả khi, dùng để diễn tả một điều kiện không làm thay đổi quyết định."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "The new computer (A) works (B) even more faster (C) than the (D) old one.",
+  "options": [
+   "A. works",
+   "B. even more faster",
+   "C. than the",
+   "D. old one"
+  ],
+  "answer": "B. even more faster -> even faster",
+  "explanation": "Không dùng 'more' với tính từ so sánh hơn đã có đuôi '-er'."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (even / even though / even if): Everybody laughed at the story, _______ the old teacher.",
+  "answer": "even",
+  "explanation": "'Even' đứng trước danh từ để nhấn mạnh rằng cả người ít có khả năng nhất cũng tham gia."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (even / even though / even if): _______ it rains tomorrow, we will still go for a walk.",
+  "answer": "Even if",
+  "explanation": "'Even if' diễn tả một điều kiện giả định nhưng kết quả vẫn không thay đổi."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Hoàn thành câu với 'even' và dạng so sánh hơn của 'quiet': This new bus is _______ than the old one. (quiet)",
+  "answer": "even quieter",
+  "explanation": "'Even' đứng trước tính từ so sánh hơn 'quieter' để nhấn mạnh sự khác biệt."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (even / even though / even when): _______ he is very tired after work, he always reads to his daughter.",
+  "answer": "Even when",
+  "explanation": "'Even when' có nghĩa là ngay cả khi, diễn tả một tình huống lặp lại."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (even / not even / even though): She couldn't _______ remember where she had left her bag.",
+  "answer": "even",
+  "explanation": "'Even' đứng trước động từ chính để nhấn mạnh rằng cô ấy thậm chí không thể nhớ."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (even / even though / even if): _______ the steps were very short, everyone made the table without problems.",
+  "answer": "Even though",
+  "explanation": "'Even though' đứng trước một mệnh đề có chủ ngữ và động từ để diễn tả sự tương phản."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'He is so stubborn that he _______ says sorry when he makes a clear mistake.'",
+  "options": [
+   "A. never even",
+   "B. even never",
+   "C. not even",
+   "D. even not"
+  ],
+  "answer": "A. never even",
+  "explanation": "'Never even' có nghĩa là không bao giờ thậm chí làm một việc gì đó. Trật tự đúng là trạng từ tần suất đứng trước 'even'."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'We'll have to do this work tonight, _______ we have to stay awake until very late.'",
+  "options": [
+   "A. even",
+   "B. even if",
+   "C. even though",
+   "D. not even"
+  ],
+  "answer": "B. even if",
+  "explanation": "'Even if' diễn tả một điều kiện giả định: dù phải thức khuya, chúng tôi vẫn phải làm việc."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. She wears sunglasses even at home.",
+   "B. She wears even sunglasses at home.",
+   "C. Even she wears sunglasses at home.",
+   "D. She even wears sunglasses at home."
+  ],
+  "answer": "A. She wears sunglasses even at home.",
+  "explanation": "'Even' đứng trước cụm từ muốn nhấn mạnh. Câu A nhấn mạnh nơi cô ấy đeo kính."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "This light bag (A) is (B) even more lighter (C) than the big one (D) we bought.",
+  "options": [
+   "A. is",
+   "B. even more lighter",
+   "C. than the big one",
+   "D. we bought"
+  ],
+  "answer": "B. even more lighter -> even lighter",
+  "explanation": "Không dùng đồng thời 'more' và đuôi '-er' trong cấu trúc so sánh hơn."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I don't think (A) anyone in the group, (B) even not (C) the best student, knows (D) the right answer.",
+  "options": [
+   "A. anyone in the group",
+   "B. even not",
+   "C. the best student, knows",
+   "D. the right answer"
+  ],
+  "answer": "B. even not -> not even",
+  "explanation": "'Not even' là trật tự đúng, mang nghĩa thậm chí không."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "He (A) promised to (B) go to the school party (C) even though (D) it rains tomorrow.",
+  "options": [
+   "A. promised to",
+   "B. go to the school party",
+   "C. even though",
+   "D. it rains tomorrow"
+  ],
+  "answer": "C. even though -> even if",
+  "explanation": "'Even if' dùng cho điều kiện giả định trong tương lai. 'Even though' dùng cho sự thật."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The food (A) was not very good (B) that I (C) didn't even eat (D) half of my meal.",
+  "options": [
+   "A. was not very good",
+   "B. that I",
+   "C. didn't even eat",
+   "D. half of my meal"
+  ],
+  "answer": "B. that I -> so I",
+  "explanation": "Không dùng 'that' sau mệnh đề này. Dùng 'so' để nối nguyên nhân và kết quả."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "She (A) can't read, (B) and she (C) even refuses (D) to go to school.",
+  "options": [
+   "A. can't read",
+   "B. and she",
+   "C. even refuses",
+   "D. to go to school"
+  ],
+  "answer": "C. even refuses -> refuses even",
+  "explanation": "Trong cấu trúc này, 'even' đứng trước động từ chính để nhấn mạnh hành động."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "That new lamp (A) gives (B) even bright (C) light than the old one (D) in my room.",
+  "options": [
+   "A. gives",
+   "B. even bright",
+   "C. light than the old one",
+   "D. in my room"
+  ],
+  "answer": "B. even bright -> even brighter",
+  "explanation": "Trước 'than' cần dùng tính từ so sánh hơn 'brighter'."
+ }
+]

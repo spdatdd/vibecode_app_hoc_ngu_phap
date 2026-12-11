@@ -1,0 +1,167 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Did you manage to read ______ (all / all of) the book before dinner?",
+  "answer": "all of",
+  "explanation": "Dùng all of trước danh từ có từ hạn định the."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "______ (Some / Some of) the pictures we took on the trip looked very dark.",
+  "answer": "Some of",
+  "explanation": "Dùng Some of trước the và danh từ số nhiều."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "______ these old books can be given to the children at school.",
+  "options": [
+   "A. Many",
+   "B. Many of",
+   "C. Most",
+   "D. Few"
+  ],
+  "answer": "B. Many of",
+  "explanation": "Many of đứng trước these và danh từ số nhiều."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "______ students in this class come from small towns.",
+  "options": [
+   "A. A few of",
+   "B. A few",
+   "C. None of",
+   "D. Most of"
+  ],
+  "answer": "B. A few",
+  "explanation": "A few đứng trực tiếp trước danh từ số nhiều không có từ hạn định."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "(A) Most of birds fly south (B) during the cold months (C) to find warmer places and (D) food.",
+  "options": [
+   "A. Most of birds",
+   "B. during the cold months",
+   "C. to find warmer places",
+   "D. food"
+  ],
+  "answer": "A. Most of birds -> Most birds",
+  "explanation": "Most đứng trực tiếp trước danh từ số nhiều khi không có từ hạn định. Không dùng Most of birds."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "I bought a big cake, and my younger brother ate (A) half it before (B) I even had time to (C) put it in (D) the fridge.",
+  "options": [
+   "A. half it",
+   "B. I even had time",
+   "C. put it in",
+   "D. the fridge"
+  ],
+  "answer": "A. half it -> half of it",
+  "explanation": "Khi half đứng trước đại từ it, cần dùng cấu trúc half of it."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "We watched the first show, and ______ (most / most of) us thought it was very good.",
+  "answer": "most of",
+  "explanation": "Trước đại từ us dùng most of."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "______ (Some / Some of) these bananas are too soft, so let's eat them today.",
+  "answer": "Some of",
+  "explanation": "Some of đứng trước these và danh từ số nhiều."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "______ (Many / Many of) people come to this town in the spring.",
+  "answer": "Many",
+  "explanation": "Trước danh từ không có the/these dùng many."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "We bought twelve cakes, and the children ate ______ before lunch.",
+  "options": [
+   "A. all them",
+   "B. all of them",
+   "C. every of them",
+   "D. most them"
+  ],
+  "answer": "B. all of them",
+  "explanation": "All of them là cấu trúc đúng khi all đứng trước đại từ them."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "______ the money from the school event will go to help poor children.",
+  "options": [
+   "A. All",
+   "B. All of",
+   "C. Both A and B are correct",
+   "D. Every of"
+  ],
+  "answer": "C. Both A and B are correct",
+  "explanation": "Cả All the money và All of the money đều đúng."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "(A) Most of students at this school (B) go to school by bus or (C) bike every (D) morning.",
+  "options": [
+   "A. Most of students",
+   "B. go to school by bus or",
+   "C. bike every",
+   "D. morning"
+  ],
+  "answer": "A. Most of students -> Most students",
+  "explanation": "Không dùng of khi Most đứng trước danh từ số nhiều không có từ hạn định."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "We tried (A) some new foods, and (B) most of were (C) very good for (D) my taste.",
+  "options": [
+   "A. some new foods",
+   "B. most of",
+   "C. very good for",
+   "D. my taste"
+  ],
+  "answer": "B. most of -> most / most of them",
+  "explanation": "Most đứng một mình khi không có danh từ theo sau; nếu dùng of thì cần có them."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "(A) Half of towns in this area (B) have new (C) street lights (D) at night.",
+  "options": [
+   "A. Half of towns",
+   "B. have new",
+   "C. street lights",
+   "D. at night"
+  ],
+  "answer": "A. Half of towns -> Half of the towns",
+  "explanation": "Half of đứng trước danh từ số nhiều cần có từ hạn định như the."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "(A) Many these old houses (B) were built after (C) the big storm ten years (D) ago.",
+  "options": [
+   "A. Many these old houses",
+   "B. were built after",
+   "C. the big storm ten years",
+   "D. ago"
+  ],
+  "answer": "A. Many these old houses -> Many of these old houses",
+  "explanation": "Trước these cần of: Many of these."
+ }
+]

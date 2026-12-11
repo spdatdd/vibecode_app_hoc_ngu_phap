@@ -1,0 +1,161 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I bought a new bag yesterday, but ______ (a / the) zip broke this morning.",
+  "answer": "the",
+  "explanation": "Dùng the khi nhắc lại một vật đã được giới thiệu trước đó."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Excuse me, is there ______ (a / the) shop near this bus stop?",
+  "answer": "a",
+  "explanation": "Dùng a khi nhắc đến một địa điểm chưa được xác định cụ thể."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "My tooth hurts, so I'm going to ______ this afternoon.",
+  "options": [
+   "A. a dentist",
+   "B. the dentist",
+   "C. dentist",
+   "D. an dentist"
+  ],
+  "answer": "B. the dentist",
+  "explanation": "Dùng the dentist trong cách nói đi khám răng."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Fresh apples are selling for five dollars ______ kilo at the market.",
+  "options": [
+   "A. the",
+   "B. one",
+   "C. a",
+   "D. per a"
+  ],
+  "answer": "C. a",
+  "explanation": "Dùng a trong cách nói giá tiền trên mỗi đơn vị: a kilo."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "We rented a small house by a lake. ______ house didn't have hot water.",
+  "options": [
+   "A. a",
+   "B. the",
+   "C. an",
+   "D. -"
+  ],
+  "answer": "B. the",
+  "explanation": "Dùng the khi nhắc lại ngôi nhà đã được giới thiệu."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "My mother waters the plants on our balcony twice ______ (a / the) week.",
+  "answer": "a",
+  "explanation": "Dùng a trong cụm chỉ tần suất: twice a week."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "I got a small cat yesterday, and ______ (a / the) cat already loves sleeping beside me.",
+  "answer": "the",
+  "explanation": "Dùng the khi nhắc lại con mèo đã được giới thiệu ở vế trước."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Fresh apples cost only forty thousand ______ (a / the) kilo at this market.",
+  "answer": "a",
+  "explanation": "Dùng a trong cách nói giá tiền trên mỗi đơn vị."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "We ordered a cake and a salad, but ______ (a / the) salad never came.",
+  "answer": "the",
+  "explanation": "Dùng the vì salad đã được nhắc đến trước đó."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Please hand me ______ salt on the table next to the door.",
+  "options": [
+   "A. a",
+   "B. an",
+   "C. the",
+   "D. -"
+  ],
+  "answer": "C. the",
+  "explanation": "Dùng the khi người nói chỉ rõ phần muối ở một vị trí cụ thể."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "We found a nice café near the river. ______ café was full.",
+  "options": [
+   "A. a",
+   "B. the",
+   "C. an",
+   "D. -"
+  ],
+  "answer": "B. the",
+  "explanation": "Dùng the khi nhắc lại quán cà phê đã được giới thiệu."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "How fast were you driving? — About fifty miles ______ hour, officer.",
+  "options": [
+   "A. the",
+   "B. an",
+   "C. a",
+   "D. -"
+  ],
+  "answer": "B. an",
+  "explanation": "Dùng an trong cụm chỉ tốc độ: miles an hour."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Yesterday I saw (A) a bird flying (B) over the trees, (C) and a bird landed (D) on a tall house.",
+  "options": [
+   "A. a bird flying",
+   "B. over the trees",
+   "C. and a bird landed",
+   "D. on a tall house"
+  ],
+  "answer": "C. and a bird landed -> and the bird landed",
+  "explanation": "Dùng the khi nhắc lại con chim đã được giới thiệu ở vế trước."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "These fresh (A) apples are on sale (B) for five dollars (C) the kilo (D) until Sunday.",
+  "options": [
+   "A. apples are on sale",
+   "B. for five dollars",
+   "C. the kilo",
+   "D. until Sunday"
+  ],
+  "answer": "C. the kilo -> a kilo",
+  "explanation": "Dùng a trong cách nói giá tiền trên mỗi đơn vị: a kilo."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Look at (A) a picture! There is (B) a big dog (C) sitting near (D) the door.",
+  "options": [
+   "A. a picture",
+   "B. a big dog",
+   "C. sitting near",
+   "D. the door"
+  ],
+  "answer": "A. a picture -> the picture",
+  "explanation": "Dùng the khi chỉ vào một bức tranh cụ thể mà người nghe có thể nhận ra."
+ }
+]

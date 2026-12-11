@@ -1,0 +1,148 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Do you think you _____ (can/could) check these numbers before 12 o'clock?",
+  "answer": "could",
+  "explanation": "Could dùng để đưa ra lời nhờ vả lịch sự hơn can."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "_____ you like a piece of lemon cake with your tea?",
+  "answer": "Would",
+  "explanation": "Would you like ...? dùng để mời hoặc đề nghị một cách lịch sự."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Which sentence is the most polite way to ask someone to come to your party?",
+  "options": [
+   "A. Do you like to come to my party?",
+   "B. Would you like to come to my party?",
+   "C. Do you think you can come to my party?",
+   "D. Are you liking to come to my party?"
+  ],
+  "answer": "B. Would you like to come to my party?",
+  "explanation": "Would you like to ...? là cách mời ai đó lịch sự."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Do you think (A) you can (B) send me the new (C) plan by email (D)?",
+  "options": [
+   "A. Do you think",
+   "B. you can",
+   "C. send me the new",
+   "D. plan by email"
+  ],
+  "answer": "B. you can -> you could",
+  "explanation": "Could làm cho lời nhờ vả lịch sự hơn can."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "________ (I / get) you a glass of cold tea while you wait?",
+  "answer": "Can I get",
+  "explanation": "Can I get ...? dùng để đề nghị lấy hoặc mang thứ gì cho ai."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Do you mind ________ (if / I / borrow) your pen for a few minutes?",
+  "answer": "if I borrow",
+  "explanation": "Do you mind if + chủ ngữ + động từ hiện tại đơn? dùng để xin phép."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Excuse me, ________ (I / try) on this jacket in a medium size?",
+  "answer": "can I try",
+  "explanation": "Can I ...? dùng để xin phép một cách lịch sự."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "\"Could you pass me the salt, please?\" — \"Yes, ________ (course). Here you are.\"",
+  "answer": "of course",
+  "explanation": "Of course là cách đồng ý lịch sự với lời nhờ vả."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "________ you possibly lend me your charger until my phone is ready?",
+  "options": [
+   "A. May",
+   "B. Could",
+   "C. Shall",
+   "D. Must"
+  ],
+  "answer": "B. Could",
+  "explanation": "Could you possibly ...? là cách nhờ vả rất lịch sự."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "At the restaurant: '________ you like still or sparkling water with your meal?'",
+  "options": [
+   "A. Do",
+   "B. Will",
+   "C. Would",
+   "D. Can"
+  ],
+  "answer": "C. Would",
+  "explanation": "Would you like ...? dùng để hỏi khách muốn dùng món gì."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "May you (A) turn down (B) the sound on your speaker (C) a little, please (D)?",
+  "options": [
+   "A. May you",
+   "B. turn down",
+   "C. the sound on your speaker",
+   "D. a little, please"
+  ],
+  "answer": "A. May you -> Could you",
+  "explanation": "Could you ...? là cách nhờ vả lịch sự; May you không dùng theo cách này."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Do you (A) like to come (B) to my sister's art show (C) this Saturday afternoon (D)?",
+  "options": [
+   "A. Do you",
+   "B. like to come",
+   "C. to my sister's art show",
+   "D. this Saturday afternoon"
+  ],
+  "answer": "B. like to come -> Would you like to come",
+  "explanation": "Would you like to come ...? dùng để mời ai đó."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Do you think (A) you could (B) to send me (C) the bill before 5 p.m. (D)?",
+  "options": [
+   "A. Do you think",
+   "B. you could",
+   "C. to send me",
+   "D. the bill before 5 p.m."
+  ],
+  "answer": "C. to send me -> send me",
+  "explanation": "Sau could dùng động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I'd (A) love joining (B) your sports club (C) next year if there is space (D).",
+  "options": [
+   "A. I'd",
+   "B. love joining",
+   "C. your sports club",
+   "D. next year if there is space"
+  ],
+  "answer": "B. love joining -> love to join",
+  "explanation": "Love + to V dùng để diễn tả mong muốn làm điều gì."
+ }
+]

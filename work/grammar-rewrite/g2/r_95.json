@@ -1,0 +1,272 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My uncle's farm, _______ is near a quiet river, was built in 1920.",
+  "answer": "which",
+  "explanation": "Which dùng trong mệnh đề quan hệ không xác định để thay thế cho vật hoặc sự vật. Có dấu phẩy."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Mr. Brown, _______ garden won first place in the town show, gave us some small tomato plants.",
+  "answer": "whose",
+  "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ garden."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The new bus line, _______ started last month, has made the roads less busy.",
+  "options": [
+   "A. that",
+   "B. which",
+   "C. what",
+   "D. (lược bỏ)"
+  ],
+  "answer": "B. which",
+  "explanation": "Trong mệnh đề quan hệ không xác định có dấu phẩy, dùng which thay cho vật. Không dùng that."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Mrs. Green, _______ we asked to speak at our school, sent her notes early.",
+  "options": [
+   "A. that",
+   "B. which",
+   "C. whom",
+   "D. (lược bỏ)"
+  ],
+  "answer": "C. whom",
+  "explanation": "Whom thay thế cho người và làm tân ngữ trong mệnh đề quan hệ không xác định. Không dùng that hoặc lược bỏ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Which sentence has the correct commas?",
+  "options": [
+   "A. My mother, who likes cooking, makes bread every Sunday.",
+   "B. My mother who likes cooking makes bread every Sunday.",
+   "C. My mother, that likes cooking, makes bread every Sunday.",
+   "D. My mother, likes cooking, makes bread every Sunday."
+  ],
+  "answer": "A. My mother, who likes cooking, makes bread every Sunday.",
+  "explanation": "Mệnh đề quan hệ không xác định được đặt giữa hai dấu phẩy. Dùng who thay cho người, không dùng that."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The old bridge, _______ was blue, can be seen from our house.",
+  "options": [
+   "A. who",
+   "B. that",
+   "C. which",
+   "D. where"
+  ],
+  "answer": "C. which",
+  "explanation": "Which thay thế cho vật trong mệnh đề quan hệ không xác định có dấu phẩy."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Our friends' dog, (A) that often meets everyone (B) at the door, (C) is sleeping (D) outside.",
+  "options": [
+   "A. that",
+   "B. at the door",
+   "C. is sleeping",
+   "D. outside"
+  ],
+  "answer": "A. that -> which",
+  "explanation": "Trong mệnh đề quan hệ không xác định có dấu phẩy, dùng which thay cho vật, không dùng that."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "My friend gave me (A) her phone, (B) I used to take (C) a photo of my family (D) in front of the school.",
+  "options": [
+   "A. her phone,",
+   "B. I used to take",
+   "C. a photo of my family",
+   "D. in front of the school"
+  ],
+  "answer": "B. I used to take -> which I used to take",
+  "explanation": "Cần đại từ quan hệ which để nối hai mệnh đề."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "We visited (A) the old lake, (B) which my aunt (C) has a small house (D) near it.",
+  "options": [
+   "A. the old lake,",
+   "B. which",
+   "C. has a small house",
+   "D. near it"
+  ],
+  "answer": "B. which -> where",
+  "explanation": "Where thay thế cho nơi chốn trong mệnh đề quan hệ không xác định."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "My aunt's shop, _______ has been open since 1985, sells good bread.",
+  "answer": "which",
+  "explanation": "Which thay thế cho shop trong mệnh đề quan hệ không xác định có dấu phẩy."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "We spent a long weekend in Kyoto, _______ the flowers were very beautiful.",
+  "answer": "where",
+  "explanation": "Where thay thế cho địa điểm Kyoto trong mệnh đề quan hệ không xác định."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Dr. Lee, _______ work is about sea animals, gave a talk at our school.",
+  "answer": "whose",
+  "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ work."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "The old clock, _______ was fixed last spring, rings every hour.",
+  "answer": "which",
+  "explanation": "Which thay thế cho vật trong mệnh đề quan hệ không xác định."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Ms. Green, _______ we chose to help us with money, checked all the tax papers.",
+  "answer": "whom",
+  "explanation": "Whom thay thế cho người và làm tân ngữ trong mệnh đề quan hệ không xác định."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Our new car, _______ we bought in April, does not need much care.",
+  "options": [
+   "A. that",
+   "B. which",
+   "C. what",
+   "D. where"
+  ],
+  "answer": "B. which",
+  "explanation": "Which thay thế cho car trong mệnh đề quan hệ không xác định có dấu phẩy."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Mr. Brown, _______ I spoke to at the party, showed us around his house.",
+  "options": [
+   "A. that",
+   "B. which",
+   "C. whom",
+   "D. what"
+  ],
+  "answer": "C. whom",
+  "explanation": "Whom thay thế cho người và làm tân ngữ trong mệnh đề quan hệ không xác định."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Choose the sentence with correct commas and the right word.",
+  "options": [
+   "A. My sister who lives in London is a good cook.",
+   "B. My sister, that lives in London, is a good cook.",
+   "C. My sister, who lives in London, is a good cook.",
+   "D. My sister, lives in London, is a good cook."
+  ],
+  "answer": "C. My sister, who lives in London, is a good cook.",
+  "explanation": "Mệnh đề không xác định đặt giữa dấu phẩy và dùng who."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "They moved to Galway, _______ they opened a small bookshop.",
+  "options": [
+   "A. which",
+   "B. that",
+   "C. where",
+   "D. what"
+  ],
+  "answer": "C. where",
+  "explanation": "Where thay thế cho địa điểm Galway trong mệnh đề quan hệ không xác định."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The old hall, _______ roof was made by a well-known man, opened again today.",
+  "options": [
+   "A. who",
+   "B. which",
+   "C. whose",
+   "D. that"
+  ],
+  "answer": "C. whose",
+  "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ roof."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Anna, _______ has been learning Japanese for three years, read the menu for us.",
+  "options": [
+   "A. that",
+   "B. who",
+   "C. whom",
+   "D. which"
+  ],
+  "answer": "B. who",
+  "explanation": "Who thay thế cho người và làm chủ ngữ trong mệnh đề quan hệ không xác định."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Mr. Brown, (A) that left (B) his job in June, (C) still helps (D) young people.",
+  "options": [
+   "A. that left",
+   "B. his job in June",
+   "C. still helps",
+   "D. young people"
+  ],
+  "answer": "A. that left -> who left",
+  "explanation": "Trong mệnh đề quan hệ không xác định có dấu phẩy, dùng who thay cho người, không dùng that."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "This old tree, (A) who has stood (B) in the park (C) for many years, (D) gives us cool shade.",
+  "options": [
+   "A. who has stood",
+   "B. in the park",
+   "C. for many years",
+   "D. gives us cool shade"
+  ],
+  "answer": "A. who has stood -> which has stood",
+  "explanation": "Which thay thế cho vật hoặc cây cối trong mệnh đề quan hệ không xác định, không dùng who."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "My aunt, (A) whom works (B) at the town library, (C) helped me find (D) some old books.",
+  "options": [
+   "A. whom works",
+   "B. at the town library",
+   "C. helped me find",
+   "D. some old books"
+  ],
+  "answer": "A. whom works -> who works",
+  "explanation": "Who làm chủ ngữ nên dùng who, không dùng whom."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The meeting (A) took place in Geneva, (B) that people (C) from forty countries (D) went to.",
+  "options": [
+   "A. took place in Geneva",
+   "B. that people",
+   "C. from forty countries",
+   "D. went to"
+  ],
+  "answer": "B. that people -> which people",
+  "explanation": "Trong mệnh đề quan hệ không xác định có dấu phẩy, dùng which thay cho that."
+ }
+]

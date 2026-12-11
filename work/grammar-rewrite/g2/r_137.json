@@ -1,0 +1,212 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Our plane is ready to take ___ at 6.30 a.m.",
+  "answer": "off",
+  "explanation": "Take off: máy bay cất cánh."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Those boxes are in the way. Please ___.",
+  "options": [
+   "A. put away them",
+   "B. put them away",
+   "C. away put them",
+   "D. them put away"
+  ],
+  "answer": "B. put them away",
+  "explanation": "Với đại từ tân ngữ, put away phải đặt đại từ ở giữa: put them away."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "The deer saw the people and quickly ___ them.",
+  "options": [
+   "A. looked up at",
+   "B. ran away from",
+   "C. looked forward to",
+   "D. got on with"
+  ],
+  "answer": "B. ran away from",
+  "explanation": "Run away from: chạy trốn khỏi ai hoặc vật gì."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Learning the violin was hard at first, but I did not want to ___.",
+  "options": [
+   "A. drive off",
+   "B. give up",
+   "C. come back",
+   "D. look up"
+  ],
+  "answer": "B. give up",
+  "explanation": "Give up: từ bỏ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "If you aren't (A) using the desk light, (B) please switch off it (C) to save (D) power.",
+  "options": [
+   "A. using the desk light",
+   "B. please switch off it",
+   "C. to save",
+   "D. power"
+  ],
+  "answer": "B. please switch off it -> please switch it off",
+  "explanation": "Với đại từ tân ngữ, switch off phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "We are (A) looking forward (B) to hear (C) from you about (D) the new plan.",
+  "options": [
+   "A. looking forward",
+   "B. to hear",
+   "C. from you about",
+   "D. the new plan"
+  ],
+  "answer": "B. to hear -> to hearing",
+  "explanation": "Look forward to + V-ing; to ở đây là giới từ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Here is (A) the form; (B) make sure you (C) fill in it (D) with a black pen.",
+  "options": [
+   "A. the form",
+   "B. make sure you",
+   "C. fill in it",
+   "D. with a black pen"
+  ],
+  "answer": "C. fill in it -> fill it in",
+  "explanation": "Với đại từ tân ngữ, fill in phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "My shoes are dirty, so I'll take ___ off at the front door.",
+  "answer": "them",
+  "explanation": "Take something off: cởi hoặc tháo thứ gì ra."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "The people stopped in the open space and looked ___ at the high mountains.",
+  "answer": "up",
+  "explanation": "Look up: ngước nhìn lên."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "If you don't know what that word means, you can look ___ up in a book.",
+  "answer": "it",
+  "explanation": "Look something up: tra cứu thông tin về thứ gì."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Which sentence has the INCORRECT word order?",
+  "options": [
+   "A. She put on her coat.",
+   "B. She put her coat on.",
+   "C. She put it on.",
+   "D. She put on it."
+  ],
+  "answer": "D. She put on it.",
+  "explanation": "Khi tân ngữ là đại từ, phải đặt giữa động từ và tiểu từ: put it on."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "How did the man manage to ___ taking money for so many months?",
+  "options": [
+   "A. get away with",
+   "B. keep up with",
+   "C. look up at",
+   "D. look forward to"
+  ],
+  "answer": "A. get away with",
+  "explanation": "Get away with something: làm việc sai mà không bị phạt."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The people next door play music too loudly. I'll ask them to ___.",
+  "options": [
+   "A. turn down it",
+   "B. turn it down",
+   "C. down turn it",
+   "D. turn down them"
+  ],
+  "answer": "B. turn it down",
+  "explanation": "Turn something down: giảm âm lượng; đại từ đặt ở giữa."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Don't throw (A) away those glass bottles; (B) we can wash out them (C) and use them again (D) for juice.",
+  "options": [
+   "A. away those glass bottles",
+   "B. we can wash out them",
+   "C. and use them again",
+   "D. for juice"
+  ],
+  "answer": "B. we can wash out them -> we can wash them out",
+  "explanation": "Với đại từ tân ngữ, wash out phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Although the grammar rules (A) seemed hard at first, (B) I kept on practise (C) until I learned (D) every rule.",
+  "options": [
+   "A. seemed hard at first",
+   "B. I kept on practise",
+   "C. until I learned",
+   "D. every rule"
+  ],
+  "answer": "B. I kept on practise -> I kept on practising",
+  "explanation": "Keep on + V-ing: tiếp tục làm việc gì."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I wrote down (A) his phone number (B) on a small piece of paper, (C) and now I can't find out it (D) anywhere.",
+  "options": [
+   "A. his phone number",
+   "B. on a small piece of paper",
+   "C. and now I can't find out it",
+   "D. anywhere"
+  ],
+  "answer": "C. and now I can't find out it -> and now I can't find it",
+  "explanation": "Find out nghĩa là tìm ra thông tin; find something dùng khi tìm một đồ vật."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "She is (A) very happy (B) and looking forward (C) to meet (D) her friend at the airport.",
+  "options": [
+   "A. very happy",
+   "B. and looking forward",
+   "C. to meet",
+   "D. her friend at the airport"
+  ],
+  "answer": "C. to meet -> to meeting",
+  "explanation": "Look forward to + V-ing: sau to dùng dạng V-ing (meeting)."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "When the teacher (A) started speaking faster, (B) some students (C) couldn't keep up to (D) what she said.",
+  "options": [
+   "A. started speaking faster",
+   "B. some students",
+   "C. couldn't keep up to",
+   "D. what she said"
+  ],
+  "answer": "C. couldn't keep up to -> couldn't keep up with",
+  "explanation": "Keep up with: theo kịp ai hoặc điều gì."
+ }
+]

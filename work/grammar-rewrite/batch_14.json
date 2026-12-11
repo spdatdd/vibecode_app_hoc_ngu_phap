@@ -1,0 +1,4777 @@
+[
+  {
+    "book": "grammar_3",
+    "unit_number": 23,
+    "title": "Forming passive sentences: objects, complements and multi-word verbs",
+    "focus": "Cách chuyển sang câu bị động với động từ có hai tân ngữ, động từ kèm bổ ngữ tân ngữ, động từ theo sau bởi nguyên mẫu không 'to', và các cụm động từ nhiều từ (multi-word verbs). | Các động từ có hai tân ngữ như '`give`', '`award`', '`offer`', '`teach`' có thể tạo thành hai câu bị động (lấy tân ngữ gián tiếp chỉ người hoặc tân ngữ trực tiếp chỉ vật làm chủ ngữ). Riêng nhóm động từ tường thuật như '`explain`', '`announce`', '`describe`', '`suggest`' chỉ có một dạng bị động với tân ngữ trực tiếp làm chủ ngữ và dùng '`to` + người' (không nói '`I was explained...`'). => 2 dạng: IO + be + V3 + DO / DO + be + V3 + to/for + IO | Nhóm explain/suggest: DO + be + V3 + to + IO | Động từ theo sau bởi '`object + complement`' (như '`elect`', '`appoint`', '`call`', '`name`', '`declare`') chỉ có một dạng bị động: tân ngữ lên làm chủ ngữ, còn bổ ngữ giữ nguyên vị trí sau động từ bị động. => S + be + V3/ed ",
+    "other_questions_in_unit": [
+      "While the parents were away, the twins were well _______ (look) after by their grandmother.",
+      "After three rounds of voting, Clara _______ captain of the university rowing team.",
+      "The young pianist (A) was made (B) practice scales (C) for two hours (D) every afternoon.",
+      "Every candidate was made __________ (wait) in the lobby until their name was called.",
+      "A generous scholarship was __________ (award) to the top physics graduate this year.",
+      "The junior reporters were __________ rewrite their drafts three times before publication.",
+      "Important safety issues were __________ during the afternoon briefing.",
+      "The guests (A) were demonstrated (B) the traditional tea ceremony (C) by a master from (D) Uji."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The interns were made _______ (rewrite) the entire survey after the data got corrupted.",
+        "answer": "to rewrite",
+        "explanation": "Động từ 'make + O + V(bare)' ở câu chủ động phải chuyển thành 'be made + to-V' ở câu bị động.",
+        "out_of_scope": [
+          "interns",
+          "survey",
+          "corrupted"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The revised timetable was _______ (announce) to the parents via an email newsletter.",
+        "answer": "announced",
+        "explanation": "'Announce' chỉ có một dạng bị động lấy tân ngữ trực tiếp ('the revised timetable') làm chủ ngữ và dùng 'to + người'.",
+        "out_of_scope": [
+          "announce",
+          "announced"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically CORRECT?",
+        "options": [
+          "A. We were explained the new tax rules by the accountant.",
+          "B. The new tax rules were explained to us by the accountant.",
+          "C. We were suggested a shorter route by the guide.",
+          "D. The guide was described us the mountain trail."
+        ],
+        "answer": "B. The new tax rules were explained to us by the accountant.",
+        "explanation": "Các động từ như 'explain', 'suggest', 'describe' không lấy tân ngữ gián tiếp chỉ người làm chủ ngữ câu bị động; phải dùng tân ngữ trực tiếp làm chủ ngữ và thêm 'to + người'.",
+        "out_of_scope": [
+          "guide",
+          "described"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Which multi-word verb sentence CANNOT be made passive?",
+        "options": [
+          "A. The campfire was put out before midnight.",
+          "B. The old software is being phased out.",
+          "C. Her father is taken after by her.",
+          "D. The experiment was carried out successfully."
+        ],
+        "answer": "C. Her father is taken after by her.",
+        "explanation": "Cụm động từ 'take after' (giống ai) không có dạng bị động.",
+        "out_of_scope": [
+          "passive",
+          "campfire",
+          "midnight"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The security guard was heard _______ the main entrance at exactly ten o'clock.",
+        "options": [
+          "A. lock",
+          "B. to lock",
+          "C. locked",
+          "D. to locking"
+        ],
+        "answer": "B. to lock",
+        "explanation": "Động từ tri giác 'hear + O + V(bare)' khi chuyển sang bị động phải dùng 'to-infinitive' ('to lock').",
+        "out_of_scope": [
+          "guard",
+          "exactly"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The visiting students (A) were described (B) the history of the castle (C) by a local (D) historian.",
+        "options": [
+          "A. The visiting students",
+          "B. were described",
+          "C. the history of the castle",
+          "D. by a local"
+        ],
+        "answer": "B. were described -> (sửa câu thành: The history of the castle was described to the visiting students)",
+        "explanation": "Động từ 'describe' không thể lấy người ('The visiting students') làm chủ ngữ câu bị động; phải đưa 'The history of the castle' lên làm chủ ngữ và thêm 'to'.",
+        "out_of_scope": [
+          "described",
+          "historian"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Unexpected technical difficulties (A) were come up against (B) during the (C) live broadcast (D) last night.",
+        "options": [
+          "A. Unexpected technical difficulties",
+          "B. were come up against",
+          "C. during the",
+          "D. last night"
+        ],
+        "answer": "B. were come up against -> (dùng chủ động: They came up against unexpected technical difficulties)",
+        "explanation": "Cụm động từ 'come up against' không có dạng bị động.",
+        "out_of_scope": [
+          "technical"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The safety guidelines were __________ (explain) to the new lab assistants by the senior researcher.",
+        "answer": "explained",
+        "explanation": "Động từ như 'explain', 'suggest', 'describe' chỉ có thể chuyển sang bị động bằng cách lấy tân ngữ trực tiếp làm chủ ngữ và giữ giới từ 'to' trước tân ngữ gián tiếp.",
+        "out_of_scope": [
+          "senior"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "After months of training, Mei was __________ (appoint) head of the pediatric nursing unit.",
+        "answer": "appointed",
+        "explanation": "Động từ như 'appoint', 'elect', 'declare', 'name' khi chuyển sang bị động đi trực tiếp với bổ ngữ danh từ ('head of...').",
+        "out_of_scope": [
+          "pediatric",
+          "unit"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The abandoned lighthouse has been __________ (take) over by a marine conservation charity.",
+        "answer": "taken",
+        "explanation": "Cụm động từ ngoại động 'take over' có thể chuyển sang bị động bình thường và giữ nguyên tiểu từ 'over' đi liền sau động từ.",
+        "out_of_scope": [
+          "abandoned",
+          "lighthouse",
+          "marine",
+          "charity"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The eyewitness was seen __________ (leave) the convenience store minutes before the alarm rang.",
+        "answer": "to leave / leaving",
+        "explanation": "Sau động từ tri giác 'see' ở thể bị động, có thể dùng 'to-infinitive' ('to leave') hoặc V-ing ('leaving').",
+        "out_of_scope": [
+          "eyewitness"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The outdated accounting software will be __________ (phase) out at the end of this quarter.",
+        "answer": "phased",
+        "explanation": "Cụm động từ 'phase out' (loại bỏ dần) chuyển sang bị động giữ nguyên giới từ/tiểu từ 'out'.",
+        "out_of_scope": [
+          "outdated"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. The volunteers were given warm jackets before the night patrol.",
+          "B. The complex itinerary was described to the travelers in detail.",
+          "C. We were suggested a scenic route through the pine valley.",
+          "D. A modest stipend was offered to each summer intern."
+        ],
+        "answer": "C. We were suggested a scenic route through the pine valley.",
+        "explanation": "Động từ 'suggest' không thể lấy tân ngữ chỉ người làm chủ ngữ câu bị động; phải nói 'A scenic route was suggested to us'.",
+        "out_of_scope": [
+          "patrol",
+          "itinerary",
+          "described",
+          "travelers",
+          "pine",
+          "stipend",
+          "intern"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The hikers were helped __________ the swollen river by a team of local rangers.",
+        "options": [
+          "A. cross",
+          "B. to cross",
+          "C. crossed",
+          "D. be crossing"
+        ],
+        "answer": "B. to cross",
+        "explanation": "Khi chuyển 'help sb (to) do sth' sang bị động, bắt buộc phải giữ 'to': 'be helped to cross'.",
+        "out_of_scope": [
+          "hikers",
+          "swollen",
+          "rangers"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which multi-word verb sentence CANNOT be changed into the passive voice?",
+        "options": [
+          "A. Someone broke into the jewelry shop at dawn.",
+          "B. The committee put off the vote until next Tuesday.",
+          "C. Everyone in the office looks up to Dr. Quang.",
+          "D. The new apprentice takes after his grandfather."
+        ],
+        "answer": "D. The new apprentice takes after his grandfather.",
+        "explanation": "Một số cụm động từ không tách rời như 'take after', 'come up against', 'brush up on' không dùng ở thể bị động.",
+        "out_of_scope": [
+          "passive",
+          "apprentice"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The ancient temple __________ a UNESCO heritage site in 1998.",
+        "options": [
+          "A. was declared to be",
+          "B. was declared",
+          "C. declared as",
+          "D. was declaring"
+        ],
+        "answer": "B. was declared",
+        "explanation": "Bổ ngữ tân ngữ sau 'be declared' đi trực tiếp theo sau động từ bị động mà không cần 'to be'.",
+        "out_of_scope": [
+          "ancient",
+          "unesco",
+          "heritage",
+          "declared",
+          "declaring"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The delivery driver (A) was let (B) park his van (C) inside the courtyard (D) for ten minutes.",
+        "options": [
+          "A. was let",
+          "B. park his van",
+          "C. inside the courtyard",
+          "D. for ten minutes"
+        ],
+        "answer": "A. was let -> was allowed to",
+        "explanation": "Động từ 'let' hầu như không dùng ở thể bị động; phải thay bằng 'be allowed to' ('was allowed to park').",
+        "out_of_scope": [
+          "courtyard"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "A slight tremor (A) was felt (B) shake the windows (C) of the apartment building (D) around midnight.",
+        "options": [
+          "A. was felt",
+          "B. shake",
+          "C. of the apartment building",
+          "D. around midnight"
+        ],
+        "answer": "B. shake -> to shake / shaking",
+        "explanation": "Sau động từ tri giác ở thể bị động ('was felt'), phải dùng 'to-infinitive' ('to shake') hoặc V-ing ('shaking'), không dùng V(bare).",
+        "out_of_scope": [
+          "tremor",
+          "midnight"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "My conversational French (A) needs to be brushed up on (B) before I attend (C) the conference in (D) Lyon.",
+        "options": [
+          "A. needs to",
+          "B. be brushed up on",
+          "C. before I attend",
+          "D. Lyon"
+        ],
+        "answer": "B. be brushed up on -> (dùng chủ động: I need to brush up on my conversational French)",
+        "explanation": "Cụm động từ 'brush up on' không dùng ở thể bị động.",
+        "out_of_scope": [
+          "conversational"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The new interns (A) were explained (B) the filing system (C) on their very first (D) morning.",
+        "options": [
+          "A. were explained",
+          "B. the filing system",
+          "C. on their very first",
+          "D. morning"
+        ],
+        "answer": "A. were explained -> (sửa thành: The filing system was explained to the new interns)",
+        "explanation": "'Explain' không có dạng bị động với tân ngữ chỉ người làm chủ ngữ.",
+        "out_of_scope": [
+          "interns"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The elderly passenger (A) was helped (B) carry her heavy suitcase (C) up the steep station (D) stairs.",
+        "options": [
+          "A. was helped",
+          "B. carry her heavy suitcase",
+          "C. up the steep station",
+          "D. stairs"
+        ],
+        "answer": "B. carry her heavy suitcase -> to carry her heavy suitcase",
+        "explanation": "Ở thể bị động của 'help', phải giữ 'to' trước động từ nguyên mẫu ('was helped to carry').",
+        "out_of_scope": [
+          "steep"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The leaking roof (A) has been fixed (B) by the maintenance crew, and the damaged tiles (C) were thrown (D) yesterday.",
+        "options": [
+          "A. has been fixed",
+          "B. by the maintenance crew",
+          "C. were thrown",
+          "D. yesterday"
+        ],
+        "answer": "C. were thrown -> were thrown away / out",
+        "explanation": "Cụm động từ 'throw away' (vứt bỏ) khi chuyển sang bị động phải giữ nguyên tiểu từ 'away' ('were thrown away').",
+        "out_of_scope": [
+          "maintenance"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 24,
+    "title": "Forming passive sentences: verb + -ing or to-infinitive",
+    "focus": "Cách chuyển sang thể bị động đối với các cấu trúc động từ đi kèm danh động từ (-ing) hoặc động từ nguyên mẫu có 'to' (to-infinitive), cùng các nhóm động từ ngoại lệ không có dạng bị động. | Mẫu chủ động '`verb + object + -ing`' (với các động từ như '`see`', '`hear`', '`catch`', '`find`', '`keep`') khi chuyển sang bị động sẽ trở thành '`be + V3/ed + -ing`'. => Chủ động: V + O + V-ing → Bị động: S + be + V3/ed + V-ing | Một số động từ đi với '`-ing`' (như '`love`', '`enjoy`', '`avoid`', '`deny`', '`resent`') có thể dùng dạng bị động '`being + V3/ed`'. Tuy nhiên, nhóm động từ đi với '`noun phrase + -ing`' (như '`dread`', '`dislike`', '`mind`', '`recall`') thường không có dạng bị động. => S + love/enjoy/avoid/deny + being + V3/ed | Mẫu chủ động '`verb + object + to-infinitive`' (với '`advise`', '`allow`', '`expect`', '`teach`', '`order`') chuyển sang bị động thành '`be + V3/ed + to-infinitiv",
+    "other_questions_in_unit": [
+      "New safety regulations are expected _______ (introduce) before the summer holidays.",
+      "Which sentence has the SAME meaning as 'Heavy trucks tend to damage narrow rural roads'?",
+      "The suspect (A) avoided (B) to be photographed (C) by covering his face (D) with a jacket.",
+      "The toddler was found __________ peacefully under the dining table.",
+      "The old wooden ferry is unlikely __________ again after the new bridge opens.",
+      "Employees (A) are not (B) wished to use (C) personal USB drives on (D) company computers.",
+      "The famous novelist (A) always avoids (B) to be interviewed (C) on live television (D) shows.",
+      "The noisy fans (A) were kept (B) to wait (C) outside the stadium gate (D) until security cleared the entrance."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Nobody enjoys _______ (interrupt) while trying to explain a complicated idea.",
+        "answer": "being interrupted",
+        "explanation": "Sau 'enjoy' có thể dùng dạng bị động 'being + V3/ed' ('being interrupted').",
+        "out_of_scope": [
+          "interrupt",
+          "interrupted"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The stray cat was found _______ (sleep) inside a cardboard box behind the bakery.",
+        "answer": "sleeping",
+        "explanation": "Mẫu 'find + O + V-ing' chuyển sang bị động thành 'be found + V-ing'.",
+        "out_of_scope": [
+          "cardboard"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. Students are encouraged to join at least one club.",
+          "B. He was wanted to lead the research project.",
+          "C. The thief was seen climbing over the garden wall.",
+          "D. She resented being treated like a beginner."
+        ],
+        "answer": "B. He was wanted to lead the research project.",
+        "explanation": "Động từ 'want' (cũng như 'like', 'wish', 'prefer', 'hate') theo sau bởi 'O + to-V' không có dạng bị động.",
+        "out_of_scope": [
+          "resented"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The hikers were kept _______ at the checkpoint for nearly an hour due to fog.",
+        "options": [
+          "A. wait",
+          "B. to wait",
+          "C. waiting",
+          "D. waited"
+        ],
+        "answer": "C. waiting",
+        "explanation": "Mẫu 'keep + O + V-ing' chuyển sang bị động thành 'be kept + V-ing' ('were kept waiting').",
+        "out_of_scope": [
+          "hikers",
+          "checkpoint"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The committee agreed _______ by an independent auditor next month.",
+        "options": [
+          "A. to review",
+          "B. to be reviewed",
+          "C. being reviewed",
+          "D. reviewed"
+        ],
+        "answer": "B. to be reviewed",
+        "explanation": "Sau 'agree' dùng 'to-infinitive'; mang nghĩa bị động (được kiểm toán viên đánh giá) nên dùng 'to be reviewed'.",
+        "out_of_scope": [
+          "auditor"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Visitors (A) are not (B) liked to take (C) flash photographs inside (D) the gallery.",
+        "options": [
+          "A. Visitors",
+          "B. liked",
+          "C. flash photographs",
+          "D. the gallery"
+        ],
+        "answer": "B. liked -> allowed / permitted",
+        "explanation": "Nhóm động từ chỉ sự yêu thích như 'like' + 'O + to-V' không có dạng bị động ('are not liked to...'); có thể thay bằng 'are not allowed to...'.",
+        "out_of_scope": [
+          "visitors"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The children (A) were heard (B) to laughing loudly (C) in the backyard (D) after dinner.",
+        "options": [
+          "A. The children",
+          "B. to laughing",
+          "C. in the backyard",
+          "D. after dinner"
+        ],
+        "answer": "B. to laughing -> laughing / to laugh",
+        "explanation": "Không dùng 'to + V-ing' sau 'were heard'; dùng 'were heard laughing' (đang cười) hoặc 'were heard to laugh'.",
+        "out_of_scope": [
+          "backyard"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Most actors dislike __________ (criticize) unfairly before a film is even released.",
+        "answer": "being criticized",
+        "explanation": "Sau động từ đi với V-ing như 'dislike', dạng bị động là 'being + P2'.",
+        "out_of_scope": [
+          "criticize",
+          "criticized"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The night watchman caught a teenager __________ (spray-paint) the alley wall; later the boy was caught __________ (climb) the fence too.",
+        "answer": "spray-painting / climbing",
+        "explanation": "Động từ tri giác 'catch + O + V-ing' khi chuyển sang bị động vẫn giữ V-ing: 'be caught + V-ing'.",
+        "out_of_scope": [
+          "watchman",
+          "alley",
+          "boy"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The municipal library is scheduled __________ (renovate) early next spring.",
+        "answer": "to be renovated",
+        "explanation": "Sau 'be scheduled', dùng dạng bị động nguyên mẫu có 'to': 'to be + P2'.",
+        "out_of_scope": [
+          "municipal",
+          "renovate",
+          "renovated"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "I remember __________ (take) to the puppet theater by my grandfather when I was five.",
+        "answer": "being taken",
+        "explanation": "Dùng 'remember + being + P2' để chỉ việc nhớ mình từng được/bị làm gì trong quá khứ.",
+        "out_of_scope": [
+          "puppet",
+          "theater"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The suspect managed to avoid __________ (recognize) by wearing sunglasses and a baseball cap.",
+        "answer": "being recognized",
+        "explanation": "Sau 'avoid', dùng danh động từ bị động 'being + P2'.",
+        "out_of_scope": [
+          "recognize",
+          "recognized"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Several rare manuscripts are hoped __________ (digitize) before the archive moves.",
+        "answer": "to be digitized",
+        "explanation": "Các động từ như 'hope', 'expect', 'intend' có thể dùng với 'to be + P2' (hoặc dùng cấu trúc 'It is hoped that...').",
+        "out_of_scope": [
+          "digitize",
+          "digitized"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The delivery van was left __________ (idle) outside the warehouse for twenty minutes.",
+        "answer": "idling",
+        "explanation": "Mẫu 'leave + O + V-ing' khi chuyển sang bị động là 'be left + V-ing'.",
+        "out_of_scope": [
+          "idle",
+          "warehouse",
+          "idling"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence has the SAME meaning as 'Frequent power surges tend to damage older appliances'?",
+        "options": [
+          "A. Older appliances tend to be damaged by frequent power surges.",
+          "B. Older appliances are tended to damage by frequent power surges.",
+          "C. Older appliances tend being damaged by frequent power surges.",
+          "D. It tends to be damaged older appliances by frequent power surges."
+        ],
+        "answer": "A. Older appliances tend to be damaged by frequent power surges.",
+        "explanation": "Mẫu 'verb + to-V + O' chuyển sang bị động thành 'O + verb + to be + P2'.",
+        "out_of_scope": [
+          "surges"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Identify the passive sentence that is NOT grammatically acceptable:",
+        "options": [
+          "A. The volunteers refused to be paid for their weekend work.",
+          "B. She hates being photographed without her permission.",
+          "C. The junior analyst was wanted to lead the audit team.",
+          "D. The stranded passengers were kept waiting in the terminal."
+        ],
+        "answer": "C. The junior analyst was wanted to lead the audit team.",
+        "explanation": "Động từ diễn tả mong muốn như 'want', 'wish', 'like' trong mẫu 'want sb to do sth' KHÔNG có dạng bị động 'was wanted to do sth'.",
+        "out_of_scope": [
+          "identify",
+          "passive",
+          "acceptable",
+          "refused",
+          "analyst",
+          "stranded"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The concert organizers expect the extra tickets __________ within an hour.",
+        "options": [
+          "A. to sell out",
+          "B. to be sold out",
+          "C. being sold out",
+          "D. sold out"
+        ],
+        "answer": "B. to be sold out",
+        "explanation": "Sau 'expect + O', dùng dạng bị động 'to be + P2' ('to be sold out') vì vé được bán hết.",
+        "out_of_scope": [
+          "organizers"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "No one appreciates __________ like a child when discussing professional matters.",
+        "options": [
+          "A. to treat",
+          "B. being treated",
+          "C. treating",
+          "D. to be treating"
+        ],
+        "answer": "B. being treated",
+        "explanation": "Sau 'appreciate' dùng danh động từ; mang nghĩa bị động nên là 'being treated'.",
+        "out_of_scope": [
+          "appreciates"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The stray dog (A) was seen (B) to wandering (C) near the train tracks (D) at dusk.",
+        "options": [
+          "A. was seen",
+          "B. to wandering",
+          "C. near the train tracks",
+          "D. at dusk"
+        ],
+        "answer": "B. to wandering -> wandering / to wander",
+        "explanation": "Sau động từ tri giác ở thể bị động, dùng V-ing ('wandering') hoặc 'to-infinitive' ('to wander'), không ghép 'to + V-ing'.",
+        "out_of_scope": [
+          "wandering",
+          "dusk"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "I really (A) resent (B) to be told (C) what to wear by (D) someone who isn't my manager.",
+        "options": [
+          "A. resent",
+          "B. to be told",
+          "C. what to wear",
+          "D. someone who isn't my manager"
+        ],
+        "answer": "B. to be told -> being told",
+        "explanation": "Động từ 'resent' đi với V-ing, nên dạng bị động phải là 'being told'.",
+        "out_of_scope": [
+          "resent"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The new tax policy (A) is expected (B) to announce (C) by the ministry (D) tomorrow morning.",
+        "options": [
+          "A. is expected",
+          "B. to announce",
+          "C. by the ministry",
+          "D. tomorrow morning"
+        ],
+        "answer": "B. to announce -> to be announced",
+        "explanation": "Chính sách thuế được công bố, nên sau 'is expected' phải dùng bị động 'to be announced'.",
+        "out_of_scope": [
+          "announce",
+          "ministry"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "She (A) was liked (B) to lead (C) the choir rehearsal while (D) the director was away.",
+        "options": [
+          "A. was liked",
+          "B. to lead",
+          "C. the choir rehearsal",
+          "D. the director was away"
+        ],
+        "answer": "A. was liked -> was asked / was invited",
+        "explanation": "Động từ 'like' không dùng ở thể bị động 'be liked to do sth'; phải thay bằng 'was asked' hoặc 'was invited'.",
+        "out_of_scope": [
+          "choir"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 25,
+    "title": "Reporting with passives; It is said that ...",
+    "focus": "Cách dùng cấu trúc bị động để tường thuật lời nói, suy nghĩ, tin đồn hoặc thông tin được phát hiện thông qua các mẫu câu với 'It + passive verb + that/wh-clause', 'Subject + passive verb + to-infinitive' và 'There + passive verb + to be'. | Dùng câu bị động để tường thuật lời nói, suy nghĩ hoặc thông báo của mọi người khi không cần thiết hoặc không thể nêu rõ ai là người phát ngôn. => S + be + V3/ed (told/informed/rumored...) + that-clause | Dùng cấu trúc '`it + passive verb + that-clause`' (với các động từ như '`report`', '`allege`', '`believe`', '`know`', '`suggest`') để đưa thông tin trọng tâm ra cuối câu. Lưu ý các động từ đòi hỏi tân ngữ chỉ người ở câu chủ động như '`inform`', '`persuade`', '`remind`', '`tell`', '`warn`' không dùng được mẫu '`It is informed that...`'. => It + be + V3/ed (believed/reported/said...) + that-clause | Có thể dùng mẫu '`subject + passive verb + to-infini",
+    "other_questions_in_unit": [
+      "There (A) is estimated (B) to be nearly (C) forty rare birds (D) nesting on the cliff.",
+      "It is widely __________ (believe) that the cave paintings date back over ten thousand years.",
+      "The stolen violin is thought __________ (sell) at a private auction abroad last month.",
+      "It (A) was assured that (B) every customer (C) would receive a full refund (D) within five days.",
+      "There (A) is thought (B) to be at least (C) twelve Roman coins (D) buried in the field.",
+      "The missing hiker (A) is reported (B) to rescue (C) by a helicopter crew (D) at dawn.",
+      "It (A) has been suggested (B) the old train station (C) to be converted into (D) a community market.",
+      "The famous painting (A) is claimed (B) to be painted (C) by a Dutch master (D) around 1665."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "There are believed _______ (be) at least two sunken merchant ships near the southern reef.",
+        "answer": "to be",
+        "explanation": "Cấu trúc tường thuật bị động với chủ ngữ 'there': 'There + be + V3/ed + to be...'.",
+        "out_of_scope": [
+          "sunken",
+          "reef"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The missing climber is thought _______ (take) shelter in an abandoned cabin before the blizzard.",
+        "answer": "to have taken",
+        "explanation": "Hành động trú ẩn xảy ra trước thời điểm suy đoán ở hiện tại nên dùng 'to have + P2' ('to have taken').",
+        "out_of_scope": [
+          "abandoned",
+          "blizzard"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "It has just been _______ (discover) where the underground spring originates.",
+        "answer": "discovered",
+        "explanation": "Dùng 'It + passive verb + wh-clause' ('It has just been discovered where...') để tường thuật thông tin mới phát hiện.",
+        "out_of_scope": [
+          "discover",
+          "originates",
+          "discovered"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. It is alleged that the treasurer transferred the funds.",
+          "B. It was informed that the flight had been cancelled.",
+          "C. It has been reported that the glacier is melting faster.",
+          "D. It is expected that the bridge will open in June."
+        ],
+        "answer": "B. It was informed that the flight had been cancelled.",
+        "explanation": "Các động từ đòi hỏi tân ngữ chỉ người như 'inform', 'tell', 'warn', 'remind' không dùng được mẫu 'It is + V3/ed + that-clause'.",
+        "out_of_scope": [
+          "treasurer",
+          "funds"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which verb CANNOT be used in the pattern 'The new policy is _______ to reduce traffic'?",
+        "options": [
+          "A. expected",
+          "B. thought",
+          "C. suggested",
+          "D. believed"
+        ],
+        "answer": "C. suggested",
+        "explanation": "'Suggest' (cùng với 'announce', 'decide', 'mention', 'propose', 'recommend') không dùng được trong mẫu 'Subject + passive verb + to-infinitive'.",
+        "out_of_scope": [
+          "pattern"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "In the sentence 'Guards were told to inspect every vehicle', what does 'were told' mean?",
+        "options": [
+          "A. People rumored that guards inspected vehicles.",
+          "B. Guards were ordered to inspect every vehicle.",
+          "C. Guards explained how to inspect vehicles.",
+          "D. It was discovered that guards inspected vehicles."
+        ],
+        "answer": "B. Guards were ordered to inspect every vehicle.",
+        "explanation": "Động từ 'tell' khi dùng trong mẫu 'subject + passive verb + to-infinitive' chỉ mang nghĩa ra lệnh/yêu cầu.",
+        "out_of_scope": [
+          "guards",
+          "rumored",
+          "discovered"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "There _______ to have been a major volcanic eruption in this region five thousand years ago.",
+        "options": [
+          "A. is thought",
+          "B. are thought",
+          "C. thought",
+          "D. has thought"
+        ],
+        "answer": "A. is thought",
+        "explanation": "Danh từ chính sau 'to have been' là số ít ('a major volcanic eruption'), nên động từ sau 'There' chia số ít ('is thought').",
+        "out_of_scope": [
+          "volcanic",
+          "eruption"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The annual science fair (A) is announced (B) to take place (C) in the central hall (D) next month.",
+        "options": [
+          "A. The annual science fair",
+          "B. is announced",
+          "C. to take place",
+          "D. next month"
+        ],
+        "answer": "B. is announced -> (sửa câu thành: It has been announced that the annual science fair will take place...)",
+        "explanation": "Không dùng động từ 'announce' trong cấu trúc 'Subject + passive verb + to-infinitive'; phải dùng 'It + be announced + that-clause'.",
+        "out_of_scope": [
+          "announced"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "It (A) was warned that (B) coastal villages (C) should prepare for (D) unusually high tides.",
+        "options": [
+          "A. It",
+          "B. was warned that",
+          "C. coastal villages",
+          "D. unusually high tides"
+        ],
+        "answer": "B. was warned that -> (sửa thành: Coastal villages were warned that...)",
+        "explanation": "'Warn' đòi hỏi tân ngữ chỉ người/đối tượng được cảnh báo, không dùng mẫu 'It was warned that...'.",
+        "out_of_scope": [
+          "coastal",
+          "prepare"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "There are estimated __________ (be) more than two hundred species of orchids in this reserve.",
+        "answer": "to be",
+        "explanation": "Cấu trúc 'There + be + P2 + to be' chia động từ 'be' theo danh từ theo sau ('more than two hundred species' -> 'are').",
+        "out_of_scope": [
+          "orchids"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "It has not yet been __________ (decide) whether the ferry service will operate during the holiday.",
+        "answer": "decided",
+        "explanation": "Dùng cấu trúc 'It + passive verb + whether/wh-clause' để tường thuật quyết định chưa xác định.",
+        "out_of_scope": [
+          "decide",
+          "decided"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The former director is alleged __________ (transfer) company funds into an offshore account.",
+        "answer": "to have transferred",
+        "explanation": "Hành động chuyển tiền đã xảy ra trước khi bị cáo buộc ở hiện tại -> dùng 'to have + P2'.",
+        "out_of_scope": [
+          "funds"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Shoppers were __________ (advise) to check the expiration dates on all discounted dairy products.",
+        "answer": "advised",
+        "explanation": "Động từ như 'advise', 'warn', 'tell', 'remind' cần tân ngữ chỉ người làm chủ ngữ bị động ('Shoppers were advised to...').",
+        "out_of_scope": [
+          "shoppers",
+          "expiration",
+          "dairy"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "There is thought __________ (have / be) a thriving port city on this coastline centuries ago.",
+        "answer": "to have been",
+        "explanation": "Dùng 'There is thought to have been + N (số ít)' để nói về sự tồn tại trong quá khứ.",
+        "out_of_scope": [
+          "coastline"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which reporting passive sentence below is grammatically INCORRECT?",
+        "options": [
+          "A. It is rumored that the bakery will open a second branch.",
+          "B. It was reminded that all laptops must be registered at the gate.",
+          "C. It has been confirmed that the bridge will close for repairs.",
+          "D. It is expected that ticket prices will rise slightly next year."
+        ],
+        "answer": "B. It was reminded that all laptops must be registered at the gate.",
+        "explanation": "Các động từ như 'remind', 'inform', 'warn', 'tell' không dùng với 'It is + P2 + that...' mà phải đưa người được nhắc lên làm chủ ngữ ('Visitors were reminded that...').",
+        "out_of_scope": [
+          "passive",
+          "rumored"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Which verb CANNOT complete the sentence: 'The new subway line is __________ to cut commute times in half'?",
+        "options": [
+          "A. expected",
+          "B. reported",
+          "C. suggested",
+          "D. thought"
+        ],
+        "answer": "C. suggested",
+        "explanation": "Động từ 'suggest' không dùng trong cấu trúc 'Subject + passive verb + to-infinitive' (chỉ dùng 'It is suggested that...').",
+        "out_of_scope": [
+          "commute"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "In 'The interns were told to label every sample clearly', what does 'were told' mean?",
+        "options": [
+          "A. People gossiped about the interns.",
+          "B. The interns were instructed or ordered to label every sample.",
+          "C. The interns claimed that they had labeled every sample.",
+          "D. Someone asked the interns whether they wanted to label samples."
+        ],
+        "answer": "B. The interns were instructed or ordered to label every sample.",
+        "explanation": "'Be told + to-infinitive' mang nghĩa được yêu cầu, chỉ thị hoặc ra lệnh làm gì.",
+        "out_of_scope": [
+          "interns",
+          "sample",
+          "samples"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "There __________ to be several undiscovered caves beneath the limestone plateau.",
+        "options": [
+          "A. is believed",
+          "B. are believed",
+          "C. believes",
+          "D. are believing"
+        ],
+        "answer": "B. are believed",
+        "explanation": "Danh từ theo sau là số nhiều ('several undiscovered caves'), nên động từ chia số nhiều: 'There are believed to be...'.",
+        "out_of_scope": [
+          "undiscovered",
+          "limestone",
+          "plateau"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The ancient manuscript is said __________ by a monk in the twelfth century.",
+        "options": [
+          "A. to copy",
+          "B. to be copied",
+          "C. to have been copied",
+          "D. having been copied"
+        ],
+        "answer": "C. to have been copied",
+        "explanation": "Sự việc xảy ra trong quá khứ ('in the twelfth century') và mang nghĩa bị động -> dùng 'to have been copied'.",
+        "out_of_scope": [
+          "ancient",
+          "monk"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "__________ is still unknown how the migrating birds navigate across the open ocean so accurately.",
+        "options": [
+          "A. What",
+          "B. It",
+          "C. There",
+          "D. That"
+        ],
+        "answer": "B. It",
+        "explanation": "Dùng chủ ngữ giả 'It' trước động từ tường thuật + mệnh đề 'how...'.",
+        "out_of_scope": [
+          "unknown"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The new museum wing (A) is proposed (B) to open to the public (C) in early October (D) this year.",
+        "options": [
+          "A. is proposed",
+          "B. to open to the public",
+          "C. in early October",
+          "D. this year"
+        ],
+        "answer": "A. is proposed -> (sửa thành: It is proposed that the new museum wing should open...)",
+        "explanation": "Động từ 'propose' không dùng trong cấu trúc 'Subject + passive + to-infinitive'; dùng 'It is proposed that...'.",
+        "out_of_scope": [
+          "proposed"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Passengers (A) were informed (B) to fasten their seatbelts (C) before the plane (D) began its descent.",
+        "options": [
+          "A. were informed",
+          "B. to fasten",
+          "C. before the plane",
+          "D. began its descent"
+        ],
+        "answer": "A. were informed -> were told / were instructed",
+        "explanation": "'Inform' không dùng với 'to-infinitive' để ra lệnh/chỉ thị ('be informed to do sth'); dùng 'were told' hoặc 'were instructed'.",
+        "out_of_scope": [
+          "seatbelts",
+          "descent"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 26,
+    "title": "Wh-questions with who, whom, which, how and whose",
+    "focus": "Cách sử dụng và phân biệt các từ để hỏi 'who', 'whom', 'which', 'what', 'how' và 'whose', cùng quy tắc chia động từ số ít/số nhiều và vị trí giới từ trong câu hỏi trang trọng. | '`Who`' dùng để hỏi về người (có thể làm chủ ngữ, tân ngữ hoặc bổ ngữ). '`Whom`' là dạng trang trọng thay cho '`who`' khi làm tân ngữ hoặc khi đứng ngay sau giới từ ('`To whom...?`'). '`Which`' dùng để chọn một đối tượng trong một nhóm xác định hoặc phân biệt các nhóm người. => Who + V / trợ động từ... | Giới từ + whom + trợ động từ... | Which + N / of... | Thường dùng '`which`' thay vì '`who`' hay '`what`' trước '`one(s)`' và '`of`' khi hỏi về sự lựa chọn từ một tập hợp giới hạn. => Which + one(s) / of + [nhóm xác định]? | Khi '`who`' hoặc '`what`' làm chủ ngữ của câu hỏi, động từ theo sau thường chia ở số ít ngay cả khi câu trả lời có thể là số nhiều. Tuy nhiên, động từ chia số nhiều trong câu hỏi vọng lại (`ec",
+    "other_questions_in_unit": [
+      "_______ (Who / Which) of the three applicants has the most experience with database security?",
+      "To _______ (who / whom) should I address the formal letter of complaint?",
+      "_______ the green smoothie you tried after yoga class?",
+      "_______ we miss the last bus back to the town center?",
+      "_______ of those wooden chairs would match our dining table best?",
+      "A: I stayed at someone's cabin in the woods. (A) B: Whose cabin (B) in? (C) I'd love to know (D) who owns it.",
+      "With __________ (who / whom) did the committee sign the catering contract?",
+      "A: I'm looking for someone's lab coat. B: __________ (Whose / Who's) lab coat are you looking for?",
+      "__________ (How / What) was the weather like during your hiking trip in Sapa?",
+      "A: She stayed at a colleague's apartment in Tokyo. B: At __________ (whose / who's) apartment?",
+      "__________ (What / Which) is the capital city of Australia—Sydney or Canberra?",
+      "__________ responsible for updating the emergency contact list every semester?",
+      "What (A) are the names (B) of the students (C) who is presenting (D) first today?"
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "A: I borrowed the ladder from a neighbor's garage. B: From _______ (whose / who's) garage?",
+        "answer": "whose",
+        "explanation": "Hỏi quyền sở hữu dùng 'whose' (không phải 'who's' = 'who is/has').",
+        "out_of_scope": [
+          "neighbor",
+          "garage"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "_______ responsible for locking the main warehouse every evening?",
+        "options": [
+          "A. Who are",
+          "B. Who is",
+          "C. Whom is",
+          "D. Which are"
+        ],
+        "answer": "B. Who is",
+        "explanation": "Khi 'who' làm chủ ngữ, động từ theo sau thường chia số ít ('Who is...').",
+        "out_of_scope": [
+          "warehouse"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Who (A) of your colleagues (B) volunteered to organize (C) the charity run (D) this weekend?",
+        "options": [
+          "A. Who",
+          "B. of your colleagues",
+          "C. volunteered",
+          "D. this weekend"
+        ],
+        "answer": "A. Who -> Which",
+        "explanation": "Trước 'of' khi chọn người trong một nhóm xác định ('your colleagues'), phải dùng 'Which', không dùng 'Who'.",
+        "out_of_scope": [
+          "organize",
+          "charity"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "For who (A) did the florist (B) prepare that enormous (C) bouquet of white lilies (D) this morning?",
+        "options": [
+          "A. For who",
+          "B. prepare",
+          "C. that enormous",
+          "D. this morning"
+        ],
+        "answer": "A. For who -> For whom",
+        "explanation": "Khi đặt giới từ ở đầu câu hỏi trang trọng về người, đại từ theo sau phải là 'whom' ('For whom...'), không dùng 'who'.",
+        "out_of_scope": [
+          "florist",
+          "prepare",
+          "bouquet",
+          "lilies"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "__________ (Who / Which) of these four software packages is easiest for beginners to learn?",
+        "answer": "Which",
+        "explanation": "Khi lựa chọn từ một tập hợp giới hạn đã xác định ('these four software packages'), dùng 'Which' thay vì 'Who' hay 'What'.",
+        "out_of_scope": [
+          "beginners"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "__________ (Who / Whom) wants to join the volunteer cleanup at the riverfront this Saturday?",
+        "answer": "Who",
+        "explanation": "Khi từ để hỏi đóng vai trò chủ ngữ đứng trước động từ ('wants'), dùng 'Who', không dùng 'Whom'.",
+        "out_of_scope": [
+          "cleanup",
+          "riverfront"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "__________ the Thai curry you ordered at the new restaurant downtown?",
+        "options": [
+          "A. How was",
+          "B. What was",
+          "C. How did",
+          "D. What like was"
+        ],
+        "answer": "A. How was",
+        "explanation": "Dùng 'How was + món ăn/trải nghiệm?' để hỏi cảm nhận/chất lượng (không thêm 'like').",
+        "out_of_scope": [
+          "downtown"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "__________ we run out of printer ink before all the handouts are ready?",
+        "options": [
+          "A. How about",
+          "B. What if",
+          "C. Which if",
+          "D. What about to"
+        ],
+        "answer": "B. What if",
+        "explanation": "Dùng 'What if + mệnh đề?' để đặt giả thiết lo ngại hoặc gợi ý ('Chuyện gì sẽ xảy ra nếu...?').",
+        "out_of_scope": [
+          "ink",
+          "handouts"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "From __________ did you obtain these historical maps of the Mekong Delta?",
+        "options": [
+          "A. who",
+          "B. whom",
+          "C. whose",
+          "D. which one"
+        ],
+        "answer": "B. whom",
+        "explanation": "Sau giới từ 'From' đứng đầu câu hỏi trang trọng, phải dùng 'whom'.",
+        "out_of_scope": [
+          "obtain"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "__________ of the two routes takes less time during morning rush hour?",
+        "options": [
+          "A. What",
+          "B. Who",
+          "C. Which",
+          "D. How"
+        ],
+        "answer": "C. Which",
+        "explanation": "Lựa chọn giữa hai phương án cụ thể ('the two routes') dùng 'Which'.",
+        "out_of_scope": [
+          "routes"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "__________ going for a quick walk along the lake after we finish lunch?",
+        "options": [
+          "A. What if",
+          "B. How about",
+          "C. Why not to",
+          "D. Which about"
+        ],
+        "answer": "B. How about",
+        "explanation": "Dùng 'How about + V-ing?' để đưa ra lời gợi ý.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Who (A) of the five finalists (B) will represent (C) our school at (D) the national debate?",
+        "options": [
+          "A. Who",
+          "B. of the five finalists",
+          "C. will represent",
+          "D. the national debate"
+        ],
+        "answer": "A. Who -> Which",
+        "explanation": "Khi chọn trong một nhóm xác định có số lượng cụ thể ('of the five finalists'), phải dùng 'Which', không dùng 'Who'.",
+        "out_of_scope": [
+          "finalists",
+          "debate"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "To who (A) should the interns (B) submit their signed (C) timesheets at the end (D) of the month?",
+        "options": [
+          "A. To who",
+          "B. should the interns",
+          "C. submit their signed",
+          "D. of the month"
+        ],
+        "answer": "A. To who -> To whom",
+        "explanation": "Khi giới từ đứng ngay trước từ để hỏi chỉ người, phải dùng dạng tân ngữ 'whom' ('To whom').",
+        "out_of_scope": [
+          "interns",
+          "timesheets"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "How (A) was the keynote speech (B) like at (C) the technology summit (D) yesterday?",
+        "options": [
+          "A. How",
+          "B. was the keynote speech",
+          "C. like at",
+          "D. yesterday"
+        ],
+        "answer": "A. How -> What",
+        "explanation": "Cấu trúc hỏi mô tả là 'What was ... like?', không dùng 'How ... like?'.",
+        "out_of_scope": [
+          "keynote"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Who's (A) backpack was left (B) unattended beside (C) the ticket counter (D) this morning?",
+        "options": [
+          "A. Who's",
+          "B. was left",
+          "C. beside",
+          "D. this morning"
+        ],
+        "answer": "A. Who's -> Whose",
+        "explanation": "Để hỏi quyền sở hữu ('ba lô của ai'), phải dùng 'Whose', không dùng 'Who's' (= Who is/has).",
+        "out_of_scope": [
+          "backpack",
+          "unattended"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "A: I borrowed a drill from a neighbor's shed. (A) B: Whose shed (B) from? (C) I need one (D) too.",
+        "options": [
+          "A. from a neighbor's shed",
+          "B. Whose shed from?",
+          "C. I need one",
+          "D. too"
+        ],
+        "answer": "B. Whose shed from? -> From whose shed?",
+        "explanation": "Trong câu hỏi ngắn có giới từ + 'whose + danh từ', giới từ phải đặt trước 'whose' ('From whose shed?').",
+        "out_of_scope": [
+          "neighbor"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Whom (A) do you think (B) left the front door (C) unlocked before (D) midnight?",
+        "options": [
+          "A. Whom",
+          "B. do you think",
+          "C. left the front door",
+          "D. midnight"
+        ],
+        "answer": "A. Whom -> Who",
+        "explanation": "Từ để hỏi ở đây là chủ ngữ của động từ 'left' (bỏ qua phần chèn 'do you think'), nên phải dùng 'Who'.",
+        "out_of_scope": [
+          "midnight"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 27,
+    "title": "Negative questions; echo questions; questions with that-clauses",
+    "focus": "Cách đặt câu hỏi phủ định để gợi ý, phê bình hoặc cảm thán, cách dùng câu hỏi vọng lại (echo questions) để xác nhận hoặc bày tỏ ngạc nhiên, và quy tắc giữ/bỏ 'that' trong câu hỏi chứa mệnh đề 'that'. | Câu hỏi phủ định thường ghép 'trợ động từ + `-n't`' đứng trước chủ ngữ để gợi ý, thuyết phục hoặc phê bình. Trong ngữ cảnh trang trọng hoặc muốn nhấn mạnh sự tức giận/ngạc nhiên, ta đặt '`not`' ngay sau chủ ngữ ('`Did she not realise...?`'), chủ yếu dùng ở câu hỏi '`yes/no`'. => Thân mật: Aux + n't + S + V? | Trang trọng/nhấn mạnh: Aux + S + not + V? | Có thể sử dụng các từ mang nghĩa phủ định như '`never`', '`no`', '`nobody`', '`nothing`', '`nowhere`' thay cho '`-n't`' trong câu hỏi để tăng mức độ nhấn mạnh hoặc sắc thái trang trọng. => Aux + S + never/nothing/nobody... + V? | Dùng '`Why not + V(bare)`' hoặc '`Why don't/doesn't + S + V(bare)`' để đưa ra gợi ý. Ngược lại, '`Why didn't...?`",
+    "other_questions_in_unit": [
+      "Why _______ (not / invite) your cousins to join us for the Sunday picnic?",
+      "Did the supervisor _______ (not / realize) that the deadline had already been moved?",
+      "Which sentence is grammatically CORRECT?",
+      "Is there _______ willing to volunteer for the early morning shift?",
+      "Why (A) did you not (B) telling me (C) that the meeting room (D) had been changed?",
+      "Why not (A) to book (B) the train tickets online (C) so we can choose (D) window seats?",
+      "A: I'm flying to Reykjavik tomorrow morning. B: You're flying __________ (where)?",
+      "__________ we take a short break before reviewing the final chapter?",
+      "Didn't you (A) told me (B) last week that the museum (C) was closed on (D) Mondays?",
+      "What (A) do you think (B) that will happen (C) if the river rises another (D) half meter?",
+      "A: Our team won first prize in the robotics contest! B: (A) Did your team (B) win (C) what? (D) That's incredible!"
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "A: Our neighbor adopted three rescue owls! B: She adopted _______ (what)?",
+        "answer": "what",
+        "explanation": "Câu hỏi vọng lại (echo question) dùng 'what' để thay cho thông tin gây ngạc nhiên vừa nghe.",
+        "out_of_scope": [
+          "neighbor",
+          "adopted"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "_______ you think the museum curator is quite strict about photography?",
+        "options": [
+          "A. Aren't",
+          "B. Don't",
+          "C. Do not",
+          "D. Haven't"
+        ],
+        "answer": "B. Don't",
+        "explanation": "Câu hỏi phủ định ở thì hiện tại đơn với động từ thường 'think' dùng 'Don't you think...'.",
+        "out_of_scope": [
+          "curator",
+          "photography"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Which question expresses a complaint or criticism rather than a suggestion?",
+        "options": [
+          "A. Why not ask the librarian for help?",
+          "B. Why don't we take a short break now?",
+          "C. Why didn't you lock the greenhouse door?",
+          "D. Why doesn't she join our study group?"
+        ],
+        "answer": "C. Why didn't you lock the greenhouse door?",
+        "explanation": "'Why didn't...?' không dùng để gợi ý mà thể hiện sự phàn nàn, chỉ trích về việc đã không làm trong quá khứ.",
+        "out_of_scope": [
+          "criticism"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "What (A) did you expect (B) that would happen (C) when you turned off (D) the main valve?",
+        "options": [
+          "A. What",
+          "B. that would happen",
+          "C. when you turned off",
+          "D. the main valve"
+        ],
+        "answer": "B. that would happen -> would happen",
+        "explanation": "Vì 'What' đóng vai trò chủ ngữ của mệnh đề phụ ('would happen'), không được dùng 'that' trước động từ.",
+        "out_of_scope": [
+          "valve"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Why __________ (not / ask) the librarian where the rare-book archive is located?",
+        "answer": "not ask",
+        "explanation": "Cấu trúc 'Why not + V(bare)...?' dùng để đưa ra lời gợi ý ngắn gọn.",
+        "out_of_scope": [
+          "located"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "A: My uncle just bought a vintage steam locomotive! B: He bought __________ (what)?",
+        "answer": "what",
+        "explanation": "Câu hỏi vọng lại (echo question) giữ trật tự câu trần thuật và thay từ gây ngạc nhiên bằng từ để hỏi ('what').",
+        "out_of_scope": [
+          "vintage",
+          "steam",
+          "locomotive"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "__________ (have / you / not) received the confirmation email from the conference yet?",
+        "answer": "Haven't you / Have you not",
+        "explanation": "Câu hỏi phủ định diễn tả sự ngạc nhiên hoặc mong đợi câu trả lời 'có': dùng 'Haven't you...?' hoặc trang trọng hơn là 'Have you not...?'.",
+        "out_of_scope": [
+          "confirmation"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Who did you say __________ (be) in charge of organizing the charity concert?",
+        "answer": "was / is",
+        "explanation": "Trong câu hỏi chứa mệnh đề tường thuật ('Who did you say...'), lược bỏ 'that' khi từ để hỏi làm chủ ngữ của mệnh đề sau.",
+        "out_of_scope": [
+          "organizing",
+          "charity"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "__________ (do / not) you think the new acoustic panels make the hall sound much clearer?",
+        "answer": "Don't",
+        "explanation": "Dùng câu hỏi phủ định 'Don't you think...?' để thuyết phục người nghe đồng tình.",
+        "out_of_scope": [
+          "acoustic"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Did the technician __________ (not / mention) that the server would be offline for maintenance?",
+        "answer": "not mention",
+        "explanation": "Trong câu hỏi phủ định trang trọng hoặc nhấn mạnh, tách 'not' đặt sau chủ ngữ: 'Did + S + not + V(bare)?'.",
+        "out_of_scope": [
+          "offline",
+          "maintenance"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which question containing a that-clause is grammatically CORRECT?",
+        "options": [
+          "A. What did she think that caused the power outage?",
+          "B. Who do you suppose that won the photography prize?",
+          "C. When did the manager say that the new branch would open?",
+          "D. Where did they claim that was the hidden entrance?"
+        ],
+        "answer": "C. When did the manager say that the new branch would open?",
+        "explanation": "Khi từ để hỏi ('When') hỏi về trạng ngữ chứ không phải chủ ngữ của mệnh đề sau, có thể giữ 'that'; còn khi từ để hỏi làm chủ ngữ mệnh đề sau (A, B, D) thì BẮT BUỘC bỏ 'that'.",
+        "out_of_scope": [
+          "containing",
+          "outage",
+          "photography"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which negative question expresses annoyance or criticism?",
+        "options": [
+          "A. Isn't that sunset over the bay breathtaking?",
+          "B. Won't you stay for another cup of herbal tea?",
+          "C. Why didn't you check the oil level before the road trip?",
+          "D. Don't you agree that this layout is easier to read?"
+        ],
+        "answer": "C. Why didn't you check the oil level before the road trip?",
+        "explanation": "'Why didn't you...?' thường dùng để phàn nàn, chỉ trích việc ai đó đã không làm.",
+        "out_of_scope": [
+          "criticism",
+          "layout"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Hasn't __________ volunteered to lead the warm-up session this morning?",
+        "options": [
+          "A. nobody",
+          "B. anybody",
+          "C. no one",
+          "D. nothing"
+        ],
+        "answer": "B. anybody",
+        "explanation": "Khi đã dùng 'Hasn't' (phủ định), dùng 'anybody' thay cho 'nobody/no one' (hoặc dùng 'Has nobody volunteered?').",
+        "out_of_scope": [
+          "session"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "A: 'I accidentally deleted the entire client folder!' B: 'You did __________?!'",
+        "options": [
+          "A. which",
+          "B. how",
+          "C. what",
+          "D. that"
+        ],
+        "answer": "C. what",
+        "explanation": "Echo question bày tỏ sự sửng sốt dùng 'what' thay thế cho cụm hành động.",
+        "out_of_scope": [
+          "accidentally",
+          "client"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "__________ you notice how quiet the neighborhood becomes after nine o'clock?",
+        "options": [
+          "A. Didn't",
+          "B. Aren't",
+          "C. Haven't",
+          "D. Hadn't"
+        ],
+        "answer": "A. Didn't",
+        "explanation": "Động từ thường 'notice' dùng trợ động từ 'Didn't' trong câu hỏi phủ định.",
+        "out_of_scope": [
+          "neighborhood"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Who (A) did the witness say (B) that drove the dark sedan (C) away from (D) the intersection?",
+        "options": [
+          "A. Who",
+          "B. that drove",
+          "C. away from",
+          "D. the intersection"
+        ],
+        "answer": "B. that drove -> drove",
+        "explanation": "Khi 'Who' làm chủ ngữ của động từ trong mệnh đề phụ ('drove'), không được giữ 'that'.",
+        "out_of_scope": [
+          "sedan"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Why not (A) to hire (B) a local guide so we don't get lost (C) on the forest (D) trail?",
+        "options": [
+          "A. Why not",
+          "B. to hire",
+          "C. so we don't get lost",
+          "D. trail"
+        ],
+        "answer": "B. to hire -> hire",
+        "explanation": "Sau 'Why not' là động từ nguyên mẫu không 'to' ('Why not hire...').",
+        "out_of_scope": [
+          "guide"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Hasn't (A) nobody (B) seen the spare keys (C) to the storage (D) room today?",
+        "options": [
+          "A. Hasn't",
+          "B. nobody",
+          "C. to the storage",
+          "D. room today"
+        ],
+        "answer": "B. nobody -> anybody",
+        "explanation": "Tránh dùng phủ định kép 'Hasn't nobody...'; phải dùng 'Hasn't anybody...' hoặc 'Has nobody...'.",
+        "out_of_scope": [
+          "storage"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Why (A) did not you (B) inform the coordinator (C) before changing the (D) rehearsal schedule?",
+        "options": [
+          "A. Why",
+          "B. did not you",
+          "C. inform the coordinator",
+          "D. rehearsal schedule"
+        ],
+        "answer": "B. did not you -> didn't you / did you not",
+        "explanation": "Khi không viết tắt 'didn't', từ 'not' phải đứng sau chủ ngữ: 'did you not'.",
+        "out_of_scope": [
+          "coordinator",
+          "schedule"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 28,
+    "title": "Verbs, objects and complements",
+    "focus": "Tìm hiểu tính chất ngoại động từ và nội động từ, khả năng lược bỏ tân ngữ, các động từ bắt buộc có bổ ngữ hoặc giới từ đi kèm, và cấu trúc 'object + adjective' trong văn phong trang trọng. | Nhiều động từ chỉ sự thay đổi (như '`begin`', '`break`', '`change`', '`close`', '`increase`', '`open`', '`shut`') vừa có thể dùng như ngoại động từ (nhấn mạnh người/tác nhân gây ra) vừa có thể dùng như nội động từ (nhấn mạnh sự vật tự thay đổi). => Ngoại động từ: S + V + O | Nội động từ: S + V (không có tân ngữ) | Một số ngoại động từ quen thuộc (như '`sing`', '`play`', '`cook`', '`eat`', '`read`', '`study`') có thể lược bỏ tân ngữ khi ý nghĩa đã quá rõ ràng theo ngữ cảnh. => S + V (lược bỏ O khi ngữ cảnh rõ ràng) | Một số động từ bắt buộc phải có bổ ngữ (trạng ngữ chỉ nơi chốn/thời gian hoặc cụm giới từ) để câu hoàn chỉnh về nghĩa (như '`originate`', '`reside`', '`lean`'), trong khi các động từ khác",
+    "other_questions_in_unit": [
+      "The heavy oak door __________ (shut) with a loud bang as soon as the wind picked up.",
+      "The sharp drop in temperature __________ the delicate blossoms overnight.",
+      "The sudden frost (A) perished (B) nearly half of the orange (C) crop in the valley (D) last week."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Many consumers associate fresh citrus scents _______ (with / to) cleanliness and energy.",
+        "answer": "with",
+        "explanation": "Cấu trúc cố định: 'associate something with something' (liên hệ cái gì với cái gì).",
+        "out_of_scope": [
+          "consumers",
+          "associate",
+          "citrus",
+          "scents",
+          "cleanliness"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The jury found the defendant _______ (guilty / guiltily) of violating environmental regulations.",
+        "answer": "guilty",
+        "explanation": "Sau 'find + object' dùng tính từ ('guilty'), không dùng trạng từ.",
+        "out_of_scope": [
+          "defendant",
+          "violating"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The steep mountain trail _______ (begin) right behind the ranger station.",
+        "answer": "begins",
+        "explanation": "'Begin' có thể dùng làm nội động từ (không cần tân ngữ) để chỉ điểm khởi đầu của một sự vật.",
+        "out_of_scope": [
+          "steep"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is INCOMPLETE because the verb requires a complement or prepositional phrase?",
+        "options": [
+          "A. The speaker paused briefly.",
+          "B. The ancient custom originated.",
+          "C. The bakery closed early.",
+          "D. The children were singing."
+        ],
+        "answer": "B. The ancient custom originated.",
+        "explanation": "Động từ 'originate' bắt buộc phải có bổ ngữ (ví dụ: 'originated in Greece') để hoàn chỉnh nghĩa.",
+        "out_of_scope": [
+          "incomplete",
+          "prepositional",
+          "ancient",
+          "originated"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The committee attributed the decline in attendance _______ the unseasonal heavy rain.",
+        "options": [
+          "A. with",
+          "B. for",
+          "C. to",
+          "D. on"
+        ],
+        "answer": "C. to",
+        "explanation": "Cấu trúc cố định: 'attribute something to something' (quy cho, cho là do).",
+        "out_of_scope": [
+          "decline",
+          "attendance",
+          "unseasonal"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The medical team considered the new treatment _______ for patients with mild symptoms.",
+        "options": [
+          "A. effectively",
+          "B. effectiveness",
+          "C. effective",
+          "D. be effective"
+        ],
+        "answer": "C. effective",
+        "explanation": "Cấu trúc 'consider + object + (to be) + adjective' nên dùng tính từ 'effective'.",
+        "out_of_scope": [
+          "effectively",
+          "effectiveness",
+          "effective"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Our logistics department specializes _______ transporting temperature-sensitive medicines.",
+        "options": [
+          "A. on",
+          "B. in",
+          "C. at",
+          "D. about"
+        ],
+        "answer": "B. in",
+        "explanation": "Động từ 'specialize' luôn đi với giới từ cố định 'in'.",
+        "out_of_scope": [
+          "logistics",
+          "specializes"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The board (A) held the manager (B) responsibly (C) for the delay in (D) the software launch.",
+        "options": [
+          "A. held",
+          "B. the manager",
+          "C. responsibly",
+          "D. for the delay"
+        ],
+        "answer": "C. responsibly -> responsible",
+        "explanation": "Sau 'hold + object' phải dùng tính từ ('responsible'), không dùng trạng từ ('responsibly').",
+        "out_of_scope": [
+          "responsibly"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Those rare brass coins (A) belong (B) the municipal museum (C) and cannot be (D) sold privately.",
+        "options": [
+          "A. Those rare brass coins",
+          "B. belong",
+          "C. the municipal museum",
+          "D. sold privately"
+        ],
+        "answer": "B. belong -> belong to",
+        "explanation": "Động từ 'belong' luôn phải đi kèm giới từ 'to' trước tân ngữ.",
+        "out_of_scope": [
+          "municipal"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "That old melody (A) always reminds (B) me about (C) my childhood summers (D) by the river.",
+        "options": [
+          "A. That old melody",
+          "B. reminds",
+          "C. me about",
+          "D. by the river"
+        ],
+        "answer": "C. me about -> me of",
+        "explanation": "Khi mang nghĩa gợi nhớ về điều gì, cấu trúc đúng là 'remind someone of something' (không dùng 'about').",
+        "out_of_scope": [
+          "melody"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The new regulations aim to prevent factories from __________ (release) untreated waste into rivers.",
+        "answer": "releasing",
+        "explanation": "Động từ 'prevent' đi với cấu trúc 'prevent + O + from + V-ing'.",
+        "out_of_scope": [
+          "prevent",
+          "untreated"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The critics declared the director's latest documentary __________ (brilliant / brilliantly).",
+        "answer": "brilliant",
+        "explanation": "Trong cấu trúc trang trọng 'declare + O + adjective', dùng tính từ 'brilliant' làm bổ ngữ tân ngữ.",
+        "out_of_scope": [
+          "declared"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Our research lab specializes __________ (in / on) developing biodegradable packaging materials.",
+        "answer": "in",
+        "explanation": "Động từ 'specialize' luôn đi kèm giới từ 'in' ('specialize in + V-ing / N').",
+        "out_of_scope": [
+          "specializes"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Historians attribute the rapid growth of the port town __________ (to / with) the spice trade.",
+        "answer": "to",
+        "explanation": "Cấu trúc 'attribute A to B' (quy cho A là do B).",
+        "out_of_scope": [
+          "historians",
+          "growth"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "You can safely __________ (leave) your luggage at the reception desk while you explore the neighborhood.",
+        "answer": "leave",
+        "explanation": "Động từ 'leave' ở đây là ngoại động từ đi kèm tân ngữ ('your luggage') và cụm trạng ngữ chỉ nơi chốn.",
+        "out_of_scope": [
+          "neighborhood"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The committee regarded the proposed budget cuts as __________ (unnecessary / unnecessarily).",
+        "answer": "unnecessary",
+        "explanation": "Cấu trúc 'regard + O + as + adjective' dùng tính từ 'unnecessary'.",
+        "out_of_scope": [
+          "proposed"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Identify the sentence that is grammatically INCOMPLETE because the verb lacks a required complement or prepositional phrase:",
+        "options": [
+          "A. The morning mist gradually disappeared.",
+          "B. The two families have been feuding for decades.",
+          "C. This rare medicinal plant belongs.",
+          "D. The concert began at eight o'clock sharp."
+        ],
+        "answer": "C. This rare medicinal plant belongs.",
+        "explanation": "Động từ 'belong' bắt buộc phải có cụm giới từ đi kèm (ví dụ: 'belongs to...', 'belongs in...'), không thể đứng một mình.",
+        "out_of_scope": [
+          "identify",
+          "incomplete",
+          "prepositional",
+          "mist",
+          "medicinal"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The security team considered the new encryption protocol __________ against cyberattacks.",
+        "options": [
+          "A. reliably",
+          "B. reliable",
+          "C. reliability",
+          "D. be reliable"
+        ],
+        "answer": "B. reliable",
+        "explanation": "Cấu trúc 'consider + O + adjective' dùng tính từ 'reliable' làm bổ ngữ cho tân ngữ.",
+        "out_of_scope": [
+          "encryption",
+          "protocol",
+          "cyberattacks",
+          "reliably",
+          "reliability"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Her cheerful voice always reminds me __________ my favorite elementary school teacher.",
+        "options": [
+          "A. about",
+          "B. of",
+          "C. with",
+          "D. for"
+        ],
+        "answer": "B. of",
+        "explanation": "Dùng 'remind sb of sb/sth' khi mang nghĩa 'làm ai nhớ tới (vì giống)'.",
+        "out_of_scope": [
+          "favorite"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which verb can be used BOTH transitively (with an object) and intransitively (without an object)?",
+        "options": [
+          "A. originate",
+          "B. increase",
+          "C. consist",
+          "D. depend"
+        ],
+        "answer": "B. increase",
+        "explanation": "'Increase' vừa là ngoại động từ ('increase prices') vừa là nội động từ ('prices increased'); các động từ còn lại là nội động từ bắt buộc có cụm đi kèm.",
+        "out_of_scope": [
+          "originate"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The judge found the witness's testimony completely __________.",
+        "options": [
+          "A. convincingly",
+          "B. convinced",
+          "C. convincing",
+          "D. convince"
+        ],
+        "answer": "C. convincing",
+        "explanation": "Cấu trúc 'find + O + adjective': tính từ 'convincing' (mang tính thuyết phục) bổ nghĩa cho 'the witness's testimony'.",
+        "out_of_scope": [
+          "testimony"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The board of directors (A) held the chief engineer (B) personally (C) responsibly (D) for the structural flaw.",
+        "options": [
+          "A. held",
+          "B. personally",
+          "C. responsibly",
+          "D. for the structural flaw"
+        ],
+        "answer": "C. responsibly -> responsible",
+        "explanation": "Sau cấu trúc 'hold + O + adjective' ('chịu trách nhiệm'), phải dùng tính từ 'responsible', không dùng trạng từ 'responsibly'.",
+        "out_of_scope": [
+          "chief",
+          "responsibly",
+          "structural"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The medieval tapestry (A) belongs (B) the city's art museum (C) and is kept in (D) a climate-controlled room.",
+        "options": [
+          "A. belongs",
+          "B. the city's art museum",
+          "C. and is kept in",
+          "D. a climate-controlled room"
+        ],
+        "answer": "A. belongs -> belongs to",
+        "explanation": "'Belong' là nội động từ bắt buộc đi với giới từ 'to' khi chỉ quyền sở hữu ('belongs to the city's art museum').",
+        "out_of_scope": [
+          "tapestry"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The inspectors (A) attributed the sudden power failure (B) with (C) an overloaded transformer (D) near the substation.",
+        "options": [
+          "A. attributed",
+          "B. the sudden power failure",
+          "C. with",
+          "D. near the substation"
+        ],
+        "answer": "C. with -> to",
+        "explanation": "Động từ 'attribute' đi với giới từ 'to' ('attribute A to B'), không đi với 'with'.",
+        "out_of_scope": [
+          "failure",
+          "overloaded",
+          "transformer",
+          "substation"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The new medical clinic (A) consists (B) three examination rooms (C) and a small (D) laboratory.",
+        "options": [
+          "A. consists",
+          "B. three examination rooms",
+          "C. and a small",
+          "D. laboratory"
+        ],
+        "answer": "A. consists -> consists of",
+        "explanation": "'Consist' bắt buộc phải đi kèm giới từ 'of' ('consists of...').",
+        "out_of_scope": [
+          "examination"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Parents often (A) associate warm homemade soup (B) to (C) comfort on cold (D) winter evenings.",
+        "options": [
+          "A. associate",
+          "B. warm homemade soup",
+          "C. to",
+          "D. winter evenings"
+        ],
+        "answer": "C. to -> with",
+        "explanation": "Cấu trúc đúng là 'associate A with B' (liên kết A với B), không dùng 'to'.",
+        "out_of_scope": [
+          "associate",
+          "homemade",
+          "comfort"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The jury (A) found the young entrepreneur (B) innocently (C) of all charges (D) after two hours of deliberation.",
+        "options": [
+          "A. found",
+          "B. the young entrepreneur",
+          "C. innocently",
+          "D. of all charges"
+        ],
+        "answer": "C. innocently -> innocent",
+        "explanation": "Sau cấu trúc 'find + O + adjective', phải dùng tính từ 'innocent', không dùng trạng từ 'innocently'.",
+        "out_of_scope": [
+          "entrepreneur"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 29,
+    "title": "Verb + two objects",
+    "focus": "Quy tắc sắp xếp vị trí giữa tân ngữ gián tiếp (IO) và tân ngữ trực tiếp (DO), cách chọn giới từ 'to' hay 'for', các động từ không thể đảo trật tự và các động từ bắt buộc dùng cụm giới từ. | Nhiều động từ có hai tân ngữ (`IO` chỉ người + `DO` chỉ vật) có thể đảo trật tự thành '`DO + for/to + IO`' (dùng '`for`' với '`buy`', '`cook`', '`make`', '`book`'; dùng '`to`' với '`give`', '`award`', '`lend`', '`teach`', '`tell`'). Bắt buộc phải đảo trật tự khi muốn nhấn mạnh `IO`, khi `IO` quá dài, hoặc khi `DO` là một đại từ ('`it`', '`them`'). => S + V + IO + DO ⇄ S + V + DO + to/for + IO (bắt buộc đảo khi DO là đại từ) | Một số động từ ('`bring`', '`leave`', '`pay`', '`play`', '`post`', '`read`', '`sell`', '`send`', '`sing`', '`take`') dùng được cả '`to`' (chỉ sự chuyển giao tới ai) và '`for`' (chỉ sự làm giúp hoặc mang lại lợi ích cho ai). Khi dùng dạng '`IO + DO`' không giới từ thì nghĩa thường",
+    "other_questions_in_unit": [
+      "If you find the parcel too heavy, I can carry it _______ (to / for) you up the stairs.",
+      "My grandfather was too tired to read, so I read the evening newspaper _______ him.",
+      "Could you (A) fix me (B) this loose drawer handle (C) before the guests (D) arrive tonight?",
+      "Since you have your hands full, let me open the heavy door __________ (to / for) you.",
+      "My aunt knitted a warm wool scarf __________ (to / for) my younger brother before winter.",
+      "Your phone is ringing in the kitchen—do you want me to answer __________?",
+      "Since Mai was busy packing, I booked the train tickets __________ her.",
+      "I've wrapped the birthday gift; could you pass __________ before the party starts?",
+      "My colleague (A) suggested me (B) a quiet café (C) just behind the central (D) post office.",
+      "Could you (A) carry me (B) this heavy box of books (C) up to the third (D) floor?",
+      "The heavy snowstorm (A) caused a three-hour delay (B) for the passengers (C) at the mountain (D) pass."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The architect explained the revised floor plan _______ (to / for) the homeowners.",
+        "answer": "to",
+        "explanation": "'Explain' bắt buộc dùng cấu trúc 'explain something to someone'.",
+        "out_of_scope": [
+          "homeowners"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "I have finished writing the invitation cards; please post _______ (them / me) to our guests tomorrow.",
+        "answer": "them",
+        "explanation": "Khi tân ngữ trực tiếp là đại từ ('them'), bắt buộc đặt đại từ ngay sau động từ rồi mới đến 'to + IO'.",
+        "out_of_scope": [
+          "invitation"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. She lent her umbrella to the new intern.",
+          "B. He mended the broken bicycle for his neighbor.",
+          "C. The travel agent suggested us a quiet coastal town.",
+          "D. That mistake cost the team a spot in the finals."
+        ],
+        "answer": "C. The travel agent suggested us a quiet coastal town.",
+        "explanation": "Động từ 'suggest' không dùng được mẫu 'V + IO + DO'; phải viết là 'suggested a quiet coastal town to us'.",
+        "out_of_scope": [
+          "intern",
+          "neighbor",
+          "coastal"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which sentence CANNOT be rewritten using 'to' or 'for'?",
+        "options": [
+          "A. They awarded the young poet a national prize.",
+          "B. I'll bake my roommate a chocolate cake.",
+          "C. Many colleagues envy him his calm temperament.",
+          "D. Please send the signed contract to our office."
+        ],
+        "answer": "C. Many colleagues envy him his calm temperament.",
+        "explanation": "Động từ 'envy' không thể đảo trật tự hai tân ngữ bằng giới từ 'to' hay 'for'.",
+        "out_of_scope": [
+          "temperament"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Once you finish drafting the summary, please email _______.",
+        "options": [
+          "A. me it",
+          "B. it to me",
+          "C. to me it",
+          "D. me for it"
+        ],
+        "answer": "B. it to me",
+        "explanation": "Khi tân ngữ trực tiếp là đại từ ('it'), bắt buộc dùng trật tự 'V + DO(đại từ) + to + IO' ('email it to me').",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The tour guide (A) described us (B) the ancient frescoes (C) on the ceiling of (D) the chapel.",
+        "options": [
+          "A. The tour guide",
+          "B. described us",
+          "C. the ancient frescoes",
+          "D. the chapel"
+        ],
+        "answer": "B. described us -> described ... to us (the ancient frescoes to us)",
+        "explanation": "'Describe' không đi trực tiếp với tân ngữ chỉ người rồi đến vật; phải dùng 'described the ancient frescoes to us'.",
+        "out_of_scope": [
+          "guide",
+          "described",
+          "ancient",
+          "frescoes",
+          "chapel"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The security guard (A) refused entry (B) to the building (C) for anyone without (D) an ID badge.",
+        "options": [
+          "A. The security guard",
+          "B. refused entry",
+          "C. to the building",
+          "D. for anyone"
+        ],
+        "answer": "D. for anyone -> (sửa thành: refused anyone without an ID badge entry to the building)",
+        "explanation": "Động từ 'refuse' khi có hai tân ngữ không dùng giới từ 'to' hay 'for' để đảo trật tự.",
+        "out_of_scope": [
+          "guard",
+          "refused"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The university awarded a full research grant __________ (to / for) the young marine biologist.",
+        "answer": "to",
+        "explanation": "Động từ 'award' dùng giới từ 'to' khi đảo tân ngữ trực tiếp lên trước tân ngữ gián tiếp ('award sth to sb').",
+        "out_of_scope": [
+          "marine",
+          "biologist"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The museum curator described the restoration process __________ (to / for) the visiting journalists.",
+        "answer": "to",
+        "explanation": "Động từ 'describe' bắt buộc dùng cấu trúc 'describe sth to sb' (không dùng 'describe sb sth').",
+        "out_of_scope": [
+          "curator",
+          "described",
+          "restoration"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "I've already signed the contracts; please hand __________ (them / me) to the courier at reception.",
+        "answer": "them",
+        "explanation": "Khi tân ngữ trực tiếp là đại từ ('them'), bắt buộc đặt nó ngay sau động từ và dùng 'to/for + tân ngữ gián tiếp'.",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The bank refused the small startup __________ (a loan / for a loan) due to insufficient collateral.",
+        "answer": "a loan",
+        "explanation": "'Refuse' là một trong các động từ ('envy', 'forgive', 'cost', 'refuse') thường giữ trật tự 'V + IO + DO', không đảo với 'to/for'.",
+        "out_of_scope": [
+          "refused",
+          "startup",
+          "insufficient",
+          "collateral"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Could you demonstrate the new espresso machine __________ (to / for) the trainees this afternoon?",
+        "answer": "to",
+        "explanation": "Động từ 'demonstrate' bắt buộc dùng cấu trúc 'demonstrate sth to sb'.",
+        "out_of_scope": [
+          "espresso"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Identify the sentence with two objects that is grammatically INCORRECT:",
+        "options": [
+          "A. The waiter poured a glass of sparkling water for the guest.",
+          "B. The professor explained the complex theorem to the class.",
+          "C. The receptionist recommended us a cozy guesthouse near the pier.",
+          "D. My cousin baked a chocolate cake for her roommate's birthday."
+        ],
+        "answer": "C. The receptionist recommended us a cozy guesthouse near the pier.",
+        "explanation": "Động từ 'recommend' không dùng mẫu 'recommend sb sth'; phải nói 'recommended a cozy guesthouse to us'.",
+        "out_of_scope": [
+          "identify",
+          "theorem",
+          "cozy"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Which sentence CANNOT be rewritten with 'to' or 'for'?",
+        "options": [
+          "A. She sent a thank-you note to her mentor.",
+          "B. He bought a silver watch for his father.",
+          "C. That careless mistake cost the company thousands of dollars.",
+          "D. They offered a temporary contract to the graduate."
+        ],
+        "answer": "C. That careless mistake cost the company thousands of dollars.",
+        "explanation": "Động từ 'cost' không thể đảo tân ngữ với 'to' hoặc 'for' (không nói 'cost thousands of dollars to/for the company').",
+        "out_of_scope": [
+          "mentor",
+          "temporary"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The guide pointed out several rare orchids __________ the hikers along the trail.",
+        "options": [
+          "A. for",
+          "B. to",
+          "C. with",
+          "D. at"
+        ],
+        "answer": "B. to",
+        "explanation": "'Point out' bắt buộc dùng giới từ 'to' ('point sth out to sb'), không dùng hai tân ngữ liền nhau.",
+        "out_of_scope": [
+          "guide",
+          "orchids",
+          "hikers"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The architect (A) explained us (B) why the skylight (C) needed reinforced glass (D) frames.",
+        "options": [
+          "A. explained us",
+          "B. why the skylight",
+          "C. needed reinforced glass",
+          "D. frames"
+        ],
+        "answer": "A. explained us -> explained to us",
+        "explanation": "Động từ 'explain' không nhận tân ngữ chỉ người đứng ngay sau nó; phải dùng 'explained to us'.",
+        "out_of_scope": [
+          "skylight",
+          "reinforced"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "She (A) forgivingly pardoned (B) the rude remark (C) to her brother (D) after he apologized.",
+        "options": [
+          "A. forgivingly pardoned",
+          "B. the rude remark",
+          "C. to her brother",
+          "D. after he apologized"
+        ],
+        "answer": "C. to her brother -> (sửa thành: pardoned her brother for the rude remark / forgave her brother the rude remark)",
+        "explanation": "'Pardon' / 'forgive' không dùng cấu trúc 'DO + to + IO'.",
+        "out_of_scope": [
+          "forgivingly",
+          "remark",
+          "apologized"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Once you finish scanning the receipts, please (A) send me (B) them (C) before five (D) o'clock.",
+        "options": [
+          "A. send me",
+          "B. them",
+          "C. before five",
+          "D. o'clock"
+        ],
+        "answer": "A. send me them -> send them to me",
+        "explanation": "Khi tân ngữ trực tiếp là đại từ ('them'), không đặt sau tân ngữ gián tiếp ('me'); phải nói 'send them to me'.",
+        "out_of_scope": [
+          "finish",
+          "scanning"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The coach (A) demonstrated the players (B) how to defend (C) against a fast (D) counterattack.",
+        "options": [
+          "A. demonstrated the players",
+          "B. how to defend",
+          "C. against a fast",
+          "D. counterattack"
+        ],
+        "answer": "A. demonstrated the players -> demonstrated to the players",
+        "explanation": "'Demonstrate' bắt buộc có giới từ 'to' trước tân ngữ chỉ người.",
+        "out_of_scope": [
+          "counterattack"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 30,
+    "title": "Verb + -ing forms and infinitives 1",
+    "focus": "Cách dùng cấu trúc 'object/possessive + -ing', động từ đi với giới từ 'to + -ing' hoặc các giới từ khác, sự khác biệt nghĩa giữa 'V-ing' và 'V(bare)' sau động từ tri giác, cùng cách dùng 'dare', 'help', 'have', 'let', 'make'. | Sau các động từ như '`detest`', '`resent`', '`imagine`', '`remember`', '`(dis)like`', có thể dùng '`object + -ing`' hoặc trang trọng hơn là '`possessive + -ing`' ('`his buying`', '`Tom's winning`'). Lưu ý dạng sở hữu chỉ dùng cho người hoặc nhóm người. => S + V + object / possessive (chỉ người) + V-ing | Một số động từ đi với '`to + -ing`' trong đó '`to`' là giới từ (như '`confess to`', '`object to`', '`adapt to`', '`admit to`', '`look forward to`', '`resort to`'). Các động từ này cũng có thể theo sau bởi '`to` + cụm danh từ'. => S + V + to + V-ing / Noun phrase | Nhiều động từ kết hợp với các giới từ khác + '`-ing`': '`by + -ing`' ('`begin`', '`finish`'), '`on + ",
+    "other_questions_in_unit": [
+      "All club members look forward to _______ the guest photographer next Friday.",
+      "When we passed the bakery, we could smell fresh croissants _______ in the oven.",
+      "The suspect (A) finally confessed (B) to steal (C) the rare coins from (D) the display case.",
+      "In addition to __________ (manage) the café, Linh also roasts her own coffee beans.",
+      "Do you object to __________ (my / use) your spare monitor while mine is being repaired?",
+      "After several warnings, the tenant finally (A) admitted (B) to break (C) the glass door in (D) the lobby.",
+      "The coach (A) made the tired players (B) to run (C) two extra laps around (D) the track."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The hikers finally resorted to _______ (use) a paper map when their phones lost signal.",
+        "answer": "using",
+        "explanation": "Trong cụm 'resort to', 'to' là giới từ nên động từ theo sau phải ở dạng V-ing ('using').",
+        "out_of_scope": [
+          "hikers",
+          "signal"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Heavy fog deterred the ferry captain from _______ (leave) the harbor before dawn.",
+        "answer": "leaving",
+        "explanation": "Cấu trúc 'deter + object + from + V-ing' (khác với 'prevent/stop', 'deter' luôn giữ 'from').",
+        "out_of_scope": [
+          "deterred",
+          "harbor"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "I noticed the postman _______ (slip) an envelope under the door and walk away.",
+        "answer": "slip",
+        "explanation": "Hành động được chứng kiến hoàn tất từ đầu đến cuối ('and walk away') nên sau động từ tri giác 'notice' dùng V(bare) ('slip').",
+        "out_of_scope": [
+          "postman"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence uses the possessive + -ing form CORRECTLY?",
+        "options": [
+          "A. We resented the printer's breaking down right before the deadline.",
+          "B. Do you mind my opening the skylight for some fresh air?",
+          "C. She couldn't imagine the storm's lasting for three days.",
+          "D. I heard the kettle's whistling from the hallway."
+        ],
+        "answer": "B. Do you mind my opening the skylight for some fresh air?",
+        "explanation": "Dạng sở hữu + V-ing ('my opening') chỉ dùng cho người hoặc nhóm người, không dùng cho vật vô tri ('the printer', 'the storm', 'the kettle').",
+        "out_of_scope": [
+          "possessive",
+          "resented",
+          "skylight"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The strict coach never lets his athletes _______ junk food during the training camp.",
+        "options": [
+          "A. to eat",
+          "B. eating",
+          "C. eat",
+          "D. eaten"
+        ],
+        "answer": "C. eat",
+        "explanation": "Sau 'let + object' luôn dùng động từ nguyên mẫu không 'to' ('eat').",
+        "out_of_scope": [
+          "camp"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "His friends (A) dared him (B) swim across (C) the icy mountain lake (D) before noon.",
+        "options": [
+          "A. His friends",
+          "B. dared him",
+          "C. swim across",
+          "D. before noon"
+        ],
+        "answer": "C. swim across -> to swim across",
+        "explanation": "Khi 'dare' có tân ngữ ('him'), bắt buộc phải dùng 'to-infinitive' ('to swim').",
+        "out_of_scope": [
+          "dared",
+          "noon"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "My parents (A) don't approve (B) for me staying out (C) past midnight on (D) school nights.",
+        "options": [
+          "A. My parents",
+          "B. approve",
+          "C. for me staying out",
+          "D. school nights"
+        ],
+        "answer": "C. for me staying out -> of me staying out / of my staying out",
+        "explanation": "Động từ 'approve' đi với giới từ 'of' + (object/possessive) + V-ing, không dùng 'for'.",
+        "out_of_scope": [
+          "midnight"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The new manager doesn't tolerate anyone __________ (arrive) late for the Monday briefing.",
+        "answer": "arriving",
+        "explanation": "Động từ 'tolerate' có thể đi với 'object + V-ing' (hoặc trang trọng hơn là 'possessive + V-ing').",
+        "out_of_scope": [
+          "tolerate"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "We watched the street artist __________ (sketch) a portrait from start to finish in ten minutes.",
+        "answer": "sketch",
+        "explanation": "Sau động từ tri giác 'watch', dùng V(bare) ('sketch') khi chứng kiến toàn bộ hành động từ đầu đến cuối.",
+        "out_of_scope": [
+          "sketch",
+          "finish"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The strict parents wouldn't let their children __________ (stay) up past ten on weekdays.",
+        "answer": "stay",
+        "explanation": "Cấu trúc 'let + O + V(bare)' dùng động từ nguyên mẫu không 'to'.",
+        "out_of_scope": [
+          "weekdays"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The heavy rain prevented the outdoor orchestra from __________ (perform) as scheduled.",
+        "answer": "performing",
+        "explanation": "Cấu trúc 'prevent + O + from + V-ing' dùng danh động từ sau giới từ 'from'.",
+        "out_of_scope": [
+          "prevented",
+          "outdoor"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The supervisor had the interns __________ (sort) all the archived invoices by date.",
+        "answer": "sort",
+        "explanation": "Cấu trúc sai khiến 'have + sb + V(bare)' dùng động từ nguyên mẫu không 'to'.",
+        "out_of_scope": [
+          "interns"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence uses the 'possessive + -ing' structure CORRECTLY?",
+        "options": [
+          "A. I really appreciate his helping us move the piano yesterday.",
+          "B. I really appreciate him to help us move the piano yesterday.",
+          "C. I really appreciate his help us move the piano yesterday.",
+          "D. I really appreciate he helping us move the piano yesterday."
+        ],
+        "answer": "A. I really appreciate his helping us move the piano yesterday.",
+        "explanation": "Sau 'appreciate', có thể dùng 'possessive + V-ing' ('his helping') trong văn phong lịch sự/trang trọng.",
+        "out_of_scope": [
+          "possessive",
+          "appreciate"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The museum director is committed to __________ local artisans preserve traditional weaving.",
+        "options": [
+          "A. help",
+          "B. helping",
+          "C. helped",
+          "D. be helping"
+        ],
+        "answer": "B. helping",
+        "explanation": "Trong 'be committed to', 'to' là giới từ nên theo sau phải là danh động từ ('helping').",
+        "out_of_scope": [
+          "artisans",
+          "preserve",
+          "weaving"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "As I walked past the rehearsal studio, I heard the violinist __________ a Mozart sonata.",
+        "options": [
+          "A. to play",
+          "B. playing",
+          "C. played",
+          "D. to playing"
+        ],
+        "answer": "B. playing",
+        "explanation": "Khi chỉ nghe thoáng qua một phần hành động đang diễn ra ('As I walked past...'), dùng 'hear + O + V-ing' ('playing').",
+        "out_of_scope": [
+          "sonata"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The sudden noise made everyone in the reading room __________ up in surprise.",
+        "options": [
+          "A. look",
+          "B. to look",
+          "C. looking",
+          "D. looked"
+        ],
+        "answer": "A. look",
+        "explanation": "Cấu trúc 'make + O + V(bare)' luôn dùng động từ nguyên mẫu không 'to' ở thể chủ động.",
+        "out_of_scope": [
+          "surprise"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "He felt too intimidated to __________ his boss for an extra week of unpaid leave.",
+        "options": [
+          "A. dare asking",
+          "B. dare ask",
+          "C. dared to ask",
+          "D. daring ask"
+        ],
+        "answer": "B. dare ask",
+        "explanation": "Sau 'to' (hoặc dùng 'dare (to) ask'), 'dare ask' / 'dare to ask' đều đúng; trong 4 lựa chọn chỉ có 'dare ask' đúng ngữ pháp.",
+        "out_of_scope": [
+          "intimidated",
+          "unpaid",
+          "dared",
+          "daring"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "I strongly disapprove of __________ personal phone calls during client meetings.",
+        "options": [
+          "A. employees make",
+          "B. employees to make",
+          "C. employees making",
+          "D. employees made"
+        ],
+        "answer": "C. employees making",
+        "explanation": "Sau giới từ 'of' trong 'disapprove of', dùng 'object + V-ing' ('employees making').",
+        "out_of_scope": [
+          "client"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I detest (A) him to complain (B) about every minor change (C) in the project (D) schedule.",
+        "options": [
+          "A. detest",
+          "B. him to complain",
+          "C. about every minor change",
+          "D. schedule"
+        ],
+        "answer": "B. him to complain -> him complaining / his complaining",
+        "explanation": "Động từ 'detest' đi với 'object/possessive + V-ing', không dùng 'O + to-infinitive'.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Nobody (A) dared (B) telling (C) the director that the sound system (D) had failed.",
+        "options": [
+          "A. dared",
+          "B. telling",
+          "C. the director",
+          "D. had failed"
+        ],
+        "answer": "B. telling -> to tell / tell",
+        "explanation": "Động từ 'dare' đi với 'to-infinitive' hoặc V(bare) (dùng 'dared to tell' hoặc 'dared tell'), không dùng V-ing.",
+        "out_of_scope": [
+          "dared"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "She is (A) quite accustomed (B) to work (C) late shifts at the (D) hospital.",
+        "options": [
+          "A. quite accustomed",
+          "B. to work",
+          "C. late shifts",
+          "D. hospital"
+        ],
+        "answer": "B. to work -> to working",
+        "explanation": "Trong 'be accustomed to', 'to' là giới từ nên theo sau là V-ing ('to working').",
+        "out_of_scope": [
+          "accustomed"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The lifeguard (A) had the swimmers (B) to leave (C) the pool immediately when (D) thunder rumbled.",
+        "options": [
+          "A. had",
+          "B. the swimmers",
+          "C. to leave",
+          "D. thunder rumbled"
+        ],
+        "answer": "C. to leave -> leave",
+        "explanation": "Cấu trúc sai khiến 'have + sb + V(bare)' không dùng 'to' ('had the swimmers leave').",
+        "out_of_scope": [
+          "lifeguard"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "We could (A) feel the old wooden floor (B) to vibrate (C) as the freight train (D) roared past.",
+        "options": [
+          "A. feel",
+          "B. the old wooden floor",
+          "C. to vibrate",
+          "D. roared past"
+        ],
+        "answer": "C. to vibrate -> vibrate / vibrating",
+        "explanation": "Sau động từ tri giác 'feel' ở thể chủ động, dùng V(bare) ('vibrate') hoặc V-ing ('vibrating'), không dùng 'to-infinitive'.",
+        "out_of_scope": [
+          "vibrate",
+          "freight"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 31,
+    "title": "Verb + -ing forms and infinitives 2",
+    "focus": "Phân biệt nhóm động từ bắt buộc hoặc cấm có tân ngữ trước 'to-infinitive', động từ cần giới từ xen giữa trước 'object + to-infinitive', cách phủ định động từ theo sau, và dạng hoàn thành 'to have + V3/ed' / 'having + V3/ed'. | Trong câu chủ động, một số động từ bắt buộc phải có tân ngữ đứng trước '`to-infinitive`' ('`warn`', '`advise`', '`allow`', '`encourage`', '`force`', '`persuade`', '`remind`'). Ngược lại, một nhóm động từ khác ('`decide`', '`agree`', '`fail`', '`hope`', '`manage`', '`offer`', '`refuse`') tuyệt đối không nhận tân ngữ trước '`to-infinitive`'. => Bắt buộc O: S + advise/force/remind... + O + to-V | Cấm O: S + agree/decide/manage... + to-V | Một số động từ cần giới từ '`for`' xen giữa động từ và '`object + to-infinitive`' ('`arrange for`', '`apply for`', '`advertise for`', '`long for`', '`plan for`', '`wait for`'). Một số động từ khác dùng giới từ riêng như '`at`' ('`sho",
+    "other_questions_in_unit": [
+      "The witness clearly recalled _______ (lock) the side gate before going upstairs.",
+      "The stray dog seems _______ (find) a warm spot under the wooden porch last night.",
+      "The exhausted mountaineers longed ________ (for / to) the rescue helicopter to appear over the ridge.",
+      "Which sentence means 'He was sorry that he hadn't backed up the database'?"
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The hikers waited _______ (for / to) the heavy mist to clear before descending the ridge.",
+        "answer": "for",
+        "explanation": "Động từ 'wait' cần giới từ 'for' trước cụm 'object + to-infinitive' ('wait for someone/something to do').",
+        "out_of_scope": [
+          "hikers",
+          "mist"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. The mentor encouraged her to apply for the research grant.",
+          "B. The committee agreed us to extend the submission deadline.",
+          "C. We relied on the local guide to locate the hidden waterfall.",
+          "D. He pretended not to notice the spilled coffee on the table."
+        ],
+        "answer": "B. The committee agreed us to extend the submission deadline.",
+        "explanation": "Động từ 'agree' (cùng với 'decide', 'hope', 'refuse', 'manage') tuyệt đối không nhận tân ngữ trước 'to-infinitive'.",
+        "out_of_scope": [
+          "mentor",
+          "submission",
+          "guide",
+          "locate",
+          "pretended"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The organizers arranged _______ a sign-language interpreter to attend the opening ceremony.",
+        "options": [
+          "A. to",
+          "B. on",
+          "C. for",
+          "D. at"
+        ],
+        "answer": "C. for",
+        "explanation": "Động từ 'arrange' cần giới từ 'for' trước 'object + to-infinitive' ('arrange for someone to do').",
+        "out_of_scope": [
+          "organizers"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Which sentence means 'He made a deliberate choice to stay silent'?",
+        "options": [
+          "A. He didn't decide to speak during the debate.",
+          "B. He decided not to speak during the debate.",
+          "C. He refused not to speak during the debate.",
+          "D. He didn't agree not to speak during the debate."
+        ],
+        "answer": "B. He decided not to speak during the debate.",
+        "explanation": "Phủ định động từ theo sau ('decided not to speak') mang nghĩa chủ động chọn không làm việc đó.",
+        "out_of_scope": [
+          "deliberate",
+          "decide",
+          "debate",
+          "decided",
+          "refused"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The missing explorer is alleged _______ the border on foot three days ago.",
+        "options": [
+          "A. to cross",
+          "B. to have crossed",
+          "C. having crossed",
+          "D. crossing"
+        ],
+        "answer": "B. to have crossed",
+        "explanation": "Sau bị động 'is alleged' để tường thuật hành động đã xảy ra trong quá khứ ('three days ago'), dùng 'to have + V3/ed'.",
+        "out_of_scope": [
+          "border"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The principal (A) reminded to the students (B) to bring their permission slips (C) before Friday (D) afternoon.",
+        "options": [
+          "A. The principal",
+          "B. reminded to the students",
+          "C. permission slips",
+          "D. before Friday"
+        ],
+        "answer": "B. reminded to the students -> reminded the students",
+        "explanation": "'Remind' đi trực tiếp với tân ngữ ('remind someone to do') mà không dùng giới từ 'to'.",
+        "out_of_scope": [
+          "principal"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The villagers (A) appealed the regional council (B) to repair (C) the wooden footbridge (D) before the monsoon.",
+        "options": [
+          "A. The villagers",
+          "B. appealed the regional council",
+          "C. to repair",
+          "D. before the monsoon"
+        ],
+        "answer": "B. appealed the regional council -> appealed to the regional council",
+        "explanation": "Động từ 'appeal' cần giới từ 'to' trước 'object + to-infinitive' ('appeal to someone to do').",
+        "out_of_scope": [
+          "villagers",
+          "footbridge",
+          "monsoon"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "My neighbor (A) offered me (B) to water my houseplants (C) while I was away (D) in Da Nang.",
+        "options": [
+          "A. My neighbor",
+          "B. offered me",
+          "C. to water",
+          "D. while I was away"
+        ],
+        "answer": "B. offered me -> offered (bỏ 'me')",
+        "explanation": "Động từ 'offer' không nhận tân ngữ chỉ người trước 'to-infinitive' ('offered to water...').",
+        "out_of_scope": [
+          "neighbor",
+          "houseplants"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "We are counting ________ (on / for) the local volunteers to clear the fallen branches before noon.",
+        "answer": "on",
+        "explanation": "Động từ 'count' cần giới từ 'on' trước 'object + to-infinitive' ('count on someone to do something').",
+        "out_of_scope": [
+          "noon"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "She now deeply regrets ________ (not / accept) the fellowship in Kyoto two years ago.",
+        "answer": "not accepting / not having accepted",
+        "explanation": "Để phủ định hành động đã xảy ra trong quá khứ sau 'regret', đặt 'not' ngay trước '-ing' hoặc 'having + V3/ed'.",
+        "out_of_scope": [
+          "fellowship"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The antique vase appears ________ (damage) during the coastal earthquake last month.",
+        "answer": "to have been damaged",
+        "explanation": "Dùng dạng nguyên mẫu hoàn thành bị động 'to have been + V3/ed' sau 'appear' để chỉ hành động đã xảy ra trước hiện tại.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "________ (finish) all the laboratory checks, the technician switched off the centrifuge.",
+        "answer": "Having finished",
+        "explanation": "Dùng 'Having + V3/ed' để nhấn mạnh hành động hoàn thành trước hành động ở mệnh đề chính.",
+        "out_of_scope": [
+          "finish",
+          "centrifuge"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The coach urged the defenders ________ (not / leave) any gaps near the penalty box.",
+        "answer": "not to leave",
+        "explanation": "'Urge + object + not to-infinitive' dùng để khuyên/thúc giục ai đó không làm gì.",
+        "out_of_scope": [
+          "defenders"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Despite the power outage, the surgical team managed ________ (complete) the procedure safely.",
+        "answer": "to complete",
+        "explanation": "'Manage' đi trực tiếp với 'to-infinitive' (không có tân ngữ xen giữa).",
+        "out_of_scope": [
+          "outage",
+          "surgical",
+          "procedure"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically CORRECT?",
+        "options": [
+          "A. The director threatened the staff to cut their bonuses.",
+          "B. The director persuaded to the staff to work overtime.",
+          "C. The director warned the staff not to share confidential files.",
+          "D. The director failed the staff to meet the quarterly target."
+        ],
+        "answer": "C. The director warned the staff not to share confidential files.",
+        "explanation": "'Warn' bắt buộc có tân ngữ trước 'to-infinitive' ('warn someone not to do'); 'threaten' và 'fail' không nhận tân ngữ trước 'to-V', còn 'persuade' không đi với 'to'.",
+        "out_of_scope": [
+          "confidential"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The museum curator arranged ________ the fragile scrolls to be photographed under low light.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. with",
+          "D. on"
+        ],
+        "answer": "B. for",
+        "explanation": "'Arrange' cần giới từ 'for' trước cấu trúc 'object + to-infinitive' ('arrange for something to be done').",
+        "out_of_scope": [
+          "curator",
+          "scrolls"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The novelist is widely believed ________ his greatest manuscript while living in a remote lighthouse.",
+        "options": [
+          "A. to write",
+          "B. writing",
+          "C. to have written",
+          "D. having written"
+        ],
+        "answer": "C. to have written",
+        "explanation": "Sau cấu trúc bị động 'is believed', dùng 'to have + V3/ed' để diễn tả hành động đã xảy ra trong quá khứ.",
+        "out_of_scope": [
+          "lighthouse"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The newly installed sensors enable engineers ________ subtle vibrations in the bridge cables.",
+        "options": [
+          "A. detect",
+          "B. detecting",
+          "C. to detect",
+          "D. to have detected"
+        ],
+        "answer": "C. to detect",
+        "explanation": "'Enable' bắt buộc có tân ngữ theo sau bởi 'to-infinitive' ('enable someone to do something').",
+        "out_of_scope": [
+          "sensors",
+          "vibrations",
+          "cables"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Which verb CANNOT be followed directly by 'object + to-infinitive' without a preposition?",
+        "options": [
+          "A. encourage",
+          "B. rely",
+          "C. forbid",
+          "D. instruct"
+        ],
+        "answer": "B. rely",
+        "explanation": "'Rely' phải đi với giới từ 'on' ('rely on someone to do something'), trong khi 'encourage', 'forbid', 'instruct' nhận tân ngữ trực tiếp.",
+        "out_of_scope": [
+          "infinitive",
+          "forbid"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The charity (A) hoped the donors (B) to contribute enough funds (C) for the rural clinic (D) before winter.",
+        "options": [
+          "A. The charity",
+          "B. hoped the donors",
+          "C. to contribute",
+          "D. before winter"
+        ],
+        "answer": "B. hoped the donors -> hoped (that) the donors would",
+        "explanation": "'Hope' không nhận tân ngữ đứng trước 'to-infinitive'; cần dùng mệnh đề 'that' hoặc 'hope to + V'.",
+        "out_of_scope": [
+          "charity",
+          "funds"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The park ranger (A) advised to the campers (B) to store all food (C) inside sealed metal containers (D) overnight.",
+        "options": [
+          "A. The park ranger",
+          "B. advised to the campers",
+          "C. to store",
+          "D. inside sealed metal containers"
+        ],
+        "answer": "B. advised to the campers -> advised the campers",
+        "explanation": "'Advise' đi trực tiếp với tân ngữ ('advise someone to do'), không dùng giới từ 'to'.",
+        "out_of_scope": [
+          "campers"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The commuters (A) waited the morning ferry (B) to dock (C) despite the thick fog (D) on the river.",
+        "options": [
+          "A. The commuters",
+          "B. waited the morning ferry",
+          "C. to dock",
+          "D. despite the thick fog"
+        ],
+        "answer": "B. waited the morning ferry -> waited for the morning ferry",
+        "explanation": "'Wait' cần giới từ 'for' trước 'object + to-infinitive' ('wait for something to happen').",
+        "out_of_scope": [
+          "dock"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The suspect (A) denied to have entered (B) the archive room (C) after the alarm (D) was disabled.",
+        "options": [
+          "A. The suspect",
+          "B. denied to have entered",
+          "C. the archive room",
+          "D. was disabled"
+        ],
+        "answer": "B. denied to have entered -> denied entering / denied having entered",
+        "explanation": "'Deny' đi với V-ing hoặc 'having + V3/ed', không đi với 'to-infinitive'.",
+        "out_of_scope": [
+          "denied",
+          "disabled"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The strict coach (A) refused the injured striker (B) to play (C) in the final match (D) on Sunday.",
+        "options": [
+          "A. The strict coach",
+          "B. refused the injured striker",
+          "C. to play",
+          "D. on Sunday"
+        ],
+        "answer": "B. refused the injured striker -> refused to let the injured striker / forbade the injured striker",
+        "explanation": "'Refuse' không dùng mẫu 'refuse someone to do something'.",
+        "out_of_scope": [
+          "refused"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The witness (A) claimed to seeing (B) a dark sedan speeding away (C) from the intersection (D) at midnight.",
+        "options": [
+          "A. The witness",
+          "B. claimed to seeing",
+          "C. speeding away",
+          "D. at midnight"
+        ],
+        "answer": "B. claimed to seeing -> claimed to have seen",
+        "explanation": "'Claim' đi với 'to-infinitive' hoặc 'to have + V3/ed', không dùng 'to + V-ing'.",
+        "out_of_scope": [
+          "sedan",
+          "midnight"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The mentor (A) encouraged (B) to take a short break (C) before reviewing the final draft (D) again.",
+        "options": [
+          "A. The mentor",
+          "B. encouraged",
+          "C. to take",
+          "D. before reviewing"
+        ],
+        "answer": "B. encouraged -> encouraged me/us (hoặc encouraged taking)",
+        "explanation": "'Encourage' trong câu chủ động khi dùng với 'to-infinitive' bắt buộc phải có tân ngữ ('encourage someone to do').",
+        "out_of_scope": [
+          "mentor"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 32,
+    "title": "Reporting people's words and thoughts",
+    "focus": "Cấu trúc mệnh đề tường thuật và mệnh đề được tường thuật, quy tắc đảo ngữ trong trích dẫn văn chương, cách phủ định câu tường thuật (đặc biệt với 'expect', 'think', 'believe'), và cách tường thuật câu hỏi. | Khi tường thuật lời nói hoặc suy nghĩ bằng ngôn từ của mình, câu gồm hai phần: mệnh đề tường thuật ('`reporting clause`') và mệnh đề được tường thuật ('`reported clause`'). => Reporting clause (S + V tường thuật) + Reported clause | Khi trích dẫn nguyên văn ('`quotation`'), mệnh đề tường thuật có thể đứng ở đầu, giữa hoặc cuối câu trích. Trong văn chương, nếu mệnh đề tường thuật đứng cuối, động từ tường thuật thường đảo lên trước chủ ngữ (trừ khi chủ ngữ là đại từ nhân xưng). => \"...\" + V + S(danh từ) | \"...\" + S(đại từ) + V | Để tường thuật điều ai đó đã không nói hoặc không nghĩ, ta phủ định động từ tường thuật. Khi tường thuật một lời nói phủ định, ta thường phủ định ở mệnh đề đượ",
+    "other_questions_in_unit": [
+      "I didn't _______ (expect) the mountain pass to be closed so early in November.",
+      "Which reported question is grammatically CORRECT?",
+      "Which sentence has the SAME meaning as \"I don't think the library opens on Sundays\"?",
+      "\"Wait for me by the fountain,\" (A) whispered (B) he (C) before rushing back (D) into the hall.",
+      "The customs officer (A) asked me (B) how long did I intend (C) to stay in the country (D) this summer.",
+      "\"Keep your voices down in the gallery,\" ________ (instruct) the museum attendant.",
+      "\"Don't forget to lock the greenhouse,\" ________ (call) out my grandfather from the porch.",
+      "Which reported question is grammatically CORRECT?",
+      "Which quotation uses natural word order?",
+      "Which sentence naturally reports \"I don't expect the parcel will arrive before Friday\"?",
+      "The new tenant (A) asked the landlord (B) when would the heating system (C) be serviced (D) this autumn.",
+      "I (A) believe not (B) that the ferry service (C) will resume (D) before tomorrow morning."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The tourist asked the guide where the nearest pharmacy _______ (be).",
+        "answer": "was",
+        "explanation": "Trong câu hỏi tường thuật, dùng trật tự từ như câu trần thuật ('where the nearest pharmacy was').",
+        "out_of_scope": [
+          "guide",
+          "pharmacy"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "\"Never touch those fragile glass vials,\" _______ (warn) the senior chemist.",
+        "answer": "warned",
+        "explanation": "Trong trích dẫn văn chương đứng cuối câu có chủ ngữ là danh từ ('the senior chemist'), động từ tường thuật thường đảo lên trước chủ ngữ.",
+        "out_of_scope": [
+          "vials",
+          "senior"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which quotation uses natural word order in literary writing?",
+        "options": [
+          "A. \"The storm is finally passing,\" remarked she.",
+          "B. \"The storm is finally passing,\" said the captain.",
+          "C. \"The storm is finally passing,\" did the captain say.",
+          "D. \"The storm is finally passing,\" the captain did remark."
+        ],
+        "answer": "B. \"The storm is finally passing,\" said the captain.",
+        "explanation": "Đảo động từ lên trước chủ ngữ danh từ ('said the captain'), còn nếu chủ ngữ là đại từ ('she') thì không đảo ('she remarked').",
+        "out_of_scope": [
+          "remarked",
+          "remark"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The new intern asked _______ the spare projector cables were kept.",
+        "options": [
+          "A. that",
+          "B. whether",
+          "C. where",
+          "D. what"
+        ],
+        "answer": "C. where",
+        "explanation": "Hỏi về vị trí lưu giữ đồ vật dùng từ hỏi 'where'.",
+        "out_of_scope": [
+          "intern",
+          "cables"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "She couldn't decide (A) if (B) to accept the scholarship (C) or stay at her current (D) university.",
+        "options": [
+          "A. She couldn't decide",
+          "B. if",
+          "C. to accept",
+          "D. university"
+        ],
+        "answer": "B. if -> whether",
+        "explanation": "Không bao giờ dùng 'if + to-infinitive'; phải dùng 'whether + to-infinitive'.",
+        "out_of_scope": [
+          "decide"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The visitor asked the receptionist whether the rooftop terrace ________ (be) open to guests.",
+        "answer": "was",
+        "explanation": "Trong câu hỏi tường thuật, trật tự từ là khẳng định ('S + V') và lùi thì về quá khứ ('was').",
+        "out_of_scope": [
+          "visitor",
+          "rooftop"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "I didn't ________ (think) the express train would arrive twenty minutes ahead of schedule.",
+        "answer": "think",
+        "explanation": "Với các động từ như 'think', 'believe', 'expect', phủ định thường đặt ở mệnh đề tường thuật ('I didn't think...').",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The journalist asked the mayor ________ (if / whether) or not the city planned to expand the metro line.",
+        "answer": "whether",
+        "explanation": "Khi 'or not' đứng ngay sau từ nối, ta bắt buộc dùng 'whether', không dùng 'if'.",
+        "out_of_scope": [
+          "mayor",
+          "metro"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The customs officer inquired how many suitcases I ________ (carry) with me.",
+        "answer": "was carrying / had",
+        "explanation": "Câu hỏi tường thuật dùng trật tự chủ ngữ trước động từ và lùi thì phù hợp.",
+        "out_of_scope": [
+          "inquired"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Nobody could explain ________ (why / what) the backup generator had failed during the test.",
+        "answer": "why",
+        "explanation": "'Why' dùng để tường thuật câu hỏi nguyên nhân ('why the backup generator had failed').",
+        "out_of_scope": [
+          "generator"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The auditor asked the accountant ________ the receipts had been archived.",
+        "options": [
+          "A. that",
+          "B. whether",
+          "C. what",
+          "D. which"
+        ],
+        "answer": "B. whether",
+        "explanation": "Dùng 'whether' (hoặc 'if') để tường thuật câu hỏi Yes/No.",
+        "out_of_scope": [
+          "auditor"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "\"I've never seen such a vivid aurora,\" ________.",
+        "options": [
+          "A. gasped he",
+          "B. murmured the astronomer",
+          "C. said him",
+          "D. whispered they"
+        ],
+        "answer": "B. murmured the astronomer",
+        "explanation": "Đảo ngữ sau dấu ngoặc kép chỉ dùng khi chủ ngữ là danh từ ('the astronomer'), không dùng với đại từ ('he', 'they').",
+        "out_of_scope": [
+          "aurora",
+          "gasped",
+          "astronomer"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The traveler wondered ________ to take the coastal ferry or the mountain train.",
+        "options": [
+          "A. if",
+          "B. whether",
+          "C. that",
+          "D. which"
+        ],
+        "answer": "B. whether",
+        "explanation": "Trước 'to-infinitive' ('to take'), ta dùng 'whether', không dùng 'if'.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "\"Stay inside until the hailstorm passes,\" (A) shouted (B) he (C) from the doorway (D) of the barn.",
+        "options": [
+          "A. Stay inside",
+          "B. shouted",
+          "C. he",
+          "D. of the barn"
+        ],
+        "answer": "C. shouted he -> he shouted",
+        "explanation": "Không đảo động từ tường thuật ra trước chủ ngữ khi chủ ngữ là đại từ ('he').",
+        "out_of_scope": [
+          "hailstorm",
+          "doorway",
+          "barn"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "She (A) asked me (B) if or not (C) I had received (D) the revised itinerary.",
+        "options": [
+          "A. She",
+          "B. asked me",
+          "C. if or not",
+          "D. the revised itinerary"
+        ],
+        "answer": "C. if or not -> whether or not",
+        "explanation": "Không dùng 'if or not' liền nhau; phải dùng 'whether or not'.",
+        "out_of_scope": [
+          "itinerary"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The detective (A) inquired (B) that who had unlocked (C) the side entrance (D) earlier that evening.",
+        "options": [
+          "A. The detective",
+          "B. inquired",
+          "C. that who had unlocked",
+          "D. earlier that evening"
+        ],
+        "answer": "C. that who had unlocked -> who had unlocked",
+        "explanation": "Không dùng 'that' trước từ để hỏi 'who' trong câu hỏi tường thuật.",
+        "out_of_scope": [
+          "inquired"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The receptionist (A) asked the visitor (B) what was his name (C) and which department (D) he needed.",
+        "options": [
+          "A. The receptionist",
+          "B. asked the visitor",
+          "C. what was his name",
+          "D. he needed"
+        ],
+        "answer": "C. what was his name -> what his name was",
+        "explanation": "Câu hỏi tường thuật giữ trật tự từ khẳng định: 'what his name was'.",
+        "out_of_scope": [
+          "visitor"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The apprentice (A) wasn't sure (B) if (C) to sand the oak frame again (D) or apply varnish.",
+        "options": [
+          "A. The apprentice",
+          "B. wasn't sure",
+          "C. if",
+          "D. or apply varnish"
+        ],
+        "answer": "C. if -> whether",
+        "explanation": "Trước 'to-infinitive' ('to sand'), chỉ dùng 'whether', không dùng 'if'.",
+        "out_of_scope": [
+          "apprentice",
+          "varnish"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 33,
+    "title": "Reporting statements: that-clauses",
+    "focus": "Quy tắc lược bỏ hay giữ 'that' trong mệnh đề tường thuật, cấu trúc trang trọng 'object + to-infinitive', nhóm động từ bắt buộc hoặc tùy chọn tân ngữ trực tiếp, và động từ đòi hỏi giới từ 'to', 'with' hoặc 'of'. | Sau các động từ tường thuật phổ biến như '`say`', '`think`', '`agree`', '`promise`' trong văn nói thân mật, ta có thể lược bỏ '`that`'. Tuy nhiên, không nên bỏ '`that`' trong văn viết trang trọng, sau các động từ ít phổ biến hơn ('`complain`', '`confide`', '`deny`', '`grumble`', '`speculate`', '`warn`', '`answer`', '`argue`', '`reply`'), hoặc khi mệnh đề '`that`' không đứng ngay sau động từ. => Thân mật: S + say/think + (that) + clause | Trang trọng / động từ ít gặp: bắt buộc giữ 'that' | Một số động từ đi với '`that-clause`' (như '`acknowledge`', '`assume`', '`believe`', '`consider`', '`declare`', '`expect`', '`find`', '`report`', '`think`') có thể chuyển sang cấu trúc trang tr",
+    "other_questions_in_unit": [
+      "The tour leader reminded _______ (us / to us) that the ferry would leave promptly at seven.",
+      "The inspectors found the emergency lighting system _______ (be) completely reliable.",
+      "I agreed _______ my colleague that the quarterly budget needed minor adjustments.",
+      "The witness assured ________ (us / to us) that the delivery van had not stopped at the gate.",
+      "The spokesperson ________ the reporters that no jobs would be lost during the merger.",
+      "I agreed ________ my colleague that the draft needed clearer headings.",
+      "The manager (A) convinced that (B) the new software (C) would reduce processing time (D) by half.",
+      "The witness (A) said me (B) that the delivery truck (C) had turned left (D) at the traffic lights."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Before signing, the lawyer explained _______ (me / to me) that the clause was legally binding.",
+        "answer": "to me",
+        "explanation": "'Explain' khi có tân ngữ chỉ người trước 'that-clause' bắt buộc phải có giới từ 'to' ('explained to me').",
+        "out_of_scope": [
+          "legally",
+          "binding"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. The supervisor assured the staff that no jobs would be cut.",
+          "B. The speaker mentioned to the audience that slides were available online.",
+          "C. The customer demanded the cashier to refund the damaged item.",
+          "D. She joked with her brother that he had forgotten how to cook."
+        ],
+        "answer": "C. The customer demanded the cashier to refund the damaged item.",
+        "explanation": "Không dùng cấu trúc 'demand + object + to-infinitive'; phải dùng 'demanded (of the cashier) that...'.",
+        "out_of_scope": [
+          "slides",
+          "cashier"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "In which sentence is it LEAST natural to omit 'that'?",
+        "options": [
+          "A. Leo said (that) he would bring extra batteries.",
+          "B. I think (that) we left the map in the glovebox.",
+          "C. The hikers complained (that) the trail markers were faded.",
+          "D. She promised (that) she would call upon arrival."
+        ],
+        "answer": "C. The hikers complained (that) the trail markers were faded.",
+        "explanation": "Sau các động từ ít phổ biến hoặc mang sắc thái cụ thể hơn như 'complain', 'deny', 'grumble', 'speculate', không nên lược bỏ 'that'.",
+        "out_of_scope": [
+          "glovebox",
+          "hikers",
+          "markers"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The airline _______ passengers that boarding would begin twenty minutes later than scheduled.",
+        "options": [
+          "A. notified",
+          "B. explained",
+          "C. announced",
+          "D. suggested"
+        ],
+        "answer": "A. notified",
+        "explanation": "'Notify' đi trực tiếp với tân ngữ chỉ người ('passengers') rồi đến 'that-clause'; các động từ còn lại cần 'to + người'.",
+        "out_of_scope": [
+          "announced"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The receptionist (A) informed that (B) the conference room (C) was already occupied (D) by another team.",
+        "options": [
+          "A. The receptionist",
+          "B. informed that",
+          "C. was already occupied",
+          "D. by another team"
+        ],
+        "answer": "B. informed that -> informed us/them that",
+        "explanation": "Động từ 'inform' bắt buộc phải có tân ngữ trực tiếp chỉ người trước 'that-clause'.",
+        "out_of_scope": [
+          "occupied"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "He (A) proposed us (B) that we should (C) rent bicycles instead of (D) taking a taxi.",
+        "options": [
+          "A. He",
+          "B. proposed us",
+          "C. that we should",
+          "D. taking a taxi"
+        ],
+        "answer": "B. proposed us -> proposed to us",
+        "explanation": "Sau 'propose', muốn thêm tân ngữ chỉ người trước 'that-clause' phải dùng giới từ 'to' ('proposed to us').",
+        "out_of_scope": [
+          "proposed"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The city council (A) demanded the factory (B) to reduce its noise levels (C) during nighttime (D) hours.",
+        "options": [
+          "A. The city council",
+          "B. demanded the factory",
+          "C. to reduce",
+          "D. hours"
+        ],
+        "answer": "B. demanded the factory -> demanded of the factory that it (should) reduce",
+        "explanation": "Không được dùng 'object + to-infinitive' sau 'demand'; có thể dùng 'demanded of + O + that-clause' hoặc thay bằng 'required the factory to reduce'.",
+        "out_of_scope": [
+          "nighttime"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The engineer explained ________ (to / for) the committee that the bridge piers needed reinforcement.",
+        "answer": "to",
+        "explanation": "Động từ 'explain' không nhận tân ngữ gián tiếp trực tiếp; phải dùng 'explain to someone that...'.",
+        "out_of_scope": [
+          "piers",
+          "reinforcement"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The investigators believe the fire ________ (have) started in an overheated storage unit.",
+        "answer": "to have",
+        "explanation": "Cấu trúc trang trọng: 'believe + object + to have + V3/ed' để tường thuật sự việc đã xảy ra.",
+        "out_of_scope": [
+          "investigators",
+          "overheated",
+          "storage",
+          "unit"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The tenant complained ________ (that / -) after weeks of requests, the leaking pipe was still unfixed.",
+        "answer": "that",
+        "explanation": "Sau 'complain', đặc biệt khi có cụm trạng ngữ chen vào trước mệnh đề tường thuật, ta giữ 'that'.",
+        "out_of_scope": [
+          "pipe",
+          "unfixed"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "We demanded ________ (of / to) the contractor that all defective tiles be replaced immediately.",
+        "answer": "of",
+        "explanation": "Khi nêu đối tượng bị yêu cầu với 'demand', dùng giới từ 'of' ('demand of someone that...').",
+        "out_of_scope": [
+          "contractor",
+          "defective"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The suspect finally confessed ________ (to / with) the detective that he had forged the signature.",
+        "answer": "to",
+        "explanation": "'Confess' đi với giới từ 'to' khi có người nghe ('confess to someone that...').",
+        "out_of_scope": [
+          "forged"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The tour leader reminded ________ (the hikers / to the hikers) that the last shuttle left at five.",
+        "answer": "the hikers",
+        "explanation": "'Remind' bắt buộc có tân ngữ trực tiếp chỉ người, không dùng giới từ 'to'.",
+        "out_of_scope": [
+          "hikers",
+          "shuttle"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically CORRECT?",
+        "options": [
+          "A. She convinced that the plan would succeed.",
+          "B. She assured us that the data was encrypted.",
+          "C. She informed to the staff that the office was closing.",
+          "D. She mentioned us that the train was delayed."
+        ],
+        "answer": "B. She assured us that the data was encrypted.",
+        "explanation": "'Assure' đi trực tiếp với tân ngữ ('assured us that...'); 'convince' và 'inform' cũng cần tân ngữ trực tiếp không có 'to'; 'mention' không nhận tân ngữ gián tiếp trực tiếp.",
+        "out_of_scope": [
+          "encrypted"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "In formal writing, which sentence correctly uses 'object + to-infinitive'?",
+        "options": [
+          "A. Experts consider the manuscript to be authentic.",
+          "B. Experts say the manuscript to be authentic.",
+          "C. Experts suggest the manuscript to be authentic.",
+          "D. Experts explain the manuscript to be authentic."
+        ],
+        "answer": "A. Experts consider the manuscript to be authentic.",
+        "explanation": "'Consider', 'believe', 'suppose', 'think' có thể dùng cấu trúc trang trọng 'object + to be', còn 'say', 'suggest', 'explain' thì không.",
+        "out_of_scope": [
+          "infinitive",
+          "authentic"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The intern apologized ________ her supervisor that she had misfiled the invoices.",
+        "options": [
+          "A. with",
+          "B. for",
+          "C. to",
+          "D. at"
+        ],
+        "answer": "C. to",
+        "explanation": "'Apologize to someone (that...)' dùng giới từ 'to' trước người được xin lỗi.",
+        "out_of_scope": [
+          "intern",
+          "apologized",
+          "misfiled"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "In which sentence should 'that' NOT be omitted?",
+        "options": [
+          "A. He said (that) he was tired.",
+          "B. I think (that) it will rain soon.",
+          "C. She whispered (that), despite the rumours, she was staying.",
+          "D. They promised (that) they would call."
+        ],
+        "answer": "C. She whispered (that), despite the rumours, she was staying.",
+        "explanation": "Không nên lược bỏ 'that' sau động từ ít phổ biến hơn ('whisper') và đặc biệt khi có cụm chen vào ('despite the rumours') ngay sau động từ.",
+        "out_of_scope": [
+          "rumours"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The curator (A) explained us (B) that the watercolor exhibit (C) would remain open (D) until October.",
+        "options": [
+          "A. The curator",
+          "B. explained us",
+          "C. would remain open",
+          "D. until October"
+        ],
+        "answer": "B. explained us -> explained to us",
+        "explanation": "'Explain' không nhận tân ngữ gián tiếp trực tiếp; phải dùng 'explained to us'.",
+        "out_of_scope": [
+          "curator",
+          "watercolor",
+          "exhibit",
+          "remain"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The captain (A) warned that (B) the coastal ferry (C) could be cancelled (D) due to high swells.",
+        "options": [
+          "A. The captain",
+          "B. warned that",
+          "C. the coastal ferry",
+          "D. due to high swells"
+        ],
+        "answer": "B. warned that -> warned us/passengers that (hoặc 'warned' có thể không cần tân ngữ trong văn báo chí, nhưng cần tân ngữ nếu nói với người nghe cụ thể; sửa chuẩn: warned us that)",
+        "explanation": "Trong ngữ cảnh giao tiếp chuẩn của bài học, 'warn' thường đi với tân ngữ chỉ người ('warn someone that...') khi nói với đối tượng cụ thể.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The residents (A) complained the council (B) that the streetlights (C) had been out (D) for a week.",
+        "options": [
+          "A. The residents",
+          "B. complained the council",
+          "C. had been out",
+          "D. for a week"
+        ],
+        "answer": "B. complained the council -> complained to the council",
+        "explanation": "'Complain' cần giới từ 'to' trước đối tượng tiếp nhận lời phàn nàn ('complain to someone that...').",
+        "out_of_scope": [
+          "residents",
+          "streetlights"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The architect (A) proposed the client (B) that they use (C) recycled timber (D) for the ceiling beams.",
+        "options": [
+          "A. The architect",
+          "B. proposed the client",
+          "C. that they use",
+          "D. for the ceiling beams"
+        ],
+        "answer": "B. proposed the client -> proposed to the client",
+        "explanation": "'Propose' cần giới từ 'to' trước người nghe ('propose to someone that...').",
+        "out_of_scope": [
+          "proposed",
+          "client",
+          "timber"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The lab technician (A) assured to the doctor (B) that all blood samples (C) were properly labeled (D) before testing.",
+        "options": [
+          "A. The lab technician",
+          "B. assured to the doctor",
+          "C. were properly labeled",
+          "D. before testing"
+        ],
+        "answer": "B. assured to the doctor -> assured the doctor",
+        "explanation": "'Assure' đi trực tiếp với tân ngữ chỉ người, không dùng giới từ 'to'.",
+        "out_of_scope": [
+          "samples"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 34,
+    "title": "Verb + wh-clause",
+    "focus": "Cách dùng động từ đi với mệnh đề 'wh-' và cấu trúc rút gọn 'wh-word + to-infinitive', nhóm động từ bắt buộc có tân ngữ trước mệnh đề 'wh-', cách dùng 'the way' thay cho 'how', và sự khác biệt giữa 'whether', 'if' và 'that'. | Nhiều động từ ('`explain`', '`decide`', '`consider`', '`find out`', '`know`', '`wonder`') có thể đi với mệnh đề '`wh-`'. Đa số cũng dùng được với '`that-clause`' hoặc '`wh-word` (trừ `why`) + `to-infinitive`'. Tuy nhiên, nếu mệnh đề '`wh-`' có chủ ngữ riêng thì không được rút gọn thành '`to-infinitive`'. => S + V + wh-word (trừ why) + to-V | Có chủ ngữ riêng: S + V + wh-word + S2 + V | Các động từ '`remind`', '`tell`', '`advise`', '`inform`', '`instruct`', '`teach`', '`warn`' bắt buộc phải có tân ngữ trước mệnh đề '`wh-`' (hoặc trước '`wh-word + to-infinitive`'). Trong khi đó, '`ask`' và '`show`' thường có tân ngữ nhưng không bắt buộc. => S + remind/tell/advise/warn",
+    "other_questions_in_unit": [
+      "We are still considering _______ (if / whether) to paint the study light green or cream.",
+      "The committee reached no agreement as ________ (to / of) whether the old pier should be demolished.",
+      "I wasn't aware ________ (that / whether) the gallery had extended its evening hours on Thursdays.",
+      "There is still some uncertainty as to ________ the new ferry route will operate year-round.",
+      "We still haven't figured out (A) why to move (B) the annual conference (C) to a smaller venue (D) this year.",
+      "She explained (A) what to do (B) for the volunteers (C) if the river level (D) rose overnight."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The seasoned chef instructed _______ (the apprentices / to the apprentices) how to temper dark chocolate.",
+        "answer": "the apprentices",
+        "explanation": "'Instruct' bắt buộc có tân ngữ trực tiếp chỉ người ('the apprentices') trước 'wh-word + to-infinitive'.",
+        "out_of_scope": [
+          "apprentices"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "No definitive conclusion was reached as _______ (to / for) when the renovation would resume.",
+        "answer": "to",
+        "explanation": "Cụm giới từ trang trọng 'as to' đứng trước mệnh đề 'wh-'.",
+        "out_of_scope": [
+          "definitive",
+          "renovation"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically CORRECT?",
+        "options": [
+          "A. He explained me how the espresso machine worked.",
+          "B. She showed us the way how to fold origami cranes.",
+          "C. They wondered why to cancel the trip at the last minute.",
+          "D. The guide warned us where not to step on the muddy bank."
+        ],
+        "answer": "D. The guide warned us where not to step on the muddy bank.",
+        "explanation": "'Warn + O + wh-word + to-V' là cấu trúc chuẩn. Câu A thiếu 'to' ('explained to me'); câu B sai ở 'the way how'; câu C sai vì không dùng 'why + to-infinitive'.",
+        "out_of_scope": [
+          "espresso",
+          "origami",
+          "cranes",
+          "guide",
+          "step",
+          "muddy"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "I didn't know _______ the museum had already closed for renovations until I arrived at the gate.",
+        "options": [
+          "A. whether",
+          "B. that",
+          "C. if",
+          "D. how"
+        ],
+        "answer": "B. that",
+        "explanation": "Sự việc bảo tàng đã đóng cửa là một sự thật đã xảy ra (người nói nhận ra khi tới cổng), nên dùng 'that'.",
+        "out_of_scope": [
+          "renovations"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Which verb CANNOT be followed by 'whether + to-infinitive'?",
+        "options": [
+          "A. debate",
+          "B. wonder",
+          "C. explain",
+          "D. choose"
+        ],
+        "answer": "C. explain",
+        "explanation": "Không dùng mẫu 'whether + to-infinitive' với nhóm động từ 'conclude', 'explain', 'imagine', 'realise', 'speculate', 'think'.",
+        "out_of_scope": [
+          "infinitive",
+          "debate"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I was fascinated by the way _______ the potter shaped the clay with such effortless precision.",
+        "options": [
+          "A. how",
+          "B. in which",
+          "C. by what",
+          "D. where"
+        ],
+        "answer": "B. in which",
+        "explanation": "Có thể dùng 'the way (that / in which)' để chỉ cách thức, không dùng 'the way how'.",
+        "out_of_scope": [
+          "clay",
+          "effortless"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Could you (A) tell how (B) to calibrate (C) this digital thermometer (D) accurately?",
+        "options": [
+          "A. Could you",
+          "B. tell how",
+          "C. this digital thermometer",
+          "D. accurately"
+        ],
+        "answer": "B. tell how -> tell me/us how",
+        "explanation": "Động từ 'tell' bắt buộc phải có tân ngữ chỉ người trước mệnh đề 'wh-' hoặc 'wh-word + to-infinitive'.",
+        "out_of_scope": [
+          "calibrate"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "She explained (A) the way how (B) the solar heater (C) circulates warm water (D) to the rooftop tank.",
+        "options": [
+          "A. She explained",
+          "B. the way how",
+          "C. circulates",
+          "D. to the rooftop tank"
+        ],
+        "answer": "B. the way how -> the way (that) / how",
+        "explanation": "Tuyệt đối không ghép 'the way how'; chỉ dùng 'the way (that)' hoặc 'how'.",
+        "out_of_scope": [
+          "rooftop",
+          "tank"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The campers (A) couldn't decide (B) whether pitched (C) their tents near the stream (D) or on higher ground.",
+        "options": [
+          "A. The campers",
+          "B. couldn't decide",
+          "C. whether pitched",
+          "D. on higher ground"
+        ],
+        "answer": "C. whether pitched -> whether to pitch",
+        "explanation": "Sau 'whether' khi rút gọn cùng chủ ngữ phải dùng 'to-infinitive' ('whether to pitch').",
+        "out_of_scope": [
+          "campers",
+          "decide"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The manual clearly shows ________ (users / to users) how to replace the air filter.",
+        "answer": "users",
+        "explanation": "'Show' nhận tân ngữ trực tiếp trước mệnh đề 'wh-' ('show someone how to do something').",
+        "out_of_scope": [
+          "users"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "We haven't decided ________ (where / why) to hold the annual charity auction yet.",
+        "answer": "where",
+        "explanation": "Có thể rút gọn 'wh-word + to-infinitive' với 'where', 'when', 'how', 'what', nhưng không dùng với 'why'.",
+        "out_of_scope": [
+          "decided",
+          "charity"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "I admired the way ________ (in which / how) the translator preserved the rhythm of the poem.",
+        "answer": "in which",
+        "explanation": "Sau 'the way', ta dùng 'that' hoặc 'in which' (hoặc bỏ), không dùng 'how'.",
+        "out_of_scope": [
+          "preserved",
+          "rhythm"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The coach advised ________ (the swimmers / to the swimmers) when to begin their final sprint.",
+        "answer": "the swimmers",
+        "explanation": "'Advise' bắt buộc có tân ngữ trực tiếp đứng trước mệnh đề 'wh-'.",
+        "out_of_scope": [
+          "sprint"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The apprentice couldn't figure out ________ (whether / if) to sand the frame first or prime it.",
+        "answer": "whether",
+        "explanation": "Trước 'to-infinitive' ('to sand'), bắt buộc dùng 'whether', không dùng 'if'.",
+        "out_of_scope": [
+          "apprentice"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically CORRECT?",
+        "options": [
+          "A. We discussed why to postpone the product launch.",
+          "B. She taught to me how to tune an acoustic guitar.",
+          "C. Nobody knew what to do when the power went out.",
+          "D. He explained me where the archives were stored."
+        ],
+        "answer": "C. Nobody knew what to do when the power went out.",
+        "explanation": "'Why' không đi với 'to-infinitive'; 'teach' không dùng 'to' trước tân ngữ; 'explain' không nhận tân ngữ trực tiếp không có 'to'.",
+        "out_of_scope": [
+          "acoustic"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The technician demonstrated ________ the safety valve works under high pressure.",
+        "options": [
+          "A. the way how",
+          "B. how",
+          "C. how that",
+          "D. what way"
+        ],
+        "answer": "B. how",
+        "explanation": "Dùng 'how' hoặc 'the way (that/in which)', không gộp 'the way how'.",
+        "out_of_scope": [
+          "valve"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which verb CANNOT be followed by 'wh-word + to-infinitive'?",
+        "options": [
+          "A. decide",
+          "B. suggest",
+          "C. learn",
+          "D. remember"
+        ],
+        "answer": "B. suggest",
+        "explanation": "Các động từ 'decide', 'learn', 'remember' đều dùng được với 'wh-word + to-infinitive' (ví dụ: 'decide what to do'), còn 'suggest' thì không.",
+        "out_of_scope": [
+          "wh",
+          "infinitive",
+          "decide"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The professor explained ________ the two chemical compounds reacted so rapidly.",
+        "options": [
+          "A. why",
+          "B. why to",
+          "C. that why",
+          "D. for why"
+        ],
+        "answer": "A. why",
+        "explanation": "'Why' đi với mệnh đề đầy đủ có chủ ngữ và động từ ('why the two chemical compounds reacted...').",
+        "out_of_scope": [
+          "chemical",
+          "compounds"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The lifeguard reminded ________ where not to swim during strong currents.",
+        "options": [
+          "A. to the tourists",
+          "B. the tourists",
+          "C. for the tourists",
+          "D. that the tourists"
+        ],
+        "answer": "B. the tourists",
+        "explanation": "'Remind' bắt buộc có tân ngữ trực tiếp chỉ người trước mệnh đề 'wh-' ('remind someone where...').",
+        "out_of_scope": [
+          "lifeguard"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The instructor (A) showed to the beginners (B) how to hold (C) the paddle correctly (D) in calm water.",
+        "options": [
+          "A. The instructor",
+          "B. showed to the beginners",
+          "C. how to hold",
+          "D. in calm water"
+        ],
+        "answer": "B. showed to the beginners -> showed the beginners",
+        "explanation": "'Show' đi trực tiếp với tân ngữ chỉ người trước 'wh-clause', không dùng 'to'.",
+        "out_of_scope": [
+          "beginners"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I was impressed by (A) the way how (B) the florist arranged (C) the wildflowers (D) in the ceramic vase.",
+        "options": [
+          "A. I was impressed by",
+          "B. the way how",
+          "C. the wildflowers",
+          "D. in the ceramic vase"
+        ],
+        "answer": "B. the way how -> the way (that) / how",
+        "explanation": "Không kết hợp 'the way' với 'how' liền nhau.",
+        "out_of_scope": [
+          "florist",
+          "wildflowers",
+          "ceramic"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Could you (A) advise (B) which route (C) to take (D) to avoid the highway roadworks?",
+        "options": [
+          "A. Could you",
+          "B. advise",
+          "C. which route",
+          "D. to take"
+        ],
+        "answer": "B. advise -> advise me/us",
+        "explanation": "'Advise' cần tân ngữ trực tiếp chỉ người trước mệnh đề 'wh-' ('advise someone which route to take').",
+        "out_of_scope": [
+          "highway"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The committee (A) couldn't agree (B) on if (C) to fund the coastal path (D) this quarter.",
+        "options": [
+          "A. The committee",
+          "B. couldn't agree",
+          "C. on if",
+          "D. this quarter"
+        ],
+        "answer": "C. on if -> on whether",
+        "explanation": "Sau giới từ 'on' và trước 'to-infinitive', bắt buộc dùng 'whether', không dùng 'if'.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The coordinator (A) asked how to set up (B) the projector (C) before the keynote speaker (D) arrived.",
+        "options": [
+          "A. The coordinator",
+          "B. asked how to set up",
+          "C. the projector",
+          "D. arrived"
+        ],
+        "answer": "B. asked how to set up -> asked us/the technician how to set up (hoặc explained how to set up)",
+        "explanation": "'Ask' khi chỉ dẫn hoặc hỏi ai cách làm gì thường cần tân ngữ nếu chủ ngữ không tự làm, hoặc dùng 'asked someone how to...' để rõ nghĩa.",
+        "out_of_scope": [
+          "coordinator",
+          "keynote"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 35,
+    "title": "Tense choice in reporting",
+    "focus": "Quy tắc lựa chọn thì trong câu tường thuật: khi nào bắt buộc lùi thì (quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành), khi nào giữ nguyên thì hiện tại (chân lý, sự việc còn đúng, tin tức/luật pháp), và trường hợp ưu tiên thì quá khứ. | Khi sự việc được tường thuật đã nằm trong quá khứ tại thời điểm tường thuật, ta thường lùi thì về quá khứ ('`past simple`', '`past continuous`'). Nếu sự việc vốn đã xảy ra trước cả thời điểm nói gốc thì dùng quá khứ hoàn thành ('`past perfect`'), trừ khi trình tự thời gian đã quá rõ ràng thì có thể giữ quá khứ đơn. => Lùi thì: Hiện tại → Quá khứ | Quá khứ / HTHT → Quá khứ hoàn thành (trừ khi thứ tự thời gian đã rõ) | Nếu động từ tường thuật ở thì hiện tại và sự việc được tường thuật là chân lý, thói quen lâu dài hoặc vẫn còn đúng/liên quan ở hiện tại, ta giữ nguyên thì hiện tại (hoặc dùng hiện tại hoàn thành để nhấn mạnh kết quả). => S + says/explains/",
+    "other_questions_in_unit": [
+      "I _______ (hear) that the new botanical bridge is opening to pedestrians this weekend.",
+      "The traffic code _______ (say) that cyclists must use front and rear lights at night.",
+      "Yesterday, my colleague mentioned that she _______ to Da Lat for a conference the following week.",
+      "Last month he told me he lived in Berlin, though I just found out he _______ to Vienna two days ago.",
+      "He told me (A) last week that (B) he had visited (C) his grandmother since (D) she moved to Hue in 2010.",
+      "The weather forecast (A) on the radio just now (B) said that heavy snow (C) fell in the mountains (D) tomorrow.",
+      "I (A) heard that (B) the old cinema on Elm Street (C) is demolished (D) three years ago.",
+      "I ________ (read) in the local paper this morning that the city library is extending its weekend hours.",
+      "When I bumped into Leo last week, he said he ________ (look) for a quiet studio near the park.",
+      "She told me (A) yesterday that (B) she had lived (C) in Da Lat since (D) her family moved there in 2015.",
+      "The biology textbook (A) states that (B) water boiled (C) at 100 degrees Celsius (D) at sea level.",
+      "He (A) promised last month (B) that he (C) will return (D) the borrowed camera before May.",
+      "Last week, Anna (A) told me (B) that she (C) works on a documentary (D) at that very moment."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The hiker admitted that he _______ (lose) his compass earlier that morning.",
+        "answer": "had lost",
+        "explanation": "Sự việc làm mất la bàn đã xảy ra trước thời điểm thừa nhận trong quá khứ, nên lùi về quá khứ hoàn thành ('had lost').",
+        "out_of_scope": [
+          "compass"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence best reflects that the speaker DOUBTS the truth of the statement?",
+        "options": [
+          "A. She said that the ancient well is fifty meters deep.",
+          "B. She claimed that she spoke seven languages fluently.",
+          "C. The textbook explains that water boils at 100 degrees Celsius.",
+          "D. People say that this cafe serves the best espresso in town."
+        ],
+        "answer": "B. She claimed that she spoke seven languages fluently.",
+        "explanation": "Khi người nói không chắc chắn hoặc nghi ngờ tính xác thực của điều được tường thuật, ta ưu tiên lùi về thì quá khứ ('spoke').",
+        "out_of_scope": [
+          "truth",
+          "ancient",
+          "cafe",
+          "espresso"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Our biology professor always reminds us that coral reefs _______ vital shelter for marine life.",
+        "options": [
+          "A. provided",
+          "B. were providing",
+          "C. provide",
+          "D. had provided"
+        ],
+        "answer": "C. provide",
+        "explanation": "Động từ tường thuật ở hiện tại ('reminds') và nội dung là chân lý khoa học nên giữ thì hiện tại đơn ('provide').",
+        "out_of_scope": [
+          "reefs",
+          "marine"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Our geography teacher reminded us that the Earth ________ (revolve) around the Sun.",
+        "answer": "revolves",
+        "explanation": "Với chân lý khoa học luôn đúng, ta thường giữ thì hiện tại đơn ('revolves').",
+        "out_of_scope": [
+          "revolve",
+          "revolves"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The witness told the police that he ________ (see) the van leave the alley an hour earlier.",
+        "answer": "had seen",
+        "explanation": "Hành động xảy ra trước thời điểm nói gốc ('an hour earlier') được lùi về quá khứ hoàn thành ('had seen').",
+        "out_of_scope": [
+          "alley"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Yesterday, Maria mentioned that she ________ (attend) a ceramics workshop the following Saturday.",
+        "answer": "was attending / would attend",
+        "explanation": "Tường thuật kế hoạch trong quá khứ về tương lai gần dùng 'was attending' hoặc 'would attend'.",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The museum's visitor guide ________ (state) that flash photography is strictly prohibited.",
+        "answer": "states",
+        "explanation": "Khi trích dẫn quy định, luật lệ hoặc tài liệu vẫn còn hiệu lực, dùng thì hiện tại đơn ('states').",
+        "out_of_scope": [
+          "visitor",
+          "guide",
+          "photography",
+          "prohibited"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "He claimed that he ________ (never / visit) the warehouse before, though his badge was scanned there.",
+        "answer": "had never visited",
+        "explanation": "Tường thuật sự việc trước thời điểm nói và mang sắc thái nghi ngờ dùng quá khứ hoàn thành ('had never visited').",
+        "out_of_scope": [
+          "warehouse",
+          "scanned"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence shows that the speaker DOUBTS the truth of what was said?",
+        "options": [
+          "A. He says that he owns three vintage motorcycles.",
+          "B. He claimed that he owned three vintage motorcycles.",
+          "C. He mentioned that he owns three vintage motorcycles.",
+          "D. He told me he is restoring a vintage motorcycle."
+        ],
+        "answer": "B. He claimed that he owned three vintage motorcycles.",
+        "explanation": "Dùng động từ 'claimed' kết hợp với việc lùi thì về quá khứ ('owned') thể hiện người nói nghi ngờ tính xác thực của thông tin.",
+        "out_of_scope": [
+          "truth",
+          "vintage",
+          "restoring"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The nutritionist always emphasizes that vitamin C ________ the body absorb iron.",
+        "options": [
+          "A. helped",
+          "B. helps",
+          "C. had helped",
+          "D. was helping"
+        ],
+        "answer": "B. helps",
+        "explanation": "Sự thật khoa học luôn đúng và động từ tường thuật ở hiện tại ('emphasizes') nên giữ thì hiện tại đơn ('helps').",
+        "out_of_scope": [
+          "nutritionist",
+          "emphasizes",
+          "vitamin",
+          "absorb"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Last Tuesday, the contractor assured us that the roof ________ repaired by Friday.",
+        "options": [
+          "A. will be",
+          "B. would be",
+          "C. is",
+          "D. has been"
+        ],
+        "answer": "B. would be",
+        "explanation": "Trong câu tường thuật với động từ quá khứ ('assured') nói về một mốc thời gian tương lai trong quá khứ ('by Friday'), lùi 'will' thành 'would'.",
+        "out_of_scope": [
+          "contractor"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Two years ago she told me she worked at a bank, though I later learned she ________ to a startup in 2023.",
+        "options": [
+          "A. moves",
+          "B. moved",
+          "C. is moving",
+          "D. will move"
+        ],
+        "answer": "B. moved",
+        "explanation": "Có mốc thời gian xác định trong quá khứ ('in 2023'), dùng thì quá khứ đơn ('moved').",
+        "out_of_scope": [
+          "startup"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "I ________ that the coastal highway has already reopened after the landslide.",
+        "options": [
+          "A. hear",
+          "B. was hearing",
+          "C. had heard",
+          "D. heard to"
+        ],
+        "answer": "A. hear",
+        "explanation": "Dùng 'I hear (that)...' ở hiện tại đơn để tường thuật tin tức mới nghe được.",
+        "out_of_scope": [
+          "coastal",
+          "highway",
+          "reopened"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The suspect admitted that he ________ the alarm code from a former colleague.",
+        "options": [
+          "A. obtains",
+          "B. has obtained",
+          "C. had obtained",
+          "D. will obtain"
+        ],
+        "answer": "C. had obtained",
+        "explanation": "Hành động lấy mã xảy ra trước lúc thú nhận trong quá khứ, nên dùng quá khứ hoàn thành ('had obtained').",
+        "out_of_scope": [
+          "obtains",
+          "obtained",
+          "obtain"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The weather bulletin (A) just now announced (B) that heavy rain (C) arrived in the valley (D) tomorrow afternoon.",
+        "options": [
+          "A. The weather bulletin",
+          "B. just now announced",
+          "C. arrived",
+          "D. tomorrow afternoon"
+        ],
+        "answer": "C. arrived -> will arrive / would arrive",
+        "explanation": "Trạng từ 'tomorrow afternoon' chỉ tương lai nên không thể dùng quá khứ đơn 'arrived'.",
+        "out_of_scope": [
+          "bulletin",
+          "announced"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "My neighbor (A) mentioned that (B) the old oak tree (C) is struck by lightning (D) three summers ago.",
+        "options": [
+          "A. My neighbor",
+          "B. mentioned that",
+          "C. is struck",
+          "D. three summers ago"
+        ],
+        "answer": "C. is struck -> was struck / had been struck",
+        "explanation": "Có mốc thời gian quá khứ 'three summers ago' nên không thể dùng thì hiện tại 'is struck'.",
+        "out_of_scope": [
+          "neighbor"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The receptionist (A) told the guest (B) that the sauna (C) was closed (D) every Monday morning as a rule.",
+        "options": [
+          "A. The receptionist",
+          "B. told the guest",
+          "C. was closed",
+          "D. as a rule"
+        ],
+        "answer": "C. was closed -> is closed",
+        "explanation": "Lịch trình cố định lặp lại thường xuyên ('every Monday morning as a rule') vẫn còn đúng ở hiện tại nên giữ 'is closed'.",
+        "out_of_scope": [
+          "sauna"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 36,
+    "title": "Reporting offers, suggestions, orders, intentions, etc.",
+    "focus": "Các mẫu câu tường thuật lời đề nghị, gợi ý, mệnh lệnh, ý định và lời hứa: phân biệt động từ đi với 'to-infinitive', 'object + to-infinitive', 'that-clause' và 'verb + -ing'. | Để tường thuật lời đề nghị, gợi ý, mệnh lệnh, ý định hoặc lời hứa, ta dùng '`verb + to-infinitive`' ('`propose`', '`agree`', '`demand`', '`offer`', '`promise`', '`threaten`') hoặc '`verb + object + to-infinitive`' ('`encourage`', '`advise`', '`order`', '`persuade`', '`remind`', '`warn`', '`tell`'). Riêng động từ '`ask`' dùng được cả hai mẫu với sự khác biệt về người thực hiện hành động. => S + V + to-V | S + V + O + to-V | ask to-V (tự mình làm) ≠ ask O to-V (nhờ người khác làm) | Sau các động từ '`promise`', '`agree`', '`demand`', '`expect`', '`guarantee`', '`hope`', '`propose`', '`request`', '`vow`', ta có thể dùng '`that-clause`' thay cho '`to-infinitive`', đặc biệt hữu ích khi chủ ngữ của hai mệnh đề là hai ngư",
+    "other_questions_in_unit": [
+      "The angry passenger insisted _______ (that / to) the airline cover the cost of his hotel room.",
+      "The mechanic offered _______ (check) the tire pressure before we drove up the mountain.",
+      "The union threatened ________ (go) on strike if safety inspections were postponed again.",
+      "Which sentence means 'I requested someone else to check the electrical panel'?",
+      "The angry customer (A) threatened the clerk (B) to write (C) a formal complaint (D) to headquarters."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The tour guide recommended _______ (wear) sturdy waterproof boots for the forest walk.",
+        "answer": "wearing",
+        "explanation": "Sau 'recommend' để tường thuật lời khuyên chung, ta dùng 'V-ing' ('wearing').",
+        "out_of_scope": [
+          "guide"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. She suggested going to the night market for dinner.",
+          "B. The doctor advised him to rest for at least forty-eight hours.",
+          "C. They refused that they would pay the extra delivery fee.",
+          "D. The captain ordered the crew to lower the lifeboats."
+        ],
+        "answer": "C. They refused that they would pay the extra delivery fee.",
+        "explanation": "Động từ 'refuse' chỉ đi với 'to-infinitive' ('refused to pay'), tuyệt đối không dùng 'that-clause'.",
+        "out_of_scope": [
+          "refused",
+          "lifeboats"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which sentence means 'I wanted permission to leave the workshop early'?",
+        "options": [
+          "A. I asked him to leave the workshop early.",
+          "B. I asked to leave the workshop early.",
+          "C. I told him to leave the workshop early.",
+          "D. I promised to leave the workshop early."
+        ],
+        "answer": "B. I asked to leave the workshop early.",
+        "explanation": "'Ask + to-infinitive' (không có tân ngữ) nghĩa là xin phép để tự mình làm gì; còn 'ask + O + to-V' là nhờ người khác làm gì.",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The union leader _______ that the factory improve ventilation in the painting wing.",
+        "options": [
+          "A. offered",
+          "B. refused",
+          "C. proposed",
+          "D. intended"
+        ],
+        "answer": "C. proposed",
+        "explanation": "Trong 4 lựa chọn, chỉ có 'propose' dùng được với 'that-clause' ('proposed that...'); 'offer', 'refuse', 'intend' chỉ đi với 'to-infinitive'.",
+        "out_of_scope": [
+          "ventilation",
+          "refused",
+          "proposed"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Our neighbors volunteered _______ our mail while we were traveling abroad.",
+        "options": [
+          "A. collecting",
+          "B. to collect",
+          "C. that they collect",
+          "D. us to collect"
+        ],
+        "answer": "B. to collect",
+        "explanation": "Động từ 'volunteer' chỉ đi với 'to-infinitive' ('volunteered to collect').",
+        "out_of_scope": [
+          "neighbors"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "My colleague (A) suggested me (B) to double-check (C) the invoice numbers (D) before sending them.",
+        "options": [
+          "A. My colleague",
+          "B. suggested me",
+          "C. to double-check",
+          "D. before sending them"
+        ],
+        "answer": "B. suggested me to double-check -> suggested (that) I double-check / suggested double-checking",
+        "explanation": "Động từ 'suggest' không bao giờ dùng cấu trúc 'suggest + someone + to-infinitive'; phải dùng 'that-clause' hoặc 'V-ing'.",
+        "out_of_scope": [
+          "invoice"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The supervisor (A) insisted (B) to inspect (C) every safety harness before (D) the climbers ascended.",
+        "options": [
+          "A. The supervisor",
+          "B. insisted",
+          "C. to inspect",
+          "D. the climbers ascended"
+        ],
+        "answer": "C. to inspect -> on inspecting / that we inspect",
+        "explanation": "Sau 'insist' không dùng 'to-infinitive'; phải dùng 'that-clause' hoặc 'on + V-ing'.",
+        "out_of_scope": [
+          "harness",
+          "climbers",
+          "ascended"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The new intern (A) offered (B) that she would organize (C) the archived receipts (D) by date.",
+        "options": [
+          "A. The new intern",
+          "B. offered",
+          "C. that she would organize",
+          "D. by date"
+        ],
+        "answer": "C. that she would organize -> to organize",
+        "explanation": "Sau 'offer' không dùng 'that-clause'; phải dùng 'to-infinitive' ('offered to organize').",
+        "out_of_scope": [
+          "intern",
+          "organize"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The curator refused ________ (allow) flash photography inside the manuscript room.",
+        "answer": "to allow",
+        "explanation": "'Refuse' đi trực tiếp với 'to-infinitive' ('refuse to do something').",
+        "out_of_scope": [
+          "curator",
+          "refused",
+          "photography"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The residents insisted ________ (on / to) having a pedestrian crossing installed near the school.",
+        "answer": "on",
+        "explanation": "'Insist' đi với giới từ 'on' trước V-ing ('insist on doing something').",
+        "out_of_scope": [
+          "residents"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The nutritionist suggested ________ (replace) sugary snacks with roasted almonds.",
+        "answer": "replacing",
+        "explanation": "'Suggest' đi với V-ing khi không dùng mệnh đề 'that', không dùng 'to-infinitive'.",
+        "out_of_scope": [
+          "nutritionist",
+          "almonds"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The lifeguard warned the children ________ (not / dive) into the shallow end of the pool.",
+        "answer": "not to dive",
+        "explanation": "'Warn + object + not to-infinitive' dùng để tường thuật lời cảnh báo không làm gì.",
+        "out_of_scope": [
+          "lifeguard",
+          "dive"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Several parents volunteered ________ (drive) the debate team to the regional finals.",
+        "answer": "to drive",
+        "explanation": "'Volunteer' đi trực tiếp với 'to-infinitive' ('volunteer to do something').",
+        "out_of_scope": [
+          "debate"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The architect proposed ________ (that / to) the courtyard be paved with permeable stone.",
+        "answer": "that",
+        "explanation": "'Propose' có thể đi với mệnh đề 'that' để tường thuật lời đề xuất.",
+        "out_of_scope": [
+          "proposed",
+          "courtyard",
+          "paved",
+          "permeable"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically CORRECT?",
+        "options": [
+          "A. She suggested us to take the scenic coastal road.",
+          "B. She promised that she would return the kayak before dusk.",
+          "C. She demanded the supplier to refund the damaged goods.",
+          "D. She agreed me to share the driving on the highway."
+        ],
+        "answer": "B. She promised that she would return the kayak before dusk.",
+        "explanation": "'Promise' có thể đi với mệnh đề 'that'; 'suggest' và 'demand' không dùng mẫu 'object + to-infinitive', còn 'agree' không nhận tân ngữ trước 'to-infinitive'.",
+        "out_of_scope": [
+          "coastal",
+          "kayak",
+          "dusk",
+          "highway"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The hotel manager ________ to cover the guests' taxi fare after the shuttle broke down.",
+        "options": [
+          "A. suggested",
+          "B. insisted",
+          "C. offered",
+          "D. recommended"
+        ],
+        "answer": "C. offered",
+        "explanation": "Chỉ có 'offer' đi trực tiếp với 'to-infinitive' ('offered to cover...').",
+        "out_of_scope": [
+          "shuttle"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The safety officer ordered the crew ________ the scaffolding immediately.",
+        "options": [
+          "A. evacuate",
+          "B. evacuating",
+          "C. to evacuate",
+          "D. that they evacuate"
+        ],
+        "answer": "C. to evacuate",
+        "explanation": "'Order + object + to-infinitive' dùng để tường thuật mệnh lệnh.",
+        "out_of_scope": [
+          "scaffolding"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which verb CANNOT be followed by 'object + to-infinitive'?",
+        "options": [
+          "A. persuade",
+          "B. remind",
+          "C. propose",
+          "D. encourage"
+        ],
+        "answer": "C. propose",
+        "explanation": "'Propose' đi với 'to-infinitive', V-ing hoặc 'that-clause', không dùng 'object + to-infinitive'.",
+        "out_of_scope": [
+          "infinitive",
+          "propose"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The landlord finally agreed ________ the broken radiator before the cold snap.",
+        "options": [
+          "A. replacing",
+          "B. to replace",
+          "C. us to replace",
+          "D. on replacing"
+        ],
+        "answer": "B. to replace",
+        "explanation": "'Agree' đi trực tiếp với 'to-infinitive' khi tường thuật sự đồng ý làm gì.",
+        "out_of_scope": [
+          "radiator",
+          "snap"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "My mentor (A) recommended me (B) to apply for (C) the summer research grant (D) in Zurich.",
+        "options": [
+          "A. My mentor",
+          "B. recommended me",
+          "C. to apply for",
+          "D. in Zurich"
+        ],
+        "answer": "B. recommended me -> recommended (that) I apply / recommended applying",
+        "explanation": "'Recommend' không dùng cấu trúc 'recommend someone to do something'; dùng 'that-clause' hoặc V-ing.",
+        "out_of_scope": [
+          "mentor"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The protesters (A) demanded (B) to meet (C) the regional director, though they refused (D) that they would leave the lobby.",
+        "options": [
+          "A. The protesters",
+          "B. demanded",
+          "C. to meet",
+          "D. that they would leave"
+        ],
+        "answer": "D. that they would leave -> to leave",
+        "explanation": "'Refuse' đi với 'to-infinitive' ('refused to leave'), không đi với mệnh đề 'that'.",
+        "out_of_scope": [
+          "protesters",
+          "refused"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The inspector (A) insisted (B) to examine (C) the storage logs (D) from the previous quarter.",
+        "options": [
+          "A. The inspector",
+          "B. insisted",
+          "C. to examine",
+          "D. from the previous quarter"
+        ],
+        "answer": "C. to examine -> on examining / that he examine",
+        "explanation": "'Insist' không đi với 'to-infinitive'; phải dùng 'insist on + V-ing' hoặc 'insist that...'.",
+        "out_of_scope": [
+          "examine",
+          "storage"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Our neighbor (A) suggested (B) to paint (C) the shared wooden fence (D) dark cedar.",
+        "options": [
+          "A. Our neighbor",
+          "B. suggested",
+          "C. to paint",
+          "D. dark cedar"
+        ],
+        "answer": "C. to paint -> painting / (that) we paint",
+        "explanation": "'Suggest' không đi với 'to-infinitive'; phải dùng V-ing hoặc mệnh đề 'that'.",
+        "out_of_scope": [
+          "neighbor",
+          "cedar"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The coach (A) advised (B) to stretch thoroughly (C) before starting the sprint drills (D) on the track.",
+        "options": [
+          "A. The coach",
+          "B. advised",
+          "C. to stretch thoroughly",
+          "D. on the track"
+        ],
+        "answer": "C. to stretch thoroughly -> stretching thoroughly / the athletes to stretch thoroughly",
+        "explanation": "'Advise' không có tân ngữ thì phải đi với V-ing; nếu dùng 'to-infinitive' thì bắt buộc phải có tân ngữ.",
+        "out_of_scope": [
+          "thoroughly",
+          "sprint"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The guide (A) reminded (B) that not to wander (C) off the marked trail (D) in the fog.",
+        "options": [
+          "A. The guide",
+          "B. reminded",
+          "C. that not to wander",
+          "D. in the fog"
+        ],
+        "answer": "C. that not to wander -> us not to wander",
+        "explanation": "'Remind' khi tường thuật lời nhắc nhở làm gì dùng 'remind someone (not) to do', không dùng 'that not to'.",
+        "out_of_scope": [
+          "guide",
+          "wander"
+        ]
+      }
+    ]
+  }
+]

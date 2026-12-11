@@ -1,0 +1,284 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I dropped my travel card on the floor and bent ___ to pick it up.",
+  "answer": "down",
+  "explanation": "Bend down: cúi xuống."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Several bookshops in the town centre had to ___ because the rent was too high.",
+  "options": [
+   "A. burn down",
+   "B. close down",
+   "C. turn down",
+   "D. calm down"
+  ],
+  "answer": "B. close down",
+  "explanation": "Close down: đóng cửa, ngừng kinh doanh."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I can hardly hear the man on the radio. Can you ___ the radio ___?",
+  "options": [
+   "A. turn ... up",
+   "B. turn ... down",
+   "C. put ... down",
+   "D. take ... down"
+  ],
+  "answer": "A. turn ... up",
+  "explanation": "Turn something up: tăng âm lượng."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "The old wooden house ___ completely after lightning hit the roof.",
+  "options": [
+   "A. broke down",
+   "B. cut down",
+   "C. burned down",
+   "D. slowed down"
+  ],
+  "answer": "C. burned down",
+  "explanation": "Burn down: bị cháy rụi."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The school ___ our request for money because we did not explain it well.",
+  "options": [
+   "A. wrote down",
+   "B. knocked down",
+   "C. turned down",
+   "D. put down"
+  ],
+  "answer": "C. turned down",
+  "explanation": "Turn down: từ chối một lời đề nghị hoặc yêu cầu."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "If you want (A) to save more money (B) this year, you should (C) cut down at (D) buying things online.",
+  "options": [
+   "A. to save more money",
+   "B. this year",
+   "C. cut down at",
+   "D. buying things online"
+  ],
+  "answer": "C. cut down at -> cut down on",
+  "explanation": "Cut down on + danh từ/V-ing: cắt giảm việc gì."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Now that the show is over, (A) the people who work there (B) are going to (C) put down all the pictures (D) in the room.",
+  "options": [
+   "A. the people who work there",
+   "B. are going to",
+   "C. put down all the pictures",
+   "D. in the room"
+  ],
+  "answer": "C. put down all the pictures -> take down all the pictures",
+  "explanation": "Take down: tháo hoặc gỡ thứ gì đang được treo lên."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "I'll read out the code slowly so you can write it ___ in your book.",
+  "answer": "down",
+  "explanation": "Write something down: ghi lại thông tin."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The town leaders wanted to take ___ the unsafe old cinema and build a new place for local people.",
+  "answer": "down",
+  "explanation": "Take down: phá bỏ một tòa nhà hoặc công trình."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "A strong winter storm blew ___ three big trees along the main road.",
+  "answer": "down",
+  "explanation": "Blow down: làm cây hoặc vật gì đổ xuống do gió."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Our washing machine broke ___ while it was washing the clothes.",
+  "answer": "down",
+  "explanation": "Break down: bị hỏng, ngừng hoạt động."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "After the New Year holiday, we always ___ the lights and put them away.",
+  "options": [
+   "A. put down",
+   "B. take down",
+   "C. turn down",
+   "D. write down"
+  ],
+  "answer": "B. take down",
+  "explanation": "Take down: tháo hoặc gỡ đồ đang được treo."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "She was offered a new job in another office, but she ___ because of her family.",
+  "options": [
+   "A. turned it down",
+   "B. let it down",
+   "C. closed it down",
+   "D. put it down"
+  ],
+  "answer": "A. turned it down",
+  "explanation": "Turn something down: từ chối một lời đề nghị."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Please ___ your big bag on the floor and rest for a few minutes.",
+  "options": [
+   "A. pick ... up",
+   "B. put ... down",
+   "C. cut ... down",
+   "D. calm ... down"
+  ],
+  "answer": "B. put ... down",
+  "explanation": "Put something down: đặt thứ gì xuống."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The woman waited until the happy people ___ before she began to speak.",
+  "options": [
+   "A. slowed down",
+   "B. calmed down",
+   "C. broke down",
+   "D. closed down"
+  ],
+  "answer": "B. calmed down",
+  "explanation": "Calm down: bình tĩnh lại."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "An old man on a bike was ___ by a fast van near the bus stop yesterday.",
+  "options": [
+   "A. knocked down",
+   "B. burned down",
+   "C. cut down",
+   "D. turned down"
+  ],
+  "answer": "A. knocked down",
+  "explanation": "Knock someone down: đâm hoặc làm ai ngã."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The small factory had to ___ after it lost its two biggest orders.",
+  "options": [
+   "A. slow down",
+   "B. close down",
+   "C. write down",
+   "D. bend down"
+  ],
+  "answer": "B. close down",
+  "explanation": "Close down: đóng cửa hoặc ngừng hoạt động."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The music (A) in this café (B) is far too loud; (C) could you ask the waiter (D) to turn down it?",
+  "options": [
+   "A. in this café",
+   "B. is far too loud",
+   "C. could you ask the waiter",
+   "D. to turn down it"
+  ],
+  "answer": "D. to turn down it -> to turn it down",
+  "explanation": "Với đại từ tân ngữ, turn down phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Our team (A) is counting on you (B) to bring the papers on time, (C) so please don't (D) let down us.",
+  "options": [
+   "A. is counting on you",
+   "B. to bring the papers on time",
+   "C. so please don't",
+   "D. let down us"
+  ],
+  "answer": "D. let down us -> let us down",
+  "explanation": "Với đại từ tân ngữ, let down phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "People in the area (A) were angry when (B) the man tried (C) to cut off (D) the old trees.",
+  "options": [
+   "A. were angry when",
+   "B. the man tried",
+   "C. to cut off",
+   "D. the old trees"
+  ],
+  "answer": "C. to cut off -> to cut down",
+  "explanation": "Cut down: chặt cây."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "To lower (A) your monthly bill, (B) try to cut down (C) for using (D) the clothes dryer.",
+  "options": [
+   "A. your monthly bill",
+   "B. try to cut down",
+   "C. for using",
+   "D. the clothes dryer"
+  ],
+  "answer": "C. for using -> on using",
+  "explanation": "Cut down on + V-ing: giảm bớt việc gì."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Before the man (A) arrived, (B) people put down (C) bright signs (D) along the main road.",
+  "options": [
+   "A. arrived",
+   "B. people put down",
+   "C. bright signs",
+   "D. along the main road"
+  ],
+  "answer": "B. people put down -> people put up",
+  "explanation": "Put up: dựng hoặc treo thứ gì lên."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "I dropped (A) my ring (B) near the door (C) and had to bend up (D) to look for it.",
+  "options": [
+   "A. my ring",
+   "B. near the door",
+   "C. and had to bend up",
+   "D. to look for it"
+  ],
+  "answer": "C. and had to bend up -> and had to bend down",
+  "explanation": "Bend down: cúi xuống."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Don't forget (A) to write up (B) the number (C) before you close (D) the page.",
+  "options": [
+   "A. Don't forget",
+   "B. to write up",
+   "C. the number",
+   "D. before you close"
+  ],
+  "answer": "B. to write up -> to write down",
+  "explanation": "Write down: ghi lại thông tin."
+ }
+]

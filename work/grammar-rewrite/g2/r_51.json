@@ -1,0 +1,120 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "A: 'I won't be able to come to Friday's class.' B: '_____'",
+  "options": [
+   "A. So won't I.",
+   "B. Neither will I.",
+   "C. Neither won't I.",
+   "D. I won't neither."
+  ],
+  "answer": "B. Neither will I.",
+  "explanation": "Neither + trợ động từ + chủ ngữ dùng để đồng tình với câu phủ định."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "A: 'My cousin just won a big art prize.' B: '_____ That's great!'",
+  "options": [
+   "A. Did he?",
+   "B. Didn't he?",
+   "C. Was he?",
+   "D. Has he?"
+  ],
+  "answer": "A. Did he?",
+  "explanation": "Did he? dùng để thể hiện sự ngạc nhiên về một việc vừa xảy ra trong quá khứ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "A: 'I didn't know (A) the last English question.' B: 'Neither didn't (B) I, it was (C) very hard (D).' ",
+  "options": [
+   "A. didn't know",
+   "B. Neither didn't",
+   "C. it was",
+   "D. very hard"
+  ],
+  "answer": "B. Neither didn't -> Neither did",
+  "explanation": "Sau Neither dùng trợ động từ khẳng định để đồng tình với câu phủ định."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "A: 'Will they fix (A) the room by lunch?' B: 'I don't hope so (B), because (C) we need the room at one (D).'",
+  "options": [
+   "A. Will they fix",
+   "B. I don't hope so",
+   "C. because",
+   "D. we need the room at one"
+  ],
+  "answer": "B. I don't hope so -> I hope not",
+  "explanation": "Dùng I hope not để nói rằng mình không mong điều đó xảy ra."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The woman enjoys (A) hot food (B), and so is (C) her younger sister (D).",
+  "options": [
+   "A. enjoys",
+   "B. hot food",
+   "C. so is",
+   "D. her younger sister"
+  ],
+  "answer": "C. so is -> so does",
+  "explanation": "Dùng so does để đồng tình với câu hiện tại đơn có động từ thường."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "A: 'Will we have to pay more for our bags?' B: 'I'm afraid _____.'",
+  "answer": "so",
+  "explanation": "I'm afraid so dùng để xác nhận một điều không mong muốn."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "A: 'I've planned to join the art class.' B: '_____ you? That sounds fun!'",
+  "answer": "Have",
+  "explanation": "Have you? dùng để hỏi lại khi người nói vừa nghe một câu ở hiện tại hoàn thành."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "A: 'Is Ms. Lan coming to the team lunch?' B: '_____, she has a dentist visit at twelve.'",
+  "options": [
+   "A. I don't think so",
+   "B. I think not so",
+   "C. I'm afraid so",
+   "D. I suppose so"
+  ],
+  "answer": "A. I don't think so",
+  "explanation": "I don't think so dùng để diễn đạt dự đoán hoặc ý kiến phủ định."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "A: 'I'd love to visit a town in the fall.' B: '_____ It's famous for its red leaves.'",
+  "options": [
+   "A. So would I.",
+   "B. So had I.",
+   "C. Neither would I.",
+   "D. So did I."
+  ],
+  "answer": "A. So would I.",
+  "explanation": "So would I dùng để đồng tình với câu có would."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "A: 'Is there (A) a dish with no meat on the menu?' B: 'I'm afraid no (B), only (C) rice and eggs (D).'",
+  "options": [
+   "A. Is there",
+   "B. I'm afraid no",
+   "C. only",
+   "D. rice and eggs"
+  ],
+  "answer": "B. I'm afraid no -> I'm afraid not",
+  "explanation": "Cụm đúng là I'm afraid not khi muốn trả lời phủ định một cách lịch sự."
+ }
+]

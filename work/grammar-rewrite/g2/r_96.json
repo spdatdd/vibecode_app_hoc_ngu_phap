@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "The teacher checked twelve books, none of _______ were new.",
+  "answer": "which",
+  "explanation": "Dùng none of which để nói không có quyển nào trong nhóm đồ vật."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "My phone stopped working, _______ was very bad.",
+  "answer": "which",
+  "explanation": "Which thay thế cho cả mệnh đề đứng trước."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The bus, _______ was late because of the rain, left many people waiting.",
+  "options": [
+   "A. the time of what",
+   "B. the time of which",
+   "C. whose time of which",
+   "D. that time"
+  ],
+  "answer": "B. the time of which",
+  "explanation": "Dùng the time of which để chỉ thời gian của chuyến xe."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "The teacher to _______ I owe my success is leaving next month.",
+  "options": [
+   "A. who",
+   "B. whom",
+   "C. that",
+   "D. which"
+  ],
+  "answer": "B. whom",
+  "explanation": "Whom được dùng sau giới từ to để thay thế cho người."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "We bought five cakes, two of _______ were for my mother.",
+  "options": [
+   "A. them",
+   "B. whom",
+   "C. which",
+   "D. that"
+  ],
+  "answer": "C. which",
+  "explanation": "Dùng two of which để nói về hai vật trong một nhóm."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The shop sold (A) forty old books, (B) half of them (C) were bought (D) by my friends.",
+  "options": [
+   "A. forty old books",
+   "B. half of them",
+   "C. were bought",
+   "D. by my friends"
+  ],
+  "answer": "B. half of them -> half of which",
+  "explanation": "Dùng half of which để nối hai mệnh đề nói về đồ vật."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "They chose (A) to close (B) the small shop, (C) what made (D) many people sad.",
+  "options": [
+   "A. to close",
+   "B. the small shop,",
+   "C. what made",
+   "D. many people sad"
+  ],
+  "answer": "C. what made -> which made",
+  "explanation": "Which thay thế cho toàn bộ sự việc được nói đến trước đó."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The two men, (A) neither of which (B) had played this game before, (C) gave (D) good answers.",
+  "options": [
+   "A. neither of which",
+   "B. had played",
+   "C. gave",
+   "D. good answers"
+  ],
+  "answer": "A. neither of which -> neither of whom",
+  "explanation": "Chỉ người dùng neither of whom."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "She owns two old bags, neither of _______ is good now.",
+  "answer": "which",
+  "explanation": "Dùng neither of which để nói không có vật nào trong hai vật."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The house, _______ was built many years ago, is now open to everyone.",
+  "options": [
+   "A. which door",
+   "B. the door of which",
+   "C. that door",
+   "D. the door of that"
+  ],
+  "answer": "B. the door of which",
+  "explanation": "The door of which dùng để chỉ sở hữu của vật."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "They have three daughters, none of _______ live near us now.",
+  "options": [
+   "A. who",
+   "B. whom",
+   "C. which",
+   "D. them"
+  ],
+  "answer": "B. whom",
+  "explanation": "Whom được dùng sau none of khi nói về người."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The class was moved to another room, _______ was good for everyone.",
+  "options": [
+   "A. that",
+   "B. what",
+   "C. which",
+   "D. where"
+  ],
+  "answer": "C. which",
+  "explanation": "Which thay thế cho cả sự việc được nói đến trước đó."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The shop had (A) twenty boxes of apples, (B) most of them (C) were sold at (D) the Sunday market.",
+  "options": [
+   "A. twenty boxes of apples",
+   "B. most of them",
+   "C. were sold at",
+   "D. the Sunday market"
+  ],
+  "answer": "B. most of them -> most of which",
+  "explanation": "Dùng most of which để nối hai mệnh đề nói về đồ vật."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "She forgot (A) to close the door, (B) what allowed (C) the cat to go (D) into the street.",
+  "options": [
+   "A. to close the door",
+   "B. what allowed",
+   "C. the cat to go",
+   "D. into the street"
+  ],
+  "answer": "B. what allowed -> which allowed",
+  "explanation": "Which thay thế cho cả hành động quên đóng cửa."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The five people, (A) none of which (B) had worked in a shop before, (C) did well (D) in the game.",
+  "options": [
+   "A. none of which",
+   "B. had worked in a shop before",
+   "C. did well",
+   "D. in the game"
+  ],
+  "answer": "A. none of which -> none of whom",
+  "explanation": "Whom được dùng sau none of khi nói về người."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The house (A) in where we lived (B) for two years (C) had a big garden (D) for children.",
+  "options": [
+   "A. in where we lived",
+   "B. for two years",
+   "C. had a big garden",
+   "D. for children"
+  ],
+  "answer": "A. in where we lived -> where we lived",
+  "explanation": "Where đã mang nghĩa chỉ nơi chốn nên không dùng thêm in."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "I met (A) two old friends, (B) both of who (C) remembered our first (D) school.",
+  "options": [
+   "A. two old friends",
+   "B. both of who",
+   "C. remembered our first",
+   "D. school"
+  ],
+  "answer": "B. both of who -> both of whom",
+  "explanation": "Whom được dùng sau both of khi nói về người."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The teacher (A) checked twelve books, (B) three of whom (C) got good (D) marks.",
+  "options": [
+   "A. checked twelve books",
+   "B. three of whom",
+   "C. got good",
+   "D. marks"
+  ],
+  "answer": "B. three of whom -> three of which",
+  "explanation": "Which được dùng sau three of khi nói về đồ vật."
+ }
+]

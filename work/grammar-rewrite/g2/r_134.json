@@ -1,0 +1,220 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "That old song immediately reminds me ___ our trip to the lake last summer.",
+  "answer": "of",
+  "explanation": "Dùng remind someone of something để gợi nhớ cho ai về điều gì."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "The child stopped and complained ___ a bad pain in his leg.",
+  "answer": "of",
+  "explanation": "Dùng complain of để nói về việc than phiền về một triệu chứng hoặc cơn đau."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Who first ___ the idea of making the old train road into a park?",
+  "options": [
+   "A. thought about",
+   "B. thought of",
+   "C. thought on",
+   "D. thought for"
+  ],
+  "answer": "B. thought of",
+  "explanation": "Think of có nghĩa là nghĩ ra một ý tưởng."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "We haven't ___ our uncle since he went away by boat.",
+  "options": [
+   "A. heard of",
+   "B. heard about",
+   "C. heard from",
+   "D. heard to"
+  ],
+  "answer": "C. heard from",
+  "explanation": "Hear from có nghĩa là nhận được tin từ ai."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I wouldn't (A) dream about (B) stopping you (C) while you are making (D) a video.",
+  "options": [
+   "A. I wouldn't",
+   "B. dream about",
+   "C. stopping you",
+   "D. while you are making"
+  ],
+  "answer": "B. dream about -> dream of",
+  "explanation": "Dream of + V-ing diễn tả việc nghĩ đến hoặc có ý định làm điều gì."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "What did you (A) think about (B) the man's (C) talk at the school (D) this morning?",
+  "options": [
+   "A. What did you",
+   "B. think about",
+   "C. the man's",
+   "D. talk at the school"
+  ],
+  "answer": "B. think about -> think of",
+  "explanation": "Think of được dùng để hỏi ý kiến hoặc cảm nhận về điều gì."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Have you ever heard ___ a small town called Hallstatt in Austria?",
+  "answer": "of",
+  "explanation": "Hear of có nghĩa là đã từng nghe nói đến ai hoặc điều gì."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "We need time to think ___ the money offer before signing the paper.",
+  "answer": "about",
+  "explanation": "Think about có nghĩa là suy nghĩ, cân nhắc về điều gì."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Some people complained ___ the air in the train not being cold enough.",
+  "answer": "about",
+  "explanation": "Dùng complain about để nói về việc phàn nàn một vấn đề."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "The smell of hot food always reminds me ___ winter nights at home.",
+  "answer": "of",
+  "explanation": "Dùng remind someone of something để gợi nhớ về điều gì."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "She has always dreamt ___ opening a small cake shop near the river.",
+  "answer": "of",
+  "explanation": "Dùng dream of + V-ing để nói về ước mơ làm điều gì."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "What do you ___ the new picture on the wall of the town library?",
+  "options": [
+   "A. think of",
+   "B. think on",
+   "C. think with",
+   "D. think for"
+  ],
+  "answer": "A. think of",
+  "explanation": "Think of được dùng để hỏi ý kiến về một người hoặc vật."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "The old man complained ___ feeling sick after standing up too quickly.",
+  "options": [
+   "A. about",
+   "B. for",
+   "C. of",
+   "D. with"
+  ],
+  "answer": "C. of",
+  "explanation": "Dùng complain of để nói về triệu chứng hoặc cảm giác khó chịu."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "That kind young man ___ my brother when he first started working here.",
+  "options": [
+   "A. reminds me about",
+   "B. reminds me to",
+   "C. reminds me of",
+   "D. reminds me for"
+  ],
+  "answer": "C. reminds me of",
+  "explanation": "Remind someone of someone có nghĩa là khiến ai nhớ đến một người."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "I can't give you an answer now, so let me ___ your idea this weekend.",
+  "options": [
+   "A. think about",
+   "B. think of",
+   "C. hear of",
+   "D. remind of"
+  ],
+  "answer": "A. think about",
+  "explanation": "Think about có nghĩa là suy nghĩ kỹ về điều gì."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "I'm glad (A) we finally (B) heard of (C) our old friend (D) after five years.",
+  "options": [
+   "A. I'm glad",
+   "B. we finally",
+   "C. heard of",
+   "D. our old friend"
+  ],
+  "answer": "C. heard of -> heard from",
+  "explanation": "Hear from có nghĩa là nhận được tin từ ai."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Thank you (A) for reminding me (B) of doing (C) my homework (D) before Friday.",
+  "options": [
+   "A. Thank you",
+   "B. for reminding me",
+   "C. of doing",
+   "D. my homework"
+  ],
+  "answer": "C. of doing -> about doing",
+  "explanation": "Remind someone about something dùng để nhắc ai về một việc cần làm."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "During the race, (A) some runners (B) complained about (C) bad pain (D) in their legs.",
+  "options": [
+   "A. During the race",
+   "B. some runners",
+   "C. complained about",
+   "D. bad pain"
+  ],
+  "answer": "C. complained about -> complained of",
+  "explanation": "Complain of thường dùng khi nói về đau đớn hoặc triệu chứng."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Nobody (A) at the school (B) had ever (C) heard about (D) that man before today.",
+  "options": [
+   "A. Nobody",
+   "B. at the school",
+   "C. had ever",
+   "D. heard about"
+  ],
+  "answer": "D. heard about -> heard of",
+  "explanation": "Hear of có nghĩa là nghe nói đến ai hoặc điều gì."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Every time (A) I see (B) a red bike, (C) it reminds me (D) about my grandfather's old shop.",
+  "options": [
+   "A. Every time",
+   "B. I see",
+   "C. a red bike",
+   "D. about my grandfather's old shop"
+  ],
+  "answer": "D. about my grandfather's old shop -> of my grandfather's old shop",
+  "explanation": "Dùng remind someone of something để nói về điều gợi nhớ."
+ }
+]

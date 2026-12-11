@@ -1,0 +1,214 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My laptop is very slow today; try ______ (start) it again to see if that fixes the problem.",
+  "answer": "starting",
+  "explanation": "Try doing something: thử làm một việc để xem có hiệu quả không."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The grass behind the house has grown too tall; it really needs ______ (cut).",
+  "answer": "cutting",
+  "explanation": "Need doing có nghĩa là cần được làm; cutting mang nghĩa bị động."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "When the man fell over the microphone, everyone couldn't help ______ (laugh).",
+  "answer": "laughing",
+  "explanation": "Can't help doing something: không thể nhịn được việc gì."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Could you help me ______ these bags from the back of the car?",
+  "options": [
+   "A. carrying",
+   "B. carried",
+   "C. carry",
+   "D. to carrying"
+  ],
+  "answer": "C. carry",
+  "explanation": "Help someone có thể đi với động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The air conditioner (A) is making a loud sound (B) and definitely (C) needs to clean (D) before summer.",
+  "options": [
+   "A. The air conditioner",
+   "B. is making a loud sound",
+   "C. and definitely",
+   "D. needs to clean"
+  ],
+  "answer": "D. needs to clean -> needs cleaning",
+  "explanation": "Need doing có nghĩa là cần được làm; cleaning mang nghĩa bị động."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Have you (A) tried to hold (B) your breath for ten seconds (C) to stop (D) the noise in your throat?",
+  "options": [
+   "A. Have you",
+   "B. tried to hold",
+   "C. your breath for ten seconds",
+   "D. to stop"
+  ],
+  "answer": "B. tried to hold -> tried holding",
+  "explanation": "Try doing something: thử làm một việc để xem có hiệu quả không."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "If the soup has little taste, try _____ (add) a little salt and some lemon juice.",
+  "answer": "adding",
+  "explanation": "Try doing something: thử làm một việc để cải thiện kết quả."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "The windows are not clean; they really need _____ (wash).",
+  "answer": "washing",
+  "explanation": "Need doing có nghĩa là cần được làm; washing mang nghĩa bị động."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "You don't need _____ (print) the paper; you can show the code on your phone.",
+  "answer": "to print",
+  "explanation": "Need to do something: cần phải làm một việc."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Every time I hear that old song, I can't help _____ (smile).",
+  "answer": "smiling",
+  "explanation": "Can't help doing something: không thể nhịn được việc gì."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The chain on my bike is making a loud sound; it needs _____ (oil).",
+  "answer": "oiling",
+  "explanation": "Need doing có nghĩa là cần được làm; oiling mang nghĩa bị động."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The kitchen sink is blocked! Have you tried _____ hot water into it?",
+  "options": [
+   "A. pour",
+   "B. to pour",
+   "C. pouring",
+   "D. poured"
+  ],
+  "answer": "C. pouring",
+  "explanation": "Try doing something: thử làm một việc để xem có hiệu quả không."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Your phone battery is too big; it needs _____ at once.",
+  "options": [
+   "A. replace",
+   "B. replacing",
+   "C. to replace",
+   "D. replaced"
+  ],
+  "answer": "B. replacing",
+  "explanation": "Need doing có nghĩa là cần được làm; replacing mang nghĩa bị động."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "We need _____ the hotel before twelve if we want to avoid paying more.",
+  "options": [
+   "A. leaving",
+   "B. to leave",
+   "C. leave",
+   "D. left"
+  ],
+  "answer": "B. to leave",
+  "explanation": "Need to do something: cần phải làm một việc."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Drinking warm ginger tea might help _____ your sore throat.",
+  "options": [
+   "A. making better",
+   "B. make better",
+   "C. made better",
+   "D. to making better"
+  ],
+  "answer": "B. make better",
+  "explanation": "Help có thể đi với động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "If you can't (A) fall asleep, why don't you (B) try to drink (C) a cup of warm tea (D)?",
+  "options": [
+   "A. If you can't",
+   "B. fall asleep, why don't you",
+   "C. try to drink",
+   "D. a cup of warm tea"
+  ],
+  "answer": "C. try to drink -> try drinking",
+  "explanation": "Try doing something: thử làm một việc để xem có hiệu quả không."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The roof (A) has some loose parts (B) and definitely (C) needs to repair before the rainy season (D).",
+  "options": [
+   "A. The roof",
+   "B. has some loose parts",
+   "C. and definitely",
+   "D. needs to repair before the rainy season"
+  ],
+  "answer": "D. needs to repair before the rainy season -> needs repairing before the rainy season",
+  "explanation": "Need doing có nghĩa là cần được làm; repairing mang nghĩa bị động."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I tried (A) opening the tight jar (B) with both hands, (C) but the top would not move at all (D).",
+  "options": [
+   "A. I tried",
+   "B. opening the tight jar",
+   "C. with both hands,",
+   "D. but the top would not move at all"
+  ],
+  "answer": "B. opening the tight jar -> to open the tight jar",
+  "explanation": "Try to do something: cố gắng làm một việc nhưng có thể không thành công."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Could you (A) help me (B) packing these bowls (C) into the box (D)?",
+  "options": [
+   "A. Could you",
+   "B. help me",
+   "C. packing these bowls",
+   "D. into the box"
+  ],
+  "answer": "C. packing these bowls -> pack these bowls",
+  "explanation": "Help someone có thể đi với động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The plants (A) have grown (B) over the path and (C) need to cut soon (D).",
+  "options": [
+   "A. The plants",
+   "B. have grown",
+   "C. over the path and",
+   "D. need to cut soon"
+  ],
+  "answer": "D. need to cut soon -> need cutting soon",
+  "explanation": "Need doing có nghĩa là cần được làm; cutting mang nghĩa bị động."
+ }
+]

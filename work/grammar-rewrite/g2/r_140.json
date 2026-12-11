@@ -1,0 +1,174 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "If the bad weather does not stop, the referee might call ___ the football match.",
+  "answer": "off",
+  "explanation": "Call off + sự kiện: hủy một sự kiện."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Because the main speaker was ill, we had to ___ the talk until next Friday.",
+  "options": [
+   "A. call off",
+   "B. put off",
+   "C. set off",
+   "D. take off"
+  ],
+  "answer": "B. put off",
+  "explanation": "Put off: hoãn một việc sang thời gian khác."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I heard loud music from the street and went outside to see what was ___.",
+  "options": [
+   "A. going on",
+   "B. putting on",
+   "C. setting off",
+   "D. seeing off"
+  ],
+  "answer": "A. going on",
+  "explanation": "Go on: diễn ra, xảy ra."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The people ___ early in the morning so they could reach the top before lunch.",
+  "options": [
+   "A. saw off",
+   "B. put off",
+   "C. set off",
+   "D. turned on"
+  ],
+  "answer": "C. set off",
+  "explanation": "Set off: bắt đầu một chuyến đi."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I really like (A) this jacket; (B) where are the changing rooms (C) so I can (D) try on it?",
+  "options": [
+   "A. this jacket",
+   "B. where are the changing rooms",
+   "C. so I can",
+   "D. try on it"
+  ],
+  "answer": "D. try on it -> try it on",
+  "explanation": "Với đại từ tân ngữ, try on phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Could you put the kettle ___? I'd love a hot cup of tea.",
+  "answer": "on",
+  "explanation": "Put the kettle on: bật ấm nước."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Please take ___ your shoes before you walk onto the clean floor.",
+  "answer": "off",
+  "explanation": "Take off: cởi hoặc tháo thứ gì ra."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "The music show had to be called ___ because of the strong winds.",
+  "answer": "off",
+  "explanation": "Call off: hủy một sự kiện."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "We planned to put ___ our trip by the sea until the rainy season ends.",
+  "answer": "off",
+  "explanation": "Put off: hoãn lại."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "As soon as the sign was switched ___, people stood up to get their bags.",
+  "answer": "off",
+  "explanation": "Switch off: tắt một thiết bị hoặc công tắc."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Before going into the room, all students must ___ glasses to protect their eyes.",
+  "options": [
+   "A. put on",
+   "B. try on",
+   "C. take off",
+   "D. call off"
+  ],
+  "answer": "A. put on",
+  "explanation": "Put on: mặc hoặc đeo thứ gì lên người."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Let's ___ some quiet music while we make dinner.",
+  "options": [
+   "A. put ... off",
+   "B. put ... on",
+   "C. set ... off",
+   "D. see ... off"
+  ],
+  "answer": "B. put ... on",
+  "explanation": "Put music on: bật nhạc."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "All of Lan's friends came to the bus station to ___ before she moved to another city.",
+  "options": [
+   "A. see her off",
+   "B. put her off",
+   "C. call her off",
+   "D. take her off"
+  ],
+  "answer": "A. see her off",
+  "explanation": "See someone off: tiễn ai lên đường."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The school (A) planned to (B) put off to tell (C) the parents the news (D) until next Monday.",
+  "options": [
+   "A. planned to",
+   "B. put off to tell",
+   "C. the parents the news",
+   "D. until next Monday"
+  ],
+  "answer": "B. put off to tell -> put off telling",
+  "explanation": "Put off + V-ing: hoãn làm việc gì."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "I'm off (A) at the supermarket (B) to buy some fresh food; (C) do you need (D) anything else?",
+  "options": [
+   "A. I'm off",
+   "B. to buy some fresh food",
+   "C. do you need",
+   "D. anything else"
+  ],
+  "answer": "A. I'm off -> I'm going",
+  "explanation": "Go to the supermarket: đi đến siêu thị. I'm off at the supermarket không đúng trong câu này."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The school play (A) was put off (B) for good because (C) the main actor (D) hurt his leg.",
+  "options": [
+   "A. was put off",
+   "B. for good because",
+   "C. the main actor",
+   "D. hurt his leg"
+  ],
+  "answer": "A. was put off -> was called off",
+  "explanation": "Call off: hủy hẳn một sự kiện; put off là hoãn lại."
+ }
+]

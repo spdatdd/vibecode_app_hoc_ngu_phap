@@ -1,0 +1,174 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Thank you very much for asking me ___ your daughter's birthday party.",
+  "answer": "to",
+  "explanation": "Dùng ask someone to + sự kiện để nói về lời mời tham dự."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "A study found a direct connection ___ not sleeping enough and feeling tired.",
+  "answer": "between",
+  "explanation": "Dùng between để nói về mối liên hệ giữa hai điều."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Being late because of traffic is not a good excuse ___ not coming on time.",
+  "answer": "for",
+  "explanation": "Dùng excuse for + danh từ hoặc V-ing."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "People are still trying hard to find a good answer ___ the water problem.",
+  "options": [
+   "A. of",
+   "B. for",
+   "C. to",
+   "D. with"
+  ],
+  "answer": "C. to",
+  "explanation": "Dùng answer to để nói về câu trả lời hoặc cách giải quyết cho một vấn đề."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "What was your father's reaction ___ the new school rules?",
+  "options": [
+   "A. for",
+   "B. at",
+   "C. to",
+   "D. with"
+  ],
+  "answer": "C. to",
+  "explanation": "Dùng reaction to để nói về phản ứng đối với điều gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The teacher (A) asked him to say (B) the real reason (C) of leaving the (D) school party.",
+  "options": [
+   "A. The teacher",
+   "B. to say",
+   "C. of leaving",
+   "D. school party"
+  ],
+  "answer": "C. of leaving -> for leaving",
+  "explanation": "Dùng reason for + danh từ hoặc V-ing."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: Heavy rain caused serious damage ___ several houses in the town.",
+  "answer": "to",
+  "explanation": "Dùng damage to để nói về thiệt hại đối với người hoặc vật."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: People are still trying to find the cause ___ the big fire.",
+  "answer": "of",
+  "explanation": "Dùng cause of để nói về nguyên nhân của một sự việc."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: Do you have the other key ___ the room?",
+  "answer": "to",
+  "explanation": "Dùng key to để nói về chìa khóa của một nơi hoặc vật."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'One good thing ___ living near a bus stop is that you can save time.'",
+  "options": [
+   "A. of",
+   "B. for",
+   "C. with",
+   "D. about"
+  ],
+  "answer": "A. of",
+  "explanation": "Dùng advantage of + danh từ hoặc V-ing."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The man showed us a picture ___ the new school.'",
+  "options": [
+   "A. about",
+   "B. for",
+   "C. of",
+   "D. to"
+  ],
+  "answer": "C. of",
+  "explanation": "Dùng a picture of để nói về hình ảnh của một người hoặc vật."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'His good attitude ___ hard work helped the whole group.'",
+  "options": [
+   "A. for",
+   "B. to",
+   "C. with",
+   "D. of"
+  ],
+  "answer": "B. to",
+  "explanation": "Dùng attitude to để nói về thái độ đối với điều gì."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The storm (A) caused a lot of (B) damage (C) for (D) the fishing boats.",
+  "options": [
+   "A. caused",
+   "B. a lot of",
+   "C. damage",
+   "D. for"
+  ],
+  "answer": "D. for -> to",
+  "explanation": "Cụm đúng là damage to something."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I still (A) don't know (B) the answer (C) for (D) the last question on the test.",
+  "options": [
+   "A. don't know",
+   "B. the answer",
+   "C. for",
+   "D. the last question"
+  ],
+  "answer": "C. for -> to",
+  "explanation": "Dùng answer to để chỉ câu trả lời cho một câu hỏi."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Thank you (A) very much (B) for your kind words (C) at (D) the school party.",
+  "options": [
+   "A. Thank you",
+   "B. very much",
+   "C. for your kind words",
+   "D. at"
+  ],
+  "answer": "D. at -> to",
+  "explanation": "Dùng invitation to khi nói về lời mời tham dự một sự kiện."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "There is (A) a growing need (B) of (C) new houses (D) in big cities.",
+  "options": [
+   "A. a growing need",
+   "B. of",
+   "C. new houses",
+   "D. in big cities"
+  ],
+  "answer": "B. of -> for",
+  "explanation": "Dùng need for để nói về nhu cầu đối với điều gì."
+ }
+]

@@ -1,0 +1,148 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Normally I go to work by bike, but today I ______ (walk) because the weather is lovely.",
+  "answer": "am walking",
+  "explanation": "Normally diễn tả thói quen, còn today nói về hành động tạm thời hôm nay nên dùng hiện tại tiếp diễn."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "You're ______ (always / lose) your bus card! Why don't you keep it in your bag?",
+  "answer": "always losing",
+  "explanation": "Always + hiện tại tiếp diễn diễn tả một hành động lặp lại gây khó chịu."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I ______ my keys in the same bowl every evening when I get home.",
+  "options": [
+   "A. always put",
+   "B. am always putting",
+   "C. puts",
+   "D. putting"
+  ],
+  "answer": "A. always put",
+  "explanation": "Every evening diễn tả thói quen thường xuyên nên dùng hiện tại đơn."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Look at those dark clouds! It (A) gets (B) cold now, so let's (C) bring the clothes (D) inside.",
+  "options": [
+   "A. gets",
+   "B. cold",
+   "C. bring",
+   "D. inside"
+  ],
+  "answer": "A. gets -> is getting",
+  "explanation": "Now và Look at cho biết sự thay đổi đang diễn ra nên dùng hiện tại tiếp diễn."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "You're ______ (always / talk) to me when I'm on the phone! Please wait a minute.",
+  "answer": "always talking",
+  "explanation": "Always + hiện tại tiếp diễn diễn tả hành động lặp lại khiến người nói khó chịu."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "My sister ______ (live) in Da Nang; she bought a home there two years ago.",
+  "answer": "lives",
+  "explanation": "Dùng hiện tại đơn để diễn tả tình trạng sống ổn định, lâu dài."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "I ______ (sleep) on the sofa this week while my room is being cleaned.",
+  "answer": "am sleeping",
+  "explanation": "This week diễn tả tình trạng tạm thời nên dùng hiện tại tiếp diễn."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The museum show ______ (end) next Sunday, so let's go this weekend.",
+  "answer": "ends",
+  "explanation": "Dùng hiện tại đơn để diễn tả lịch trình đã được sắp xếp trong tương lai."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Look! That little dog ______ after a butterfly across the grass.",
+  "options": [
+   "A. runs",
+   "B. is running",
+   "C. run",
+   "D. has run"
+  ],
+  "answer": "B. is running",
+  "explanation": "Look! cho biết hành động đang xảy ra nên dùng hiện tại tiếp diễn."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "My cousin ______ at a computer company, though he is taking an English class this month.",
+  "options": [
+   "A. is working",
+   "B. worked",
+   "C. works",
+   "D. work"
+  ],
+  "answer": "C. works",
+  "explanation": "Dùng hiện tại đơn để diễn tả công việc ổn định của anh họ."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Normally our manager ______ the office at 6 p.m., but tonight he is staying late for a meeting.",
+  "options": [
+   "A. is leaving",
+   "B. leave",
+   "C. leaves",
+   "D. left"
+  ],
+  "answer": "C. leaves",
+  "explanation": "Normally diễn tả thói quen thường ngày nên dùng hiện tại đơn."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Water (A) is freezing at zero degrees Celsius, (B) which is why (C) the water in the lake turns to ice (D) in winter.",
+  "options": [
+   "A. is freezing",
+   "B. which is why",
+   "C. the water in the lake turns to ice",
+   "D. in winter"
+  ],
+  "answer": "A. is freezing -> freezes",
+  "explanation": "Đây là sự thật khoa học nên dùng hiện tại đơn, không dùng hiện tại tiếp diễn."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I (A) am always brushing my teeth (B) after dinner, (C) and I never forget (D) to clean between them.",
+  "options": [
+   "A. am always brushing my teeth",
+   "B. after dinner",
+   "C. and I never forget",
+   "D. to clean between them"
+  ],
+  "answer": "A. am always brushing my teeth -> always brush my teeth",
+  "explanation": "Always brush diễn tả thói quen thường xuyên. Không dùng hiện tại tiếp diễn cho thói quen bình thường ở đây."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Be quiet! The man (A) raises his hand, (B) and the people (C) are ready to listen (D) to him.",
+  "options": [
+   "A. raises",
+   "B. and the people",
+   "C. are ready to listen",
+   "D. to him"
+  ],
+  "answer": "A. raises -> is raising",
+  "explanation": "Be quiet! cho biết hành động đang xảy ra lúc nói nên dùng hiện tại tiếp diễn."
+ }
+]

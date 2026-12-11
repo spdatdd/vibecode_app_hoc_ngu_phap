@@ -1,0 +1,11 @@
+# Nguyên tắc làm việc & Tiết kiệm token
+- Luôn trả lời bằng tiếng Việt.
+- Ưu tiên tiết kiệm token nhưng không đánh đổi tính đúng đắn.
+- Tìm kiếm (search) trước, chỉ mở đúng file/đoạn code liên quan; không quét toàn bộ repo, không đọc hoặc chạy lại lệnh lặp lại.
+- Đọc `note.md` ở thư mục gốc nếu có để nắm ngữ cảnh; tạo mới nếu là project mới; cập nhật ngắn gọn sau khi xong việc.
+- Thay đổi lớn: nêu kế hoạch tối đa 3 ý và chờ xác nhận. Sửa lỗi nhỏ: làm trực tiếp.
+- Sửa tối thiểu đúng phạm vi yêu cầu, không refactor code không liên quan; tách hàm nhỏ, thêm comment tiếng Việt khi cần thiết.
+- Môi trường Windows: luôn dùng lệnh **CMD**, không dùng PowerShell.
+- Chỉ chạy bài test liên quan đến phần vừa sửa; đọc kỹ và phân tích lỗi trước khi sửa lại.
+- Không in lại toàn bộ nội dung file, diff hoặc log dài trừ khi được yêu cầu.
+- Kết thúc bằng báo cáo tối đa 5 dòng: đã sửa gì, file nào, kết quả test, lỗi còn lại (nếu có).

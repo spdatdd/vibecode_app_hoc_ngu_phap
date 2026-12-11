@@ -1,0 +1,114 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "______ (be) the rules clear enough for the new people?",
+  "answer": "Were",
+  "explanation": "Rules là chủ ngữ số nhiều; câu hỏi quá khứ đơn dùng Were."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "I ______ the front window before I left, so the rain didn't get inside.",
+  "options": [
+   "A. locked",
+   "B. lock",
+   "C. locks",
+   "D. was locking"
+  ],
+  "answer": "A. locked",
+  "explanation": "Hành động đã hoàn thành trước khi rời đi nên dùng quá khứ đơn: locked."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "She (A) studyed architecture in Milan (B) for four years before (C) returning to her city (D) in 2021.",
+  "options": [
+   "A. studyed",
+   "B. for four years",
+   "C. returning to her city",
+   "D. in 2021"
+  ],
+  "answer": "A. studyed -> studied",
+  "explanation": "Động từ study đổi y thành i rồi thêm -ed ở thì quá khứ đơn."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The scientist ______ (win) her first big prize in 1903.",
+  "answer": "won",
+  "explanation": "Win có dạng quá khứ bất quy tắc là won."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Why ______ you ______ (choose) the blue bag instead of the grey one?",
+  "answer": "did / choose",
+  "explanation": "Câu hỏi quá khứ đơn dùng did và động từ nguyên mẫu."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "My brother ______ his suitcase carefully and placed it near the front door.",
+  "options": [
+   "A. pack",
+   "B. packed",
+   "C. was pack",
+   "D. packing"
+  ],
+  "answer": "B. packed",
+  "explanation": "Hai hành động xảy ra trong quá khứ nên dùng quá khứ đơn."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "She (A) buyed (B) two cups (C) at the fair (D) last Sunday.",
+  "options": [
+   "A. buyed",
+   "B. two cups",
+   "C. at the fair",
+   "D. last Sunday"
+  ],
+  "answer": "A. buyed -> bought",
+  "explanation": "Buy là động từ bất quy tắc, dạng quá khứ là bought."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "(A) Did you (B) finished (C) all the reading homework (D) before 12?",
+  "options": [
+   "A. Did you",
+   "B. finished",
+   "C. all the reading homework",
+   "D. before 12"
+  ],
+  "answer": "B. finished -> finish",
+  "explanation": "Sau did, động từ chính phải ở dạng nguyên mẫu."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "My brother (A) planed (B) a birthday party (C) for our mother (D) two weeks ago.",
+  "options": [
+   "A. planed",
+   "B. a birthday party",
+   "C. for our mother",
+   "D. two weeks ago"
+  ],
+  "answer": "A. planed -> planned",
+  "explanation": "Động từ plan nhân đôi phụ âm cuối trước khi thêm -ed."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The people (A) was tired (B) after walking (C) up the high hill (D) in the hot sun.",
+  "options": [
+   "A. was tired",
+   "B. after walking",
+   "C. up the high hill",
+   "D. in the hot sun"
+  ],
+  "answer": "A. was tired -> were tired",
+  "explanation": "People là danh từ số nhiều nên dùng were."
+ }
+]

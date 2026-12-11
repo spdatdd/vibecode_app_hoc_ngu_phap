@@ -1,0 +1,187 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "The man ______ (find) a new way to make things in 1928.",
+  "answer": "found",
+  "explanation": "In 1928 là thời điểm trong quá khứ đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "A: My brother has hurt his arm! — B: Oh no! How ______ it ______ (start)?",
+  "answer": "did / start",
+  "explanation": "Hỏi sự việc đã xảy ra trong quá khứ dùng did + động từ nguyên mẫu."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "I can't open my bike because I ______ (lose) the small key.",
+  "answer": "have lost",
+  "explanation": "Việc mất chìa khóa có kết quả ở hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Who ______ the first printing machine in Europe in the 1400s?",
+  "options": [
+   "A. has invented",
+   "B. invented",
+   "C. invents",
+   "D. was inventing"
+  ],
+  "answer": "B. invented",
+  "explanation": "In the 1400s chỉ thời gian trong quá khứ đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "My laptop ______ working well again, so I can use it now.",
+  "options": [
+   "A. has started",
+   "B. started",
+   "C. is starting",
+   "D. starts"
+  ],
+  "answer": "A. has started",
+  "explanation": "Hành động vừa có kết quả ở hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "My grandfather (A) has built (B) this house in (C) the early 1980s (D) with his friends.",
+  "options": [
+   "A. has built",
+   "B. this house in",
+   "C. the early 1980s",
+   "D. with his friends"
+  ],
+  "answer": "A. has built -> built",
+  "explanation": "Early 1980s là thời gian trong quá khứ đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The lights (A) went out across the street, so the whole area (B) is very dark (C) right now and we (D) need a torch.",
+  "options": [
+   "A. went out",
+   "B. is very dark",
+   "C. right now",
+   "D. need a torch"
+  ],
+  "answer": "A. went out -> have gone out",
+  "explanation": "Sự việc vừa xảy ra và ảnh hưởng đến hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The two brothers ______ (make) the first flight in 1903.",
+  "answer": "made",
+  "explanation": "In 1903 là thời điểm quá khứ đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "I ______ (twist) my ankle; I can hardly stand on it right now.",
+  "answer": "have twisted",
+  "explanation": "Việc bị đau xảy ra và có kết quả ở hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The shop on the corner ______ (close) down, so we'll have to buy bread somewhere else from now on.",
+  "answer": "has closed",
+  "explanation": "Cửa hàng đã đóng cửa và kết quả còn ở hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Look at the garden! The storm ______ two branches off the tree.",
+  "options": [
+   "A. broke",
+   "B. has broken",
+   "C. breaks",
+   "D. was breaking"
+  ],
+  "answer": "B. has broken",
+  "explanation": "Cành cây bị gãy có kết quả rõ ràng ở hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "People in Egypt long ago ______ plant stems to make a kind of paper.",
+  "options": [
+   "A. have used",
+   "B. use",
+   "C. used",
+   "D. are using"
+  ],
+  "answer": "C. used",
+  "explanation": "Long ago chỉ thời gian trong quá khứ nên dùng quá khứ đơn."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The man (A) has made (B) a useful light bulb (C) in the late 1800s (D) for people.",
+  "options": [
+   "A. has made",
+   "B. a useful light bulb",
+   "C. in the late 1800s",
+   "D. for people"
+  ],
+  "answer": "A. has made -> made",
+  "explanation": "In the late 1800s chỉ thời gian trong quá khứ đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "A: I've bought a new car! — B: It looks great! What colour (A) have you (B) choose (C) for the (D) seats?",
+  "options": [
+   "A. have you",
+   "B. choose",
+   "C. for the",
+   "D. seats"
+  ],
+  "answer": "B. choose -> chosen",
+  "explanation": "Sau have phải dùng quá khứ phân từ; choose có dạng quá khứ phân từ là chosen."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Someone (A) spilled coffee (B) on the table, (C) and the mark (D) is still wet right now.",
+  "options": [
+   "A. spilled coffee",
+   "B. on the table",
+   "C. and the mark",
+   "D. is still wet right now"
+  ],
+  "answer": "A. spilled coffee -> has spilled coffee",
+  "explanation": "Sự việc vừa xảy ra và kết quả vẫn còn ở hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "In the 1960s, people (A) have made (B) the first kind (C) of computer (D) mouse.",
+  "options": [
+   "A. have made",
+   "B. the first kind",
+   "C. of computer",
+   "D. mouse"
+  ],
+  "answer": "A. have made -> made",
+  "explanation": "In the 1960s là thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I (A) have bought (B) a new coat last week, (C) and it kept me (D) dry during yesterday's rain.",
+  "options": [
+   "A. have bought",
+   "B. a new coat last week",
+   "C. and it kept me",
+   "D. dry during yesterday's rain"
+  ],
+  "answer": "A. have bought -> bought",
+  "explanation": "Last week là thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+ }
+]

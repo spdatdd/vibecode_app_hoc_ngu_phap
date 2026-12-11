@@ -1,0 +1,187 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Did you remember ______ (turn) off the gas before we left the apartment?",
+  "answer": "to turn",
+  "explanation": "Remember to do something: nhớ phải làm một việc."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I'll never forget ______ (meet) a famous writer at the book fair in Hanoi.",
+  "answer": "meeting",
+  "explanation": "Forget doing something: không bao giờ quên một việc đã xảy ra."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "After she got her biology degree, Priya went on ______ (study) sea life.",
+  "answer": "to study",
+  "explanation": "Go on to do something: tiếp tục chuyển sang một việc khác."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "I regret ______ so badly to my younger brother during yesterday's talk.",
+  "options": [
+   "A. to speak",
+   "B. speaking",
+   "C. speak",
+   "D. to speaking"
+  ],
+  "answer": "B. speaking",
+  "explanation": "Regret doing something: hối tiếc về việc đã làm."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "We regret ______ that your application for the summer job was not successful.",
+  "options": [
+   "A. informing you",
+   "B. inform you",
+   "C. to inform you",
+   "D. to informing you"
+  ],
+  "answer": "C. to inform you",
+  "explanation": "Regret to do something: lấy làm tiếc khi phải thông báo một tin không vui."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Although several people left the room, the speaker went on ______ his pictures.",
+  "options": [
+   "A. showing",
+   "B. to show",
+   "C. show",
+   "D. showed"
+  ],
+  "answer": "A. showing",
+  "explanation": "Go on doing something: tiếp tục việc đang làm."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I clearly (A) remember to lock (B) the bike to the metal bar (C) outside the library (D) this morning.",
+  "options": [
+   "A. clearly",
+   "B. remember to lock",
+   "C. the bike to the metal bar",
+   "D. outside the library"
+  ],
+  "answer": "B. remember to lock -> remember locking",
+  "explanation": "Remember doing something: nhớ lại việc đã làm trong quá khứ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Please (A) remember bringing (B) a water bottle (C) when you join (D) the walk tomorrow.",
+  "options": [
+   "A. Please",
+   "B. remember bringing",
+   "C. a water bottle",
+   "D. when you join"
+  ],
+  "answer": "B. remember bringing -> remember to bring",
+  "explanation": "Remember to do something: nhớ phải làm một việc trong tương lai."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "I clearly remember _____ (put) the spare key in the bowl by the front door.",
+  "answer": "putting",
+  "explanation": "Remember doing something: nhớ lại việc đã làm."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Please remember _____ (back) up your school files onto another drive tonight.",
+  "answer": "to back",
+  "explanation": "Remember to do something: nhớ phải làm một việc."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "After talking about the main people, the writer went on _____ (talk about) the small town by the sea.",
+  "answer": "to talk about",
+  "explanation": "Go on to do something: tiếp tục chuyển sang nói về một việc khác."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "He stopped to drink some water, and then went on _____ the numbers in the plan.",
+  "options": [
+   "A. explaining",
+   "B. to explain",
+   "C. explain",
+   "D. explained"
+  ],
+  "answer": "B. to explain",
+  "explanation": "Go on to do something: sau khi dừng việc trước, chuyển sang làm việc khác."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "I regret _____ so much money on things that I hardly ever use.",
+  "options": [
+   "A. to spend",
+   "B. spending",
+   "C. spend",
+   "D. spent"
+  ],
+  "answer": "B. spending",
+  "explanation": "Regret doing something: hối tiếc về việc đã làm."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The leaves on the trees are starting _____ bright orange.",
+  "options": [
+   "A. turning",
+   "B. turn",
+   "C. to turn",
+   "D. turned"
+  ],
+  "answer": "C. to turn",
+  "explanation": "Start có thể đi với to + động từ nguyên mẫu."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I will never (A) forget to swim (B) with sea animals (C) in Con Dao last summer (D).",
+  "options": [
+   "A. I will never",
+   "B. forget to swim",
+   "C. with sea animals",
+   "D. in Con Dao last summer"
+  ],
+  "answer": "B. forget to swim -> forget swimming",
+  "explanation": "Forget doing something: không quên một việc đã xảy ra trong quá khứ."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "I (A) remember to meet (B) her at a big meeting (C) two years ago (D).",
+  "options": [
+   "A. I",
+   "B. remember to meet",
+   "C. her at a big meeting",
+   "D. two years ago"
+  ],
+  "answer": "B. remember to meet -> remember meeting",
+  "explanation": "Remember doing something: nhớ lại việc đã xảy ra."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "He said he (A) was sorry and (B) regretted to shout (C) at his friend during the game (D).",
+  "options": [
+   "A. He said he",
+   "B. was sorry and",
+   "C. regretted to shout",
+   "D. at his friend during the game"
+  ],
+  "answer": "C. regretted to shout -> regretted shouting",
+  "explanation": "Regret doing something: hối tiếc về hành động đã làm."
+ }
+]

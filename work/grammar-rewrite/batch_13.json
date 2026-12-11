@@ -1,0 +1,4611 @@
+[
+  {
+    "book": "grammar_3",
+    "unit_number": 9,
+    "title": "Will and be going to",
+    "focus": "Unit 9 phân biệt 'will' và 'be going to' trong kế hoạch/dự định, dự đoán theo quan điểm cá nhân vs bằng chứng hiện tại, các cụm dự đoán thường gặp, văn phong trang trọng và câu điều kiện 'if'. | Cả '`will`' và '`be going to`' đều dùng để nói về kế hoạch hoặc điều có khả năng xảy ra trong tương lai, trong đó '`be going to`' thường được ưa dùng hơn trong ngữ cảnh thân mật. => S + will + V | S + am/is/are + going to + V (ưu tiên trong văn nói thân mật) | Về dự đoán: dùng '`will`' cho dự đoán dựa trên quan điểm hoặc kinh nghiệm cá nhân; dùng '`be going to`' khi có bằng chứng rõ ràng ở hiện tại. => Quan điểm/kinh nghiệm -> will | Bằng chứng hiện tại -> be going to | Dùng '`will`' kèm các động từ/cụm dự đoán (`I bet`, `I expect`, `I hope`, `I imagine`, `I reckon`, `I think`, `I wonder`, `I'm sure`) và trong câu hỏi với `think`/`reckon`; trong văn nói thân mật cũng có thể dùng '`be going to`'. ",
+    "other_questions_in_unit": [
+      "Look at those dark storm clouds gathering over the bay—it __________ (rain) any minute now.",
+      "If you want to borrow my bicycle, I __________ the train to work today anyway, so feel free to take it.",
+      "I bet the new café near the station __________ very popular with commuters.",
+      "Watch out! That stack of plates on the edge of the counter __________ (fall).",
+      "I promise I __________ (never / share) your password with anyone else.",
+      "Look at the queue stretching around the block—we __________ (wait) at least forty minutes.",
+      "'I can't lift this suitcase into the overhead rack.' — 'Here, I __________ it for you.'",
+      "I doubt the ferry __________ on time given how thick the harbour fog is.",
+      "'Someone is knocking (A) at the front door.' — 'Stay seated, (B) I am going to answer (C) it right (D) away.'",
+      "Look at the cyclist (A) swerving across the wet (B) tram tracks—he (C) will crash into the (D) barrier!",
+      "I (A) am going to never (B) forget the kindness your (C) family showed me (D) last winter."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "'The projector isn't connecting.' — 'Let me check; I __________ (bring) an HDMI adapter from my desk.'",
+        "answer": "will bring",
+        "explanation": "Quyết định tức thời ngay tại thời điểm nói dùng 'will'.",
+        "out_of_scope": [
+          "hdmi",
+          "adapter"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "If you finish reviewing the draft tonight, I __________ (send) you the appendix tomorrow morning.",
+        "answer": "will send",
+        "explanation": "Mệnh đề chính diễn tả lời hứa phụ thuộc vào điều kiện 'if' phải dùng 'will', không dùng 'be going to'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "In the official programme: 'The keynote speaker __________ the symposium at 9:00 a.m., followed by three panel sessions.'",
+        "options": [
+          "A. is going to open",
+          "B. will open",
+          "C. opens to",
+          "D. would opening"
+        ],
+        "answer": "B. will open",
+        "explanation": "Trong văn phong trang trọng của lịch trình chính thức, 'will' được dùng cho các sự kiện đã sắp xếp chi tiết.",
+        "out_of_scope": [
+          "keynote",
+          "symposium",
+          "sessions"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "If you heat copper wire continuously, it __________ and eventually conduct less efficiently.",
+        "options": [
+          "A. is going to oxidise",
+          "B. will oxidise",
+          "C. oxidising",
+          "D. was oxidising"
+        ],
+        "answer": "B. will oxidise",
+        "explanation": "Diễn tả hệ quả logic phụ thuộc vào điều kiện 'if' dùng 'will', không dùng 'be going to'.",
+        "out_of_scope": [
+          "copper",
+          "wire",
+          "oxidise",
+          "oxidising"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "If you (A) press that red reset button, the entire control panel (B) is going to shut down (C) immediately as a (D) safety precaution.",
+        "options": [
+          "A. press",
+          "B. is going to shut down",
+          "C. immediately",
+          "D. safety precaution"
+        ],
+        "answer": "B. is going to shut down -> will shut down",
+        "explanation": "Kết quả phụ thuộc trực tiếp vào điều kiện 'if' phải dùng 'will', không dùng 'be going to'.",
+        "out_of_scope": [
+          "reset",
+          "precaution"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "'Oh, no, I (A) forgot my wallet upstairs!' — 'Don't worry, I (B) am going to pay for the (C) coffee this (D) time.'",
+        "options": [
+          "A. forgot",
+          "B. am going to pay",
+          "C. coffee",
+          "D. time"
+        ],
+        "answer": "B. am going to pay -> will pay",
+        "explanation": "Lời đề nghị giúp đỡ tức thời tại thời điểm nói phải dùng 'will pay', không dùng 'am going to pay'.",
+        "out_of_scope": [
+          "wallet"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Look at the crack in that (A) porcelain vase—I (B) think it (C) will fall apart the moment you (D) lift it.",
+        "options": [
+          "A. porcelain vase",
+          "B. think",
+          "C. will fall apart",
+          "D. lift"
+        ],
+        "answer": "C. will fall apart -> is going to fall apart",
+        "explanation": "Có bằng chứng rõ ràng trước mắt ('Look at the crack') thì ưu tiên dùng 'is going to fall apart' thay vì 'will'.",
+        "out_of_scope": [
+          "porcelain"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "'The conference room is freezing.' — 'I __________ (turn) the thermostat up a couple of degrees.'",
+        "answer": "will turn",
+        "explanation": "Quyết định tức thời ngay tại thời điểm nói để giúp đỡ dùng 'will'.",
+        "out_of_scope": [
+          "thermostat"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "We've already bought the paint and brushes; we __________ (redecorate) the hallway this weekend.",
+        "answer": "are going to redecorate",
+        "explanation": "Kế hoạch/ý định đã được quyết định và chuẩn bị từ trước ('already bought the paint') dùng 'be going to'.",
+        "out_of_scope": [
+          "redecorate"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "If you submit the expense claim before noon, finance __________ (process) it this week.",
+        "answer": "will process",
+        "explanation": "Mệnh đề chính của câu điều kiện loại 1 dùng 'will' (không dùng 'be going to' cho kết quả phụ thuộc điều kiện).",
+        "out_of_scope": [
+          "noon"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "In my opinion, remote medical consultations __________ (become) standard practice within ten years.",
+        "answer": "will become",
+        "explanation": "Dự đoán mang tính ý kiến cá nhân không dựa vào bằng chứng vật lý tức thời dùng 'will'.",
+        "out_of_scope": [
+          "consultations",
+          "standard"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "In the official ceremony schedule: 'The orchestra __________ the national anthem at 8:00 a.m. sharp.'",
+        "options": [
+          "A. is going to perform",
+          "B. will perform",
+          "C. performs",
+          "D. is performing"
+        ],
+        "answer": "B. will perform",
+        "explanation": "Thông báo chính thức, trang trọng về lịch trình tương lai thường dùng 'will'.",
+        "out_of_scope": [
+          "schedule",
+          "anthem"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Don't bother cooking tonight—I __________ some Vietnamese noodles on my way home.",
+        "options": [
+          "A. am going to pick up",
+          "B. will pick up",
+          "C. pick up",
+          "D. am picking up"
+        ],
+        "answer": "A. am going to pick up",
+        "explanation": "Diễn tả ý định đã có sẵn (hoặc dự định chắc chắn của người nói) nên khuyên người kia khỏi nấu; 'am going to pick up' tự nhiên nhất.",
+        "out_of_scope": [
+          "noodles"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "If you leave iron tools outdoors in damp air, they __________ within a few weeks.",
+        "options": [
+          "A. are going to rust",
+          "B. will rust",
+          "C. are rusting",
+          "D. rusted"
+        ],
+        "answer": "B. will rust",
+        "explanation": "Kết quả tất yếu trong câu điều kiện loại 1 diễn tả quy luật tự nhiên dùng 'will'.",
+        "out_of_scope": [
+          "outdoors",
+          "rust",
+          "rusting",
+          "rusted"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Why are you carrying a toolbox? __________ the loose shelf in the pantry?",
+        "options": [
+          "A. Will you fix",
+          "B. Are you going to fix",
+          "C. Do you fix",
+          "D. Shall you fix"
+        ],
+        "answer": "B. Are you going to fix",
+        "explanation": "Hỏi về dự định đã có từ trước (thấy người kia đang cầm hộp đồ nghề) dùng 'be going to'.",
+        "out_of_scope": [
+          "toolbox",
+          "pantry"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "If you (A) touch that exposed wire, (B) you are going to get (C) a severe electric (D) shock.",
+        "options": [
+          "A. touch that",
+          "B. you are going to get",
+          "C. a severe electric",
+          "D. shock"
+        ],
+        "answer": "B. you are going to get -> you will get",
+        "explanation": "Trong mệnh đề chính của câu điều kiện thực tế ('If you touch...'), dùng 'will get' thay vì 'are going to get'.",
+        "out_of_scope": [
+          "exposed",
+          "wire"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "We have (A) already reserved a booth; (B) we will celebrate (C) Grandma's eightieth birthday (D) there on Sunday.",
+        "options": [
+          "A. already reserved",
+          "B. we will celebrate",
+          "C. Grandma's eightieth",
+          "D. there on Sunday"
+        ],
+        "answer": "B. we will celebrate -> we are going to celebrate",
+        "explanation": "Dự định đã được lên kế hoạch và đặt chỗ từ trước ('already reserved') dùng 'are going to celebrate' (hoặc hiện tại tiếp diễn 'are celebrating').",
+        "out_of_scope": [
+          "booth",
+          "eightieth"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "According to (A) the university bulletin, (B) the chancellor is going to (C) deliver the graduation (D) address at 10 a.m.",
+        "options": [
+          "A. the university bulletin",
+          "B. the chancellor is going to",
+          "C. deliver the graduation",
+          "D. address at 10 a.m."
+        ],
+        "answer": "B. the chancellor is going to -> the chancellor will",
+        "explanation": "Thông báo chính thức, trang trọng trên bản tin trường học dùng 'will', không dùng 'is going to'.",
+        "out_of_scope": [
+          "bulletin",
+          "chancellor",
+          "graduation"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "'Why have you bought (A) so much flour?' — 'I (B) will bake loaves of (C) bread for the charity (D) fair tomorrow.'",
+        "options": [
+          "A. so much flour",
+          "B. will bake",
+          "C. bread for",
+          "D. fair tomorrow"
+        ],
+        "answer": "B. will bake -> am going to bake",
+        "explanation": "Dự định đã chuẩn bị nguyên liệu từ trước ('bought so much flour') dùng 'am going to bake'.",
+        "out_of_scope": [
+          "charity"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 10,
+    "title": "Present simple and present continuous for the future",
+    "focus": "Unit 10 trình bày cách dùng hiện tại đơn và hiện tại tiếp diễn để nói về tương lai: lịch trình cố định, mệnh đề thời gian/điều kiện/giả định, dự định chắc chắn và cách tránh lặp 'going to go/come'. | Hiện tại đơn dùng cho sự kiện tương lai thuộc lịch trình, thời gian biểu cố định khó thay đổi; tránh dùng hiện tại đơn cho kế hoạch ít trang trọng hoặc dự đoán (thay bằng `will`, `be going to` hoặc hiện tại tiếp diễn). => Lịch trình cố định -> Present Simple | Dự đoán / kế hoạch cá nhân -> will / be going to / Present Continuous | Dùng hiện tại đơn (không dùng `will`) mang nghĩa tương lai trong: mệnh đề thời gian (`after`, `as soon as`, `before`, `by the time`, `when`, `while`, `until`), mệnh đề điều kiện có thật (`if`, `in case`, `provided`, `unless`), và câu hỏi giả định tương lai mở đầu bằng `suppose`, `supposing`, `what if`. => Time/Condition conjunctions + Present Simple | Suppose / Wha",
+    "other_questions_in_unit": [
+      "I __________ (go) to the regional book fair in Can Tho next weekend with two colleagues.",
+      "Take a spare battery pack in case your phone __________ out of charge during the hike.",
+      "I (A) am sure the new subway line (B) is reducing traffic congestion (C) across the city centre (D) next year.",
+      "The autumn semester __________ (begin) on 4 September according to the academic calendar.",
+      "Suppose the ferry __________ (be) cancelled because of high winds—how will we reach the island?",
+      "My sister __________ (fly) to Chiang Mai next Tuesday; she has already checked in online.",
+      "I'm afraid I can't join your picnic on Sunday; I __________ my parents move into their new flat.",
+      "We (A) attend a jazz concert (B) at the opera house (C) tomorrow evening—here are (D) the tickets."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Provided the weather __________ (stay) clear, the astronomy club will set up telescopes on the roof.",
+        "answer": "stays",
+        "explanation": "Trong mệnh đề điều kiện mở đầu bằng 'provided', dùng hiện tại đơn 'stays' mang nghĩa tương lai.",
+        "out_of_scope": [
+          "astronomy",
+          "telescopes"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "According to the museum timetable, the special exhibition __________ (close) on 30 November.",
+        "answer": "closes",
+        "explanation": "Sự kiện thuộc lịch trình cố định ('According to the museum timetable') dùng hiện tại đơn 'closes'.",
+        "out_of_scope": [
+          "exhibition"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Suppose the keynote speaker __________ late—do we have a backup presentation ready?",
+        "options": [
+          "A. will arrive",
+          "B. arrives",
+          "C. is going to arrive",
+          "D. would arrive"
+        ],
+        "answer": "B. arrives",
+        "explanation": "Trong câu hỏi giả định tương lai mở đầu bằng 'Suppose', dùng hiện tại đơn 'arrives', không dùng 'will'.",
+        "out_of_scope": [
+          "keynote",
+          "presentation"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which sentence is NOT natural because it uses the present continuous for an uncontrollable future prediction?",
+        "options": [
+          "A. I'm meeting my thesis advisor at 3 p.m. tomorrow.",
+          "B. My parents are flying back from Singapore on Sunday.",
+          "C. Look at that icy pavement—someone is slipping on it soon.",
+          "D. We're hosting a small farewell lunch for David on Friday."
+        ],
+        "answer": "C. Look at that icy pavement—someone is slipping on it soon.",
+        "explanation": "Việc ai đó bị trượt ngã nằm ngoài tầm kiểm soát (dự đoán), không thể dùng hiện tại tiếp diễn mà phải dùng 'is going to slip'.",
+        "out_of_scope": [
+          "uncontrollable",
+          "prediction",
+          "advisor"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Because of rising sea levels, coastal erosion __________ a permanent threat to this village for decades.",
+        "options": [
+          "A. is remaining",
+          "B. will remain",
+          "C. remains to",
+          "D. is coming to remain"
+        ],
+        "answer": "B. will remain",
+        "explanation": "Không dùng hiện tại tiếp diễn cho tình huống tương lai lâu dài, cố định hay dự đoán ngoài tầm kiểm soát; dùng 'will remain'.",
+        "out_of_scope": [
+          "coastal",
+          "erosion",
+          "permanent",
+          "remaining",
+          "remain",
+          "remains"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "What if the supplier (A) will not deliver the spare parts (B) before the assembly line (C) restarts on (D) Monday?",
+        "options": [
+          "A. will not deliver",
+          "B. before",
+          "C. restarts",
+          "D. Monday"
+        ],
+        "answer": "A. will not deliver -> does not deliver",
+        "explanation": "Sau 'What if' nói về giả định tương lai phải dùng hiện tại đơn 'does not deliver', không dùng 'will'.",
+        "out_of_scope": [
+          "assembly",
+          "restarts"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "We (A) stay at a riverside inn this Saturday—we (B) booked two rooms (C) three weeks (D) ago.",
+        "options": [
+          "A. stay",
+          "B. booked",
+          "C. three weeks",
+          "D. ago"
+        ],
+        "answer": "A. stay -> are staying",
+        "explanation": "Kế hoạch cá nhân đã đặt chỗ ('booked two rooms') không thuộc lịch trình công cộng cố định nên dùng hiện tại tiếp diễn 'are staying', tránh dùng hiện tại đơn.",
+        "out_of_scope": [
+          "riverside"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "What time __________ the last shuttle bus __________ (leave) the airport tonight?",
+        "answer": "does / leave",
+        "explanation": "Lịch trình phương tiện công cộng cố định dùng thì hiện tại đơn 'does / leave'.",
+        "out_of_scope": [
+          "shuttle"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "We __________ (have) dinner with our former supervisor at a riverside restaurant this Friday.",
+        "answer": "are having",
+        "explanation": "Cuộc hẹn cá nhân đã được sắp xếp thời gian, địa điểm cụ thể dùng thì hiện tại tiếp diễn 'are having'.",
+        "out_of_scope": [
+          "riverside"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Provided the courier __________ (deliver) the fabric before noon, we can finish the curtains today.",
+        "answer": "delivers",
+        "explanation": "Sau liên từ điều kiện 'Provided', dùng thì hiện tại đơn 'delivers' cho nghĩa tương lai.",
+        "out_of_scope": [
+          "courier",
+          "fabric",
+          "noon",
+          "finish"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Take an extra pair of socks in case your boots __________ (get) soaked on the trail.",
+        "answer": "get",
+        "explanation": "Trong mệnh đề 'in case' chỉ phòng ngừa tương lai, dùng thì hiện tại đơn 'get'.",
+        "out_of_scope": [
+          "soaked"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is INCORRECT because it uses the present continuous for an uncontrollable future event?",
+        "options": [
+          "A. We are meeting the architect at 2 p.m. tomorrow.",
+          "B. The temperature is dropping below zero tonight, according to the forecast.",
+          "C. I am taking the 7:15 train to Hai Phong on Saturday.",
+          "D. She is giving a guest lecture at the law school next week."
+        ],
+        "answer": "B. The temperature is dropping below zero tonight, according to the forecast.",
+        "explanation": "Thời tiết/nhiệt độ giảm là hiện tượng tự nhiên không do con người sắp đặt, nên không dùng hiện tại tiếp diễn (phải dùng 'will drop' hoặc 'is going to drop').",
+        "out_of_scope": [
+          "uncontrollable"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "What if the customs officer __________ for the original invoice? Do you have it handy?",
+        "options": [
+          "A. will ask",
+          "B. asks",
+          "C. is asking",
+          "D. asked"
+        ],
+        "answer": "B. asks",
+        "explanation": "Sau 'What if...' giả định tình huống tương lai, dùng thì hiện tại đơn 'asks'.",
+        "out_of_scope": [
+          "invoice",
+          "handy"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Please wait in the lobby until the receptionist __________ your visitor badge.",
+        "options": [
+          "A. prints",
+          "B. will print",
+          "C. is printing",
+          "D. printed"
+        ],
+        "answer": "A. prints",
+        "explanation": "Trong mệnh đề thời gian với 'until', dùng thì hiện tại đơn 'prints' (không dùng 'will').",
+        "out_of_scope": [
+          "visitor"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Due to rising global demand, rare earth minerals __________ expensive for the foreseeable future.",
+        "options": [
+          "A. are remaining",
+          "B. will remain",
+          "C. remain",
+          "D. are remained"
+        ],
+        "answer": "B. will remain",
+        "explanation": "Dự đoán về xu hướng tương lai ngoài tầm kiểm soát trực tiếp dùng 'will remain' (không dùng hiện tại tiếp diễn).",
+        "out_of_scope": [
+          "expensive",
+          "foreseeable",
+          "remaining",
+          "remain",
+          "remained"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "As long as you __________ the greenhouse vents open during the day, the seedlings won't overheat.",
+        "options": [
+          "A. keep",
+          "B. will keep",
+          "C. are keeping",
+          "D. kept"
+        ],
+        "answer": "A. keep",
+        "explanation": "Sau 'As long as' chỉ điều kiện tương lai, dùng thì hiện tại đơn 'keep'.",
+        "out_of_scope": [
+          "vents",
+          "seedlings",
+          "overheat"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The museum's (A) winter photography exhibition (B) is opening on 12 December (C) according to the (D) official brochure.",
+        "options": [
+          "A. winter photography exhibition",
+          "B. is opening",
+          "C. according to the",
+          "D. official brochure"
+        ],
+        "answer": "B. is opening -> opens",
+        "explanation": "Lịch khai mạc chính thức theo lịch trình/tài liệu ('official brochure') dùng thì hiện tại đơn 'opens'.",
+        "out_of_scope": [
+          "photography",
+          "exhibition"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "In case (A) the storm will knock (B) out the electricity, keep (C) a torch beside (D) your bed.",
+        "options": [
+          "A. the storm will knock",
+          "B. out the electricity",
+          "C. a torch beside",
+          "D. your bed"
+        ],
+        "answer": "A. the storm will knock -> the storm knocks",
+        "explanation": "Trong mệnh đề 'In case' nói về tương lai, dùng thì hiện tại đơn 'knocks', không dùng 'will'.",
+        "out_of_scope": [
+          "electricity"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I'm confident (A) that solar energy (B) is becoming cheaper than (C) coal power within (D) five years.",
+        "options": [
+          "A. that solar energy",
+          "B. is becoming",
+          "C. coal power within",
+          "D. five years"
+        ],
+        "answer": "B. is becoming -> will become",
+        "explanation": "Dự đoán tổng quát về tương lai ('within five years') không phải lịch hẹn cá nhân, nên dùng 'will become'.",
+        "out_of_scope": [
+          "cheaper"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Provided that (A) the lab will receive (B) the reagents on time, (C) testing will resume (D) on Thursday.",
+        "options": [
+          "A. the lab will receive",
+          "B. the reagents",
+          "C. testing will resume",
+          "D. on Thursday"
+        ],
+        "answer": "A. the lab will receive -> the lab receives",
+        "explanation": "Sau 'Provided that' không dùng 'will'; phải dùng thì hiện tại đơn 'receives'.",
+        "out_of_scope": [
+          "reagents"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Look at how (A) fast the river (B) is rising—it (C) is flooding the lower (D) meadow by midnight.",
+        "options": [
+          "A. fast the river",
+          "B. is rising",
+          "C. is flooding",
+          "D. meadow by midnight"
+        ],
+        "answer": "C. is flooding -> is going to flood / will flood",
+        "explanation": "Lũ lụt là hiện tượng tự nhiên không thể sắp đặt, không dùng hiện tại tiếp diễn cho dự đoán tương lai.",
+        "out_of_scope": [
+          "meadow",
+          "midnight"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "When the committee (A) will announce (B) the scholarship winners, (C) we will post the (D) list online.",
+        "options": [
+          "A. will announce",
+          "B. the scholarship winners",
+          "C. we will post the",
+          "D. list online"
+        ],
+        "answer": "A. will announce -> announces",
+        "explanation": "Trong mệnh đề thời gian bắt đầu bằng 'When', dùng thì hiện tại đơn 'announces', không dùng 'will'.",
+        "out_of_scope": [
+          "announce"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 11,
+    "title": "Future continuous, future perfect and future perfect continuous",
+    "focus": "Unit 11 giải thích cách dùng tương lai tiếp diễn, tương lai hoàn thành và tương lai hoàn thành tiếp diễn cho sự kiện tương lai, câu hỏi lịch sự và suy đoán về hiện tại hoặc quá khứ. | Tương lai tiếp diễn (`will be + -ing`) diễn tả: (i) hành động dự đoán bắt đầu trước và tiếp tục qua một mốc tương lai, hoặc (ii) hành động thuộc lịch trình/chuỗi sự kiện thường lệ; có thể thay cho hiện tại tiếp diễn khi nói về lịch trình nhưng không thay thế được khi nói về sự việc không nằm trong lịch trình. => S + will be + V-ing (đang diễn ra tại mốc tương lai / lịch trình thường lệ) | Dùng tương lai tiếp diễn thay cho '`will`' khi muốn hỏi thăm kế hoạch một cách lịch sự mà không hàm ý mời mọc hay yêu cầu (ví dụ `Will you be staying...?` vs `Will you stay...?`). => Will + S + be + V-ing...? (hỏi lịch sự về kế hoạch) | Tương lai hoàn thành (`will have + P2`) diễn tả hành động hoàn tất trước một mốc tương ",
+    "other_questions_in_unit": [
+      "Excuse me, __________ you __________ (use) the conference projector later this afternoon?",
+      "By the time the inspector arrives tomorrow, the lab __________ (complete) all safety checks.",
+      "It's 8:15 p.m.—my parents __________ dinner right now, so I'll text them later.",
+      "In which sentence can 'will be + -ing' NOT replace the present continuous because it is not part of a routine?",
+      "By next June, my uncle (A) will be running (B) his bookshop in the Old Quarter (C) for thirty (D) years.",
+      "By the time you (A) wake up tomorrow morning, our flight (B) will already land (C) in (D) Osaka.",
+      "By next September, Dr Pham __________ (teach) organic chemistry at this university for twenty-five years.",
+      "__________ you __________ (drive) past the post office on your way home? Could you drop off this letter?",
+      "It's 11:30 p.m. now—don't ring Uncle Nam because he __________ asleep already.",
+      "As you __________ from the updated timetable, the Friday seminar now starts at 2:00 p.m.",
+      "This time next week, (A) we will lie on (B) a quiet beach (C) in Phu Quoc (D) reading novels."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "By the end of this month, we __________ (live) in this neighbourhood for exactly five years.",
+        "answer": "will have been living",
+        "explanation": "Nhấn mạnh thời lượng của hành động tính đến một mốc tương lai ('By the end of this month') dùng tương lai hoàn thành tiếp diễn 'will have been living' (hoặc 'will have lived').",
+        "out_of_scope": [
+          "exactly"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "As you __________ from our recent newsletter, the library's east wing is undergoing restoration.",
+        "options": [
+          "A. will be reading",
+          "B. will have read",
+          "C. had read",
+          "D. are reading"
+        ],
+        "answer": "B. will have read",
+        "explanation": "Dùng tương lai hoàn thành ('will have read') để nói lịch sự trong văn viết về điều người đọc hẳn đã biết/đọc rồi.",
+        "out_of_scope": [
+          "undergoing",
+          "restoration"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "At 3:00 p.m. tomorrow, the architects __________ the revised blueprint to the city council.",
+        "options": [
+          "A. will be presenting",
+          "B. will have been present",
+          "C. presented",
+          "D. are presenting to"
+        ],
+        "answer": "A. will be presenting",
+        "explanation": "Hành động đang diễn ra tại một mốc thời gian xác định trong tương lai ('At 3:00 p.m. tomorrow') dùng tương lai tiếp diễn.",
+        "out_of_scope": [
+          "blueprint"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "I'm (A) sure the builders (B) will have been finish (C) painting the exterior (D) before Friday.",
+        "options": [
+          "A. sure",
+          "B. will have been finish",
+          "C. painting",
+          "D. before Friday"
+        ],
+        "answer": "B. will have been finish -> will have finished",
+        "explanation": "Sai cấu trúc: tương lai hoàn thành chủ động là 'will have + P2' ('will have finished'), không chèn 'been' trước động từ nguyên mẫu.",
+        "out_of_scope": [
+          "finish",
+          "exterior"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "This time tomorrow, the marine biologists __________ (collect) coral samples off the southern reef.",
+        "answer": "will be collecting",
+        "explanation": "Hành động đang diễn ra tại một thời điểm xác định trong tương lai ('This time tomorrow') dùng thì tương lai tiếp diễn 'will be collecting'.",
+        "out_of_scope": [
+          "marine",
+          "biologists",
+          "samples",
+          "reef"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "By the end of the shift, the bakery __________ (sell) out of all its rye loaves.",
+        "answer": "will have sold",
+        "explanation": "Hành động hoàn tất trước một mốc thời gian trong tương lai ('By the end of the shift') dùng thì tương lai hoàn thành 'will have sold'.",
+        "out_of_scope": [
+          "rye"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Don't phone her at 7:00 a.m.—she __________ (still / jog) in the botanical park.",
+        "answer": "will still be jogging",
+        "explanation": "Suy đoán hành động đang diễn ra tại một mốc giờ tương lai dùng thì tương lai tiếp diễn.",
+        "out_of_scope": [
+          "jog"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "By midnight, the repair crew __________ (replace) nearly three kilometres of damaged cable.",
+        "answer": "will have replaced",
+        "explanation": "Nhấn mạnh kết quả số lượng hoàn thành ('nearly three kilometres') trước mốc tương lai ('By midnight') dùng thì tương lai hoàn thành.",
+        "out_of_scope": [
+          "midnight",
+          "kilometres",
+          "cable"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "When the marathon finishes at noon, the runners __________ (run) for over four hours.",
+        "answer": "will have been running",
+        "explanation": "Nhấn mạnh thời lượng liên tục của hoạt động ('for over four hours') tính đến mốc tương lai ('When the marathon finishes') dùng tương lai hoàn thành tiếp diễn.",
+        "out_of_scope": [
+          "finishes",
+          "noon"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "In which sentence can 'will be + -ing' NOT replace the present continuous because the event is unplanned/uncontrolled?",
+        "options": [
+          "A. I'm meeting the accountant at 10 a.m. tomorrow.",
+          "B. Careful—you're knocking over that glass of water!",
+          "C. We're flying to Seoul on Friday morning.",
+          "D. The choir is rehearsing in the main hall next Tuesday."
+        ],
+        "answer": "B. Careful—you're knocking over that glass of water!",
+        "explanation": "Chỉ dùng 'will be + -ing' cho kế hoạch, lịch trình thường lệ hoặc sự việc có sắp đặt; không dùng cho cảnh báo sự cố tức thời.",
+        "out_of_scope": [
+          "unplanned",
+          "choir",
+          "rehearsing"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "By the time we reach the mountain hut, the sun __________ behind the western ridge.",
+        "options": [
+          "A. will set",
+          "B. will have set",
+          "C. will be setting",
+          "D. sets"
+        ],
+        "answer": "B. will have set",
+        "explanation": "Hành động hoàn tất trước khi một việc khác xảy ra ở tương lai ('By the time we reach...') dùng thì tương lai hoàn thành.",
+        "out_of_scope": [
+          "hut"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "At 9:00 a.m. on Monday, the new trainees __________ an orientation session in Room 204.",
+        "options": [
+          "A. will be attending",
+          "B. will have attended",
+          "C. will have been attending",
+          "D. attend"
+        ],
+        "answer": "A. will be attending",
+        "explanation": "Hành động đang diễn ra theo lịch trình tại một giờ cụ thể trong tương lai dùng tương lai tiếp diễn.",
+        "out_of_scope": [
+          "orientation",
+          "session"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "By October, the two studios __________ on this animated feature for eighteen months.",
+        "options": [
+          "A. will collaborate",
+          "B. will be collaborating",
+          "C. will have been collaborating",
+          "D. are collaborating"
+        ],
+        "answer": "C. will have been collaborating",
+        "explanation": "Có 'By October' và khoảng thời gian 'for eighteen months' -> dùng thì tương lai hoàn thành tiếp diễn.",
+        "out_of_scope": [
+          "animated",
+          "collaborate",
+          "collaborating"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "By next April, (A) my parents will be (B) owning that hillside (C) tea shop for (D) twenty years.",
+        "options": [
+          "A. my parents will be",
+          "B. owning that",
+          "C. tea shop for",
+          "D. twenty years"
+        ],
+        "answer": "A. my parents will be -> my parents will have",
+        "explanation": "'Own' là động từ trạng thái không chia tiếp diễn; với 'By next April... for twenty years', phải dùng tương lai hoàn thành đơn 'will have owned' (sửa 'will be owning' -> 'will have owned').",
+        "out_of_scope": [
+          "hillside"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "By the time the guests (A) arrive at seven, we (B) will already decorate (C) the courtyard with (D) paper lanterns.",
+        "options": [
+          "A. arrive at seven",
+          "B. will already decorate",
+          "C. the courtyard with",
+          "D. paper lanterns"
+        ],
+        "answer": "B. will already decorate -> will already have decorated",
+        "explanation": "Hành động trang trí hoàn tất trước khi khách đến ('By the time...') cần dùng thì tương lai hoàn thành.",
+        "out_of_scope": [
+          "decorate",
+          "courtyard",
+          "lanterns"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Don't worry—by (A) Friday afternoon, the logistics (B) team will have been (C) deliver all the (D) exhibition crates.",
+        "options": [
+          "A. Friday afternoon",
+          "B. team will have been",
+          "C. deliver all",
+          "D. exhibition crates"
+        ],
+        "answer": "B. team will have been -> team will have",
+        "explanation": "Cấu trúc tương lai hoàn thành chủ động là 'will have + V3', và 'deliver' cần thành 'delivered' (hoặc lỗi ở 'will have been' thừa 'been').",
+        "out_of_scope": [
+          "logistics",
+          "exhibition"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "By 2030, engineers (A) will have been building (B) twelve new offshore (C) wind turbines along (D) this coast.",
+        "options": [
+          "A. will have been building",
+          "B. twelve new offshore",
+          "C. wind turbines",
+          "D. this coast"
+        ],
+        "answer": "A. will have been building -> will have built",
+        "explanation": "Nêu rõ số lượng hoàn thành ('twelve new offshore wind turbines') trước mốc tương lai dùng tương lai hoàn thành đơn 'will have built'.",
+        "out_of_scope": [
+          "turbines"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Will you (A) be passing the pharmacy (B) on your way? No, I'm sorry, (C) I will have gone (D) by another route.",
+        "options": [
+          "A. be passing",
+          "B. on your way",
+          "C. I will have gone",
+          "D. by another route"
+        ],
+        "answer": "C. I will have gone -> I will be going",
+        "explanation": "Trả lời về lộ trình dự kiến diễn ra trong tương lai dùng tương lai tiếp diễn 'will be going', không dùng tương lai hoàn thành.",
+        "out_of_scope": [
+          "pharmacy"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "By the end of this term, (A) she will study (B) classical violin at the (C) conservatory for (D) six years.",
+        "options": [
+          "A. she will study",
+          "B. classical violin",
+          "C. conservatory for",
+          "D. six years"
+        ],
+        "answer": "A. she will study -> she will have been studying",
+        "explanation": "Có mốc 'By the end of this term' và thời lượng 'for six years' nên phải dùng tương lai hoàn thành tiếp diễn 'will have been studying'.",
+        "out_of_scope": [
+          "conservatory"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 12,
+    "title": "Be to + infinitive; be about to + infinitive",
+    "focus": "Unit 12 trình bày cấu trúc trang trọng 'be to + infinitive' trong bản tin, chỉ thị/mệnh lệnh, tương lai nhìn từ quá khứ, mệnh đề 'if', và cấu trúc 'be about to + infinitive' cho việc sắp xảy ra ngay. | '`Be to + infinitive`' phổ biến trong bản tin để nói về sự kiện sắp xảy ra, hoặc diễn đạt lịch trình chính thức, chỉ thị, mệnh lệnh (dạng bị động giúp mệnh lệnh khách quan hơn); chỉ dùng cho sự kiện tương lai mà con người kiểm soát được. => S + am/is/are + to + V (hoặc to be + P2) — chỉ dùng cho việc con người kiểm soát được | Khi nói về tương lai nhìn từ quá khứ (`was / were to + infinitive`), cấu trúc này dùng để kể điều đã xảy ra với ai đó bất kể họ có kiểm soát được sự việc hay không. => S + was/were + to + V (điều định mệnh / đã xảy ra sau đó trong quá khứ) | Trong mệnh đề '`if`', '`be to + infinitive`' diễn tả điều phải làm trước ở mệnh đề chính để kết quả ở mệnh đề '`if`' xảy ra (đả",
+    "other_questions_in_unit": [
+      "If the clinic (A) will be to serve twice as many patients, it (B) needs to hire three (C) additional nurses (D) this quarter.",
+      "The Prime Minister __________ (open) the regional trade summit in Kuala Lumpur next Thursday.",
+      "All shortlisted candidates __________ (report) to Reception fifteen minutes prior to their interview.",
+      "Grab your umbrella—the sky just went dark and it looks as if it __________ (be / about / pour).",
+      "Please switch off (A) your cameras—the (B) stage performance is (C) about starting in (D) a moment.",
+      "According to (A) the weather forecast, (B) a severe cold front (C) is to strike the (D) highlands tomorrow night.",
+      "Hold on—the kettle (A) is about to (B) boiling, so I'll (C) pour the tea in (D) a second."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "If the coastal town __________ (avoid) severe flooding, stronger seawalls must be built immediately.",
+        "answer": "is to avoid",
+        "explanation": "Trong mệnh đề 'if', dùng 'is to avoid' để diễn đạt điều phải làm ở mệnh đề chính nhằm đạt được kết quả ở mệnh đề 'if'.",
+        "out_of_scope": [
+          "coastal",
+          "seawalls"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Please hold the elevator—I __________ (step) out of the apartment right now.",
+        "answer": "am about to step",
+        "explanation": "Sự việc sắp sửa xảy ra ngay tức thì trong hội thoại dùng 'be about to + V'.",
+        "out_of_scope": [
+          "step"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "According to the notice, all visitor badges __________ (return) to reception before 6:00 p.m.",
+        "answer": "are to be returned",
+        "explanation": "Chỉ thị/nội quy trang trọng dùng dạng bị động khách quan 'are to be returned'.",
+        "out_of_scope": [
+          "visitor"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "News report: 'The two energy firms __________ a joint solar grid in the central province later this year.'",
+        "options": [
+          "A. are to construct",
+          "B. are about constructing",
+          "C. were to constructing",
+          "D. are construct"
+        ],
+        "answer": "A. are to construct",
+        "explanation": "Bản tin thời sự dùng 'be to + infinitive' để thông báo sự kiện chính thức sắp diễn ra.",
+        "out_of_scope": [
+          "joint",
+          "grid",
+          "province",
+          "construct",
+          "constructing"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which sentence is INCORRECT because 'be to + infinitive' cannot be used for future events outside human control?",
+        "options": [
+          "A. The summit is to open in Brussels on Monday.",
+          "B. A solar eclipse is to darken the southern sky tomorrow.",
+          "C. Students are to submit their essays online by Friday.",
+          "D. The minister is to address parliament at noon."
+        ],
+        "answer": "B. A solar eclipse is to darken the southern sky tomorrow.",
+        "explanation": "Nhật thực là hiện tượng tự nhiên ngoài tầm kiểm soát của con người, nên không dùng 'is to darken' (phải dùng 'will darken' hoặc 'is due to darken').",
+        "out_of_scope": [
+          "infinitive",
+          "eclipse",
+          "darken",
+          "noon"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "In 1995 he left his hometown for a minor clerkship, unaware that he __________ its mayor twenty years later.",
+        "options": [
+          "A. was to become",
+          "B. is about to become",
+          "C. is to become",
+          "D. will be becoming"
+        ],
+        "answer": "A. was to become",
+        "explanation": "Dùng 'was to + V' khi nhìn từ quá khứ để kể điều thực tế đã xảy ra với ai đó về sau.",
+        "out_of_scope": [
+          "hometown",
+          "clerkship",
+          "unaware",
+          "mayor"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "We __________ board the night bus when the driver announced a thirty-minute delay.",
+        "options": [
+          "A. were about to",
+          "B. are to",
+          "C. were to be",
+          "D. are about to"
+        ],
+        "answer": "A. were about to",
+        "explanation": "'Were about to + V' diễn tả hành động sắp sửa xảy ra ngay tại một thời điểm trong quá khứ.",
+        "out_of_scope": [
+          "announced"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Scientists warn that a severe heatwave (A) is to strike (B) the inland plains (C) next (D) week.",
+        "options": [
+          "A. is to strike",
+          "B. the inland plains",
+          "C. next",
+          "D. week"
+        ],
+        "answer": "A. is to strike -> will strike / is going to strike",
+        "explanation": "Đợt nắng nóng nằm ngoài tầm kiểm soát của con người nên không thể dùng 'is to strike' cho tương lai.",
+        "out_of_scope": [
+          "inland"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Quiet down, everyone—the keynote speaker (A) is about (B) starting her opening (C) remarks right (D) now.",
+        "options": [
+          "A. is about",
+          "B. starting",
+          "C. remarks",
+          "D. now"
+        ],
+        "answer": "B. starting -> to start",
+        "explanation": "Cấu trúc đúng là 'be about to + V nguyên mẫu' ('is about to start'), không dùng V-ing.",
+        "out_of_scope": [
+          "keynote",
+          "remarks"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Hurry up and take your seats—the curtain __________ (be / about / rise).",
+        "answer": "is about to rise",
+        "explanation": "'Be about to + V' diễn tả hành động sắp sửa xảy ra ngay tức thì.",
+        "out_of_scope": [
+          "curtain"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "If the municipal library __________ (attract) younger readers, it must extend its evening hours.",
+        "answer": "is to attract",
+        "explanation": "Cấu trúc 'If + S + is/are to + V' mang nghĩa 'nếu muốn đạt được điều gì đó (thì phải làm gì)'.",
+        "out_of_scope": [
+          "municipal"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "According to the safety regulations, no visitor __________ (enter) the laboratory without protective goggles.",
+        "answer": "is to enter",
+        "explanation": "'Be to + V' dùng trong nội quy, mệnh lệnh chính thức mang nghĩa bắt buộc hoặc cấm đoán.",
+        "out_of_scope": [
+          "visitor",
+          "protective"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I'm exhausted after working all day, and I __________ (not / be / about / start) painting the garage at 10 p.m.!",
+        "answer": "am not about to start",
+        "explanation": "Dạng phủ định 'not be about to + V' diễn tả sự từ chối dứt khoát, không đời nào làm gì.",
+        "out_of_scope": [
+          "garage"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence uses 'be about to' INCORRECTLY because it includes a specific future time expression?",
+        "options": [
+          "A. Keep quiet; the orchestra is about to begin.",
+          "B. The new tramway is about to open in eighteen months.",
+          "C. We were just about to lock the gate when the courier arrived.",
+          "D. Step back from the platform edge—the express train is about to pass through."
+        ],
+        "answer": "B. The new tramway is about to open in eighteen months.",
+        "explanation": "'Be about to' chỉ dùng cho tương lai ngay tức thì, không đi kèm cụm thời gian xa hoặc cụ thể như 'in eighteen months'.",
+        "out_of_scope": [
+          "includes",
+          "specific",
+          "expression",
+          "tramway",
+          "courier",
+          "step"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "If the historic theatre __________ preserved for future generations, urgent roof repairs cannot wait.",
+        "options": [
+          "A. is to be",
+          "B. will be",
+          "C. is about to be",
+          "D. was to be"
+        ],
+        "answer": "A. is to be",
+        "explanation": "Trong mệnh đề 'If', dùng 'is to be + V3' để diễn tả mục tiêu cần đạt được ('nếu muốn nhà hát được bảo tồn').",
+        "out_of_scope": [
+          "preserved"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "In a school notice: 'Students __________ mobile phones inside the examination hall.'",
+        "options": [
+          "A. are not about to bring",
+          "B. are not to bring",
+          "C. won't be bringing",
+          "D. aren't bringing"
+        ],
+        "answer": "B. are not to bring",
+        "explanation": "Nội quy trang trọng cấm đoán dùng 'are not to + V'.",
+        "out_of_scope": [
+          "examination"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Three new electric ferries __________ launched along the coastal route later this year.",
+        "options": [
+          "A. are to be",
+          "B. are about to be",
+          "C. will to be",
+          "D. are being to"
+        ],
+        "answer": "A. are to be",
+        "explanation": "Thông báo kế hoạch chính thức có mốc thời gian ('later this year') dùng 'are to be + V3'.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "We've spent months negotiating this lease, so we __________ give up over a minor clause now.",
+        "options": [
+          "A. are not to",
+          "B. are not about to",
+          "C. are not due to",
+          "D. will not about to"
+        ],
+        "answer": "B. are not about to",
+        "explanation": "'Are not about to' diễn tả thái độ kiên quyết không làm điều gì ('chúng tôi không đời nào bỏ cuộc').",
+        "out_of_scope": [
+          "negotiating"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "In which sentence is 'be to + infinitive' NOT natural because the event is an uncontrollable natural occurrence?",
+        "options": [
+          "A. The ambassador is to meet the trade minister tomorrow.",
+          "B. Heavy monsoon rains are to flood the northern valley next week.",
+          "C. You are to remain seated until the seatbelt sign switches off.",
+          "D. The annual book fair is to take place in October."
+        ],
+        "answer": "B. Heavy monsoon rains are to flood the northern valley next week.",
+        "explanation": "'Be to + V' chỉ dùng cho sự việc có sự sắp xếp, quyết định của con người hoặc quy định, không dùng cho hiện tượng thời tiết tự nhiên.",
+        "out_of_scope": [
+          "infinitive",
+          "uncontrollable",
+          "monsoon",
+          "remain",
+          "seatbelt"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "If the startup (A) will be to survive (B) its first year, (C) it must cut operating (D) costs immediately.",
+        "options": [
+          "A. will be to survive",
+          "B. its first year",
+          "C. it must cut",
+          "D. costs immediately"
+        ],
+        "answer": "A. will be to survive -> is to survive",
+        "explanation": "Trong mệnh đề 'If' mang nghĩa 'nếu muốn...', dùng 'is to survive', không dùng 'will be to'.",
+        "out_of_scope": [
+          "startup",
+          "survive"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The new (A) suspension bridge is (B) about to open (C) to traffic in (D) October 2027.",
+        "options": [
+          "A. suspension bridge",
+          "B. about to open",
+          "C. to traffic",
+          "D. October 2027"
+        ],
+        "answer": "B. about to open -> due to open / to open",
+        "explanation": "Không dùng 'be about to' với mốc thời gian cụ thể ở tương lai xa ('in October 2027'); dùng 'due to open' hoặc 'is to open'.",
+        "out_of_scope": [
+          "suspension"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "In this restricted zone, (A) staff members (B) are not to (C) leaving confidential files (D) on their desks.",
+        "options": [
+          "A. staff members",
+          "B. are not to",
+          "C. leaving confidential files",
+          "D. on their desks"
+        ],
+        "answer": "C. leaving confidential files -> leave confidential files",
+        "explanation": "Sau 'are not to' phải dùng động từ nguyên mẫu 'leave', không dùng V-ing.",
+        "out_of_scope": [
+          "confidential"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "I've just heard (A) that the city (B) council is to be (C) demolish the old warehouse (D) next month.",
+        "options": [
+          "A. that the city",
+          "B. council is to be",
+          "C. demolish the",
+          "D. next month"
+        ],
+        "answer": "B. council is to be -> council is to",
+        "explanation": "Chủ ngữ 'the city council' thực hiện hành động chủ động ('demolish'), nên dùng 'is to demolish' (bỏ 'be').",
+        "out_of_scope": [
+          "warehouse"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 13,
+    "title": "Other ways of talking about the future",
+    "focus": "Unit 13 giới thiệu các cụm từ và động từ khác diễn tả tương lai: 'on the verge/brink/point of', 'be due/sure/bound/set to', động từ đi với 'to-infinitive', dạng quá khứ của các cụm này và cách dùng 'shall'. | Các cụm '`be on the verge of / brink of / point of (+ -ing / noun)`' mang nghĩa tương tự '`be about to`' (sắp xảy ra); trong đó '`on the brink of`' thường chỉ sự việc quan trọng, gay cấn hoặc rất tệ. => S + am/is/are + on the verge/brink/point of + V-ing / Noun | '`Be due to (+ V)`' chỉ việc dự kiến xảy ra theo lịch; '`be sure / bound to (+ V)`' chỉ điều chắc chắn/có khả năng cao sẽ xảy ra (có thể đi với `There is/are`); '`be set to (+ V)`' chỉ điều đã sẵn sàng xảy ra. Lưu ý '`due to + noun`' dùng để chỉ nguyên nhân, không chỉ tương lai. => be due to + V (theo lịch) | be sure/bound to + V (chắc chắn) | be set to + V (sẵn sàng) | due to + N (nguyên nhân) | Nhiều động từ đi với '`to-i",
+    "other_questions_in_unit": [
+      "With so many commuters returning to offices, morning traffic is __________ (bound / worsen).",
+      "The high-speed rail link is __________ (due / begin) commercial service early next spring.",
+      "In the formal club charter: 'Every member __________ (shall) pay annual dues before 31 January.'",
+      "I was on the __________ (point / lock) the office when the regional manager phoned.",
+      "There (A) is bound being a (B) lively discussion when the (C) zoning map is shown (D) tonight."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The new regional hospital is __________ (due / open) its outpatient wing early next month.",
+        "answer": "due to open",
+        "explanation": "'Be due to + V' diễn tả sự việc dự kiến xảy ra theo lịch trình.",
+        "out_of_scope": [
+          "outpatient"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "After months of negotiations, the two studios are on the __________ (verge / sign) a distribution deal.",
+        "answer": "verge of signing",
+        "explanation": "Cụm 'on the verge of + V-ing' diễn tả sự việc sắp sửa xảy ra.",
+        "out_of_scope": [
+          "verge",
+          "distribution"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence uses 'due to' to express a reason rather than a scheduled future event?",
+        "options": [
+          "A. The keynote speaker is due to arrive at 10:15.",
+          "B. The workshop was postponed due to a sudden power outage.",
+          "C. Our lease is due to expire at the end of June.",
+          "D. The shuttle bus is due to leave in five minutes."
+        ],
+        "answer": "B. The workshop was postponed due to a sudden power outage.",
+        "explanation": "'Due to + danh từ' ('a sudden power outage') mang nghĩa 'do, bởi vì' (chỉ nguyên nhân), không chỉ thời gian tương lai.",
+        "out_of_scope": [
+          "keynote",
+          "workshop",
+          "outage",
+          "shuttle"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The city council __________ cut single-use plastic waste by forty percent over the next three years.",
+        "options": [
+          "A. is looking to",
+          "B. is on the brink",
+          "C. is due of",
+          "D. is bound for"
+        ],
+        "answer": "A. is looking to",
+        "explanation": "'Be looking to + V' phổ biến trong báo chí và văn nói để diễn tả mục tiêu, kế hoạch tương lai.",
+        "out_of_scope": [
+          "percent",
+          "brink"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "In the official tenancy agreement: 'The tenant __________ not sublet the premises without written consent.'",
+        "options": [
+          "A. shall",
+          "B. is about",
+          "C. is on the point",
+          "D. intends"
+        ],
+        "answer": "A. shall",
+        "explanation": "Trong văn bản pháp lý, hợp đồng hoặc quy định trang trọng, 'shall' dùng với ngôi thứ ba để nêu nghĩa vụ bắt buộc.",
+        "out_of_scope": [
+          "tenancy",
+          "sublet",
+          "consent"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I was __________ of leaving the office when the courier finally knocked on the door.",
+        "options": [
+          "A. about",
+          "B. on the point",
+          "C. due",
+          "D. set"
+        ],
+        "answer": "B. on the point",
+        "explanation": "Cấu trúc 'on the point of + V-ing' diễn tả hành động sắp sửa làm ngay; 'about', 'due', 'set' đều đi với 'to + V' chứ không đi với 'of + V-ing'.",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "There (A) is sure being a (B) lively debate when the zoning (C) proposal is presented (D) tonight.",
+        "options": [
+          "A. is sure being",
+          "B. lively debate",
+          "C. is presented",
+          "D. tonight"
+        ],
+        "answer": "A. is sure being -> is sure to be",
+        "explanation": "Cấu trúc đúng là 'There is sure to be + noun', không dùng V-ing sau 'be sure'.",
+        "out_of_scope": [
+          "debate",
+          "proposal"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The expedition team (A) is on the brink (B) to reach the summit after (C) three days of (D) climbing.",
+        "options": [
+          "A. is on the brink",
+          "B. to reach",
+          "C. three days",
+          "D. climbing"
+        ],
+        "answer": "B. to reach -> of reaching",
+        "explanation": "Cụm cố định là 'on the brink of + V-ing/noun', không dùng 'to + V'.",
+        "out_of_scope": [
+          "expedition",
+          "brink"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Local manufacturers (A) are set (B) benefitting from the (C) newly signed trade (D) agreement.",
+        "options": [
+          "A. are set",
+          "B. benefitting",
+          "C. newly signed",
+          "D. agreement"
+        ],
+        "answer": "B. benefitting -> to benefit",
+        "explanation": "Cấu trúc đúng là 'be set to + V nguyên mẫu' ('are set to benefit').",
+        "out_of_scope": [
+          "manufacturers"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "With two key players injured, the visiting team is __________ (bound / struggle) in the second half.",
+        "answer": "bound to struggle",
+        "explanation": "'Be bound to + V' diễn tả điều gì đó gần như chắc chắn sẽ xảy ra.",
+        "out_of_scope": [
+          "struggle"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "After months of research, the marine lab is on the __________ (brink / publish) its findings.",
+        "answer": "brink of publishing",
+        "explanation": "Cụm 'on the brink of + V-ing/danh từ' diễn tả sắp sửa làm gì đó quan trọng.",
+        "out_of_scope": [
+          "marine",
+          "brink",
+          "publish",
+          "publishing"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The municipal authority is __________ (look / expand) the cycle-lane network by fifty kilometres.",
+        "answer": "looking to expand",
+        "explanation": "'Be looking to + V' diễn tả dự định hoặc kế hoạch đang hướng tới trong tương lai.",
+        "out_of_scope": [
+          "municipal",
+          "cycle",
+          "kilometres"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Thanks to strong pre-orders, the publisher is __________ (set / print) a second edition next month.",
+        "answer": "set to print",
+        "explanation": "'Be set to + V' diễn tả sự việc sẵn sàng/chắc chắn sắp diễn ra (thường dùng trong văn phong báo chí, kinh doanh).",
+        "out_of_scope": [
+          "publisher"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence uses 'due to' to express a scheduled future event rather than a cause?",
+        "options": [
+          "A. The ferry was delayed due to thick coastal fog.",
+          "B. Our guest speaker is due to land at Terminal 2 at 4:15 p.m.",
+          "C. Due to budget cuts, the summer workshop has been cancelled.",
+          "D. His absence was due to a sudden fever."
+        ],
+        "answer": "B. Our guest speaker is due to land at Terminal 2 at 4:15 p.m.",
+        "explanation": "'Be due to + V' chỉ lịch trình sắp diễn ra; các câu còn lại dùng 'due to + danh từ' với nghĩa 'bởi vì'.",
+        "out_of_scope": [
+          "coastal",
+          "workshop",
+          "absence"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "If you leave your bicycle unlocked outside the station, it __________ get stolen sooner or later.",
+        "options": [
+          "A. is sure to",
+          "B. is due to",
+          "C. is on the verge of",
+          "D. shall"
+        ],
+        "answer": "A. is sure to",
+        "explanation": "'Be sure to + V' diễn tả dự đoán chắc chắn của người nói.",
+        "out_of_scope": [
+          "verge"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The two technology firms are __________ a joint-venture agreement after weeks of talks.",
+        "options": [
+          "A. on the verge of signing",
+          "B. on the verge to sign",
+          "C. verge of signing",
+          "D. on the point to sign"
+        ],
+        "answer": "A. on the verge of signing",
+        "explanation": "Cấu trúc đúng là 'on the verge of + V-ing'.",
+        "out_of_scope": [
+          "joint",
+          "venture",
+          "verge"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Coastal hotels __________ benefit from the new direct flight route starting in June.",
+        "options": [
+          "A. are set to",
+          "B. are set on",
+          "C. are point to",
+          "D. are verge to"
+        ],
+        "answer": "A. are set to",
+        "explanation": "'Be set to + V' diễn tả xu hướng/sự việc gần như chắc chắn sắp xảy ra.",
+        "out_of_scope": [
+          "coastal",
+          "verge"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which sentence sounds unnatural because 'be bound to' is used for a formal planned timetable?",
+        "options": [
+          "A. You're bound to enjoy the coastal scenery along Route 1.",
+          "B. The 8:15 express train is bound to depart from Platform 3.",
+          "C. With such heavy traffic, we're bound to miss the opening act.",
+          "D. Practice every day and your pronunciation is bound to improve."
+        ],
+        "answer": "B. The 8:15 express train is bound to depart from Platform 3.",
+        "explanation": "'Be bound to' diễn tả điều tất yếu/chắc chắn theo suy đoán, không dùng thay cho lịch trình tàu xe ('due to depart').",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Our NGO __________ train fifty rural midwives over the coming twelve months.",
+        "options": [
+          "A. aims to",
+          "B. is bound to",
+          "C. is on the brink of",
+          "D. is due to be"
+        ],
+        "answer": "A. aims to",
+        "explanation": "'Aim to + V' diễn tả mục tiêu, kế hoạch dự kiến trong tương lai.",
+        "out_of_scope": [
+          "ngo",
+          "brink"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The archaeologists (A) are on the verge (B) to uncover the main (C) entrance of the (D) buried temple.",
+        "options": [
+          "A. are on the verge",
+          "B. to uncover",
+          "C. entrance of",
+          "D. buried temple"
+        ],
+        "answer": "B. to uncover -> of uncovering",
+        "explanation": "Sau 'on the verge' phải dùng giới từ 'of' + V-ing ('of uncovering').",
+        "out_of_scope": [
+          "verge",
+          "uncover"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The new (A) terminal is due (B) opening its (C) domestic gates in mid-November (D) this year.",
+        "options": [
+          "A. terminal is due",
+          "B. opening its",
+          "C. domestic gates",
+          "D. this year"
+        ],
+        "answer": "B. opening its -> to open its",
+        "explanation": "'Be due to + V nguyên mẫu' ('due to open'), không dùng V-ing.",
+        "out_of_scope": [
+          "domestic"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Local cafés (A) are set profiting (B) from the annual (C) lantern festival this (D) weekend.",
+        "options": [
+          "A. are set profiting",
+          "B. from the annual",
+          "C. lantern festival",
+          "D. weekend"
+        ],
+        "answer": "A. are set profiting -> are set to profit",
+        "explanation": "Cấu trúc đúng là 'be set to + V nguyên mẫu' ('are set to profit').",
+        "out_of_scope": [
+          "lantern"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I was (A) on the point (B) to call a taxi (C) when my neighbour offered (D) me a lift.",
+        "options": [
+          "A. on the point",
+          "B. to call",
+          "C. when my neighbour",
+          "D. me a lift"
+        ],
+        "answer": "B. to call -> of calling",
+        "explanation": "Cấu trúc chuẩn là 'on the point of + V-ing' ('of calling').",
+        "out_of_scope": [
+          "neighbour"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "In the rental (A) contract, the landlord (B) shall to provide forty-eight (C) hours' notice before (D) any inspection.",
+        "options": [
+          "A. contract, the landlord",
+          "B. shall to provide",
+          "C. hours' notice",
+          "D. any inspection"
+        ],
+        "answer": "B. shall to provide -> shall provide",
+        "explanation": "'Shall' là động từ khuyết thiếu, theo sau trực tiếp là động từ nguyên mẫu không 'to'.",
+        "out_of_scope": [
+          "rental"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The software firm (A) is looking for (B) launch an offline (C) dictionary app early (D) next quarter.",
+        "options": [
+          "A. is looking for",
+          "B. launch an",
+          "C. dictionary app",
+          "D. next quarter"
+        ],
+        "answer": "A. is looking for -> is looking to",
+        "explanation": "Khi mang nghĩa 'đang dự định/hướng tới làm gì', dùng 'be looking to + V' (không dùng 'for').",
+        "out_of_scope": [
+          "offline"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 14,
+    "title": "The future seen from the past",
+    "focus": "Unit 14 trình bày cách diễn đạt tương lai nhìn từ một thời điểm trong quá khứ: chuyển đổi các dạng tương lai về quá khứ, trường hợp sự kiện vẫn ở tương lai hiện tại, tính mơ hồ của quá khứ tiếp diễn và sự khác biệt giữa 'was/were to + V' với 'was/were to have + P2'. | Để diễn đạt một sự kiện từng là tương lai tại một thời điểm trong quá khứ (thường gặp trong câu tường thuật), ta chuyển các dạng tương lai về dạng quá khứ tương ứng: `will` -> `would`, `am/is/are going to` -> `was/were going to`, hiện tại tiếp diễn -> quá khứ tiếp diễn, `will be + -ing` -> `would be + -ing`, `will have + P2` -> `would have + P2`, `is/are to` -> `was/were to`, `is/are about to` -> `was/were about to`. => will -> would | going to -> was/were going to | is to -> was to | is about to -> was about to | Nếu sự kiện nhìn từ quá khứ đó vẫn còn nằm ở tương lai đối với người nói hiện tại thì có thể dùng cả dạng hiện ",
+    "other_questions_in_unit": [
+      "He assured the committee that the lab __________ (complete) the safety trials within two weeks.",
+      "In an informal email, Maya wrote that we __________ (suppose) meet at the central station at 9 a.m.",
+      "Last Monday, Tom told me he __________ his thesis next month. (Next month is still in the future now.)",
+      "She reminded me that the library __________ (be / due / close) at 6 p.m. on Sundays.",
+      "You __________ (suppose) submit the lab report yesterday—why is it still on your desk?",
+      "I __________ (go) buy a return ticket, yet the machine only accepted local coins.",
+      "Last Friday, Mai told me she __________ her driving test next Tuesday. (Next Tuesday is still in the future.)",
+      "The ferry (A) was going to departed (B) at 6:00 a.m., but (C) dense fog delayed (D) boarding.",
+      "We (A) had been meaning (B) to visited the potter's (C) village, though we ran (D) out of time."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The outdoor concert __________ (be / hold) in the botanical park, but heavy rain forced a cancellation.",
+        "answer": "was to have been held",
+        "explanation": "Sự việc từng được dự kiến nhưng thực tế đã không xảy ra dùng 'was to have + P2' (dạng bị động: 'was to have been held').",
+        "out_of_scope": [
+          "outdoor"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The bridge __________ in 2018, and indeed the ribbon-cutting ceremony took place that October.",
+        "options": [
+          "A. was to open",
+          "B. was to have opened",
+          "C. would have been opening",
+          "D. is about to open"
+        ],
+        "answer": "A. was to open",
+        "explanation": "Sự việc được dự kiến trong quá khứ và thực tế ĐÃ xảy ra ('took place that October') dùng 'was to + V'.",
+        "out_of_scope": [
+          "indeed",
+          "ribbon"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "We __________ board the night train when the station master announced a platform change.",
+        "options": [
+          "A. were about to",
+          "B. are about to",
+          "C. would have been",
+          "D. will be about to"
+        ],
+        "answer": "A. were about to",
+        "explanation": "Chuyển 'are about to' về dạng quá khứ 'were about to' để diễn tả việc sắp xảy ra ngay tại một thời điểm trong quá khứ.",
+        "out_of_scope": [
+          "announced"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Which sentence leaves it uncertain on its own whether the planned trip actually took place?",
+        "options": [
+          "A. They were to have flown to Hue on Friday, so they booked a hotel.",
+          "B. They were flying to Hue on Friday, so they packed on Thursday.",
+          "C. They flew to Hue on Friday morning as planned.",
+          "D. They cancelled their Friday flight to Hue at the last minute."
+        ],
+        "answer": "B. They were flying to Hue on Friday, so they packed on Thursday.",
+        "explanation": "Bản thân thì quá khứ tiếp diễn ('were flying') không cho biết chắc chuyến đi có thực sự diễn ra hay không nếu thiếu ngữ cảnh.",
+        "out_of_scope": [
+          "uncertain"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The summit (A) was to have took place in Geneva, (B) yet travel restrictions (C) moved it (D) online.",
+        "options": [
+          "A. was to have took",
+          "B. travel restrictions",
+          "C. moved it",
+          "D. online"
+        ],
+        "answer": "A. was to have took -> was to have taken",
+        "explanation": "Sau 'was to have' phải là quá khứ phân từ (P2) 'taken', không dùng 'took'.",
+        "out_of_scope": [
+          "restrictions"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "She predicted in 2020 that electric buses (A) will have replaced (B) half the (C) municipal fleet by (D) 2023.",
+        "options": [
+          "A. will have replaced",
+          "B. half the",
+          "C. municipal fleet",
+          "D. 2023"
+        ],
+        "answer": "A. will have replaced -> would have replaced",
+        "explanation": "Dự đoán từ năm 2020 hướng tới mốc 2023 (tất cả đều đã qua) cần lùi 'will have replaced' về 'would have replaced'.",
+        "out_of_scope": [
+          "municipal"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "We (A) were suppose to deliver the (B) prototypes on Tuesday, (C) though the supplier delayed (D) the parts.",
+        "options": [
+          "A. were suppose to",
+          "B. prototypes",
+          "C. though",
+          "D. the parts"
+        ],
+        "answer": "A. were suppose to -> were supposed to",
+        "explanation": "Cụm đúng là 'were supposed to' (thiếu đuôi '-d' ở 'suppose').",
+        "out_of_scope": [
+          "prototypes"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The outdoor jazz festival __________ (be / hold) on Friday, yet a tropical storm forced its cancellation.",
+        "answer": "was to have been held",
+        "explanation": "Sự kiện dự kiến diễn ra trong quá khứ nhưng cuối cùng không thành dùng 'was to have been + V3' (hoặc 'was going to be held').",
+        "out_of_scope": [
+          "outdoor"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "In 2015, few analysts imagined that electric scooters __________ (become) so common in city centres.",
+        "answer": "would become",
+        "explanation": "Tương lai nhìn từ một điểm trong quá khứ ('In 2015, few analysts imagined...') dùng 'would + V'.",
+        "out_of_scope": [
+          "analysts",
+          "scooters"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "We __________ (be / about / step) onto the ferry when the loudspeaker announced a mechanical delay.",
+        "answer": "were about to step",
+        "explanation": "'Was/were about to + V' diễn tả hành động sắp sửa xảy ra ngay lúc đó trong quá khứ thì có việc xen vào.",
+        "out_of_scope": [
+          "step",
+          "loudspeaker",
+          "announced"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "When they bought the crumbling farmhouse, they had no idea it __________ (take) five years to restore.",
+        "answer": "would take",
+        "explanation": "Nhìn về tương lai sau đó từ một thời điểm quá khứ dùng 'would take'.",
+        "out_of_scope": [
+          "crumbling",
+          "restore"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The botanical conservatory __________ in 1998, and indeed the mayor cut the ribbon that June.",
+        "options": [
+          "A. was to open",
+          "B. was to have opened",
+          "C. was about to open",
+          "D. would have opened"
+        ],
+        "answer": "A. was to open",
+        "explanation": "Khi sự việc dự kiến trong quá khứ thực sự đã diễn ra ('and indeed...'), dùng 'was to + V'.",
+        "out_of_scope": [
+          "conservatory",
+          "indeed",
+          "mayor",
+          "ribbon"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which sentence leaves it UNCERTAIN on its own whether the planned journey actually happened?",
+        "options": [
+          "A. They were to have flown to Hue, but the airport closed.",
+          "B. They were catching the overnight train to Da Nang, so they packed early.",
+          "C. They had meant to catch the train, yet they overslept.",
+          "D. They were going to visit Hue until the storm hit."
+        ],
+        "answer": "B. They were catching the overnight train to Da Nang, so they packed early.",
+        "explanation": "Thì quá khứ tiếp diễn dùng cho kế hoạch trong quá khứ ('were catching') không cho biết kế hoạch đó sau cùng có diễn ra hay không.",
+        "out_of_scope": [
+          "uncertain"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "We __________ the contract yesterday, though the client asked for one more day to review Clause 4.",
+        "options": [
+          "A. were supposed to sign",
+          "B. will be signing",
+          "C. are to sign",
+          "D. would sign"
+        ],
+        "answer": "A. were supposed to sign",
+        "explanation": "'Were supposed to + V' diễn tả kế hoạch/trách nhiệm dự kiến diễn ra hôm qua nhưng bị hoãn.",
+        "out_of_scope": [
+          "client"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Little did the young pianist know that this small recital __________ her international career.",
+        "options": [
+          "A. will launch",
+          "B. would launch",
+          "C. is going to launch",
+          "D. has launched"
+        ],
+        "answer": "B. would launch",
+        "explanation": "Trong văn kể chuyện quá khứ ('Little did... know'), sự việc xảy ra sau đó được diễn đạt bằng 'would + V'.",
+        "out_of_scope": [
+          "recital"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The courier __________ at 3 p.m., which explains why the reception desk stayed open.",
+        "options": [
+          "A. was due to arrive",
+          "B. is due to arrive",
+          "C. will arrive",
+          "D. has arrived"
+        ],
+        "answer": "A. was due to arrive",
+        "explanation": "Lịch trình dự kiến ở một thời điểm quá khứ ('stayed open') dùng 'was due to arrive'.",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The charity gala (A) was to have took (B) place at the Grand Hotel, (C) yet renovations forced a (D) venue change.",
+        "options": [
+          "A. was to have took",
+          "B. place at",
+          "C. yet renovations",
+          "D. venue change"
+        ],
+        "answer": "A. was to have took -> was to have taken",
+        "explanation": "Sau 'was to have' phải dùng quá khứ phân từ (V3) là 'taken', không dùng V2 'took'.",
+        "out_of_scope": [
+          "charity",
+          "gala",
+          "renovations"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "In 2018, the planners (A) forecast that autonomous shuttles (B) will serve (C) the campus within four (D) years.",
+        "options": [
+          "A. forecast that",
+          "B. will serve",
+          "C. the campus",
+          "D. years"
+        ],
+        "answer": "B. will serve -> would serve",
+        "explanation": "Động từ chính ở quá khứ ('forecast' ở đây là quá khứ vì có 'In 2018'), nên tương lai nhìn từ quá khứ phải dùng 'would serve'.",
+        "out_of_scope": [
+          "planners",
+          "shuttles"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "They (A) were suppose to (B) deliver the sound equipment (C) before noon, yet nobody (D) showed up.",
+        "options": [
+          "A. were suppose to",
+          "B. deliver the",
+          "C. before noon",
+          "D. showed up"
+        ],
+        "answer": "A. were suppose to -> were supposed to",
+        "explanation": "Cụm từ đúng là 'were supposed to' (thiếu 'd' ở 'suppose').",
+        "out_of_scope": [
+          "noon"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "I (A) was about leaving (B) the museum when the (C) curator invited me to (D) view the vault.",
+        "options": [
+          "A. was about leaving",
+          "B. the museum",
+          "C. curator invited",
+          "D. view the vault"
+        ],
+        "answer": "A. was about leaving -> was about to leave",
+        "explanation": "Cấu trúc đúng là 'was about to + V nguyên mẫu' ('was about to leave').",
+        "out_of_scope": [
+          "curator"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "She promised me (A) last week that she (B) will send the edited (C) manuscript by (D) Monday morning.",
+        "options": [
+          "A. last week",
+          "B. will send",
+          "C. manuscript by",
+          "D. Monday morning"
+        ],
+        "answer": "B. will send -> would send",
+        "explanation": "Lời hứa trong quá khứ ('promised last week') cần lùi 'will' thành 'would send'.",
+        "out_of_scope": [
+          "edited"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 15,
+    "title": "Can, could, be able to and be allowed to",
+    "focus": "Unit 15 phân biệt 'can', 'could', 'be able to' và 'be allowed to' khi nói về kỹ năng/hành động đang diễn ra, năng lực quá khứ (chung vs thành tựu đơn lẻ), khả năng lý thuyết vs thực tế, tương lai và sự cho phép. | Tránh dùng '`be able to`' thay cho '`can/could`' khi: nói về việc đang làm ngay lúc nói, đứng trước động từ bị động, hoặc mang nghĩa 'biết cách làm gì' (`Can you cook?`). => Đang làm / trước bị động / 'biết cách' -> dùng can/could (tránh be able to) | Với năng lực trong quá khứ: dùng '`was/were able to`' (không dùng `could`) cho một thành tựu đơn lẻ; dùng '`could`' hoặc '`was/were able to`' cho năng lực chung. Tuy nhiên, '`could`' tự nhiên hơn trong câu phủ định, với động từ giác quan/tư duy, sau '`the only thing/place/time`', '`all`', và cùng '`almost`', '`hardly`', '`just`', '`nearly`'. => Thành tựu đơn lẻ quá khứ -> was/were able to | Phủ định / giác quan / almost, hardly ->",
+    "other_questions_in_unit": [
+      "She __________ hardly believe her eyes when the tiny seed sprouted after three months.",
+      "Which sentence avoids an unnatural use of 'be able to'?",
+      "Even from the back balcony, we __________ (can) hear the violinist's quietest notes clearly.",
+      "That __________ (can) be the museum director—she is attending a conference in Kyoto all week.",
+      "Before the digital archive launched, researchers __________ (can) inspect the manuscripts only on Tuesdays.",
+      "In winter, temperatures in the valley __________ (can) drop below minus five degrees at night.",
+      "When I was a child, we __________ swim in the river every afternoon during the dry season.",
+      "Despite the dense fog, (A) the ferry captain (B) could navigate safely into (C) the narrow harbour (D) last night.",
+      "After arguing with (A) the ticket inspector, (B) Minh could board (C) the sleeper train (D) without paying a fine."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Despite the sudden power cut, the technicians __________ (able / restore) the server within twenty minutes.",
+        "answer": "were able to restore",
+        "explanation": "Nói về một thành tựu cụ thể đã làm được trong một dịp quá khứ phải dùng 'were able to restore', không dùng 'could'.",
+        "out_of_scope": [
+          "restore"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Because of his valid student ID, Liam __________ (allow / borrow) rare archival maps last Tuesday.",
+        "answer": "was allowed to borrow",
+        "explanation": "Sự cho phép trong một tình huống cụ thể ở quá khứ ('last Tuesday') phải dùng 'was allowed to', không dùng 'could'.",
+        "out_of_scope": [
+          "valid",
+          "archival"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "That __________ (can) be the final invoice—the supplier hasn't even shipped the second batch yet.",
+        "answer": "can't",
+        "explanation": "Diễn tả điều bất khả thi về mặt thực tế ở hiện tại dùng 'can't', không dùng 'couldn't'.",
+        "out_of_scope": [
+          "invoice",
+          "batch"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Even though solar panels are expensive upfront, they __________ lower household electricity bills noticeably.",
+        "options": [
+          "A. can",
+          "B. couldn't",
+          "C. are allowed to",
+          "D. were able to"
+        ],
+        "answer": "A. can",
+        "explanation": "'Can' dùng cho điều có khả năng xảy ra và thực tế vẫn thường xảy ra.",
+        "out_of_scope": [
+          "expensive",
+          "upfront",
+          "electricity",
+          "noticeably"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "In the 1980s, visitors __________ bring cameras into the main gallery, though flash photography was banned.",
+        "options": [
+          "A. could or were allowed to",
+          "B. can only",
+          "C. were able only",
+          "D. may only"
+        ],
+        "answer": "A. could or were allowed to",
+        "explanation": "Đối với sự cho phép chung trong một giai đoạn quá khứ ('In the 1980s'), có thể dùng cả 'could' lẫn 'were allowed to'.",
+        "out_of_scope": [
+          "visitors",
+          "photography"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "After three hours of searching, the hikers (A) could find a (B) sheltered cave before (C) nightfall yesterday (D) evening.",
+        "options": [
+          "A. could find",
+          "B. sheltered cave",
+          "C. nightfall",
+          "D. evening"
+        ],
+        "answer": "A. could find -> were able to find",
+        "explanation": "Thành tựu đơn lẻ trong quá khứ ('yesterday evening') không dùng 'could find' mà phải dùng 'were able to find'.",
+        "out_of_scope": [
+          "hikers",
+          "nightfall"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "These delicate glass lenses (A) are able to be (B) cleaned only with a (C) lint-free microfibre (D) cloth.",
+        "options": [
+          "A. are able to be",
+          "B. cleaned",
+          "C. lint-free",
+          "D. cloth"
+        ],
+        "answer": "A. are able to be -> can be",
+        "explanation": "Không dùng 'be able to' trước động từ bị động; phải dùng 'can be cleaned'.",
+        "out_of_scope": [
+          "lint",
+          "microfibre"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "When the museum director arrived, the interns (A) could leave (B) an hour early as a (C) reward for their (D) hard work.",
+        "options": [
+          "A. could leave",
+          "B. an hour early",
+          "C. reward",
+          "D. hard work"
+        ],
+        "answer": "A. could leave -> were allowed to leave",
+        "explanation": "Sự cho phép ở một dịp cụ thể trong quá khứ không dùng 'could', phải dùng 'were allowed to leave'.",
+        "out_of_scope": [
+          "interns"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Although the trail was blocked by fallen bamboo, the hikers __________ (able / reach) the ranger station before dark.",
+        "answer": "were able to reach",
+        "explanation": "Diễn tả một thành công cụ thể trong một tình huống khó khăn ở quá khứ phải dùng 'were able to + V' (không dùng 'could').",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Thanks to her press pass, the photographer __________ (allow / enter) the backstage area during last night's concert.",
+        "answer": "was allowed to enter",
+        "explanation": "Sự cho phép cụ thể trong một dịp xác định ở quá khứ ('during last night's concert') dùng 'was allowed to + V' (không dùng 'could').",
+        "out_of_scope": [
+          "backstage"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "I __________ (not / able / log) into the portal yet because the verification email hasn't arrived.",
+        "answer": "haven't been able to log",
+        "explanation": "'Can' không có dạng hoàn thành, nên với 'yet' phải dùng 'haven't been able to + V'.",
+        "out_of_scope": [
+          "portal",
+          "verification"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence sounds most natural, avoiding an awkward use of 'be able to'?",
+        "options": [
+          "A. Are you being able to hear the announcement from here?",
+          "B. Can you hear the announcement from here?",
+          "C. This stainless-steel flask is able to be washed in a dishwasher.",
+          "D. I am able to smell freshly baked cinnamon rolls from the street."
+        ],
+        "answer": "B. Can you hear the announcement from here?",
+        "explanation": "Với động từ giác quan ('hear, smell') và câu bị động chỉ đặc tính vật lý, dùng 'can' tự nhiên hơn nhiều so với 'be able to'.",
+        "out_of_scope": [
+          "stainless",
+          "steel",
+          "flask",
+          "cinnamon"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "After three attempts, the locksmith __________ the jammed antique padlock without damaging the door.",
+        "options": [
+          "A. could open",
+          "B. was able to open",
+          "C. can open",
+          "D. is allowed to open"
+        ],
+        "answer": "B. was able to open",
+        "explanation": "Thành công đạt được sau nỗ lực cụ thể trong quá khứ ('After three attempts') phải dùng 'was able to open', không dùng 'could open'.",
+        "out_of_scope": [
+          "locksmith",
+          "padlock"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "I __________ barely understand a word the auctioneer said because of the echo in the hall.",
+        "options": [
+          "A. could",
+          "B. was able to",
+          "C. managed to",
+          "D. am allowed to"
+        ],
+        "answer": "A. could",
+        "explanation": "Với 'understand' (động từ nhận thức) và trạng từ phủ định một phần 'barely', dùng 'could' là chuẩn xác nhất.",
+        "out_of_scope": [
+          "understand",
+          "auctioneer",
+          "echo"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Once the restoration is complete, visitors __________ walk along the entire medieval city wall.",
+        "options": [
+          "A. will be able to",
+          "B. will can",
+          "C. could",
+          "D. were allowed to"
+        ],
+        "answer": "A. will be able to",
+        "explanation": "'Can' không có dạng tương lai ('will can' sai), nên phải dùng 'will be able to'.",
+        "out_of_scope": [
+          "restoration",
+          "visitors"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Even though she was exhausted, she __________ finish the last five pages before the deadline.",
+        "options": [
+          "A. could",
+          "B. managed to",
+          "C. can",
+          "D. is able to"
+        ],
+        "answer": "B. managed to",
+        "explanation": "Xoay xở hoàn thành một việc cụ thể trong hoàn cảnh khó khăn ở quá khứ dùng 'managed to' (hoặc 'was able to'), không dùng 'could'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "These handmade (A) ceramic bowls (B) are able to be (C) heated safely in a (D) conventional oven.",
+        "options": [
+          "A. ceramic bowls",
+          "B. are able to be",
+          "C. heated safely",
+          "D. conventional oven"
+        ],
+        "answer": "B. are able to be -> can be",
+        "explanation": "Với chủ ngữ chỉ vật và câu bị động, không dùng 'be able to be'; phải dùng 'can be'.",
+        "out_of_scope": [
+          "ceramic"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Because the director (A) was away, the interns (B) could leave two hours (C) early last (D) Friday.",
+        "options": [
+          "A. was away",
+          "B. could leave",
+          "C. early last",
+          "D. Friday"
+        ],
+        "answer": "B. could leave -> were allowed to leave",
+        "explanation": "Sự cho phép trong một dịp cụ thể ở quá khứ ('last Friday') phải dùng 'were allowed to leave', không dùng 'could leave'.",
+        "out_of_scope": [
+          "interns"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "If you finish (A) the training module (B) tomorrow, you will (C) can access the (D) main database.",
+        "options": [
+          "A. the training module",
+          "B. tomorrow, you will",
+          "C. can access",
+          "D. main database"
+        ],
+        "answer": "C. can access -> be able to access",
+        "explanation": "Không dùng 'will can'; sau 'will' phải dùng 'be able to access'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I'm sorry (A) I haven't could (B) reply to your (C) invitation earlier this (D) week.",
+        "options": [
+          "A. I haven't could",
+          "B. reply to",
+          "C. invitation earlier",
+          "D. week"
+        ],
+        "answer": "A. I haven't could -> I haven't been able to",
+        "explanation": "'Can/could' không có dạng hoàn thành; phải dùng 'haven't been able to'.",
+        "out_of_scope": [
+          "invitation"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Are you (A) being able to (B) see the distant (C) lighthouse from this (D) balcony?",
+        "options": [
+          "A. being able to",
+          "B. see the distant",
+          "C. lighthouse from",
+          "D. balcony"
+        ],
+        "answer": "A. being able to -> able to (hoặc sửa cả cụm thành Can you)",
+        "explanation": "'Be able to' không dùng ở thì hiện tại tiếp diễn ('Are you being able to'), đặc biệt với động từ giác quan 'see'.",
+        "out_of_scope": [
+          "lighthouse"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 16,
+    "title": "Will, would and used to",
+    "focus": "Unit 16 giải thích cách dùng 'will', 'would' và 'used to' cho hành vi đặc trưng/thói quen, nhấn mạnh phê bình trong văn nói, kết luận hiện tại, so sánh 'used to' vs 'would' và suy đoán/giả định với 'would have P2' vs 'will have P2'. | Dùng '`will`' (hiện tại) và '`would`' (quá khứ) cho hành vi đặc trưng, thói quen hoặc sự thật luôn đúng (không dùng cho một dịp đơn lẻ); nhưng '`will not` (`won't`)' và '`would not` (`wouldn't`)' dùng được cho cả thói quen lẫn từ chối trong tình huống cụ thể. => will/would + V (thói quen/đặc trưng) | won't/wouldn't + V (thói quen hoặc từ chối cụ thể) | Trong văn nói, nhấn mạnh trọng âm vào '`will`' hoặc '`would`' để phê bình thói quen của người khác, hoặc dùng '`will`' để tỏ ý không đồng tình với việc họ đã làm. => Stressed WILL / WOULD + V (phê bình thói quen hoặc không đồng tình) | Dùng '`will`' để đưa ra kết luận hoặc giả định về tình huống đang diễn ra ",
+    "other_questions_in_unit": [
+      "My grandfather __________ (own) a small watch-repair shop near the market in the 1970s.",
+      "Last night my old laptop __________ (not / connect) to the hotel Wi-Fi at all.",
+      "Did your family __________ spend August in Nha Trang when you were a child?",
+      "If the ferry hadn't been delayed, we __________ the museum before closing time.",
+      "I (A) would visit the Kyoto botanical gardens (B) three times when I (C) lived in Japan (D) in 2019.",
+      "There (A) didn't used to be any (B) traffic lights at this (C) intersection ten years (D) ago.",
+      "Without your timely reminder, I (A) will have forgotten to attach (B) the signed declaration (C) to yesterday's (D) email.",
+      "Don't bother calling the lab after six; everyone __________ (will / go) home by then.",
+      "Even though we warned him repeatedly, he __________ (will / leave) his bicycle unlocked outside the station.",
+      "A: Why is the kettle still whistling? B: Oh, that __________ (will / be) the tea water boiling—let me turn it off.",
+      "When we (A) were kids, my brother (B) would have a bright red bicycle (C) that he rode (D) every afternoon.",
+      "People in this village (A) didn't used to lock (B) their front doors at night (C) twenty years (D) ago.",
+      "Whenever the elevator broke down, the tenants (A) will climb six flights (B) of stairs without (C) complaining (D) much."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "They left at dawn, so they __________ (will / arrive) at the border checkpoint by now.",
+        "answer": "will have arrived",
+        "explanation": "Suy đoán điều mình tin là thực tế đã xảy ra tính đến hiện tại dùng 'will have + P2'.",
+        "out_of_scope": [
+          "border",
+          "checkpoint"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "In which sentence is 'would' INCORRECT because it describes a past state rather than a repeated action?",
+        "options": [
+          "A. Whenever it rained, we would sit on the porch and listen to the radio.",
+          "B. During the summer holidays, my uncle would take us fishing at dawn.",
+          "C. Twenty years ago, this quiet valley would be covered in thick pine forests.",
+          "D. Every Friday evening, the neighbours would gather for a street barbecue."
+        ],
+        "answer": "C. Twenty years ago, this quiet valley would be covered in thick pine forests.",
+        "explanation": "'Be covered in' là trạng thái quá khứ, không thể dùng 'would'; phải dùng 'used to be covered in'.",
+        "out_of_scope": [
+          "describes",
+          "pine",
+          "neighbours"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Wait a few minutes before knocking—our manager __________ finishing her afternoon call right now.",
+        "options": [
+          "A. will be",
+          "B. would be",
+          "C. used to be",
+          "D. wouldn't be"
+        ],
+        "answer": "A. will be",
+        "explanation": "Dùng 'will' để đưa ra giả định/kết luận hợp lý về tình huống đang diễn ra ở hiện tại.",
+        "out_of_scope": [
+          "finishing"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Whenever our grandmother baked cinnamon rolls on Sundays, the whole street __________ (would / smell) warm and sweet.",
+        "answer": "would smell",
+        "explanation": "Dùng 'would + V(bare)' để diễn tả một thói quen hoặc sự việc lặp đi lặp lại trong quá khứ.",
+        "out_of_scope": [
+          "cinnamon"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "In those days, there __________ (used to / be) a wooden footbridge across the creek before the concrete one was built.",
+        "answer": "used to be",
+        "explanation": "Dùng 'used to' (không dùng 'would') để diễn tả trạng thái tồn tại lâu dài trong quá khứ.",
+        "out_of_scope": [
+          "footbridge",
+          "concrete"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I tried turning the rusty key three times, but the attic door simply __________ (would / not / open).",
+        "answer": "wouldn't open / would not open",
+        "explanation": "Dùng 'wouldn't + V(bare)' để diễn tả sự từ chối hoặc không chịu hoạt động của vật/người trong quá khứ.",
+        "out_of_scope": [
+          "rusty",
+          "simply"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Had we taken the coastal highway instead of the mountain pass, we __________ (would / avoid) the landslide.",
+        "answer": "would have avoided",
+        "explanation": "Dùng 'would have + P2' cho giả định trái với sự thật trong quá khứ (câu điều kiện loại 3).",
+        "out_of_scope": [
+          "coastal",
+          "highway"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is INCORRECT because 'would' cannot describe a single completed event in the past?",
+        "options": [
+          "A. Every winter, my cousins would build a snow fort behind the barn.",
+          "B. Last Tuesday, I would buy a new pair of running shoes at the mall.",
+          "C. On rainy afternoons, she would sit by the window and sketch passersby.",
+          "D. Before retiring, Mr. Tan would always arrive at the office before seven."
+        ],
+        "answer": "B. Last Tuesday, I would buy a new pair of running shoes at the mall.",
+        "explanation": "'Would' chỉ dùng cho hành động lặp đi lặp lại trong quá khứ, không dùng cho một sự kiện đơn lẻ có thời gian cụ thể như 'Last Tuesday'.",
+        "out_of_scope": [
+          "describe",
+          "fort",
+          "barn",
+          "mall",
+          "sketch",
+          "passersby"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "__________ your sister __________ collect vintage postcards when she was in high school?",
+        "options": [
+          "A. Did / used to",
+          "B. Did / use to",
+          "C. Would / used to",
+          "D. Used / to"
+        ],
+        "answer": "B. Did / use to",
+        "explanation": "Trong câu hỏi với trợ động từ 'Did', động từ chính trở về dạng nguyên mẫu 'use to'.",
+        "out_of_scope": [
+          "vintage"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Dry leaves __________ always float to the surface of a calm pond.",
+        "options": [
+          "A. would",
+          "B. used to",
+          "C. will",
+          "D. are used to"
+        ],
+        "answer": "C. will",
+        "explanation": "Dùng 'will' để diễn tả một quy luật tự nhiên hoặc sự thật luôn đúng ở hiện tại.",
+        "out_of_scope": [
+          "float",
+          "pond"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Ten years ago, my uncle __________ a tiny workshop near the harbor, though he sold it in 2020.",
+        "options": [
+          "A. would run",
+          "B. will run",
+          "C. used to run",
+          "D. would have run"
+        ],
+        "answer": "C. used to run",
+        "explanation": "Diễn tả một trạng thái/nghề nghiệp kéo dài trong quá khứ nay đã chấm dứt; 'used to' phù hợp nhất (tránh 'would' nếu nhấn mạnh trạng thái sở hữu/duy trì lâu dài không phải hành động lặp lại từng lần).",
+        "out_of_scope": [
+          "workshop",
+          "harbor"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The parcel was sent by express courier two days ago, so it __________ at your office by now.",
+        "options": [
+          "A. would have arrived",
+          "B. will have arrived",
+          "C. used to arrive",
+          "D. would arrive"
+        ],
+        "answer": "B. will have arrived",
+        "explanation": "Dùng 'will have + P2' để suy đoán một việc chắc hẳn đã xảy ra tính đến hiện tại ('by now').",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "In which sentence does 'will' express annoyance at someone's typical habit?",
+        "options": [
+          "A. The museum will close at 5 p.m. on weekdays.",
+          "B. If you press this button, the screen will brighten.",
+          "C. She will keep interrupting me while I'm on the phone!",
+          "D. They will have finished dinner before we get there."
+        ],
+        "answer": "C. She will keep interrupting me while I'm on the phone!",
+        "explanation": "'Will' (thường nhấn trọng âm khi nói) diễn tả sự bực mình trước thói quen lặp lại của ai đó.",
+        "out_of_scope": [
+          "typical",
+          "habit",
+          "weekdays",
+          "brighten",
+          "interrupting"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "I (A) used to visiting the botanical conservatory (B) every spring before (C) the city renovated (D) the glasshouse.",
+        "options": [
+          "A. used to visiting",
+          "B. every spring",
+          "C. the city renovated",
+          "D. the glasshouse"
+        ],
+        "answer": "A. used to visiting -> used to visit",
+        "explanation": "'Used to' chỉ thói quen quá khứ đi với động từ nguyên mẫu ('used to visit'), không phải V-ing.",
+        "out_of_scope": [
+          "conservatory",
+          "renovated",
+          "glasshouse"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Last Saturday, I (A) would attend a pottery workshop (B) with my roommate (C) at the community (D) center.",
+        "options": [
+          "A. would attend",
+          "B. with my roommate",
+          "C. at the community",
+          "D. center"
+        ],
+        "answer": "A. would attend -> attended",
+        "explanation": "'Last Saturday' là một sự kiện xảy ra một lần trong quá khứ, không dùng 'would'.",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "If the technician (A) had checked the valve earlier, the pipe (B) will not have burst (C) during the (D) overnight freeze.",
+        "options": [
+          "A. had checked",
+          "B. will not have burst",
+          "C. during the",
+          "D. overnight freeze"
+        ],
+        "answer": "B. will not have burst -> would not have burst",
+        "explanation": "Câu điều kiện loại 3 giả định quá khứ phải dùng 'would not have + P2', không dùng 'will not have + P2'.",
+        "out_of_scope": [
+          "valve",
+          "pipe"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Wait outside for a moment; the dentist (A) would be (B) with you as soon as (C) she finishes her (D) notes.",
+        "options": [
+          "A. would be",
+          "B. with you",
+          "C. as soon as",
+          "D. notes"
+        ],
+        "answer": "A. would be -> will be",
+        "explanation": "Diễn tả tương lai hoặc lời hứa ngay sau đây dùng 'will be', không dùng 'would be'.",
+        "out_of_scope": [
+          "finishes"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 17,
+    "title": "May and might",
+    "focus": "Unit 17 phân tích sự khác nhau về văn phong giữa 'may' và 'might', cách đặt câu hỏi về khả năng, 'might' cho thói quen quá khứ, cấu trúc nhượng bộ với 'may/might not... but...' và dạng hoàn thành/tiếp diễn. | '`May`' và '`might`' có nghĩa khả năng tương đồng, nhưng '`may`' được ưu tiên trong văn học thuật/trang trọng để chỉ đặc tính, còn '`might`' phổ biến hơn trong văn nói khi nói về dự định tương lai; có thể dùng '`may well`' (ít gặp hơn là '`might well`') để nhấn mạnh điều bất ngờ. => Academic/general feature -> may | Spoken future plan -> might | Surprise -> may/might well | Không dùng '`may`' trong câu hỏi về khả năng xảy ra (thay bằng `could(n't)`, `be likely` hoặc `might` ở văn phong trang trọng); '`may`' trong câu hỏi dùng để xin phép hoặc đề nghị giúp đỡ một cách lịch sự. => Hỏi khả năng -> Could / Is... likely to / Might (trang trọng) | Xin phép/đề nghị -> May I...? | '`Might +",
+    "other_questions_in_unit": [
+      "Why is the garden path wet? It __________ (might / rain) while we were inside the cinema.",
+      "Which question correctly asks about the possibility of a train delay?",
+      "__________ (could / the package / deliver) to the wrong apartment building by mistake?",
+      "Which question is the most natural way to ask whether a flight cancellation is possible?",
+      "In the 18th century, a single letter from London to Edinburgh __________ take up to a week to arrive.",
+      "(A) May the missing USB drive (B) still be sitting (C) on the desk in (D) the conference room?"
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "In those days, scholars __________ (might / spend) months copying a single manuscript by hand.",
+        "answer": "might spend",
+        "explanation": "'Might + V nguyên mẫu' (không dùng 'may') diễn tả điều thường xảy ra trong quá khứ theo văn phong trang trọng/văn chương.",
+        "out_of_scope": [
+          "scholars"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The new electric scooter __________ (may / not / be) fast, but it handles steep urban hills effortlessly.",
+        "answer": "may not be",
+        "explanation": "Cấu trúc nhượng bộ 'may not + V ... but ...' thừa nhận hạn chế trước khi nêu ưu điểm.",
+        "out_of_scope": [
+          "scooter",
+          "steep",
+          "effortlessly"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "In academic prose: 'Insufficient sleep __________ impair memory consolidation in adolescents.'",
+        "options": [
+          "A. may",
+          "B. may well to",
+          "C. can have",
+          "D. is might"
+        ],
+        "answer": "A. may",
+        "explanation": "'May' được ưu tiên trong văn học thuật để nêu một khả năng hoặc đặc tính chung.",
+        "out_of_scope": [
+          "prose",
+          "insufficient",
+          "impair",
+          "consolidation",
+          "adolescents"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "You __________ find that the old bookstore has moved—let's check its social page first.",
+        "options": [
+          "A. may well",
+          "B. can well",
+          "C. could well to",
+          "D. might well to"
+        ],
+        "answer": "A. may well",
+        "explanation": "'May well' (nhấn mạnh điều có thể gây bất ngờ hoặc khả năng khá cao) đi trực tiếp với động từ nguyên mẫu không 'to'.",
+        "out_of_scope": [
+          "bookstore"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The hikers' boots were muddy because they __________ through the flooded valley all afternoon.",
+        "options": [
+          "A. may have been walking",
+          "B. can have been walking",
+          "C. may be walked",
+          "D. might walk"
+        ],
+        "answer": "A. may have been walking",
+        "explanation": "Suy đoán hoạt động kéo dài trong một khoảng thời gian quá khứ dùng 'may/might have been + V-ing'.",
+        "out_of_scope": [
+          "hikers",
+          "muddy"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) May the missing briefcase (B) be lying in the (C) back seat of the (D) taxi?",
+        "options": [
+          "A. May",
+          "B. be lying",
+          "C. back seat",
+          "D. taxi"
+        ],
+        "answer": "A. May -> Could",
+        "explanation": "Không dùng 'May' ở đầu câu hỏi để hỏi về khả năng xảy ra; phải thay bằng 'Could' (hoặc 'Might' trong văn rất trang trọng).",
+        "out_of_scope": [
+          "briefcase"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "He (A) can have missed the (B) ferry because the coastal road (C) was blocked by (D) roadworks.",
+        "options": [
+          "A. can have missed",
+          "B. ferry",
+          "C. was blocked",
+          "D. roadworks"
+        ],
+        "answer": "A. can have missed -> may/might/could have missed",
+        "explanation": "Không dùng 'can + have + P2' trong câu khẳng định để suy đoán quá khứ; phải dùng 'may/might/could have missed'.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "During the 19th century, sailors (A) may spend months at sea (B) without seeing a (C) single stretch of (D) coastline.",
+        "options": [
+          "A. may spend",
+          "B. without seeing",
+          "C. single stretch",
+          "D. coastline"
+        ],
+        "answer": "A. may spend -> might spend",
+        "explanation": "Diễn tả thói quen/điều thường xảy ra trong quá khứ chỉ dùng 'might + V', không dùng 'may'.",
+        "out_of_scope": [
+          "coastline"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "In academic writing, prolonged exposure to loud noise __________ (may / cause) permanent hearing loss.",
+        "answer": "may cause",
+        "explanation": "Trong văn phong học thuật/trang trọng, 'may' được ưu tiên hơn 'might' để nêu đặc tính hoặc khả năng chung.",
+        "out_of_scope": [
+          "exposure",
+          "permanent"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The cabin __________ (might / not / look) luxurious from the outside, but the interior is remarkably cozy.",
+        "answer": "might not look",
+        "explanation": "Cấu trúc nhượng bộ 'may/might not..., but...' dùng để thừa nhận một điểm yếu trước khi nêu điểm tích cực.",
+        "out_of_scope": [
+          "interior",
+          "remarkably",
+          "cozy"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Look at the muddy footprints on the porch—someone __________ (may / walk) through the garden while we were out.",
+        "answer": "may have walked / might have walked",
+        "explanation": "Dùng 'may/might have + P2' để suy đoán về một khả năng đã xảy ra trong quá khứ.",
+        "out_of_scope": [
+          "muddy"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Back in the 1920s, travelers __________ (might / wait) several days for a steamer to cross the strait.",
+        "answer": "might wait",
+        "explanation": "Trong ngữ cảnh quá khứ trang trọng hoặc văn học, 'might' (không dùng 'may') có thể diễn tả điều thường xảy ra.",
+        "out_of_scope": [
+          "travelers",
+          "steamer"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "You __________ (may / well) discover that the museum has extended its Friday hours during summer.",
+        "answer": "may well",
+        "explanation": "'May well' diễn tả một khả năng khá cao hoặc rất có thể xảy ra.",
+        "out_of_scope": [
+          "discover"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Why isn't Minh answering his phone? He __________ (might / drive) along the mountain pass where there's no signal.",
+        "answer": "might be driving / may be driving",
+        "explanation": "Dùng 'may/might be + V-ing' để suy đoán một hành động có thể đang diễn ra ngay lúc nói.",
+        "out_of_scope": [
+          "signal"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The old bridge __________ be narrow, __________ it has withstood every flood for a century.",
+        "options": [
+          "A. might / so",
+          "B. may / but",
+          "C. could / and",
+          "D. can / yet"
+        ],
+        "answer": "B. may / but",
+        "explanation": "Cấu trúc nhượng bộ 'may..., but...' nghĩa là 'tuy có thể..., nhưng...'.",
+        "out_of_scope": [
+          "withstood"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "In a medical journal: 'Certain herbal supplements __________ interact unpredictably with blood thinners.'",
+        "options": [
+          "A. may",
+          "B. can have",
+          "C. mightn't",
+          "D. ought"
+        ],
+        "answer": "A. may",
+        "explanation": "Trong văn viết khoa học/học thuật, 'may' là lựa chọn chuẩn mực để diễn tả khả năng hoặc đặc tính.",
+        "out_of_scope": [
+          "unpredictably",
+          "thinners"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "She looks exhausted today; she __________ all night preparing the quarterly presentation.",
+        "options": [
+          "A. may be working",
+          "B. might work",
+          "C. may have been working",
+          "D. can have worked"
+        ],
+        "answer": "C. may have been working",
+        "explanation": "Dùng 'may/might have been + V-ing' để suy đoán một hành động có thể đã diễn ra liên tục trong quá khứ dẫn đến kết quả hiện tại.",
+        "out_of_scope": [
+          "preparing",
+          "presentation"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which sentence expresses a past possibility that did NOT actually happen?",
+        "options": [
+          "A. You might have injured yourself if the ladder had slipped!",
+          "B. They may arrive before noon if the traffic stays light.",
+          "C. She might be waiting at the south entrance right now.",
+          "D. He may have left his umbrella on the commuter train."
+        ],
+        "answer": "A. You might have injured yourself if the ladder had slipped!",
+        "explanation": "'Might have + P2' trong câu điều kiện giả định quá khứ diễn tả điều có thể đã xảy ra nhưng thực tế không xảy ra.",
+        "out_of_scope": [
+          "noon"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Our neighbors (A) can have gone (B) away for the weekend because (C) all their curtains are (D) drawn.",
+        "options": [
+          "A. can have gone",
+          "B. away for the weekend",
+          "C. all their curtains",
+          "D. drawn"
+        ],
+        "answer": "A. can have gone -> may/might/could have gone",
+        "explanation": "Không dùng 'can have + P2' trong câu khẳng định để suy đoán quá khứ; dùng 'may/might/could have gone'.",
+        "out_of_scope": [
+          "neighbors"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "During the 1950s, rural families (A) may gather around (B) a single radio (C) every evening after (D) supper.",
+        "options": [
+          "A. may gather",
+          "B. a single radio",
+          "C. every evening",
+          "D. supper"
+        ],
+        "answer": "A. may gather -> might gather",
+        "explanation": "Diễn tả thói quen/khả năng trong quá khứ dùng 'might', không dùng 'may'.",
+        "out_of_scope": [
+          "supper"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The new software (A) might not be (B) cheap, (C) and it saves our team (D) hours of manual work.",
+        "options": [
+          "A. might not be",
+          "B. cheap",
+          "C. and",
+          "D. hours of manual work"
+        ],
+        "answer": "C. and -> but",
+        "explanation": "Cấu trúc nhượng bộ 'may/might not..., but...' phải nối bằng 'but', không dùng 'and'.",
+        "out_of_scope": [
+          "cheap"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "If you had stepped out (A) two minutes later, you (B) may have missed (C) the last ferry (D) to the island.",
+        "options": [
+          "A. two minutes later",
+          "B. may have missed",
+          "C. the last ferry",
+          "D. to the island"
+        ],
+        "answer": "B. may have missed -> might have missed",
+        "explanation": "Trong câu điều kiện loại 3 (giả định trái thực tế quá khứ), dùng 'might have + P2' hoặc 'could have + P2', không dùng 'may have + P2'.",
+        "out_of_scope": [
+          "stepped"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Don't disturb Linh right now; she (A) might studying (B) for her (C) medical licensing exam (D) upstairs.",
+        "options": [
+          "A. might studying",
+          "B. for her",
+          "C. medical licensing exam",
+          "D. upstairs"
+        ],
+        "answer": "A. might studying -> might be studying",
+        "explanation": "Sau động từ khuyết thiếu 'might', dạng tiếp diễn phải có 'be': 'might be studying'.",
+        "out_of_scope": [
+          "licensing"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The manuscript (A) may well to contain (B) several clues about (C) the composer's early (D) years in Vienna.",
+        "options": [
+          "A. may well to contain",
+          "B. several clues",
+          "C. the composer's early",
+          "D. years in Vienna"
+        ],
+        "answer": "A. may well to contain -> may well contain",
+        "explanation": "Sau 'may well' là động từ nguyên mẫu không 'to' ('contain').",
+        "out_of_scope": [
+          "contain"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 18,
+    "title": "Must and have (got) to",
+    "focus": "Unit 18 phân biệt 'must' và 'have (got) to' trong nội quy trang trọng, tự nhắc nhở, suy luận chắc chắn (hiện tại/quá khứ/tương lai), câu hỏi chỉ trích và các trường hợp bắt buộc dùng 'have to' hoặc 'have got to'. | '`Must`' và '`must not`' dùng trong quy định, nội quy trang trọng và lời cảnh báo; trong văn nói, '`must`'/'`mustn't`' dùng để đề xuất lịch hẹn chung chung hoặc tự nhắc nhở bản thân. => must / mustn't + V (nội quy trang trọng, cảnh báo, tự nhắc nhở) | Dùng '`must`' để suy luận chắc chắn: '`must + have + P2`' (quá khứ), '`must be + -ing`' (đang diễn ra), '`must be going to / must be + -ing`' (tương lai), '`must be`' hoặc '`have (got) to be`' (hiện tại); dùng '`must have to`' (hiện tại) và '`must have had to`' (quá khứ) cho sự cần thiết suy ra từ dữ kiện (lưu ý không nói `must've (got) to`). => must have P2 | must be V-ing | must have to + V / must have had to + V | Trong câu hỏ",
+    "other_questions_in_unit": [
+      "Working night shifts in the emergency ward, Dr. Linh __________ (must / have to) drink plenty of water to stay alert.",
+      "Sorry, I __________ (rút gọn have + got to) run—my train leaves in ten minutes!",
+      "Since you aren't wearing a coat, you __________ freezing out on this windy balcony!",
+      "If the printer jams again, we __________ call the service technician tomorrow.",
+      "We (A) always have got to submit our (B) expense receipts within (C) five working days of (D) a trip.",
+      "I'm afraid I __________ (have / got / leave) now; my dentist appointment is in twenty minutes.",
+      "Why __________ (you / always / have to) play music so loudly when I'm trying to concentrate?",
+      "You __________ (must / not) forget to back up the database before running the update tonight.",
+      "We __________ wake up at 5 a.m. every Monday to catch the first regional train.",
+      "Since the café was completely full, they __________ wait outside for half an hour before getting a table.",
+      "Our department (A) usually has got to (B) submit weekly progress reports (C) every Friday (D) afternoon.",
+      "The streets are completely flooded; it (A) must rained (B) heavily throughout (C) the night while we (D) were asleep.",
+      "Why (A) must you always to leave (B) wet towels on (C) the wooden chair in (D) the hallway?"
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "When the bridge closed for repairs last month, commuters __________ (have to) take a forty-minute detour.",
+        "answer": "had to",
+        "explanation": "Diễn tả sự bắt buộc trong quá khứ đơn dùng 'had to' (không dùng 'have got to').",
+        "out_of_scope": [
+          "detour"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Because the airport was fogbound all morning, passengers __________ wait for hours in the departure lounge.",
+        "options": [
+          "A. must have had to",
+          "B. must've got to",
+          "C. must had to",
+          "D. have got to had"
+        ],
+        "answer": "A. must have had to",
+        "explanation": "Suy luận về sự cần thiết trong quá khứ dùng 'must have had to' (không dùng 'must've got to').",
+        "out_of_scope": [
+          "fogbound"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "I __________ travel to the regional warehouse twice a month to inspect stock levels.",
+        "options": [
+          "A. often have to",
+          "B. often have got to",
+          "C. am often must",
+          "D. have often got"
+        ],
+        "answer": "A. often have to",
+        "explanation": "Khi đi cùng trạng từ tần suất ('often'), phải dùng 'have to', không dùng 'have got to'.",
+        "out_of_scope": [
+          "warehouse"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "She (A) 's to finish the (B) quarterly tax filing before (C) midnight, so she won't join (D) us for dinner.",
+        "options": [
+          "A. 's to finish",
+          "B. quarterly tax filing",
+          "C. before",
+          "D. join"
+        ],
+        "answer": "A. 's to finish -> 's got to finish",
+        "explanation": "Khi rút gọn 'has' thành ''s' mang nghĩa phải làm gì, bắt buộc phải có 'got' ('s got to finish).",
+        "out_of_scope": [
+          "finish",
+          "midnight"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The hikers (A) must've got to carry extra water (B) yesterday because all the (C) mountain streams were (D) dry.",
+        "options": [
+          "A. must've got to",
+          "B. yesterday",
+          "C. mountain streams",
+          "D. dry"
+        ],
+        "answer": "A. must've got to -> must have had to",
+        "explanation": "Không dùng 'must've got to'; để suy luận sự cần thiết trong quá khứ phải dùng 'must have had to'.",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "All laboratory visitors __________ (must) sign the safety register at the reception desk before entering.",
+        "answer": "must",
+        "explanation": "Dùng 'must' trong nội quy, quy định trang trọng hoặc thông báo bắt buộc.",
+        "out_of_scope": [
+          "visitors"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "When the main highway flooded last autumn, delivery trucks __________ (have to) take a ninety-minute detour.",
+        "answer": "had to",
+        "explanation": "'Must' không có dạng quá khứ để chỉ nghĩa vụ, nên phải dùng 'had to'.",
+        "out_of_scope": [
+          "highway",
+          "detour"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Look at those dark clouds and the empty streets—everyone __________ (must / hurry) indoors before the storm.",
+        "answer": "must have hurried",
+        "explanation": "Dùng 'must have + P2' để suy luận chắc chắn về một sự việc đã xảy ra trong quá khứ.",
+        "out_of_scope": [
+          "empty",
+          "indoors"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "If the client rejects this draft, our design team __________ (will / have to) revise the entire layout.",
+        "answer": "will have to",
+        "explanation": "Sau 'will' phải dùng 'have to' (không dùng 'must' hoặc 'have got to').",
+        "out_of_scope": [
+          "client",
+          "design",
+          "layout"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Notice on a museum wall: 'Flash photography __________ be used inside the textile gallery.'",
+        "options": [
+          "A. doesn't have to",
+          "B. must not",
+          "C. hasn't got to",
+          "D. wouldn't"
+        ],
+        "answer": "B. must not",
+        "explanation": "Dùng 'must not' trong biển báo, nội quy trang trọng để diễn tả sự cấm đoán.",
+        "out_of_scope": [
+          "photography",
+          "textile"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The lights in the studio are still on at 11 p.m.; the editor __________ working overtime again.",
+        "options": [
+          "A. must be",
+          "B. has got to",
+          "C. had to be",
+          "D. must have"
+        ],
+        "answer": "A. must be",
+        "explanation": "Dùng 'must be + V-ing' để suy luận chắc chắn về một hành động đang diễn ra ở hiện tại.",
+        "out_of_scope": [
+          "editor"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Because the elevator was under maintenance, the movers __________ carry the piano up four flights of stairs.",
+        "options": [
+          "A. must",
+          "B. have got to",
+          "C. had to",
+          "D. must have"
+        ],
+        "answer": "C. had to",
+        "explanation": "Nghĩa vụ trong quá khứ dùng 'had to' (không dùng 'must' hay 'had got to').",
+        "out_of_scope": [
+          "maintenance",
+          "movers"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. I've got to finish this summary before five o'clock.",
+          "B. She will have got to renew her passport next month.",
+          "C. Did you have to pay a deposit for the rental car?",
+          "D. We must invite Aunt Mai to dinner sometime soon."
+        ],
+        "answer": "B. She will have got to renew her passport next month.",
+        "explanation": "'Have got to' không đi sau động từ khuyết thiếu như 'will'; phải dùng 'will have to'.",
+        "out_of_scope": [
+          "finish",
+          "rental",
+          "sometime"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "When the power went out, we (A) must use (B) flashlights to find (C) our way down (D) the staircase.",
+        "options": [
+          "A. must use",
+          "B. flashlights to find",
+          "C. our way down",
+          "D. the staircase"
+        ],
+        "answer": "A. must use -> had to use",
+        "explanation": "Diễn tả nghĩa vụ bắt buộc trong quá khứ phải dùng 'had to', không dùng 'must'.",
+        "out_of_scope": [
+          "staircase"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "He (A) 's to pick up (B) his younger brother from (C) soccer practice at (D) four o'clock sharp.",
+        "options": [
+          "A. 's to pick up",
+          "B. his younger brother",
+          "C. soccer practice",
+          "D. four o'clock sharp"
+        ],
+        "answer": "A. 's to pick up -> 's got to pick up",
+        "explanation": "Không rút gọn 'has to' thành ''s to'; chỉ rút gọn 'has got to' thành ''s got to'.",
+        "out_of_scope": [
+          "soccer"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "If the shipment doesn't arrive tomorrow, we (A) will have got to (B) source the parts from (C) another local (D) supplier.",
+        "options": [
+          "A. will have got to",
+          "B. source the parts",
+          "C. another local",
+          "D. supplier"
+        ],
+        "answer": "A. will have got to -> will have to",
+        "explanation": "Sau 'will' chỉ dùng 'have to', không dùng 'have got to'.",
+        "out_of_scope": [
+          "shipment"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Because the bridge collapsed, villagers (A) must have got to (B) cross the river by (C) wooden ferry for (D) three months.",
+        "options": [
+          "A. must have got to",
+          "B. cross the river",
+          "C. wooden ferry",
+          "D. three months"
+        ],
+        "answer": "A. must have got to -> must have had to",
+        "explanation": "Suy luận chắc chắn về sự bắt buộc trong quá khứ dùng 'must have had to', không dùng 'must have got to'.",
+        "out_of_scope": [
+          "villagers"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 19,
+    "title": "Need(n't), don't need to and don't have to",
+    "focus": "Cách dùng động từ 'need' ở cả hai vai trò động từ thường và động từ khuyết thiếu, cũng như sự khác biệt tinh tế giữa 'needn't', 'don't need to' và 'don't have to' khi diễn tả sự không cần thiết hoặc không nhất thiết đúng. | '`Need`' vừa có thể hoạt động như động từ thường (chia thì, thêm '`-s`', dùng trợ động từ '`do/does/did`'), vừa có thể là động từ khuyết thiếu (theo sau bởi động từ nguyên mẫu không '`to`', không chia thì hay thêm '`-s`'). Ở dạng khuyết thiếu, '`need`' chủ yếu xuất hiện trong câu phủ định ('`needn't`', '`needn't have + P2`'), ít dùng trong câu hỏi và rất hiếm trong câu khẳng định (ngoại trừ văn viết trang trọng có các từ phủ định/giới hạn như '`hardly`', '`never`', '`nobody`', '`only`'). => Động từ thường: S + need(s)/needed + to-V | Động từ khuyết thiếu: S + needn't + V(bare) / S + needn't have + P2 | Cấu trúc '`needn't bother`' có thể kết hợp với '`to-infinitive`' h",
+    "other_questions_in_unit": [
+      "You needn't bother _______ (bring) a tent because the campsite provides cabins.",
+      "She bought three loaves of bread, though she _______ (need / buy) so many since we already had two at home.",
+      "According to the updated library policy, students _______ return borrowed journals on weekends.",
+      "Manager to assistant: 'You _______ type the minutes right now; tomorrow morning will be fine.'",
+      "You needn't (A) to worry about (B) the catering because (C) the hotel staff will handle (D) everything.",
+      "Employees (A) needn't bother (B) for checking (C) their work emails while (D) they are on annual leave.",
+      "She spent two hours ironing the curtains, though she __________ (need / not / do) it because we are replacing them tomorrow.",
+      "There's plenty of time before the ferry departs, so we __________ (need / not / rush) to the pier.",
+      "You needn't bother __________ (wash) the dishes tonight—I'll load the dishwasher in the morning.",
+      "Manager to new staff: 'You __________ wear a tie on Fridays; smart casual is completely fine.'",
+      "Why did you buy bottled water? You __________ it because the hotel provides filtered water in every room.",
+      "Since the printer was already fixed yesterday, I __________ call the repair service this morning.",
+      "Did you (A) need wait (B) long at the customs desk (C) when your flight (D) landed in Seoul?"
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Hardly anyone _______ (need) worry about power outages in this newly upgraded district.",
+        "answer": "need",
+        "explanation": "Trong văn viết trang trọng có từ mang nghĩa phủ định như 'hardly', có thể dùng động từ khuyết thiếu 'need' (không thêm '-s') trong mệnh đề khẳng định.",
+        "out_of_scope": [
+          "outages"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "An effective presentation _______ be filled with flashy animations to keep the audience engaged.",
+        "options": [
+          "A. mustn't",
+          "B. needn't",
+          "C. oughtn't",
+          "D. shouldn't to"
+        ],
+        "answer": "B. needn't",
+        "explanation": "Dùng 'needn't' (hoặc 'doesn't have to') để nói điều gì đó không nhất thiết phải đúng. Không dùng 'mustn't' theo nghĩa này.",
+        "out_of_scope": [
+          "effective",
+          "presentation",
+          "flashy",
+          "animations"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Under the new city regulations, cyclists _______ wear a helmet on designated park paths, though it is still encouraged.",
+        "options": [
+          "A. don't have to",
+          "B. mustn't",
+          "C. haven't to",
+          "D. needs not"
+        ],
+        "answer": "A. don't have to",
+        "explanation": "Khi nói về việc không bắt buộc do quy định bên ngoài quyết định, ta dùng 'don't have to'.",
+        "out_of_scope": [
+          "designated"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "A good detective novel (A) mustn't be very long (B) in order to (C) create strong suspense (D) for readers.",
+        "options": [
+          "A. mustn't",
+          "B. in order to",
+          "C. create",
+          "D. for readers"
+        ],
+        "answer": "A. mustn't -> needn't / doesn't have to",
+        "explanation": "Không dùng 'mustn't' để nói điều gì đó không nhất thiết phải đúng; phải dùng 'needn't' hoặc 'doesn't have to'.",
+        "out_of_scope": [
+          "suspense"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "You __________ (need / not / print) the boarding pass; the airline accepts the QR code on your phone.",
+        "answer": "needn't print / don't need to print / do not need to print",
+        "explanation": "Có thể dùng 'needn't + V(bare)' hoặc 'don't need to + V' để chỉ sự không cần thiết.",
+        "out_of_scope": [
+          "qr"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "No one __________ (need) feel embarrassed about asking questions during the beginner workshop.",
+        "answer": "need",
+        "explanation": "Trong câu phủ định ngầm với 'No one / Nobody / Hardly anyone', 'need' có thể dùng như động từ khuyết thiếu không thêm '-s'.",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "We checked the weather forecast and saw it was sunny, so we __________ (not / need / pack) our raincoats.",
+        "answer": "didn't need to pack / did not need to pack",
+        "explanation": "Vì biết trước không cần nên đã không mang theo -> dùng 'didn't need to + V'.",
+        "out_of_scope": [
+          "raincoats"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "__________ (need) I submit a separate form if I'm only auditing the seminar?",
+        "answer": "Need",
+        "explanation": "Khi dùng 'need' như động từ khuyết thiếu trong câu hỏi trang trọng: 'Need + S + V(bare)...?'.",
+        "out_of_scope": [
+          "separate"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "A good children's story __________ include complicated vocabulary to leave a lasting impression.",
+        "options": [
+          "A. mustn't",
+          "B. needn't",
+          "C. hasn't to",
+          "D. need not to"
+        ],
+        "answer": "B. needn't",
+        "explanation": "Dùng 'needn't' (hoặc 'doesn't have to / doesn't need to') để nói điều gì đó không nhất thiết phải đúng; 'mustn't' mang nghĩa cấm đoán.",
+        "out_of_scope": [
+          "include"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Hardly anyone __________ worry about parking near the stadium now that the new metro line is open.",
+        "options": [
+          "A. need",
+          "B. needs",
+          "C. need to",
+          "D. doesn't need"
+        ],
+        "answer": "A. need",
+        "explanation": "Sau 'Hardly anyone' (ý phủ định), dùng động từ khuyết thiếu 'need + V(bare)' (không chia '-s', không 'to').",
+        "out_of_scope": [
+          "metro"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT?",
+        "options": [
+          "A. You needn't wait for me if the meeting runs late.",
+          "B. Do we need to bring our own calculators to the exam?",
+          "C. He needn't to apologize for such a minor mistake.",
+          "D. We didn't need to pay extra for the luggage."
+        ],
+        "answer": "C. He needn't to apologize for such a minor mistake.",
+        "explanation": "'Needn't' là động từ khuyết thiếu nên theo sau là V(bare), không có 'to' ('needn't apologize').",
+        "out_of_scope": [
+          "apologize"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "You (A) needn't to bring (B) any snacks because the host (C) has already prepared (D) plenty of food.",
+        "options": [
+          "A. needn't to bring",
+          "B. any snacks",
+          "C. has already prepared",
+          "D. plenty of food"
+        ],
+        "answer": "A. needn't to bring -> needn't bring",
+        "explanation": "'Needn't' là động từ khuyết thiếu, đi trực tiếp với động từ nguyên mẫu không 'to'.",
+        "out_of_scope": [
+          "prepared"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "An effective leader (A) mustn't be (B) the loudest person in the room (C) to earn everyone's (D) respect.",
+        "options": [
+          "A. mustn't be",
+          "B. the loudest person",
+          "C. to earn everyone's",
+          "D. respect"
+        ],
+        "answer": "A. mustn't be -> doesn't have to be / needn't be",
+        "explanation": "'Mustn't' nghĩa là bị cấm, không dùng để diễn tả 'không nhất thiết phải'. Phải dùng 'doesn't have to be' hoặc 'needn't be'.",
+        "out_of_scope": [
+          "effective"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "She (A) needn't have watered (B) the lawn yesterday because it (C) didn't rain, so she (D) left the hose in the shed.",
+        "options": [
+          "A. needn't have watered",
+          "B. the lawn yesterday",
+          "C. didn't rain",
+          "D. left the hose in the shed"
+        ],
+        "answer": "A. needn't have watered -> didn't need to water",
+        "explanation": "Vế sau 'left the hose in the shed' cho thấy cô ấy đã KHÔNG tưới cỏ; dùng 'didn't need to water'.",
+        "out_of_scope": [
+          "hose"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Nobody (A) needs worry (B) about missing the last bus (C) because the festival runs (D) shuttle vans all night.",
+        "options": [
+          "A. needs worry",
+          "B. about missing",
+          "C. because the festival",
+          "D. shuttle vans all night"
+        ],
+        "answer": "A. needs worry -> need worry / needs to worry",
+        "explanation": "Nếu dùng như động từ khuyết thiếu sau 'Nobody', dùng 'need worry' (không '-s'); nếu dùng động từ thường thì phải có 'to': 'needs to worry'.",
+        "out_of_scope": [
+          "shuttle"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "You (A) don't need to bother (B) for translating (C) the appendix—the client (D) reads Vietnamese fluently.",
+        "options": [
+          "A. don't need to bother",
+          "B. for translating",
+          "C. the appendix",
+          "D. reads Vietnamese fluently"
+        ],
+        "answer": "B. for translating -> translating / to translate / about translating",
+        "explanation": "Động từ 'bother' không đi với giới từ 'for'; dùng 'bother translating / to translate / about translating'.",
+        "out_of_scope": [
+          "client"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Under the revised campus rules, graduate students (A) needn't (B) attend the orientation session (C) every September (D) anymore.",
+        "options": [
+          "A. needn't",
+          "B. attend",
+          "C. every September",
+          "D. anymore"
+        ],
+        "answer": "A. needn't -> don't have to / don't need to",
+        "explanation": "Khi nói về quy định chung lặp đi lặp lại ('every September'), dùng 'don't have to' hoặc 'don't need to' thay vì 'needn't'.",
+        "out_of_scope": [
+          "orientation",
+          "session",
+          "anymore"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 20,
+    "title": "Should, ought to and had better",
+    "focus": "Cách sử dụng 'should', 'ought to' và 'had better' để diễn tả nghĩa vụ, lời khuyên, sự hối tiếc hoặc kỳ vọng, cùng các lưu ý phân biệt với 'must' và 'shall'. | '`Should`' và '`ought to`' đều diễn tả nghĩa vụ, lời khuyên và xác suất ('`should`' phổ biến hơn; '`ought to`' hay xuất hiện trong văn nói về nghĩa vụ). Tuy nhiên, khi suy luận chắc chắn dựa trên bằng chứng cụ thể, ta dùng '`must`', không dùng '`should`' hay '`ought to`'. Ngoài ra, cần ưu tiên '`should`' khi trích dẫn quy định bên ngoài, khi khuyên bằng ngôi '`I`' ('`if I were you...`'), và trong câu hỏi (đặc biệt là câu hỏi có từ để hỏi). => S + should / ought to + V(bare) | Suy luận chắc chắn: S + must + V(bare) | Dùng '`should / ought to + have + past participle`' để diễn tả một việc đã không xảy ra trong quá khứ gây hối tiếc hoặc chỉ trích ('`shouldn't / oughtn't to have + P2`'), hoặc để nói về kỳ vọng rằng một việc đã, đang ho",
+    "other_questions_in_unit": [
+      "I regret being so impatient; I _______ (ought / listen) to his full explanation.",
+      "Where _______ we store these fragile glass vases while the living room is being painted?",
+      "_______ you have any spare time next week, I _______ be happy to show you around the campus.",
+      "You (A) hadn't better (B) forget to lock the back gate (C) before you (D) leave for work.",
+      "I realize now that I was too harsh; I __________ (should / speak) to her more calmly yesterday.",
+      "Judging by the wet umbrella by the door, Linh __________ (must) have just come back from the market.",
+      "You __________ (had better / not / leave) your camera on the café table while you order at the counter.",
+      "You __________ have told me the meeting was moved to Room 402—I waited downstairs for twenty minutes!",
+      "You (A) had better to call (B) the clinic right now (C) if you want an (D) appointment today.",
+      "We (A) ought have invited (B) Uncle Hai to the (C) anniversary dinner (D) last weekend."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "If you ask me, you _______ (should / not) spend all your savings on an untested startup.",
+        "answer": "shouldn't / should not",
+        "explanation": "Dùng 'should' (hoặc 'shouldn't') để đưa ra lời khuyên cá nhân.",
+        "out_of_scope": [
+          "untested",
+          "startup"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "It's getting dark and foggy; we _______ (had better / turn) on the headlights immediately.",
+        "answer": "had better turn / 'd better turn",
+        "explanation": "Dùng 'had better + V(bare)' cho lời khuyên có tính khẩn cấp ở hiện tại.",
+        "out_of_scope": [
+          "headlights"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Her coat is soaking wet and she's shivering; she _______ have been caught in that sudden downpour.",
+        "options": [
+          "A. should",
+          "B. ought to",
+          "C. must",
+          "D. had better"
+        ],
+        "answer": "C. must",
+        "explanation": "Khi suy luận chắc chắn dựa trên bằng chứng rõ ràng (áo ướt sũng và run rẩy), ta dùng 'must', không dùng 'should' hay 'ought to'.",
+        "out_of_scope": [
+          "soaking"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The safety handbook states that all lab visitors _______ wear protective goggles at all times.",
+        "options": [
+          "A. had better",
+          "B. should",
+          "C. shall",
+          "D. ought"
+        ],
+        "answer": "B. should",
+        "explanation": "Khi trích dẫn quy định bên ngoài (safety handbook), ta ưu tiên dùng 'should' (không dùng 'had better' cho quy định chung và 'ought' thiếu 'to').",
+        "out_of_scope": [
+          "handbook",
+          "visitors",
+          "protective"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Students (A) had better (B) always review their lecture notes (C) regularly in order to (D) retain key concepts.",
+        "options": [
+          "A. had better",
+          "B. review",
+          "C. regularly",
+          "D. retain"
+        ],
+        "answer": "A. had better -> should / ought to",
+        "explanation": "Không dùng 'had better' cho lời khuyên hoặc nhận xét chung chung mang tính thói quen; phải dùng 'should' hoặc 'ought to'.",
+        "out_of_scope": [
+          "retain"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "She (A) should to have (B) informed the coordinator (C) earlier if she wanted (D) to change her slot.",
+        "options": [
+          "A. should to have",
+          "B. informed",
+          "C. earlier",
+          "D. to change"
+        ],
+        "answer": "A. should to have -> should have / ought to have",
+        "explanation": "'Should' không đi kèm với 'to'; cấu trúc đúng là 'should have informed' hoặc 'ought to have informed'.",
+        "out_of_scope": [
+          "coordinator",
+          "slot"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The soup is bubbling over! You __________ (had better / turn) down the heat right away.",
+        "answer": "had better turn / 'd better turn",
+        "explanation": "Dùng 'had better + V(bare)' cho lời khuyên khẩn cấp trong tình huống cụ thể hiện tại.",
+        "out_of_scope": [
+          "bubbling"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "__________ (should) any guest experience difficulties with the keycard, please contact the front desk.",
+        "answer": "Should",
+        "explanation": "Dùng đảo ngữ với 'Should' ở đầu câu điều kiện trang trọng thay cho 'If... should...'.",
+        "out_of_scope": [
+          "keycard"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "According to the flight schedule, the plane from Da Nang __________ (ought / land) within the next ten minutes.",
+        "answer": "ought to land",
+        "explanation": "Dùng 'ought to' (hoặc 'should') để diễn tả kỳ vọng/xác suất hợp lý dựa trên lịch trình.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "I __________ (shall) be delighted to review your thesis chapter once you finish the revisions.",
+        "answer": "shall",
+        "explanation": "Với chủ ngữ 'I/we' trong văn phong trang trọng hoặc câu điều kiện lịch sự, dùng 'shall' (hoặc 'will') thay cho 'should'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The road ahead is icy and steep; we __________ put snow chains on the tires before continuing.",
+        "options": [
+          "A. had better",
+          "B. would better",
+          "C. had better to",
+          "D. should have"
+        ],
+        "answer": "A. had better",
+        "explanation": "'Had better' phù hợp nhất để đưa ra lời khuyên khẩn cấp nhằm tránh nguy hiểm trước mắt.",
+        "out_of_scope": [
+          "steep"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "His car isn't in the driveway and all the windows are dark; he __________ have already left for the airport.",
+        "options": [
+          "A. should",
+          "B. ought to",
+          "C. must",
+          "D. had better"
+        ],
+        "answer": "C. must",
+        "explanation": "Suy luận logic chắc chắn dựa trên bằng chứng thực tế dùng 'must', không dùng 'should' hay 'ought to'.",
+        "out_of_scope": [
+          "driveway"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "__________ we lock the bicycles inside the courtyard or leave them by the gate?",
+        "options": [
+          "A. Ought",
+          "B. Should",
+          "C. Had better",
+          "D. Would"
+        ],
+        "answer": "B. Should",
+        "explanation": "Dùng 'Should we...?' để hỏi ý kiến hoặc xin lời khuyên một cách tự nhiên.",
+        "out_of_scope": [
+          "courtyard"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which sentence is INCORRECT because 'had better' is NOT used for general recommendations?",
+        "options": [
+          "A. You'd better take an umbrella; it's starting to drizzle.",
+          "B. People had better always eat plenty of fresh vegetables.",
+          "C. We'd better not miss the last ferry back to town.",
+          "D. He'd better apologize before the client cancels the order."
+        ],
+        "answer": "B. People had better always eat plenty of fresh vegetables.",
+        "explanation": "'Had better' chỉ dùng cho tình huống cụ thể, khẩn cấp; lời khuyên chung chung phải dùng 'should' hoặc 'ought to'.",
+        "out_of_scope": [
+          "recommendations",
+          "drizzle",
+          "apologize",
+          "client"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "__________ you require any further documentation, our office __________ be glad to assist you.",
+        "options": [
+          "A. Should / shall",
+          "B. Ought / should",
+          "C. Had better / will",
+          "D. Must / would"
+        ],
+        "answer": "A. Should / shall",
+        "explanation": "Cấu trúc trang trọng: 'Should + S + V(bare)..., S + shall/will + V(bare)...' (đặc biệt với 'I/we' hoặc văn phong công vụ).",
+        "out_of_scope": [
+          "documentation",
+          "assist"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Drivers (A) had better (B) always wear seatbelts (C) whenever they travel (D) on highways.",
+        "options": [
+          "A. had better",
+          "B. always wear seatbelts",
+          "C. whenever they travel",
+          "D. on highways"
+        ],
+        "answer": "A. had better -> should / ought to",
+        "explanation": "'Had better' không dùng cho lời khuyên hoặc quy tắc chung mọi lúc; dùng 'should' hoặc 'ought to'.",
+        "out_of_scope": [
+          "seatbelts",
+          "highways"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "You (A) hadn't better (B) touch that exposed wire (C) until the electrician (D) shuts off the breaker.",
+        "options": [
+          "A. hadn't better",
+          "B. touch that exposed wire",
+          "C. until the electrician",
+          "D. shuts off the breaker"
+        ],
+        "answer": "A. hadn't better -> had better not",
+        "explanation": "Dạng phủ định đúng là 'had better not' (hoặc ''d better not'), không đặt 'n't' vào 'had'.",
+        "out_of_scope": [
+          "exposed",
+          "wire"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "She (A) ought to has checked (B) the expiration date (C) before using that (D) bottle of milk.",
+        "options": [
+          "A. ought to has checked",
+          "B. the expiration date",
+          "C. before using that",
+          "D. bottle of milk"
+        ],
+        "answer": "A. ought to has checked -> ought to have checked",
+        "explanation": "Sau 'ought to' luôn là động từ nguyên mẫu 'have', không chia 'has'.",
+        "out_of_scope": [
+          "expiration"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Look at his muddy boots and wet jacket—he (A) should have been (B) working in the garden (C) during the (D) downpour.",
+        "options": [
+          "A. should have been",
+          "B. working in the garden",
+          "C. during the",
+          "D. downpour"
+        ],
+        "answer": "A. should have been -> must have been",
+        "explanation": "Khi có bằng chứng rõ ràng để suy luận chắc chắn, phải dùng 'must have been', không dùng 'should have been'.",
+        "out_of_scope": [
+          "muddy"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "If we finish early, I (A) should (B) be happy to give (C) you a lift to (D) the train station.",
+        "options": [
+          "A. should",
+          "B. be happy to give",
+          "C. you a lift to",
+          "D. the train station"
+        ],
+        "answer": "A. should -> shall / will",
+        "explanation": "Để diễn tả lời đề nghị/ý định tương lai với 'I', dùng 'shall' hoặc 'will', không dùng 'should'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 21,
+    "title": "Linking verbs: be, appear, seem; become, get, etc.",
+    "focus": "Phân loại và cách dùng các động từ nối (linking verbs) chỉ trạng thái, sự biến đổi và vẻ bề ngoài, cũng như cách chọn bổ ngữ, lược bỏ 'to be' và phân biệt 'become', 'get', 'go', 'turn'. | Động từ nối (`linking verbs`) nối chủ ngữ với bổ ngữ là tính từ hoặc cụm danh từ, gồm 3 nhóm: chỉ trạng thái ('`be`', '`keep`', '`prove`', '`remain`', '`stay`'), chỉ sự biến đổi ('`become`', '`come`', '`end up`', '`get`', '`grow`', '`turn out`'), và chỉ vẻ bề ngoài ('`appear`', '`look`', '`seem`', '`sound`'). Lưu ý '`come`' và '`grow`' khi làm động từ nối không đi với cụm danh từ; '`keep`' chỉ đi với danh từ khi có tính từ theo sau. => S + linking verb + Adj / Noun phrase (trừ come/grow không đi với N) | Sau '`appear`', '`look`', '`prove`', '`seem`', '`turn out`', ta có thể giữ hoặc bỏ '`to be`', nhưng thường phải giữ '`to be`' trước các tính từ '`alive`', '`alone`', '`asleep`', '`awake`' và dạng '`-ing",
+    "other_questions_in_unit": [
+      "If you leave the milk outside the fridge in this heat, it will quickly _______ (go / become) sour.",
+      "After living in Kyoto for three years, Liam _______ (come / become) to love traditional pottery.",
+      "As the storm approached, the sky suddenly _______ dark grey.",
+      "Please don't _______ worried if the train is delayed by ten minutes.",
+      "Her cheeks (A) got bright red (B) as soon as she (C) realized everyone was (D) looking at her.",
+      "Over the years, the two rivals gradually __________ (grow / become) to respect each other's work.",
+      "The fresh bread in the oven (A) smells (B) wonderfully (C) from all the way (D) down the hall."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The rescue team was relieved to find that the trapped hiker appeared _______ (be) alive.",
+        "answer": "to be",
+        "explanation": "Thường phải giữ 'to be' sau 'appear/seem' trước các tính từ như 'alive', 'alone', 'asleep', 'awake'.",
+        "out_of_scope": [
+          "relieved",
+          "trapped"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "In 2018, Dr. Patel _______ the youngest director of the marine research institute.",
+        "options": [
+          "A. got",
+          "B. grew",
+          "C. came",
+          "D. became"
+        ],
+        "answer": "D. became",
+        "explanation": "Dùng 'become' khi theo sau là cụm danh từ ('the youngest director'); 'come' và 'grow' không đi với cụm danh từ.",
+        "out_of_scope": [
+          "marine",
+          "institute"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The old radiator in the hallway _______ noisy whenever the pressure rises.",
+        "options": [
+          "A. turns out",
+          "B. sounds",
+          "C. grows to",
+          "D. gets to"
+        ],
+        "answer": "B. sounds",
+        "explanation": "'Sound' là động từ nối chỉ cảm giác/vẻ bề ngoài về âm thanh, đi trực tiếp với tính từ 'noisy'.",
+        "out_of_scope": [
+          "radiator"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "After months of practice, (A) he finally (B) became to understand (C) the complex rules (D) of chess.",
+        "options": [
+          "A. After months of",
+          "B. became to understand",
+          "C. the complex rules",
+          "D. of chess"
+        ],
+        "answer": "B. became to understand -> came to understand / grew to understand",
+        "explanation": "Không dùng 'to-infinitive' sau 'become'; dùng 'come' hoặc 'grow' để diễn tả sự thay đổi dần dần.",
+        "out_of_scope": [
+          "understand",
+          "chess"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "When the manager asked (A) who was responsible, (B) the new intern (C) appeared (D) the person in charge.",
+        "options": [
+          "A. who was",
+          "B. the new intern",
+          "C. appeared",
+          "D. the person in charge"
+        ],
+        "answer": "C. appeared -> appeared to be",
+        "explanation": "Khi định danh chủ ngữ bằng một cụm danh từ ('the person in charge') sau 'appear', bắt buộc phải giữ 'to be'.",
+        "out_of_scope": [
+          "intern"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Please don't leave the bananas in the sun, or they will __________ (go / turn) brown and mushy.",
+        "answer": "go / turn",
+        "explanation": "Dùng 'go' hoặc 'turn' khi nói về sự biến đổi màu sắc hoặc thực phẩm bị hỏng/chín quá.",
+        "out_of_scope": [
+          "mushy"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Despite the heavy rain, the hikers managed to __________ (stay / keep) calm until the guide arrived.",
+        "answer": "stay / keep",
+        "explanation": "'Stay' và 'keep' là động từ nối chỉ trạng thái, đi trực tiếp với tính từ 'calm'.",
+        "out_of_scope": [
+          "hikers",
+          "guide"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The new software update proved __________ (be) far more reliable than the previous version.",
+        "answer": "to be",
+        "explanation": "Sau 'prove' có thể dùng 'to be + tính từ' (hoặc lược bỏ 'to be' trong văn phong gọn hơn, ở đây chia theo gợi ý '(be)' là 'to be').",
+        "out_of_scope": [
+          "proved"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "When the lights suddenly went out, several children in the hall __________ (go / turn) pale with fright.",
+        "answer": "went / turned",
+        "explanation": "Dùng 'go' hoặc 'turn' (không dùng 'get') khi khuôn mặt đổi màu sắc vì cảm xúc đột ngột.",
+        "out_of_scope": [
+          "fright"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "At the age of thirty-two, she __________ (become) the chief architect of the national museum project.",
+        "answer": "became",
+        "explanation": "Khi bổ ngữ là cụm danh từ chỉ chức vụ/danh hiệu ('the chief architect...'), dùng 'become', không dùng 'get' hay 'go'.",
+        "out_of_scope": [
+          "chief"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "From the tone of his email, the client appears __________ (be) a very detail-oriented person.",
+        "answer": "to be",
+        "explanation": "Khi bổ ngữ sau 'appear' hoặc 'seem' là một cụm danh từ ('a very detail-oriented person'), bắt buộc phải giữ 'to be'.",
+        "out_of_scope": [
+          "tone",
+          "client",
+          "oriented"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "As autumn arrived, the maple leaves along the avenue __________ brilliant shades of orange and crimson.",
+        "options": [
+          "A. got",
+          "B. turned",
+          "C. came",
+          "D. seemed"
+        ],
+        "answer": "B. turned",
+        "explanation": "Dùng 'turn' (hoặc 'go') cho sự thay đổi màu sắc của lá cây; 'turned' rất tự nhiên với cụm danh từ chỉ màu sắc.",
+        "out_of_scope": [
+          "maple"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "After a decade of practicing calligraphy, Kenji __________ appreciate the subtle beauty of every brushstroke.",
+        "options": [
+          "A. became to",
+          "B. got to",
+          "C. came to",
+          "D. turned to"
+        ],
+        "answer": "C. came to",
+        "explanation": "Dùng 'come to + V(bare)' (hoặc 'grow to + V') để chỉ sự thay đổi nhận thức dần dần; không dùng 'become to'.",
+        "out_of_scope": [
+          "calligraphy",
+          "appreciate",
+          "brushstroke"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which sentence is INCORRECT because 'to be' CANNOT be omitted?",
+        "options": [
+          "A. The old warehouse seems abandoned.",
+          "B. He appears a very experienced surgeon.",
+          "C. The soup tasted slightly salty.",
+          "D. She seemed disappointed by the decision."
+        ],
+        "answer": "B. He appears a very experienced surgeon.",
+        "explanation": "Khi theo sau 'appear/seem' là cụm danh từ ('a very experienced surgeon'), không được lược bỏ 'to be'; phải là 'appears to be a very experienced surgeon'.",
+        "out_of_scope": [
+          "warehouse",
+          "abandoned"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Wait a few minutes—I'm sure the room will __________ warmer once the heater kicks in.",
+        "options": [
+          "A. go",
+          "B. get",
+          "C. come",
+          "D. stay"
+        ],
+        "answer": "B. get",
+        "explanation": "Dùng 'get + tính từ so sánh hơn' ('get warmer') để chỉ sự thay đổi trạng thái dần dần.",
+        "out_of_scope": [
+          "kicks"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Unfortunately, the company __________ bankrupt after two years of declining sales.",
+        "options": [
+          "A. got",
+          "B. turned",
+          "C. went",
+          "D. appeared"
+        ],
+        "answer": "C. went",
+        "explanation": "Dùng 'go' với các tính từ mang nghĩa tiêu cực/hỏng hóc như 'bankrupt', 'bad', 'deaf', 'blind'.",
+        "out_of_scope": [
+          "unfortunately",
+          "declining"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The witness __________ completely silent throughout the cross-examination.",
+        "options": [
+          "A. remained",
+          "B. became",
+          "C. went",
+          "D. turned"
+        ],
+        "answer": "A. remained",
+        "explanation": "'Remain' (duy trì trạng thái) đi với tính từ 'silent' để chỉ sự giữ nguyên trạng thái.",
+        "out_of_scope": [
+          "examination",
+          "remained"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "After working in the countryside for a year, she (A) became to enjoy (B) the slow pace of (C) village life (D) immensely.",
+        "options": [
+          "A. became to enjoy",
+          "B. the slow pace of",
+          "C. village life",
+          "D. immensely"
+        ],
+        "answer": "A. became to enjoy -> came to enjoy / grew to enjoy",
+        "explanation": "Không dùng 'become + to-V'; dùng 'come to enjoy' hoặc 'grow to enjoy'.",
+        "out_of_scope": [
+          "immensely"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The new neighbor (A) seems (B) a friendly architect who (C) moved here from (D) Da Nang.",
+        "options": [
+          "A. seems",
+          "B. a friendly architect",
+          "C. moved here from",
+          "D. Da Nang"
+        ],
+        "answer": "A. seems -> seems to be",
+        "explanation": "Trước cụm danh từ 'a friendly architect', không được lược bỏ 'to be' sau 'seems'.",
+        "out_of_scope": [
+          "neighbor"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "During the steep climb, my legs (A) went tired (B) and I had to (C) rest beside (D) a pine tree.",
+        "options": [
+          "A. went tired",
+          "B. and I had to",
+          "C. rest beside",
+          "D. a pine tree"
+        ],
+        "answer": "A. went tired -> got tired / became tired",
+        "explanation": "Với tính từ 'tired', dùng 'get tired' hoặc 'become tired', không dùng 'go tired'.",
+        "out_of_scope": [
+          "steep",
+          "pine"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Three years later, Linh (A) got (B) a licensed pharmacist (C) at the city's largest (D) hospital.",
+        "options": [
+          "A. got",
+          "B. a licensed pharmacist",
+          "C. at the city's largest",
+          "D. hospital"
+        ],
+        "answer": "A. got -> became",
+        "explanation": "Khi bổ ngữ là danh từ chỉ nghề nghiệp/vị trí ('a licensed pharmacist'), phải dùng 'became', không dùng 'got'.",
+        "out_of_scope": [
+          "licensed",
+          "pharmacist"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "If you forget to refrigerate the cream, it will (A) become sour (B) before (C) tomorrow (D) morning.",
+        "options": [
+          "A. become sour",
+          "B. before",
+          "C. tomorrow",
+          "D. morning"
+        ],
+        "answer": "A. become sour -> go sour / turn sour",
+        "explanation": "Khi nói thực phẩm bị ôi thiu/hỏng, dùng 'go sour' hoặc 'turn sour', không dùng 'become sour'.",
+        "out_of_scope": [
+          "refrigerate"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Although the test looked difficult, it (A) proved (B) to (C) quite easy for (D) most students.",
+        "options": [
+          "A. proved",
+          "B. to",
+          "C. quite easy for",
+          "D. most students"
+        ],
+        "answer": "B. to -> to be (hoặc bỏ 'to')",
+        "explanation": "Sau 'prove' có thể dùng 'to be quite easy' hoặc 'quite easy', không được để 'to' đứng trơ trọi trước tính từ.",
+        "out_of_scope": [
+          "proved"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 22,
+    "title": "Using passives",
+    "focus": "Các mục đích giao tiếp của câu bị động trong tiếng Anh: lược bỏ tác nhân không cần thiết, mô tả quy trình khoa học, dùng danh từ hóa làm chủ ngữ, sắp xếp chủ đề câu tự nhiên và dùng chủ ngữ giả 'it'. | Dùng câu bị động để lược bỏ tác nhân ('`by ...`') khi tác nhân không xác định, chỉ người nói chung, không quan trọng hoặc quá hiển nhiên theo ngữ cảnh. => S + be + V3/ed (không cần 'by + tác nhân') | Trong văn phong khoa học, kỹ thuật hoặc mô tả quy trình, câu bị động được ưu tiên để giữ sự khách quan và bỏ qua tác nhân. Ngược lại, trong hội thoại thân mật hằng ngày, người bản xứ thường dùng câu chủ động với chủ ngữ chung chung ('`they`', '`people`', '`someone`') thay vì bị động trang trọng. => Khoa học: S + be + V3/ed | Hội thoại thân mật: They/People/Someone + V(active) | Trong văn phong trang trọng, có thể dùng danh từ đồng nghĩa của động từ làm chủ ngữ trong câu bị động kết hợp với một",
+    "other_questions_in_unit": [
+      "During the coffee roasting process, the green beans _______ at high temperatures for several minutes.",
+      "The suspect (A) was arrested (B) by the police officers (C) at the airport (D) last night.",
+      "The install (A) of the solar panels (B) will be completed (C) before the end of (D) this month.",
+      "The injured cyclist __________ (take) to the nearest clinic immediately after the collision.",
+      "Which sentence is the most natural way to report a burglary in a casual chat with a friend?",
+      "That the university (A) would build a new (B) medical library (C) was confirmed (D) by the board yesterday.",
+      "The suspect (A) was sentenced (B) to five years in prison (C) by the judge (D) on Friday.",
+      "All passengers' bags (A) were checked (B) at the terminal gate (C) by someone (D) before boarding."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "In the laboratory, the sample _______ (cool) slowly until crystals begin to form.",
+        "answer": "is cooled",
+        "explanation": "Trong văn bản mô tả quy trình khoa học, dùng thì hiện tại đơn ở thể bị động ('is cooled') để bỏ qua tác nhân.",
+        "out_of_scope": [
+          "sample",
+          "crystals"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "_______ (it / expect) that the new ferry schedule will reduce waiting times significantly.",
+        "answer": "It is expected",
+        "explanation": "Dùng chủ ngữ giả 'It' kết hợp với bị động ('It is expected that...') thay cho việc đưa cả mệnh đề 'that' lên đầu câu.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The _______ (construct) of the community swimming pool was delayed due to heavy rainfall.",
+        "answer": "construction",
+        "explanation": "Dùng danh từ hóa ('construction') làm chủ ngữ kết hợp với động từ bị động ('was delayed') trong văn phong trang trọng.",
+        "out_of_scope": [
+          "construct",
+          "construction"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence sounds most natural in an informal conversation with a friend?",
+        "options": [
+          "A. My bicycle was stolen by someone outside the bakery.",
+          "B. Someone stole my bicycle outside the bakery.",
+          "C. The theft of my bicycle was committed outside the bakery.",
+          "D. It was reported that my bicycle was stolen outside the bakery."
+        ],
+        "answer": "B. Someone stole my bicycle outside the bakery.",
+        "explanation": "Trong hội thoại thân mật, người nói thường dùng câu chủ động với chủ ngữ chung chung ('someone', 'they') thay vì bị động trang trọng.",
+        "out_of_scope": [
+          "conversation"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Why is the passive voice preferred in: 'The festival was organized by hundreds of dedicated volunteers from local schools'?",
+        "options": [
+          "A. Because the agent is unknown.",
+          "B. To keep the short topic first and put the long agent at the end.",
+          "C. Because 'organize' cannot be used in the active voice.",
+          "D. To make the sentence sound informal."
+        ],
+        "answer": "B. To keep the short topic first and put the long agent at the end.",
+        "explanation": "Câu bị động giúp đưa chủ đề ngắn ('The festival') lên đầu câu và đẩy cụm tác nhân dài xuống cuối câu.",
+        "out_of_scope": [
+          "passive",
+          "organized",
+          "unknown",
+          "organize"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "_______ that the ancient manuscripts were preserved in a dry cave for centuries.",
+        "options": [
+          "A. That is believed",
+          "B. It is believed",
+          "C. There is believed",
+          "D. What is believed"
+        ],
+        "answer": "B. It is believed",
+        "explanation": "Dùng chủ ngữ giả 'It' với động từ bị động trước mệnh đề 'that'.",
+        "out_of_scope": [
+          "ancient",
+          "preserved"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "That the company (A) would relocate its headquarters (B) was announced (C) at the annual meeting (D) yesterday.",
+        "options": [
+          "A. That the company would relocate its headquarters",
+          "B. was announced",
+          "C. at the annual meeting",
+          "D. yesterday"
+        ],
+        "answer": "A. That the company would relocate its headquarters -> It was announced that the company would relocate its headquarters",
+        "explanation": "Tiếng Anh tránh đưa cả mệnh đề 'that' dài làm chủ ngữ ở đầu câu bị động; cần dùng cấu trúc chủ ngữ giả 'It was announced that...'.",
+        "out_of_scope": [
+          "announced"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "First, the harvested tea leaves __________ (spread) on bamboo trays to wither in the shade.",
+        "answer": "are spread",
+        "explanation": "Dùng thì hiện tại đơn bị động ('are spread') để mô tả các bước trong một quy trình sản xuất.",
+        "out_of_scope": [
+          "harvested"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The __________ (discover) of the sunken vessel was announced by marine archaeologists yesterday.",
+        "answer": "discovery",
+        "explanation": "Dùng danh từ hóa ('discovery') làm chủ ngữ để tạo văn phong trang trọng, súc tích.",
+        "out_of_scope": [
+          "discover",
+          "sunken",
+          "announced",
+          "marine",
+          "discovery"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "__________ (it / report) that the coastal railway will reopen before the Lunar New Year.",
+        "answer": "It is reported / It has been reported",
+        "explanation": "Dùng chủ ngữ giả 'It' với câu bị động ('It is reported that...') để tránh mở đầu câu bằng mệnh đề 'That...' quá dài.",
+        "out_of_scope": [
+          "coastal",
+          "reopen"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Several priceless porcelain vases __________ (steal) from the regional museum sometime last night.",
+        "answer": "were stolen",
+        "explanation": "Dùng bị động quá khứ đơn vì không biết tác nhân (ai đã lấy trộm).",
+        "out_of_scope": [
+          "porcelain",
+          "sometime"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The annual __________ (expand) of the subway network has eased traffic congestion downtown.",
+        "answer": "expansion",
+        "explanation": "Dùng danh từ hóa 'expansion' làm chủ ngữ của câu mang tính học thuật/báo chí.",
+        "out_of_scope": [
+          "downtown",
+          "expansion"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Once the glass mixture melts, it __________ (pour) into steel molds and cooled gradually.",
+        "answer": "is poured",
+        "explanation": "Mô tả quy trình công nghiệp/khoa học dùng hiện tại đơn bị động ('is poured').",
+        "out_of_scope": [
+          "mixture",
+          "steel",
+          "molds"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Why is the passive voice preferred in: 'The botanical garden was founded by a group of retired botanists from three universities'?",
+        "options": [
+          "A. Because the agent is unknown.",
+          "B. To keep the short topic first and place the long agent at the end.",
+          "C. To describe a scientific experiment.",
+          "D. Because 'founded' cannot be used in the active voice."
+        ],
+        "answer": "B. To keep the short topic first and place the long agent at the end.",
+        "explanation": "Quy tắc trọng lượng cuối câu (end-weight): đặt chủ đề ngắn gọn ở đầu câu và tác nhân dài ở cuối câu.",
+        "out_of_scope": [
+          "passive",
+          "founded",
+          "botanists",
+          "unknown",
+          "describe"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "__________ that the ancient canal system was engineered without metal tools.",
+        "options": [
+          "A. That is thought",
+          "B. It is thought",
+          "C. People are thought",
+          "D. What is thought"
+        ],
+        "answer": "B. It is thought",
+        "explanation": "Dùng chủ ngữ giả 'It' ('It is thought that...') để câu cân đối, trang trọng.",
+        "out_of_scope": [
+          "ancient"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "In a lab report: 'Next, the solution __________ through filter paper to remove solid impurities.'",
+        "options": [
+          "A. filters",
+          "B. is filtered",
+          "C. is filtering",
+          "D. has filtered"
+        ],
+        "answer": "B. is filtered",
+        "explanation": "Văn phong báo cáo khoa học/quy trình thí nghiệm ưu tiên dùng bị động hiện tại đơn ('is filtered').",
+        "out_of_scope": [
+          "impurities"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The __________ of renewable energy sources has accelerated rapidly over the past decade.",
+        "options": [
+          "A. adopt",
+          "B. adopting",
+          "C. adoption",
+          "D. adopted"
+        ],
+        "answer": "C. adoption",
+        "explanation": "Danh từ hóa ('The adoption of...') giúp câu ngắn gọn và trang trọng hơn.",
+        "out_of_scope": [
+          "adopt",
+          "adopting",
+          "adopted"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "In which sentence is 'by + agent' UNNECESSARY and awkward?",
+        "options": [
+          "A. The symphony was composed by a nineteen-year-old prodigy.",
+          "B. Our street is swept every morning by the street cleaners.",
+          "C. The bridge was designed by an award-winning Swiss firm.",
+          "D. The painting was restored by a team of specialists from Florence."
+        ],
+        "answer": "B. Our street is swept every morning by the street cleaners.",
+        "explanation": "Tác nhân 'by the street cleaners' quá hiển nhiên nên cần lược bỏ.",
+        "out_of_scope": [
+          "symphony",
+          "prodigy",
+          "restored",
+          "specialists"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The (A) deliver of (B) the medical supplies (C) was delayed by (D) thick coastal fog.",
+        "options": [
+          "A. deliver",
+          "B. the medical supplies",
+          "C. was delayed by",
+          "D. thick coastal fog"
+        ],
+        "answer": "A. deliver -> delivery",
+        "explanation": "Cần dùng danh từ hóa 'delivery' sau mạo từ 'The' để làm chủ ngữ.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "During the experiment, the liquid (A) heats to eighty degrees (B) until steam (C) begins to rise (D) from the flask.",
+        "options": [
+          "A. heats",
+          "B. until steam",
+          "C. begins to rise",
+          "D. from the flask"
+        ],
+        "answer": "A. heats -> is heated",
+        "explanation": "Mô tả quy trình thí nghiệm cần dùng thể bị động 'is heated' (chất lỏng được đun nóng).",
+        "out_of_scope": [
+          "steam",
+          "flask"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "A brilliant new vaccine (A) was developed (B) by scientists (C) last year, which (D) saved thousands of lives.",
+        "options": [
+          "A. was developed",
+          "B. by scientists",
+          "C. last year",
+          "D. saved thousands of lives"
+        ],
+        "answer": "B. by scientists -> (bỏ 'by scientists' hoặc nêu rõ nhóm nhà khoa học cụ thể)",
+        "explanation": "'By scientists' quá chung chung và hiển nhiên khi nói về phát triển vắc-xin, nên cần lược bỏ nếu không có thông tin cụ thể.",
+        "out_of_scope": [
+          "vaccine"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The (A) produce of (B) handmade ceramic bowls (C) has increased steadily (D) since 2022.",
+        "options": [
+          "A. produce",
+          "B. handmade ceramic bowls",
+          "C. has increased steadily",
+          "D. since 2022"
+        ],
+        "answer": "A. produce -> production",
+        "explanation": "Cần danh từ hóa 'production' (sự sản xuất) thay cho động từ 'produce' (hoặc danh từ 'produce' chỉ nông sản).",
+        "out_of_scope": [
+          "ceramic"
+        ]
+      }
+    ]
+  }
+]

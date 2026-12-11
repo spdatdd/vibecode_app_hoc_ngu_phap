@@ -1,0 +1,160 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "We have used ___ all the cooking oil, so I'll put it on the shopping list.",
+  "answer": "up",
+  "explanation": "Use up: dùng hết thứ gì."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "You've made great progress with your English this term. ___!",
+  "options": [
+   "A. Keep it up",
+   "B. Give it up",
+   "C. Use it up",
+   "D. Fix it up"
+  ],
+  "answer": "A. Keep it up",
+  "explanation": "Keep it up: tiếp tục duy trì việc đang làm tốt."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The group is ___ people from six different schools.",
+  "options": [
+   "A. set up of",
+   "B. made up of",
+   "C. taken up of",
+   "D. brought up of"
+  ],
+  "answer": "B. made up of",
+  "explanation": "Be made up of: được tạo thành từ các thành phần hoặc người."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Let's ___ a time next week to look at the house plans.",
+  "options": [
+   "A. show up",
+   "B. fix up",
+   "C. tidy up",
+   "D. give up"
+  ],
+  "answer": "B. fix up",
+  "explanation": "Fix up a time: sắp xếp hoặc hẹn một thời gian."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Practising for the school show (A) has been taking in (B) almost all of my (C) free time (D) this month.",
+  "options": [
+   "A. Practising for the school show",
+   "B. has been taking in",
+   "C. almost all of my",
+   "D. this month"
+  ],
+  "answer": "B. has been taking in -> has been taking up",
+  "explanation": "Take up time: chiếm thời gian."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "My sister wants to set ___ an online shop selling cups made by hand.",
+  "answer": "up",
+  "explanation": "Set up: thành lập hoặc bắt đầu một cửa hàng, công ty."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "I grew ___ in a quiet town by the sea where everyone knew each other.",
+  "answer": "up",
+  "explanation": "Grow up: lớn lên."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "I'm thinking of taking ___ painting as a relaxing activity at the weekend.",
+  "answer": "up",
+  "explanation": "Take up: bắt đầu học hoặc làm một hoạt động mới."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "The word game on the last page was so hard that I finally ___ and checked the answers.",
+  "options": [
+   "A. gave up",
+   "B. used up",
+   "C. cleaned up",
+   "D. brought up"
+  ],
+  "answer": "A. gave up",
+  "explanation": "Give up: từ bỏ, không tiếp tục cố gắng."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Can we ___ a time to meet on Thursday morning and sign the paper?",
+  "options": [
+   "A. fix up",
+   "B. make up",
+   "C. use up",
+   "D. end up"
+  ],
+  "answer": "A. fix up",
+  "explanation": "Fix up an appointment/time: sắp xếp một cuộc hẹn hoặc thời gian."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The new town hospital (A) is made up (B) from three main buildings (C) and a car park (D) under the ground.",
+  "options": [
+   "A. is made up",
+   "B. from three main buildings",
+   "C. and a car park",
+   "D. under the ground"
+  ],
+  "answer": "B. from three main buildings -> of three main buildings",
+  "explanation": "Be made up of: được tạo thành từ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Someone has (A) used out (B) all the printer paper, (C) so I can't print (D) the tickets.",
+  "options": [
+   "A. Someone has",
+   "B. used out",
+   "C. all the printer paper",
+   "D. so I can't print"
+  ],
+  "answer": "B. used out -> used up",
+  "explanation": "Use up: dùng hết thứ gì."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "You are doing (A) very well with your music practice—(B) keep up it (C) and you'll be ready (D) soon.",
+  "options": [
+   "A. very well with your music practice",
+   "B. keep up it",
+   "C. and you'll be ready",
+   "D. soon"
+  ],
+  "answer": "B. keep up it -> keep it up",
+  "explanation": "Với đại từ tân ngữ, keep up phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Answering simple messages (A) every morning (B) takes over (C) nearly two hours (D) of my day.",
+  "options": [
+   "A. Answering simple messages",
+   "B. every morning",
+   "C. takes over",
+   "D. nearly two hours"
+  ],
+  "answer": "C. takes over -> takes up",
+  "explanation": "Take up time: chiếm thời gian."
+ }
+]

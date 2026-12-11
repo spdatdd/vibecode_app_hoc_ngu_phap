@@ -1,0 +1,174 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Please put your toys ______ in the box before you go to bed.",
+  "answer": "away",
+  "explanation": "Put away nghĩa là cất đồ vật về đúng chỗ."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Don't throw those glass jars ______; we can use them again to keep food.",
+  "answer": "away",
+  "explanation": "Throw away nghĩa là vứt bỏ thứ gì đó."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "I waved to the woman across the street, and she smiled ______ warmly.",
+  "answer": "back",
+  "explanation": "Smile back nghĩa là mỉm cười đáp lại."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The sign told people to ___ from the high rocks.",
+  "options": [
+   "A. get back",
+   "B. keep away",
+   "C. look back",
+   "D. go back"
+  ],
+  "answer": "B. keep away",
+  "explanation": "Keep away from nghĩa là tránh xa một nơi hoặc vật nào đó."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I don't have the numbers now, but I'll ___ you this afternoon.",
+  "options": [
+   "A. get away with",
+   "B. look back on",
+   "C. get back to",
+   "D. pay back to"
+  ],
+  "answer": "C. get back to",
+  "explanation": "Get back to someone nghĩa là liên lạc hoặc trả lời ai đó sau."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Whenever (A) I look back at (B) my summers as a child (C) in the country, (D) I still feel happy.",
+  "options": [
+   "A. Whenever",
+   "B. I look back at",
+   "C. my summers as a child",
+   "D. I still feel happy"
+  ],
+  "answer": "B. I look back at -> I look back on",
+  "explanation": "Look back on nghĩa là nhớ lại hoặc nhìn lại một khoảng thời gian trong quá khứ."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The cat was scared by the bright light and ran ______ into a small street.",
+  "answer": "away",
+  "explanation": "Run away nghĩa là chạy trốn hoặc chạy đi xa."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "We gave ______ our children's old winter coats to people who needed them.",
+  "answer": "away",
+  "explanation": "Give away nghĩa là tặng thứ gì đó miễn phí cho người khác."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Please put that knife ______ so the small child can't reach it.",
+  "answer": "away",
+  "explanation": "Put away nghĩa là cất một vật đi để nó không còn ở ngoài."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "She didn't want to see the bad part of the film, so she ___ from the screen.",
+  "options": [
+   "A. looked away",
+   "B. looked back",
+   "C. got away",
+   "D. threw away"
+  ],
+  "answer": "A. looked away",
+  "explanation": "Look away nghĩa là quay mặt hoặc nhìn sang hướng khác."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "The two men got into a car and managed to ___ before the police came.",
+  "options": [
+   "A. get away",
+   "B. get back",
+   "C. keep away",
+   "D. go back"
+  ],
+  "answer": "A. get away",
+  "explanation": "Get away nghĩa là trốn thoát hoặc rời khỏi nơi nào đó."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The police told the people to ___ from the wall during the show.",
+  "options": [
+   "A. keep away",
+   "B. put away",
+   "C. get back",
+   "D. look back"
+  ],
+  "answer": "A. keep away",
+  "explanation": "Keep away from nghĩa là giữ khoảng cách hoặc tránh xa."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "When I waved (A) from the train window, (B) my little nephew (C) waved away (D) from the platform.",
+  "options": [
+   "A. from the train window",
+   "B. my little nephew",
+   "C. waved away",
+   "D. from the platform"
+  ],
+  "answer": "C. waved away -> waved back",
+  "explanation": "Wave back nghĩa là vẫy tay đáp lại lời chào."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I will ask (A) our team (B) to get back for you (C) as soon as your bag (D) is found.",
+  "options": [
+   "A. I will ask",
+   "B. our team",
+   "C. to get back for you",
+   "D. as soon as your bag"
+  ],
+  "answer": "C. to get back for you -> to get back to you",
+  "explanation": "Get back to someone nghĩa là liên lạc lại hoặc trả lời ai đó."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "It's hard to believe (A) that the man (B) got away (C) by taking (D) things from the shop.",
+  "options": [
+   "A. It's hard to believe",
+   "B. that the man",
+   "C. got away",
+   "D. by taking"
+  ],
+  "answer": "D. by taking -> with taking",
+  "explanation": "Get away with nghĩa là làm điều sai trái mà không bị phạt."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "After the meeting (A) ended, (B) she put back (C) all the papers (D) into the box.",
+  "options": [
+   "A. After the meeting",
+   "B. ended",
+   "C. she put back",
+   "D. all the papers"
+  ],
+  "answer": "C. she put back -> she put away",
+  "explanation": "Put away nghĩa là cất đồ vật vào đúng chỗ."
+ }
+]

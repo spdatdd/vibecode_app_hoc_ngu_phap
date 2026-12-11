@@ -1,0 +1,226 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Điền 'like' hoặc 'as': During the summer break, Linh worked ___ a teacher at the school.",
+  "answer": "as",
+  "explanation": "'As' dùng để nói về vai trò hoặc công việc của một người."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Điền 'like' hoặc 'as': Your shirt is the same color ___ mine.",
+  "answer": "as",
+  "explanation": "Cấu trúc 'the same ... as' dùng để so sánh hai sự vật giống nhau."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Điền 'like' hoặc 'as': You shouldn't fold the paper ___ this; fold it the other way.",
+  "answer": "like",
+  "explanation": "'Like' dùng để so sánh cách làm với một cách làm khác."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '___ you know, the last day for the work has been moved to Friday.'",
+  "options": [
+   "A. Like",
+   "B. As",
+   "C. Such as",
+   "D. So"
+  ],
+  "answer": "B. As",
+  "explanation": "'As you know' có nghĩa là như bạn đã biết."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. Sweet fruits as apples and bananas are good to eat.",
+   "B. Sweet fruits like apples and bananas are good to eat.",
+   "C. Sweet fruits as apple and banana are good to eat.",
+   "D. Sweet fruits same as apples and bananas are good to eat."
+  ],
+  "answer": "B. Sweet fruits like apples and bananas are good to eat.",
+  "explanation": "'Like' dùng để đưa ra ví dụ về các loại trái cây."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Why are you (A) looking at me (B) as (C) that? Did I say (D) something wrong?",
+  "options": [
+   "A. looking at me",
+   "B. as",
+   "C. that",
+   "D. something wrong"
+  ],
+  "answer": "B. as -> like",
+  "explanation": "'Like that' có nghĩa là như thế. Không dùng 'as that' trong cách diễn đạt này."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "(A) Like usual, (B) the morning bus (C) came at eight (D) on time.",
+  "options": [
+   "A. Like usual",
+   "B. the morning bus",
+   "C. came at eight",
+   "D. on time"
+  ],
+  "answer": "A. Like usual -> As usual",
+  "explanation": "Cụm từ đúng là 'as usual', có nghĩa là như thường lệ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền 'like' hoặc 'as': _______ I said in my message, the class has been moved to Room 302.",
+  "answer": "As",
+  "explanation": "'As I said' có nghĩa là như tôi đã nói."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền 'like' hoặc 'as': Sports _______ football and swimming are good for your health.",
+  "answer": "like",
+  "explanation": "'Like' dùng để đưa ra ví dụ về các môn thể thao."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền 'like' hoặc 'as': We used a large box _______ a table during the trip.",
+  "answer": "as",
+  "explanation": "'As' dùng để diễn tả một vật được sử dụng với vai trò hoặc chức năng nào đó."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '_______ a teacher, I know how hard it can be to work all day.'",
+  "options": [
+   "A. Like",
+   "B. As",
+   "C. Such as",
+   "D. So"
+  ],
+  "answer": "B. As",
+  "explanation": "'As' đứng trước danh từ chỉ nghề nghiệp để nói về vai trò của người nói."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'He isn't a good singer, though he sounds _______ one.'",
+  "options": [
+   "A. as",
+   "B. like",
+   "C. so",
+   "D. such as"
+  ],
+  "answer": "B. like",
+  "explanation": "'Like' có nghĩa là giống như, dùng để so sánh với một ca sĩ giỏi."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '_______ usual, the small shop opens at 5:30 a.m.'",
+  "options": [
+   "A. Like",
+   "B. As",
+   "C. Similar",
+   "D. Such"
+  ],
+  "answer": "B. As",
+  "explanation": "Cụm từ cố định là 'as usual', có nghĩa là như thường lệ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Please put the papers on my desk, _______ we said earlier.'",
+  "options": [
+   "A. like",
+   "B. as",
+   "C. so",
+   "D. such as"
+  ],
+  "answer": "B. as",
+  "explanation": "'As we said' có nghĩa là như chúng ta đã nói."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Fruits _______ apples and oranges are good for you.'",
+  "options": [
+   "A. as",
+   "B. like",
+   "C. as if",
+   "D. so"
+  ],
+  "answer": "B. like",
+  "explanation": "'Like' dùng để đưa ra ví dụ về các loại trái cây."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "During college, (A) Minh worked (B) like (C) a part-time cook (D) at a small restaurant.",
+  "options": [
+   "A. Minh worked",
+   "B. like",
+   "C. a part-time cook",
+   "D. at a small restaurant"
+  ],
+  "answer": "B. like -> as",
+  "explanation": "'As' dùng để nói về công việc hoặc vai trò thực tế của một người."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "(A) Like you can see (B) from the picture, (C) the number of people was highest (D) in July.",
+  "options": [
+   "A. Like you can see",
+   "B. from the picture",
+   "C. the number of people was highest",
+   "D. in July"
+  ],
+  "answer": "A. Like you can see -> As you can see",
+  "explanation": "'As you can see' là cụm từ cố định, có nghĩa là như bạn có thể thấy."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "This tea (A) tastes (B) as (C) fresh fruit and (D) sweet milk.",
+  "options": [
+   "A. tastes",
+   "B. as",
+   "C. fresh fruit and",
+   "D. sweet milk"
+  ],
+  "answer": "B. as -> like",
+  "explanation": "'Like' dùng sau động từ chỉ cảm giác để so sánh mùi vị với một thứ khác."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Her new home (A) is almost (B) the same size (C) like (D) her parents' house.",
+  "options": [
+   "A. is almost",
+   "B. the same size",
+   "C. like",
+   "D. her parents' house"
+  ],
+  "answer": "C. like -> as",
+  "explanation": "Cấu trúc đúng là 'the same ... as', không dùng 'the same ... like'."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "He (A) has been asked (B) to work (C) like (D) a judge at the school game.",
+  "options": [
+   "A. has been asked",
+   "B. to work",
+   "C. like",
+   "D. a judge"
+  ],
+  "answer": "C. like -> as",
+  "explanation": "'As' dùng để chỉ vai trò thực tế mà một người đảm nhận."
+ }
+]

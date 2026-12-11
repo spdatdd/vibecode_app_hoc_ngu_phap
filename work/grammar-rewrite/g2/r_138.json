@@ -1,0 +1,227 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "We are too tired to cook tonight, so let's eat ___ at that new place.",
+  "answer": "out",
+  "explanation": "Eat out: ăn ở nhà hàng hoặc quán ăn."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Everyone was happy and soon the shy people joined ___.",
+  "answer": "in",
+  "explanation": "Join in: tham gia vào một hoạt động."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The men used a false bank website to ___ some older people.",
+  "options": [
+   "A. take ... in",
+   "B. drop ... in",
+   "C. let ... in",
+   "D. move ... in"
+  ],
+  "answer": "A. take ... in",
+  "explanation": "Take someone in: lừa ai đó."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The people next door are going to ___ the house across the street this Saturday.",
+  "options": [
+   "A. move in",
+   "B. move into",
+   "C. check in",
+   "D. get in"
+  ],
+  "answer": "B. move into",
+  "explanation": "Move into + địa điểm: chuyển đến sống ở đâu."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "He said he had a headache to ___ helping his brother clean the room.",
+  "options": [
+   "A. drop out of",
+   "B. get out of",
+   "C. cross out",
+   "D. check out of"
+  ],
+  "answer": "B. get out of",
+  "explanation": "Get out of doing something: tìm cách tránh làm việc gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "As soon as (A) the man blew the whistle, (B) all the children (C) climbed out (D) the pool.",
+  "options": [
+   "A. the man blew the whistle",
+   "B. all the children",
+   "C. climbed out",
+   "D. the pool"
+  ],
+  "answer": "C. climbed out -> climbed out of",
+  "explanation": "Climb out of: trèo ra khỏi nơi nào."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "If you write (A) the wrong date (B) on the paper, (C) just cross out it (D) and write a new one.",
+  "options": [
+   "A. the wrong date",
+   "B. on the paper",
+   "C. just cross out it",
+   "D. and write a new one"
+  ],
+  "answer": "C. just cross out it -> just cross it out",
+  "explanation": "Với đại từ tân ngữ, cross out phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "I locked myself ___ of the flat and had to wait for my friend to come home.",
+  "answer": "out",
+  "explanation": "Lock yourself out: tự khóa mình ở bên ngoài."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Before the printer will work, make sure you plug it ___.",
+  "answer": "in",
+  "explanation": "Plug in: cắm điện hoặc kết nối dây điện."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "People staying at the hotel are asked to check ___ before 11 a.m. on the day they leave.",
+  "answer": "out",
+  "explanation": "Check out: làm thủ tục trả phòng."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "She chose to drop ___ of her college course after she found that she did not like it.",
+  "answer": "out",
+  "explanation": "Drop out of: bỏ học hoặc rời khỏi một khóa học."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The taxi stopped by the road, and four people got ___ with their bags.",
+  "answer": "out",
+  "explanation": "Get out: ra khỏi xe."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Please fill ___ this form before seeing the doctor.",
+  "answer": "in",
+  "explanation": "Fill in a form: điền vào mẫu đơn."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "When the people who rent our house ___ at the end of the month, we will clean the living room again.",
+  "options": [
+   "A. move out",
+   "B. move in",
+   "C. check in",
+   "D. plug in"
+  ],
+  "answer": "A. move out",
+  "explanation": "Move out: chuyển ra khỏi nhà."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "If you see any spelling mistakes in your work, just ___ and write the right word above.",
+  "options": [
+   "A. cross them out",
+   "B. drop them in",
+   "C. fill them in",
+   "D. get them out"
+  ],
+  "answer": "A. cross them out",
+  "explanation": "Cross something out: gạch bỏ từ hoặc phần viết sai."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "We rarely ___ from Monday to Friday because food at home is better and costs less.",
+  "options": [
+   "A. join in",
+   "B. drop in",
+   "C. eat out",
+   "D. check out"
+  ],
+  "answer": "C. eat out",
+  "explanation": "Eat out: ăn ở ngoài."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The friendly man tried to ___ us ___ with promises of a free trip to a warm country.",
+  "options": [
+   "A. let ... in",
+   "B. take ... in",
+   "C. fill ... in",
+   "D. plug ... in"
+  ],
+  "answer": "B. take ... in",
+  "explanation": "Take someone in: lừa ai đó."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "He said he had to see a doctor so he could ___ going to the long meeting.",
+  "options": [
+   "A. drop out of",
+   "B. get out of",
+   "C. climb out of",
+   "D. move out of"
+  ],
+  "answer": "B. get out of",
+  "explanation": "Get out of doing something: tránh phải làm việc gì."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Everyone (A) at the party (B) was dancing, (C) so I chose (D) to join out.",
+  "options": [
+   "A. at the party",
+   "B. was dancing",
+   "C. so I chose",
+   "D. to join out"
+  ],
+  "answer": "D. to join out -> to join in",
+  "explanation": "Join in: tham gia vào hoạt động đang diễn ra."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "When you copy (A) the food steps, (B) make sure you (C) don't leave out of (D) the salt.",
+  "options": [
+   "A. the food steps",
+   "B. make sure you",
+   "C. don't leave out of",
+   "D. the salt"
+  ],
+  "answer": "C. don't leave out of -> don't leave out",
+  "explanation": "Leave out something: bỏ sót hoặc không cho thứ gì vào."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The driver (A) stopped the car, (B) got out the car, (C) and checked the back wheel (D) for a problem.",
+  "options": [
+   "A. stopped the car",
+   "B. got out the car",
+   "C. and checked the back wheel",
+   "D. for a problem"
+  ],
+  "answer": "B. got out the car -> got out of the car",
+  "explanation": "Get out of a vehicle: ra khỏi một phương tiện."
+ }
+]

@@ -1,0 +1,213 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "It's _______ an unusual plan, but the round roof works well in cold weather.",
+  "answer": "quite",
+  "explanation": "Quite đứng trước cụm danh từ để nhấn mạnh mức độ."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "We spent _______ time cleaning the room last weekend.",
+  "options": [
+   "A. pretty a lot",
+   "B. fairly a lot",
+   "C. quite a lot of",
+   "D. rather a lot"
+  ],
+  "answer": "C. quite a lot of",
+  "explanation": "Quite a lot of đứng trước danh từ không đếm được time."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I _______ agree with your idea about making the form easier.",
+  "options": [
+   "A. pretty",
+   "B. fairly",
+   "C. quite",
+   "D. a little"
+  ],
+  "answer": "C. quite",
+  "explanation": "Quite có thể đứng trước động từ agree để nhấn mạnh sự đồng ý."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "The test was _______ hard—harder than we thought.",
+  "options": [
+   "A. rather",
+   "B. fairly",
+   "C. completely",
+   "D. quite a"
+  ],
+  "answer": "A. rather",
+  "explanation": "Rather đứng trước tính từ hard để nhấn mạnh mức độ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "She lives (A) in pretty an old (B) house (C) near the town (D) park.",
+  "options": [
+   "A. in pretty an old",
+   "B. house",
+   "C. near the town",
+   "D. park"
+  ],
+  "answer": "A. in pretty an old -> in a pretty old",
+  "explanation": "Pretty đứng trước tính từ, còn a đứng trước cụm tính từ và danh từ."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "I pretty like (A) listening to (B) guitar music (C) while I study (D) at night.",
+  "options": [
+   "A. I pretty like",
+   "B. listening to",
+   "C. guitar music",
+   "D. at night"
+  ],
+  "answer": "A. I pretty like -> I quite like",
+  "explanation": "Quite có thể bổ nghĩa cho động từ like; pretty không dùng theo cách này."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "It's _______ a hard game, so take your time to put the pieces together.",
+  "answer": "quite",
+  "explanation": "Quite đứng trước cụm danh từ a hard game."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The soup isn't _______ hot enough yet; leave it on the fire for two more minutes.",
+  "answer": "quite",
+  "explanation": "Quite đứng trước hot enough để diễn tả chưa hoàn toàn đủ nóng."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "I _______ enjoyed the film, though the story was a little too fast.",
+  "answer": "quite",
+  "explanation": "Quite đứng trước động từ enjoyed để nhấn mạnh mức độ yêu thích."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "You're _______ right—we did forget to bring the tent!",
+  "answer": "quite",
+  "explanation": "Quite đứng trước tính từ right để nhấn mạnh sự đúng đắn."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The room upstairs was _______ dirty because nobody went in for five years.",
+  "answer": "rather",
+  "explanation": "Rather đứng trước tính từ dirty để nhấn mạnh mức độ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "We had _______ at the music party last weekend.",
+  "options": [
+   "A. pretty a good time",
+   "B. quite a good time",
+   "C. fairly a good time",
+   "D. a quite good time"
+  ],
+  "answer": "B. quite a good time",
+  "explanation": "Cấu trúc đúng là have quite a good time."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "The words are _______ clear, though a few pictures would make them better.",
+  "options": [
+   "A. fairly",
+   "B. quite a",
+   "C. rather than",
+   "D. pretty of"
+  ],
+  "answer": "A. fairly",
+  "explanation": "Fairly đứng trước tính từ clear để chỉ mức độ khá."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "There's _______ work to do before Monday.",
+  "options": [
+   "A. pretty a lot",
+   "B. fairly a lot",
+   "C. quite a lot of",
+   "D. rather a many"
+  ],
+  "answer": "C. quite a lot of",
+  "explanation": "Quite a lot of dùng trước danh từ không đếm được work."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "They stayed (A) at pretty a nice (B) hotel (C) near the cold (D) lake.",
+  "options": [
+   "A. at pretty a nice",
+   "B. hotel",
+   "C. near the cold",
+   "D. lake"
+  ],
+  "answer": "A. at pretty a nice -> at a pretty nice",
+  "explanation": "Pretty đứng trước tính từ nice; mạo từ a đứng trước cụm tính từ và danh từ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "I fairly agree (A) with your idea (B) to move the class (C) to Tuesday (D) morning.",
+  "options": [
+   "A. I fairly agree",
+   "B. with your idea",
+   "C. to move the class",
+   "D. morning"
+  ],
+  "answer": "A. I fairly agree -> I quite agree",
+  "explanation": "Quite có thể bổ nghĩa cho agree, còn fairly không dùng tự nhiên trong cấu trúc này."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "It is (A) pretty impossible (B) to read that old (C) sign without (D) a light.",
+  "options": [
+   "A. pretty impossible",
+   "B. to read that old",
+   "C. sign without",
+   "D. a light"
+  ],
+  "answer": "A. pretty impossible -> quite impossible",
+  "explanation": "Pretty không thường được dùng để bổ nghĩa cho tính từ mang nghĩa tuyệt đối impossible."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "She pretty (A) enjoyed the art (B) class even though (C) her cup broke (D) in the oven.",
+  "options": [
+   "A. She pretty",
+   "B. class even though",
+   "C. her cup broke",
+   "D. in the oven"
+  ],
+  "answer": "A. She pretty -> She quite",
+  "explanation": "Quite có thể đứng trước động từ enjoyed; pretty không dùng theo cách này."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "That's (A) fairly a high (B) price for one (C) music ticket in the (D) back row.",
+  "options": [
+   "A. fairly a high",
+   "B. price for one",
+   "C. music ticket in the",
+   "D. back row"
+  ],
+  "answer": "A. fairly a high -> a fairly high",
+  "explanation": "Fairly đứng trước tính từ high, còn a đứng trước cả cụm tính từ và danh từ."
+ }
+]

@@ -1,0 +1,619 @@
+```
+{
+  "80": [
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "I have a terrible ______ because I looked at my computer all day.",
+      "options": [
+        "A. head ache",
+        "B. headsache",
+        "C. headache",
+        "D. aching head"
+      ],
+      "answer": "C. headache",
+      "explanation": "“Headache” là danh từ ghép, được viết liền thành một từ."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "The new ______ in the town centre makes it much easier to leave your car on weekends.",
+      "options": [
+        "A. cars park",
+        "B. car park",
+        "C. parking car",
+        "D. park of car"
+      ],
+      "answer": "B. car park",
+      "explanation": "Danh từ ghép “car park” có danh từ bổ nghĩa “car” ở dạng số ít."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Our garden has (A) more than thirty (B) apples trees that (C) give us sweet fruit every (D) year.",
+      "options": [
+        "A. more than thirty",
+        "B. apples trees",
+        "C. give us sweet fruit",
+        "D. year"
+      ],
+      "answer": "B. apples trees -> apple trees",
+      "explanation": "Trong danh từ ghép, danh từ đứng trước thường ở dạng số ít: “apple trees”."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "It was (A) a four-hours drive from the city to (B) the small town, so we (C) stopped on the way for (D) lunch.",
+      "options": [
+        "A. a four-hours drive",
+        "B. the small town",
+        "C. stopped on the way",
+        "D. lunch"
+      ],
+      "answer": "A. a four-hours drive -> a four-hour drive",
+      "explanation": "Trong cụm danh từ có số đếm và đơn vị thời gian làm tính từ, danh từ thời gian dùng số ít."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "We booked a ______ (five-star / five-stars) hotel for our parents' special day.",
+      "answer": "five-star",
+      "explanation": "Trong tính từ ghép đứng trước danh từ, “star” dùng dạng số ít."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Please put the ______ (milk bottle / bottle of milk) in the bin outside.",
+      "answer": "milk bottle",
+      "explanation": "“Milk bottle” là danh từ ghép, trong đó “milk” bổ nghĩa cho “bottle”."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "She works as a ______ (bus driver / buses driver) in her town.",
+      "answer": "bus driver",
+      "explanation": "Trong danh từ ghép “bus driver”, danh từ đứng trước dùng dạng số ít."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "I need to buy a new tube of ______ (toothpaste / teethpaste) before we go away.",
+      "answer": "toothpaste",
+      "explanation": "“Toothpaste” là danh từ ghép được viết liền."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Each person took ______ (a bottle of water / a water bottle), and they drank it all before lunch.",
+      "answer": "a bottle of water",
+      "explanation": "“A bottle of water” diễn tả một chai nước; danh từ chính là “bottle”."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "The school is looking for an experienced ______ to help run the school.",
+      "options": [
+        "A. schools manager",
+        "B. manager of schools",
+        "C. school manager",
+        "D. schooles manager"
+      ],
+      "answer": "C. school manager",
+      "explanation": "Trong danh từ ghép “school manager”, danh từ đứng trước dùng dạng số ít."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "After the rain, workers had to fix several damaged ______ along the road.",
+      "options": [
+        "A. roads signs",
+        "B. road signs",
+        "C. road sign",
+        "D. sign of roads"
+      ],
+      "answer": "B. road signs",
+      "explanation": "Trong danh từ ghép “road signs”, danh từ bổ nghĩa “road” dùng dạng số ít; danh từ chính “signs” ở số nhiều."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "We planted (A) three lemons trees near (B) the house so we (C) could have fresh fruit (D) in summer.",
+      "options": [
+        "A. three lemons trees",
+        "B. the house so we",
+        "C. could have fresh fruit",
+        "D. in summer"
+      ],
+      "answer": "A. three lemons trees -> three lemon trees",
+      "explanation": "Trong danh từ ghép “lemon trees”, danh từ bổ nghĩa “lemon” dùng dạng số ít."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "They are (A) building a new (B) ten-storeys building near (C) the town centre in (D) this area.",
+      "options": [
+        "A. building a new",
+        "B. ten-storeys building",
+        "C. the town centre in",
+        "D. this area"
+      ],
+      "answer": "B. ten-storeys building -> ten-storey building",
+      "explanation": "Trong tính từ ghép có số đếm, danh từ chỉ đơn vị dùng dạng số ít."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "The trip from (A) Hanoi to Seoul (B) took nearly (C) four-hour because of (D) bad weather.",
+      "options": [
+        "A. Hanoi to Seoul",
+        "B. took nearly",
+        "C. four-hour",
+        "D. bad weather"
+      ],
+      "answer": "C. four-hour -> four hours",
+      "explanation": "Sau “took nearly” để chỉ khoảng thời gian, dùng cụm danh từ số nhiều “four hours”."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "I always keep (A) one spare (B) car keys in (C) my desk drawer in case I (D) lose my main set.",
+      "options": [
+        "A. one spare",
+        "B. car keys",
+        "C. my desk drawer in case I",
+        "D. lose my main set"
+      ],
+      "answer": "B. car keys -> car key",
+      "explanation": "Sau “one” cần danh từ số ít; trong danh từ ghép “car key”, “car” cũng dùng dạng số ít."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Before the family arrived, I put (A) six clean (B) glasses of wine on (C) the table next to (D) the plates.",
+      "options": [
+        "A. six clean",
+        "B. glasses of wine",
+        "C. the table next to",
+        "D. the plates"
+      ],
+      "answer": "B. glasses of wine -> wine glasses",
+      "explanation": "“Wine glasses” là danh từ ghép chỉ những chiếc ly dùng để uống rượu."
+    }
+  ],
+  "81": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "My ______ (children's / childrens') special day is next Sunday, so we are making dinner for them.",
+      "answer": "children's",
+      "explanation": "Danh từ số nhiều bất quy tắc “children” thêm dấu sở hữu 's để chỉ sự sở hữu."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Have you seen the plan for ______?",
+      "options": [
+        "A. tomorrow meeting",
+        "B. the meeting of tomorrow",
+        "C. tomorrow's meeting",
+        "D. tomorrows' meeting"
+      ],
+      "answer": "C. tomorrow's meeting",
+      "explanation": "Dùng sở hữu cách với “tomorrow” để diễn tả cuộc họp của ngày mai."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "After (A) a twenty minute's drive along (B) the road, we finally reached (C) the small house at (D) the end of the road.",
+      "options": [
+        "A. a twenty minute's drive",
+        "B. the road",
+        "C. the small house",
+        "D. the end of the road"
+      ],
+      "answer": "A. a twenty minute's drive -> a twenty-minute drive",
+      "explanation": "Trong tính từ ghép có số đếm và đơn vị thời gian, không dùng sở hữu cách và danh từ thời gian ở dạng số ít."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "They finally reached ______ (the mountain's top / the top of the mountain) before it got dark.",
+      "answer": "the top of the mountain",
+      "explanation": "Có thể dùng cấu trúc “the top of + danh từ” để chỉ phần trên cùng của một vật hoặc địa điểm."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "We are staying at ______ (my aunt's / my aunt) for the weekend while our home is being cleaned.",
+      "answer": "my aunt's",
+      "explanation": "“My aunt's” có thể dùng độc lập để chỉ nhà của dì/cô."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "All the ______ (children's / childrens') pictures were put on the wall at school.",
+      "answer": "children's",
+      "explanation": "Danh từ số nhiều bất quy tắc “children” thêm 's để tạo sở hữu cách."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Do you remember ______ (the story's name / the name of the story) that my friend told us?",
+      "answer": "the name of the story",
+      "explanation": "Dùng cấu trúc “the name of + danh từ” để nói tên của một câu chuyện."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "______ (Linh and Tuan's / Linh's and Tuan's) party will be held in a garden near the river.",
+      "answer": "Linh and Tuan's",
+      "explanation": "Khi hai người cùng sở hữu một thứ, chỉ thêm 's vào tên người cuối cùng."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "My ______ house is in a quiet village near the city.",
+      "options": [
+        "A. friends's",
+        "B. friend's",
+        "C. friends'",
+        "D. friends"
+      ],
+      "answer": "C. friends'",
+      "explanation": "Danh từ số nhiều kết thúc bằng -s chỉ cần thêm dấu ' để tạo sở hữu cách."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "She is going to ______ this afternoon to have her hair cut.",
+      "options": [
+        "A. the shop",
+        "B. the shop's",
+        "C. shop",
+        "D. the shops"
+      ],
+      "answer": "B. the shop's",
+      "explanation": "“The shop's” có thể dùng độc lập để chỉ cửa hàng hoặc nơi làm dịch vụ."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "We saw a small mark on ______ when we opened the box.",
+      "options": [
+        "A. the door's back",
+        "B. the back of the door",
+        "C. the door back",
+        "D. door's back"
+      ],
+      "answer": "B. the back of the door",
+      "explanation": "Với đồ vật, có thể dùng cấu trúc “the + bộ phận + of + vật”."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "I'm tired after (A) a two week's English course in (B) a big room at (C) our school (D) last month.",
+      "options": [
+        "A. a two week's English course",
+        "B. a big room at",
+        "C. our school",
+        "D. last month"
+      ],
+      "answer": "A. a two week's English course -> a two-week English course",
+      "explanation": "Trong tính từ ghép có số đếm và đơn vị thời gian, danh từ thời gian dùng dạng số ít và không có dấu sở hữu."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "The (A) door's entrance was next to (B) a large window in (C) the room near (D) the kitchen.",
+      "options": [
+        "A. door's entrance",
+        "B. a large window in",
+        "C. the room near",
+        "D. the kitchen"
+      ],
+      "answer": "A. door's entrance -> entrance of the door",
+      "explanation": "Với đồ vật, có thể dùng cấu trúc “the + danh từ + of + vật” để diễn tả sự liên hệ."
+    }
+  ],
+  "82": [
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Turn off the sound on your phone (A) if you want to (B) focus (C) yourself on (D) your work.",
+      "options": [
+        "A. if you want to",
+        "B. focus",
+        "C. yourself",
+        "D. your work"
+      ],
+      "answer": "C. yourself -> (bỏ yourself)",
+      "explanation": "Động từ “focus” không cần đại từ phản thân trong cấu trúc “focus on something”."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "Everyone, please (A) help (B) yourself to some (C) fresh fruit and (D) water on the table.",
+      "options": [
+        "A. help",
+        "B. yourself",
+        "C. fresh fruit",
+        "D. water"
+      ],
+      "answer": "B. yourself -> yourselves",
+      "explanation": "Khi nói với nhiều người, dùng đại từ phản thân “yourselves”."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "The teacher ______ (himself / him) called to say our class did well.",
+      "answer": "himself",
+      "explanation": "Dùng “himself” để nhấn mạnh chính người thầy đã gọi."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Did you all enjoy ______ (yourself / yourselves) at the music show last night?",
+      "answer": "yourselves",
+      "explanation": "Chủ ngữ “you all” chỉ nhiều người nên dùng “yourselves”."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "He locked ______ (him / himself) out of his home while taking out the rubbish.",
+      "answer": "himself",
+      "explanation": "Dùng đại từ phản thân “himself” khi chủ ngữ và tân ngữ cùng chỉ một người."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "The little bird looked at ______ in the mirror and made a sound.",
+      "options": [
+        "A. it",
+        "B. itself",
+        "C. himself",
+        "D. themselves"
+      ],
+      "answer": "B. itself",
+      "explanation": "Chủ ngữ “the little bird” được thay bằng đại từ phản thân “itself”."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "We had a great time at the party; we really enjoyed ______.",
+      "options": [
+        "A. us",
+        "B. each other",
+        "C. ourselves",
+        "D. ourself"
+      ],
+      "answer": "C. ourselves",
+      "explanation": "Chủ ngữ “we” đi với đại từ phản thân “ourselves”."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Even though they played on different teams, the two players respected ______.",
+      "options": [
+        "A. themselves",
+        "B. each other",
+        "C. themself",
+        "D. ourselves"
+      ],
+      "answer": "B. each other",
+      "explanation": "Dùng “each other” để diễn tả hành động hoặc cảm xúc có tính hai chiều."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "The children were told to ______ while the teacher went outside.",
+      "options": [
+        "A. behave",
+        "B. behave them",
+        "C. behave each other",
+        "D. behave theirselves"
+      ],
+      "answer": "A. behave",
+      "explanation": "“Behave” không cần tân ngữ hoặc đại từ phản thân trong câu này."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "She blamed ______ for missing the early bus, even though she got up on time.",
+      "options": [
+        "A. her",
+        "B. herself",
+        "C. sheself",
+        "D. himself"
+      ],
+      "answer": "B. herself",
+      "explanation": "Chủ ngữ “she” đi với đại từ phản thân “herself”."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "My grandfather (A) taught (B) him how to cook (C) by reading (D) old books.",
+      "options": [
+        "A. taught",
+        "B. him",
+        "C. how to cook",
+        "D. old books"
+      ],
+      "answer": "B. him -> himself",
+      "explanation": "Dùng “himself” khi người học và chủ ngữ “my grandfather” là cùng một người."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The two men (A) had a loud talk last week, and now they (B) aren't talking to (C) themselves at (D) all.",
+      "options": [
+        "A. had a loud talk last week",
+        "B. aren't talking to",
+        "C. themselves",
+        "D. all"
+      ],
+      "answer": "C. themselves -> each other",
+      "explanation": "Dùng “each other” khi hai người không nói chuyện với nhau."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "They built the (A) small house in the hills (B) all by (C) themself without help from (D) other people.",
+      "options": [
+        "A. small house in the hills",
+        "B. all by",
+        "C. themself",
+        "D. other people"
+      ],
+      "answer": "C. themself -> themselves",
+      "explanation": "Chủ ngữ “they” đi với đại từ phản thân “themselves”."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "The people (A) served (B) them from the table while (C) the music played (D) softly.",
+      "options": [
+        "A. served",
+        "B. them",
+        "C. the music played",
+        "D. softly"
+      ],
+      "answer": "B. them -> themselves",
+      "explanation": "Dùng “themselves” khi chủ ngữ và người tự phục vụ là cùng một nhóm người."
+    }
+  ],
+  "83": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "My grandfather still fixes ______ (his own / an own) bikes at home.",
+      "answer": "his own",
+      "explanation": "Dùng “his own” trước danh từ để nhấn mạnh đó là đồ vật của chính ông ấy."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "That jacket belongs to ______.",
+      "options": [
+        "A. a friend of my brother",
+        "B. a friend of my brother's",
+        "C. a my brother's friend",
+        "D. friend of my brothers'"
+      ],
+      "answer": "B. a friend of my brother's",
+      "explanation": "Cấu trúc “a friend of + sở hữu cách” có nghĩa là một người bạn của ai đó."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "She felt afraid at first (A) because she had never (B) lived (C) by her own in (D) another country.",
+      "options": [
+        "A. because she had never",
+        "B. lived",
+        "C. by her own",
+        "D. another country"
+      ],
+      "answer": "C. by her own -> on her own",
+      "explanation": "Cụm đúng là “on her own”, có nghĩa là một mình."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "Yesterday evening, (A) a friend of (B) us brought over (C) a bag of fresh fruit (D) from her garden.",
+      "options": [
+        "A. a friend of",
+        "B. us",
+        "C. a bag of",
+        "D. from her garden"
+      ],
+      "answer": "B. us -> ours",
+      "explanation": "Sau “a friend of” cần dùng đại từ sở hữu “ours”, không dùng đại từ tân ngữ “us”."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "She prefers going ______ (on / by) her own because she likes to do things alone.",
+      "answer": "on",
+      "explanation": "Cụm đúng là “on her own”, diễn tả việc tự mình làm điều gì đó."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Nobody helped me put this table together; I did it all by ______ (myself / my own).",
+      "answer": "myself",
+      "explanation": "Sau “by” để diễn tả tự mình làm việc gì, dùng đại từ phản thân “myself”."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "That blue car belongs to a friend of ______ (Minh / Minh's).",
+      "answer": "Minh's",
+      "explanation": "Sau “a friend of” dùng sở hữu cách để chỉ một người bạn của Minh."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "We grow ______ instead of buying them at the shop.",
+      "options": [
+        "A. our own vegetables",
+        "B. us own vegetables",
+        "C. own our vegetables",
+        "D. the own vegetables"
+      ],
+      "answer": "A. our own vegetables",
+      "explanation": "Cấu trúc “our own + danh từ” nhấn mạnh những thứ do chính chúng ta có hoặc làm ra."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "That's ______ standing outside the post office.",
+      "options": [
+        "A. a friend of Sara",
+        "B. a friend of Sara's",
+        "C. a Sara's friend",
+        "D. friend of hers Sara"
+      ],
+      "answer": "B. a friend of Sara's",
+      "explanation": "Cấu trúc “a friend of + sở hữu cách” có nghĩa là một người bạn của Sara."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "We are going to (A) stay at (B) a family member of (C) Anna house during (D) the summer holiday.",
+      "options": [
+        "A. stay at",
+        "B. a family member of",
+        "C. Anna",
+        "D. the summer holiday"
+      ],
+      "answer": "C. Anna -> Anna's",
+      "explanation": "Thêm 's vào tên riêng để tạo sở hữu cách: “Anna's house”."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "My brother didn't want any help; he (A) did all the work in the (B) living room (C) on himself in (D) two days.",
+      "options": [
+        "A. did all the work in the",
+        "B. living room",
+        "C. on himself",
+        "D. two days"
+      ],
+      "answer": "C. on himself -> by himself / on his own",
+      "explanation": "Dùng “by himself” hoặc “on his own” để diễn tả việc tự làm một mình."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "They decided to (A) make (B) them own birthday cake using (C) a recipe from (D) their mother.",
+      "options": [
+        "A. make",
+        "B. them own birthday cake",
+        "C. a recipe from",
+        "D. their mother"
+      ],
+      "answer": "B. them own birthday cake -> their own birthday cake",
+      "explanation": "Trước “own” cần tính từ sở hữu “their”, không dùng đại từ tân ngữ “them”."
+    }
+  ]
+}
+```

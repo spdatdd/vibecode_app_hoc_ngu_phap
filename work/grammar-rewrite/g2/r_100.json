@@ -1,0 +1,279 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The school party was _______ (terrible) planned, so people waited an hour for chairs.",
+  "answer": "terribly",
+  "explanation": "Dùng trạng từ terribly để bổ nghĩa cho động từ planned."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Our new friends are very _______ and invited us over for tea.",
+  "options": [
+   "A. friend",
+   "B. friendly",
+   "C. friendlily",
+   "D. friendship"
+  ],
+  "answer": "B. friendly",
+  "explanation": "Sau động từ to be cần tính từ friendly."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The man learned the new words _______.",
+  "options": [
+   "A. quick",
+   "B. very quick",
+   "C. quicker",
+   "D. very quickly"
+  ],
+  "answer": "D. very quickly",
+  "explanation": "Bổ nghĩa cho động từ cần trạng từ quickly."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "The house was _______ damaged by the strong wind.",
+  "options": [
+   "A. severe",
+   "B. severity",
+   "C. severely",
+   "D. more severe"
+  ],
+  "answer": "C. severely",
+  "explanation": "Dùng trạng từ severely để bổ nghĩa cho damaged."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Why does the machine keep making such a _______ sound?",
+  "options": [
+   "A. loudly",
+   "B. unusual",
+   "C. loudness",
+   "D. louder"
+  ],
+  "answer": "B. unusual",
+  "explanation": "Trước danh từ sound cần tính từ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The teacher (A) explained the hard (B) lesson (C) very clear (D) to the class.",
+  "options": [
+   "A. explained",
+   "B. the hard",
+   "C. very clear",
+   "D. to the class"
+  ],
+  "answer": "C. very clear -> very clearly",
+  "explanation": "Cần trạng từ clearly để bổ nghĩa cho động từ explained."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "They found (A) an absolute (B) quiet place (C) near some trees (D) by the lake.",
+  "options": [
+   "A. an absolute",
+   "B. quiet place",
+   "C. near some trees",
+   "D. by the lake"
+  ],
+  "answer": "A. an absolute -> an absolutely",
+  "explanation": "Absolutely là trạng từ bổ nghĩa cho tính từ quiet."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The teacher explained the steps _______ (clear) to the students.",
+  "answer": "clearly",
+  "explanation": "Dùng trạng từ clearly để bổ nghĩa cho explained."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The room was _______ (complete) quiet after everyone left.",
+  "answer": "completely",
+  "explanation": "Dùng completely để bổ nghĩa cho tính từ quiet."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Please hold those glass cups _______ (care) when you put them in the box.",
+  "answer": "carefully",
+  "explanation": "Bổ nghĩa cho động từ cần trạng từ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Two men were _______ (serious) hurt in the car crash near the school.",
+  "answer": "seriously",
+  "explanation": "Bổ nghĩa cho tính từ hurt cần trạng từ."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Our bus moved _______ (slow) because of the heavy rain.",
+  "answer": "slowly",
+  "explanation": "Bổ nghĩa cho động từ cần trạng từ."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "She stayed _______ (calm) during the big fire.",
+  "answer": "calm",
+  "explanation": "Sau động từ nối stayed dùng tính từ calm."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The men were _______ (extreme) happy with the warm tea.",
+  "answer": "extremely",
+  "explanation": "Bổ nghĩa cho tính từ happy cần trạng từ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The teacher spoke _______ so as not to wake anyone sleeping.",
+  "options": [
+   "A. quiet",
+   "B. quietly",
+   "C. most quiet",
+   "D. quieter"
+  ],
+  "answer": "B. quietly",
+  "explanation": "Bổ nghĩa cho động từ spoke cần trạng từ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "It was _______ dark inside the room, so we turned on the lights.",
+  "options": [
+   "A. total",
+   "B. totally",
+   "C. totals",
+   "D. more total"
+  ],
+  "answer": "B. totally",
+  "explanation": "Bổ nghĩa cho tính từ dark cần trạng từ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "The bus driver spoke to all people in a _______ way.",
+  "options": [
+   "A. friend",
+   "B. friendly",
+   "C. friendship",
+   "D. friendlily"
+  ],
+  "answer": "B. friendly",
+  "explanation": "Friendly là tính từ bổ nghĩa cho danh từ way."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The new light came on _______ when we opened the door.",
+  "options": [
+   "A. easy",
+   "B. easily",
+   "C. easier",
+   "D. easiest"
+  ],
+  "answer": "B. easily",
+  "explanation": "Bổ nghĩa cho động từ cần trạng từ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The words seemed _______ at first, but the picture made them clear.",
+  "options": [
+   "A. unusually",
+   "B. difficulty",
+   "C. difficult",
+   "D. difficultly"
+  ],
+  "answer": "C. difficult",
+  "explanation": "Sau seemed cần tính từ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The weather changed _______ just as we reached the top of the hill.",
+  "options": [
+   "A. sudden",
+   "B. suddenly",
+   "C. suddenness",
+   "D. more sudden"
+  ],
+  "answer": "B. suddenly",
+  "explanation": "Bổ nghĩa cho động từ changed cần trạng từ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The woman (A) sang the last (B) song so (C) beautiful that nobody (D) moved.",
+  "options": [
+   "A. sang the last",
+   "B. song so",
+   "C. beautiful that nobody",
+   "D. moved"
+  ],
+  "answer": "C. beautiful that nobody -> beautifully that nobody",
+  "explanation": "Bổ nghĩa cho động từ sang cần trạng từ beautifully."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "We were (A) surprising happy (B) to find an old (C) car right (D) outside the house.",
+  "options": [
+   "A. surprising happy",
+   "B. to find an old",
+   "C. car right",
+   "D. outside the house"
+  ],
+  "answer": "A. surprising happy -> surprisingly happy",
+  "explanation": "Dùng trạng từ surprisingly để bổ nghĩa cho tính từ happy."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "She answered (A) every question (B) honest and (C) got good (D) marks.",
+  "options": [
+   "A. every question",
+   "B. honest and",
+   "C. got good",
+   "D. marks"
+  ],
+  "answer": "B. honest and -> honestly and",
+  "explanation": "Cần trạng từ honestly để bổ nghĩa cho answered."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "It's (A) reasonable cheap (B) to rent a room (C) for one night (D) near the beach.",
+  "options": [
+   "A. reasonable cheap",
+   "B. to rent a room",
+   "C. for one night",
+   "D. near the beach"
+  ],
+  "answer": "A. reasonable cheap -> reasonably cheap",
+  "explanation": "Dùng trạng từ reasonably để bổ nghĩa cho tính từ cheap."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The new music player (A) works very (B) smooth on old (C) phones (D) too.",
+  "options": [
+   "A. works very",
+   "B. smooth on old",
+   "C. phones",
+   "D. too"
+  ],
+  "answer": "B. smooth on old -> smoothly on old",
+  "explanation": "Cần trạng từ smoothly để bổ nghĩa cho works."
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "He told me that he _____ his bag on the train earlier that day.",
+  "options": [
+   "A. has lost",
+   "B. loses",
+   "C. had lost",
+   "D. will lose"
+  ],
+  "answer": "C. had lost",
+  "explanation": "Trong câu tường thuật, hành động xảy ra trước lời nói thường lùi về quá khứ hoàn thành."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "She said she _____ ready to show her work in five minutes.",
+  "options": [
+   "A. would be",
+   "B. will be",
+   "C. is",
+   "D. has been"
+  ],
+  "answer": "A. would be",
+  "explanation": "Will thường được lùi thành would trong câu tường thuật."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Direct: 'I didn't see anyone near the gate.' -> The man said he _____ seen anyone near the gate.",
+  "answer": "hadn't",
+  "explanation": "Didn't see được lùi thành hadn't seen trong câu tường thuật."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Direct: 'We may change the date of the party.' -> They said they _____ change the date of the party.",
+  "answer": "might",
+  "explanation": "May thường được lùi thành might trong câu tường thuật."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Direct: 'I can't read your words.' -> My teacher said she _____ read my words.",
+  "options": [
+   "A. can't",
+   "B. couldn't",
+   "C. wouldn't",
+   "D. didn't"
+  ],
+  "answer": "B. couldn't",
+  "explanation": "Can't được lùi thành couldn't trong câu tường thuật."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The weather man said that heavy rain _____ the north of the country the following day.",
+  "options": [
+   "A. will hit",
+   "B. hits",
+   "C. would hit",
+   "D. has hit"
+  ],
+  "answer": "C. would hit",
+  "explanation": "Will được lùi thành would khi tường thuật lời nói ở quá khứ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "She told me (A) that she has lost (B) her bus ticket (C) on the way home (D).",
+  "options": [
+   "A. She told me",
+   "B. that she has lost",
+   "C. her bus ticket",
+   "D. on the way home"
+  ],
+  "answer": "B. that she has lost -> that she had lost",
+  "explanation": "Trong câu tường thuật ở quá khứ, hiện tại hoàn thành thường lùi thành quá khứ hoàn thành."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "My cousin said (A) he doesn't have (B) enough time to make (C) dinner every day (D).",
+  "options": [
+   "A. My cousin said",
+   "B. he doesn't have",
+   "C. enough time to make",
+   "D. dinner every day"
+  ],
+  "answer": "B. he doesn't have -> he didn't have",
+  "explanation": "Trong câu tường thuật ở quá khứ, hiện tại đơn thường lùi thành quá khứ đơn."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The woman said that (A) she may arrive (B) a little late (C) because there were many cars on the road (D).",
+  "options": [
+   "A. The woman said that",
+   "B. she may arrive",
+   "C. a little late",
+   "D. because there were many cars on the road"
+  ],
+  "answer": "B. she may arrive -> she might arrive",
+  "explanation": "May thường được lùi thành might trong câu tường thuật."
+ }
+]

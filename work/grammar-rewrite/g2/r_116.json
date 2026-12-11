@@ -1,0 +1,214 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Điền 'as' hoặc 'when': ___ I was a student, I worked part-time at a bookshop.",
+  "answer": "When",
+  "explanation": "'When' dùng để nói về một khoảng thời gian trong quá khứ."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Điền 'as' hoặc 'when': ___ we went higher up the hill, the air became cooler.",
+  "answer": "As",
+  "explanation": "'As' diễn tả hai sự việc thay đổi cùng lúc: càng lên cao, không khí càng mát."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Câu nào 'as' có nghĩa 'bởi vì' (reason)?",
+  "options": [
+   "A. As I opened the door, a small key fell out.",
+   "B. As it was getting dark, we went back home.",
+   "C. He smiled as he gave me the paper.",
+   "D. As the bus came, people stood up."
+  ],
+  "answer": "B. As it was getting dark, we went back home.",
+  "explanation": "'As' trong câu B có nghĩa là bởi vì, dùng để nêu lý do."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng nhất: '___ she finished her homework, she turned on the TV.'",
+  "options": [
+   "A. As",
+   "B. Just as",
+   "C. When",
+   "D. While"
+  ],
+  "answer": "C. When",
+  "explanation": "'When' diễn tả một hành động xảy ra sau khi hành động khác kết thúc."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Chọn câu tự nhiên và đúng ngữ pháp nhất:",
+  "options": [
+   "A. As I was a child, I used to play with toys.",
+   "B. When I was a child, I used to play with toys.",
+   "C. Just as I was a child, I used to play with toys.",
+   "D. As I grew up in the 1990s, I liked cartoons."
+  ],
+  "answer": "B. When I was a child, I used to play with toys.",
+  "explanation": "'When I was a child' là cấu trúc tự nhiên để nói về thời thơ ấu."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '___ the singers walked onto the stage, the people shouted happily.'",
+  "options": [
+   "A. As",
+   "B. During",
+   "C. Because of",
+   "D. For"
+  ],
+  "answer": "A. As",
+  "explanation": "'As' diễn tả hai hành động xảy ra cùng lúc."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "(A) As I was (B) twelve years old, (C) my family moved (D) to a small town.",
+  "options": [
+   "A. As",
+   "B. twelve years old",
+   "C. my family moved",
+   "D. to a small town"
+  ],
+  "answer": "A. As -> When",
+  "explanation": "'When' được dùng để nói về thời điểm một người ở độ tuổi nào đó."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "(A) As (B) the busy road, (C) we arrived at the cinema (D) ten minutes late.",
+  "options": [
+   "A. As",
+   "B. the busy road",
+   "C. we arrived at the cinema",
+   "D. ten minutes late"
+  ],
+  "answer": "A. As -> Because of",
+  "explanation": "'Because of' đứng trước cụm danh từ để chỉ nguyên nhân."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "He (A) dropped his bag (B) during (C) he was running (D) to catch the bus.",
+  "options": [
+   "A. dropped his bag",
+   "B. during",
+   "C. he was running",
+   "D. to catch the bus"
+  ],
+  "answer": "B. during -> as / while",
+  "explanation": "'During' đứng trước danh từ, còn 'while' hoặc 'as' đứng trước mệnh đề."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền 'as' hoặc 'when': _______ I opened the door, some birds flew away.",
+  "answer": "As / When",
+  "explanation": "Cả 'as' và 'when' đều có thể diễn tả hai hành động xảy ra gần như cùng lúc."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền 'as' hoặc 'when': _______ she lived in Japan, she learned how to make flower pictures.",
+  "answer": "When",
+  "explanation": "'When' dùng để nói về một khoảng thời gian trong quá khứ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền 'as' hoặc 'because of': _______ the boat was late because of bad weather, we took the bus instead.",
+  "answer": "As",
+  "explanation": "'As' đứng trước mệnh đề để nêu lý do."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền 'as' hoặc 'when': _______ the school year went on, the homework became harder.",
+  "answer": "As",
+  "explanation": "'As' diễn tả sự thay đổi diễn ra dần dần theo thời gian."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền 'as' hoặc 'when': _______ the alarm rang at 6 a.m., he got up and made coffee.",
+  "answer": "When",
+  "explanation": "'When' chỉ thời điểm một hành động xảy ra."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Điền 'as' hoặc 'while': We listened to music _______ we drove through the country.",
+  "answer": "as / while",
+  "explanation": "Cả 'as' và 'while' đều có thể diễn tả hai hành động xảy ra đồng thời."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Câu nào 'as' có nghĩa 'bởi vì' (reason)?",
+  "options": [
+   "A. As I was walking past the shop, I smelled fresh bread.",
+   "B. As the school was closed, we studied at home.",
+   "C. Just as the bus came, it started to rain.",
+   "D. As the days became shorter, we turned on the lights earlier."
+  ],
+  "answer": "B. As the school was closed, we studied at home.",
+  "explanation": "'As' trong câu B có nghĩa là bởi vì, dùng để giải thích lý do."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng nhất: '_______ he turned eighteen, he got his driving card.'",
+  "options": [
+   "A. As",
+   "B. When",
+   "C. While",
+   "D. During"
+  ],
+  "answer": "B. When",
+  "explanation": "'When' diễn tả thời điểm một sự việc xảy ra."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '_______ she got off the bus, she saw that she had left her bag upstairs.'",
+  "options": [
+   "A. Just as",
+   "B. During",
+   "C. Because",
+   "D. For"
+  ],
+  "answer": "A. Just as",
+  "explanation": "'Just as' có nghĩa là đúng lúc, diễn tả hai sự việc xảy ra gần như đồng thời."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "(A) As (B) the power cut, (C) all the shops on the street (D) closed early.",
+  "options": [
+   "A. As",
+   "B. the power cut",
+   "C. all the shops on the street",
+   "D. closed early"
+  ],
+  "answer": "A. As -> Because of",
+  "explanation": "'Because of' đứng trước cụm danh từ để chỉ nguyên nhân."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "(A) While (B) nobody had a spare key, (C) we had to wait (D) for the man who could open the door.",
+  "options": [
+   "A. While",
+   "B. nobody had a spare key",
+   "C. we had to wait",
+   "D. for the man who could open the door"
+  ],
+  "answer": "A. While -> As",
+  "explanation": "'As' có thể mang nghĩa bởi vì khi đứng trước một mệnh đề nêu lý do."
+ }
+]

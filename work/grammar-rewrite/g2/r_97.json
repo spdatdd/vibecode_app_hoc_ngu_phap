@@ -1,0 +1,246 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "The people _______ (help) after the storm were tired but safe.",
+  "answer": "helped",
+  "explanation": "Dùng quá khứ phân từ helped để rút gọn mệnh đề bị động."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Do you know the woman _______ (draw) a picture in the park?",
+  "answer": "drawing",
+  "explanation": "Dùng V-ing để rút gọn mệnh đề chủ động, chỉ người đang vẽ."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "None of the bags _______ at the party were taken home.",
+  "options": [
+   "A. finding",
+   "B. found",
+   "C. were found",
+   "D. to find"
+  ],
+  "answer": "B. found",
+  "explanation": "Found là quá khứ phân từ, mang nghĩa những chiếc túi được tìm thấy."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "There was a red bike _______ against the shop window.",
+  "options": [
+   "A. stood",
+   "B. standing",
+   "C. stands",
+   "D. was standing"
+  ],
+  "answer": "B. standing",
+  "explanation": "Dùng cụm V-ing để rút gọn mệnh đề chủ động."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "All people _______ in this room must read the rules.",
+  "options": [
+   "A. worked",
+   "B. working",
+   "C. work",
+   "D. are working"
+  ],
+  "answer": "B. working",
+  "explanation": "Working là V-ing, rút gọn mệnh đề chủ động."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "A letter (A) writing in (B) simple words (C) came to my home (D) this morning.",
+  "options": [
+   "A. writing in",
+   "B. simple words",
+   "C. came to",
+   "D. this morning"
+  ],
+  "answer": "A. writing in -> written in",
+  "explanation": "Dùng written vì lá thư được viết bằng những từ đơn giản."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The people _______ (wait) at the door were given food during the delay.",
+  "answer": "waiting",
+  "explanation": "Dùng V-ing để rút gọn mệnh đề chủ động, chỉ những người đang chờ."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "All clothes _______ (sell) in this shop are made from cotton.",
+  "answer": "sold",
+  "explanation": "Dùng quá khứ phân từ sold để rút gọn mệnh đề bị động."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "We saw a cat _______ (sleep) under the car.",
+  "answer": "sleeping",
+  "explanation": "Dùng V-ing để chỉ con mèo đang ngủ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "The old book _______ (find) in the box is from the 1700s.",
+  "answer": "found",
+  "explanation": "Dùng quá khứ phân từ found vì quyển sách được tìm thấy trong hộp."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Most of the food _______ (grow) here is sold in nearby towns.",
+  "answer": "grown",
+  "explanation": "Dùng quá khứ phân từ grown để rút gọn mệnh đề bị động."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The road _______ through the green trees leads to the sea.",
+  "options": [
+   "A. wound",
+   "B. winding",
+   "C. winds",
+   "D. to winding"
+  ],
+  "answer": "B. winding",
+  "explanation": "Winding là V-ing dùng để bổ nghĩa cho con đường."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "There was a large sign _______ from the wall.",
+  "options": [
+   "A. hung",
+   "B. hanging",
+   "C. hangs",
+   "D. to hang"
+  ],
+  "answer": "B. hanging",
+  "explanation": "Hanging là V-ing, chỉ tấm biển đang được treo."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Students _______ to join the school trip must give their names by Friday.",
+  "options": [
+   "A. wished",
+   "B. wishing",
+   "C. wish",
+   "D. are wishing"
+  ],
+  "answer": "B. wishing",
+  "explanation": "Wishing là V-ing rút gọn mệnh đề chủ động."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The pictures _______ at the party will be shown next week.",
+  "options": [
+   "A. taking",
+   "B. took",
+   "C. taken",
+   "D. were taken"
+  ],
+  "answer": "C. taken",
+  "explanation": "Taken là quá khứ phân từ, chỉ những bức ảnh được chụp."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Who is the man _______ next to the piano?",
+  "options": [
+   "A. stood",
+   "B. standing",
+   "C. stands",
+   "D. is standing"
+  ],
+  "answer": "B. standing",
+  "explanation": "Standing là V-ing, chỉ người đang đứng cạnh đàn piano."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The boxes (A) sending by (B) fast post (C) came before (D) nine o'clock.",
+  "options": [
+   "A. sending by",
+   "B. fast post",
+   "C. came before",
+   "D. nine o'clock"
+  ],
+  "answer": "A. sending by -> sent by",
+  "explanation": "Dùng sent vì những chiếc hộp được gửi đi."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "A note (A) pinning to (B) the door (C) told us about the change (D) in class time.",
+  "options": [
+   "A. pinning to",
+   "B. the door",
+   "C. told us about the change",
+   "D. in class time"
+  ],
+  "answer": "A. pinning to -> pinned to",
+  "explanation": "Dùng pinned vì tờ giấy được ghim lên cửa."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The man (A) fixing our (B) washing machine yesterday (C) left his bag (D) in the hall.",
+  "options": [
+   "A. fixing our",
+   "B. washing machine yesterday",
+   "C. left his bag",
+   "D. in the hall"
+  ],
+  "answer": "A. fixing our -> who fixed our",
+  "explanation": "Dùng who fixed để tạo mệnh đề quan hệ bổ nghĩa cho the man."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "All cars (A) parking in (B) this place (C) will be moved (D) without warning.",
+  "options": [
+   "A. parking in",
+   "B. this place",
+   "C. will be moved",
+   "D. without warning"
+  ],
+  "answer": "A. parking in -> parked in",
+  "explanation": "Dùng parked vì những chiếc xe được đỗ ở đó."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "I couldn't hear (A) the words (B) because of the children (C) laughed loudly (D) in the room.",
+  "options": [
+   "A. the words",
+   "B. because of the children",
+   "C. laughed loudly",
+   "D. in the room"
+  ],
+  "answer": "C. laughed loudly -> laughing loudly",
+  "explanation": "Sau because of dùng danh từ hoặc cụm danh từ, nên dùng the children laughing loudly."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The bowls (A) making by (B) people in this town (C) are sold only (D) in this shop.",
+  "options": [
+   "A. making by",
+   "B. people in this town",
+   "C. are sold only",
+   "D. in this shop"
+  ],
+  "answer": "A. making by -> made by",
+  "explanation": "Dùng made vì những chiếc bát được làm bởi người trong thị trấn."
+ }
+]

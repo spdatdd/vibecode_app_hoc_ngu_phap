@@ -1,0 +1,135 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My ______ (children's / childrens') special day is next Sunday, so we are making dinner for them.",
+  "answer": "children's",
+  "explanation": "Danh từ số nhiều bất quy tắc “children” thêm dấu sở hữu 's để chỉ sự sở hữu."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Have you seen the plan for ______?",
+  "options": [
+   "A. tomorrow meeting",
+   "B. the meeting of tomorrow",
+   "C. tomorrow's meeting",
+   "D. tomorrows' meeting"
+  ],
+  "answer": "C. tomorrow's meeting",
+  "explanation": "Dùng sở hữu cách với “tomorrow” để diễn tả cuộc họp của ngày mai."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "After (A) a twenty minute's drive along (B) the road, we finally reached (C) the small house at (D) the end of the road.",
+  "options": [
+   "A. a twenty minute's drive",
+   "B. the road",
+   "C. the small house",
+   "D. the end of the road"
+  ],
+  "answer": "A. a twenty minute's drive -> a twenty-minute drive",
+  "explanation": "Trong tính từ ghép có số đếm và đơn vị thời gian, không dùng sở hữu cách và danh từ thời gian ở dạng số ít."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "They finally reached ______ (the mountain's top / the top of the mountain) before it got dark.",
+  "answer": "the top of the mountain",
+  "explanation": "Có thể dùng cấu trúc “the top of + danh từ” để chỉ phần trên cùng của một vật hoặc địa điểm."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "We are staying at ______ (my aunt's / my aunt) for the weekend while our home is being cleaned.",
+  "answer": "my aunt's",
+  "explanation": "“My aunt's” có thể dùng độc lập để chỉ nhà của dì/cô."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "All the ______ (children's / childrens') pictures were put on the wall at school.",
+  "answer": "children's",
+  "explanation": "Danh từ số nhiều bất quy tắc “children” thêm 's để tạo sở hữu cách."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Do you remember ______ (the story's name / the name of the story) that my friend told us?",
+  "answer": "the name of the story",
+  "explanation": "Dùng cấu trúc “the name of + danh từ” để nói tên của một câu chuyện."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "______ (Linh and Tuan's / Linh's and Tuan's) party will be held in a garden near the river.",
+  "answer": "Linh and Tuan's",
+  "explanation": "Khi hai người cùng sở hữu một thứ, chỉ thêm 's vào tên người cuối cùng."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "My ______ house is in a quiet village near the city.",
+  "options": [
+   "A. friends's",
+   "B. friend's",
+   "C. friends'",
+   "D. friends"
+  ],
+  "answer": "C. friends'",
+  "explanation": "Danh từ số nhiều kết thúc bằng -s chỉ cần thêm dấu ' để tạo sở hữu cách."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "She is going to ______ this afternoon to have her hair cut.",
+  "options": [
+   "A. the shop",
+   "B. the shop's",
+   "C. shop",
+   "D. the shops"
+  ],
+  "answer": "B. the shop's",
+  "explanation": "“The shop's” có thể dùng độc lập để chỉ cửa hàng hoặc nơi làm dịch vụ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "We saw a small mark on ______ when we opened the box.",
+  "options": [
+   "A. the door's back",
+   "B. the back of the door",
+   "C. the door back",
+   "D. door's back"
+  ],
+  "answer": "B. the back of the door",
+  "explanation": "Với đồ vật, có thể dùng cấu trúc “the + bộ phận + of + vật”."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "I'm tired after (A) a two week's English course in (B) a big room at (C) our school (D) last month.",
+  "options": [
+   "A. a two week's English course",
+   "B. a big room at",
+   "C. our school",
+   "D. last month"
+  ],
+  "answer": "A. a two week's English course -> a two-week English course",
+  "explanation": "Trong tính từ ghép có số đếm và đơn vị thời gian, danh từ thời gian dùng dạng số ít và không có dấu sở hữu."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The (A) door's entrance was next to (B) a large window in (C) the room near (D) the kitchen.",
+  "options": [
+   "A. door's entrance",
+   "B. a large window in",
+   "C. the room near",
+   "D. the kitchen"
+  ],
+  "answer": "A. door's entrance -> entrance of the door",
+  "explanation": "Với đồ vật, có thể dùng cấu trúc “the + danh từ + of + vật” để diễn tả sự liên hệ."
+ }
+]

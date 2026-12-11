@@ -1,0 +1,220 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "They agreed _____ (not/tell) anyone about the new plan until Monday.",
+  "answer": "not to tell",
+  "explanation": "Sau agree dùng to + động từ nguyên mẫu; not đứng trước to."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "I don't know how _____ (use) this coffee machine properly.",
+  "answer": "to use",
+  "explanation": "Cấu trúc how to do something."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The delivery driver agreed _____ the heavy boxes up to the fourth floor.",
+  "options": [
+   "A. carrying",
+   "B. to carry",
+   "C. carry",
+   "D. carried"
+  ],
+  "answer": "B. to carry",
+  "explanation": "Sau agree dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "She seemed _____ asleep when her roommate came home late.",
+  "options": [
+   "A. be",
+   "B. being",
+   "C. to be",
+   "D. been"
+  ],
+  "answer": "C. to be",
+  "explanation": "Sau seem dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "The people appear _____ their way in the thick fog earlier today.",
+  "options": [
+   "A. to lose",
+   "B. to have lost",
+   "C. losing",
+   "D. having lost"
+  ],
+  "answer": "B. to have lost",
+  "explanation": "Dùng to have + V3 để nói hành động xảy ra trước thời điểm hiện tại."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "I daren't _____ him that we lost his work by mistake.",
+  "options": [
+   "A. to tell",
+   "B. telling",
+   "C. tell",
+   "D. told"
+  ],
+  "answer": "C. tell",
+  "explanation": "Sau daren't dùng động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "We planned (A) taking (B) the early morning train (C) to miss the crowds (D).",
+  "options": [
+   "A. We planned",
+   "B. taking",
+   "C. the early morning train",
+   "D. to miss the crowds"
+  ],
+  "answer": "B. taking -> to take",
+  "explanation": "Sau plan dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The firemen managed _____ (save) the cat from the tall tree.",
+  "answer": "to save",
+  "explanation": "Sau manage dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "He promised _____ (not/be) late for the school play again.",
+  "answer": "not to be",
+  "explanation": "Sau promise dùng to + động từ nguyên mẫu; not đứng trước to."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "My friends offered _____ (water) our plants while we were in Dalat.",
+  "answer": "to water",
+  "explanation": "Sau offer dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "After working hard all year, the team hopes _____ (take) a long holiday.",
+  "answer": "to take",
+  "explanation": "Sau hope dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "I haven't chosen whether _____ (accept) the job in Ho Chi Minh City.",
+  "answer": "to accept",
+  "explanation": "Sau whether có thể dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The hotel staff arranged _____ a bus for the people coming to the meeting.",
+  "options": [
+   "A. providing",
+   "B. to provide",
+   "C. provide",
+   "D. provided"
+  ],
+  "answer": "B. to provide",
+  "explanation": "Sau arrange dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "He threatened _____ the police if the loud work went on late at night.",
+  "options": [
+   "A. calling",
+   "B. call",
+   "C. to call",
+   "D. called"
+  ],
+  "answer": "C. to call",
+  "explanation": "Sau threaten dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "I hope _____ well in all my tests before the end of June.",
+  "options": [
+   "A. doing",
+   "B. to do",
+   "C. do",
+   "D. did"
+  ],
+  "answer": "B. to do",
+  "explanation": "Sau hope dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The player failed _____ a place in the final game by half a second.",
+  "options": [
+   "A. getting",
+   "B. get",
+   "C. to get",
+   "D. got"
+  ],
+  "answer": "C. to get",
+  "explanation": "Sau fail dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "We can't afford (A) eating out (B) at costly places (C) every weekend (D).",
+  "options": [
+   "A. We can't afford",
+   "B. eating out",
+   "C. at costly places",
+   "D. every weekend"
+  ],
+  "answer": "B. eating out -> to eat out",
+  "explanation": "Sau afford dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The customer agreed (A) paying for (B) the cold soup (C) and asked for (D) the bill.",
+  "options": [
+   "A. paying for",
+   "B. the cold soup",
+   "C. and asked for",
+   "D. the bill"
+  ],
+  "answer": "A. paying for -> to pay for",
+  "explanation": "Sau agree dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Do you know (A) how operating (B) this coffee machine (C) safely (D)?",
+  "options": [
+   "A. Do you know",
+   "B. how operating",
+   "C. this coffee machine",
+   "D. safely"
+  ],
+  "answer": "B. how operating -> how to operate",
+  "explanation": "Cấu trúc how to do something."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The children seemed (A) being kings (B) while playing (C) on the boat (D).",
+  "options": [
+   "A. The children seemed",
+   "B. being kings",
+   "C. while playing",
+   "D. on the boat"
+  ],
+  "answer": "B. being kings -> to be kings",
+  "explanation": "Sau seem dùng to + động từ nguyên mẫu."
+ }
+]

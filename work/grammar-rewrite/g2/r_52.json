@@ -1,0 +1,120 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Let's order a large cake to share, _____?",
+  "answer": "shall we",
+  "explanation": "Câu bắt đầu bằng Let's dùng câu hỏi đuôi shall we."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I'm still (A) on the list (B) for dinner (C) tonight, amn't I (D)?",
+  "options": [
+   "A. on the list",
+   "B. for dinner",
+   "C. tonight",
+   "D. amn't I"
+  ],
+  "answer": "D. amn't I -> aren't I",
+  "explanation": "Câu hỏi đuôi của I'm là aren't I."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Let's (A) look at the pictures (B) one more time (C) before the man comes, will we (D)?",
+  "options": [
+   "A. Let's",
+   "B. look at the pictures",
+   "C. one more time",
+   "D. will we"
+  ],
+  "answer": "D. will we -> shall we",
+  "explanation": "Câu bắt đầu bằng Let's dùng câu hỏi đuôi shall we."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Your brother works at the building company in the city, _____?",
+  "answer": "doesn't he",
+  "explanation": "Mệnh đề chính dùng hiện tại đơn với works nên câu hỏi đuôi dùng doesn't he."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Let's take the road by the sea instead of the main road, _____?",
+  "options": [
+   "A. will we",
+   "B. shall we",
+   "C. don't we",
+   "D. aren't we"
+  ],
+  "answer": "B. shall we",
+  "explanation": "Let's dùng câu hỏi đuôi shall we."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "I'm supposed to bring a cake to the family party, _____?",
+  "options": [
+   "A. am not I",
+   "B. aren't I",
+   "C. don't I",
+   "D. isn't I"
+  ],
+  "answer": "B. aren't I",
+  "explanation": "Câu hỏi đuôi của I'm là aren't I."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Everyone enjoyed the music at the coffee shop, _____?",
+  "options": [
+   "A. didn't everyone",
+   "B. didn't they",
+   "C. did they",
+   "D. wasn't it"
+  ],
+  "answer": "B. didn't they",
+  "explanation": "Everyone được thay bằng đại từ they trong câu hỏi đuôi."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "You'd rather stay in a quiet hotel than a big one, _____?",
+  "options": [
+   "A. hadn't you",
+   "B. wouldn't you",
+   "C. didn't you",
+   "D. won't you"
+  ],
+  "answer": "B. wouldn't you",
+  "explanation": "You'd rather tương đương you would rather, nên câu hỏi đuôi dùng wouldn't you."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "She's going to (A) study sea life (B) in Australia next year (C), isn't it (D)?",
+  "options": [
+   "A. She's going to",
+   "B. study sea life",
+   "C. in Australia next year",
+   "D. isn't it"
+  ],
+  "answer": "D. isn't it -> isn't she",
+  "explanation": "Chủ ngữ là she nên câu hỏi đuôi dùng isn't she."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Everything in (A) the new room (B) looks (C) clean and tidy, (D) aren't they?",
+  "options": [
+   "A. the new room",
+   "B. looks",
+   "C. clean and tidy",
+   "D. aren't they"
+  ],
+  "answer": "D. aren't they -> doesn't it",
+  "explanation": "Everything là chủ ngữ số ít, được thay bằng it; động từ looks dùng trợ động từ doesn't."
+ }
+]

@@ -1,0 +1,660 @@
+```
+{
+  "40": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "I wish I _____ (bring) an umbrella; I got very wet yesterday.",
+      "answer": "had brought",
+      "explanation": "Dùng wish + quá khứ hoàn thành để diễn tả sự tiếc nuối về việc đã xảy ra."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "If the team _____ ten minutes later, the people on the hill might have died from the cold.",
+      "options": [
+        "A. arrived",
+        "B. would arrive",
+        "C. had arrived",
+        "D. have arrived"
+      ],
+      "answer": "C. had arrived",
+      "explanation": "Câu điều kiện loại 3 dùng had + quá khứ phân từ trong mệnh đề If."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "I wish I would have (A) asked more questions (B) during the first meeting (C) last week (D).",
+      "options": [
+        "A. would have",
+        "B. asked more questions",
+        "C. during the first meeting",
+        "D. last week"
+      ],
+      "answer": "A. would have -> had",
+      "explanation": "Diễn tả tiếc nuối về quá khứ: wish + had + quá khứ phân từ."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "If you had checked the weather, you ________ (not / get) caught in the heavy rain yesterday.",
+      "answer": "wouldn't have got",
+      "explanation": "Câu điều kiện loại 3 dùng would have + quá khứ phân từ ở mệnh đề chính."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "If he had taken the earlier train this morning, he ________ (be) in the meeting room right now.",
+      "answer": "would be",
+      "explanation": "Đây là câu điều kiện hỗn hợp: điều kiện quá khứ, kết quả ở hiện tại."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "The firefighters arrived quickly; otherwise, the whole building ________ (burn) down.",
+      "answer": "would have burned",
+      "explanation": "Would have + quá khứ phân từ diễn tả kết quả có thể đã xảy ra trong quá khứ."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "If I ________ (know) you did not like nuts, I would have made a different cake.",
+      "answer": "had known",
+      "explanation": "Mệnh đề If trong câu điều kiện loại 3 dùng had + quá khứ phân từ."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "If I hadn't stayed up playing games until 3 a.m., I ________ so tired right now.",
+      "options": [
+        "A. wouldn't have been",
+        "B. wouldn't be",
+        "C. won't be",
+        "D. hadn't been"
+      ],
+      "answer": "B. wouldn't be",
+      "explanation": "Kết quả ở hiện tại của một điều kiện không có thật trong quá khứ dùng would + động từ nguyên mẫu."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "If the doctor ________ five minutes later, the hurt man might not have lived.",
+      "options": [
+        "A. arrived",
+        "B. had arrived",
+        "C. would arrive",
+        "D. arrives"
+      ],
+      "answer": "B. had arrived",
+      "explanation": "Câu điều kiện loại 3 dùng had + quá khứ phân từ sau If."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "If she (A) didn't forget (B) her umbrella yesterday, she (C) wouldn't have got (D) wet.",
+      "options": [
+        "A. didn't forget",
+        "B. her umbrella",
+        "C. wouldn't have got",
+        "D. wet"
+      ],
+      "answer": "A. didn't forget -> hadn't forgotten",
+      "explanation": "Điều kiện trái với quá khứ dùng If + had + quá khứ phân từ."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "If they (A) had bought (B) a new heater five years ago, they (C) would have saved (D) a lot on bills today.",
+      "options": [
+        "A. had bought",
+        "B. a new heater",
+        "C. would have saved",
+        "D. today"
+      ],
+      "answer": "C. would have saved -> would save",
+      "explanation": "Điều kiện ở quá khứ nhưng kết quả ở hiện tại dùng would + động từ nguyên mẫu."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "He wishes (A) he didn't sell (B) his old guitar (C) two years ago (D).",
+      "options": [
+        "A. wishes",
+        "B. didn't sell",
+        "C. his old guitar",
+        "D. two years ago"
+      ],
+      "answer": "B. didn't sell -> hadn't sold",
+      "explanation": "Wish diễn tả sự tiếc nuối về quá khứ dùng had + quá khứ phân từ."
+    }
+  ],
+  "41": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "I wish the man next door _____ (stop) playing music late at night.",
+      "answer": "would stop",
+      "explanation": "Wish + would diễn tả mong muốn ai đó thay đổi một hành động gây khó chịu."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "I wish you _____ tapping your pen on the desk; I cannot study.",
+      "options": [
+        "A. didn't keep",
+        "B. wouldn't keep",
+        "C. don't keep",
+        "D. hadn't kept"
+      ],
+      "answer": "B. wouldn't keep",
+      "explanation": "Wish + would diễn tả mong muốn một hành động đang gây phiền dừng lại."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "I _____ you all the best in your exams!",
+      "options": [
+        "A. hope",
+        "B. wish",
+        "C. want",
+        "D. expect"
+      ],
+      "answer": "B. wish",
+      "explanation": "Wish someone something là cấu trúc dùng để chúc ai điều gì."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "I wish (A) I would know (B) how to make (C) simple bread like you do (D).",
+      "options": [
+        "A. I wish",
+        "B. I would know",
+        "C. how to make",
+        "D. like you do"
+      ],
+      "answer": "B. I would know -> I knew",
+      "explanation": "Wish nói về điều trái với hiện tại dùng động từ ở quá khứ đơn."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "I ________ (wish / hope) the rain stops before our school party starts.",
+      "answer": "hope",
+      "explanation": "Hope dùng để nói về điều có thể xảy ra trong tương lai."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "It has been raining for four days; I wish the sun ________ (come) out!",
+      "answer": "would come",
+      "explanation": "Wish + would diễn tả mong muốn thời tiết hoặc tình hình thay đổi."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "She wishes she ________ (not / have) to work every other Saturday at the shop.",
+      "answer": "didn't have",
+      "explanation": "Wish nói về điều không có thật ở hiện tại dùng quá khứ đơn."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "I wish the people upstairs ________ dragging chairs across the floor late at night.",
+      "options": [
+        "A. stop",
+        "B. would stop",
+        "C. will stop",
+        "D. stopped to"
+      ],
+      "answer": "B. would stop",
+      "explanation": "Wish + would diễn tả mong muốn người khác dừng hành động gây khó chịu."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "He wishes he ________ fixed the roof before the big storm came.",
+      "options": [
+        "A. has",
+        "B. had",
+        "C. would",
+        "D. could"
+      ],
+      "answer": "B. had",
+      "explanation": "Wish nói về sự tiếc nuối trong quá khứ dùng had + quá khứ phân từ."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "I wish my parents ________ let me have a dog, but pets are not allowed in our building.",
+      "options": [
+        "A. will",
+        "B. would",
+        "C. shall",
+        "D. can"
+      ],
+      "answer": "B. would",
+      "explanation": "Wish + would diễn tả mong muốn người khác thay đổi quyết định."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "I wish (A) I would be (B) taller so I could play (C) on the school basketball team (D).",
+      "options": [
+        "A. I wish",
+        "B. I would be",
+        "C. so I could play",
+        "D. school basketball team"
+      ],
+      "answer": "B. I would be -> I were",
+      "explanation": "Wish diễn tả điều trái với hiện tại dùng were với mọi chủ ngữ trong văn phong chuẩn."
+    }
+  ],
+  "42": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "How often _____ the office floors _____ (clean)?",
+      "answer": "are ... cleaned",
+      "explanation": "Câu bị động hiện tại đơn có dạng am/is/are + quá khứ phân từ."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "This famous picture _____ by an Italian man many years ago.",
+      "options": [
+        "A. made",
+        "B. was made",
+        "C. is made",
+        "D. were made"
+      ],
+      "answer": "B. was made",
+      "explanation": "Sự việc xảy ra trong quá khứ và chủ ngữ nhận hành động nên dùng was + quá khứ phân từ."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Cheese _____ from milk.",
+      "options": [
+        "A. makes",
+        "B. made",
+        "C. is made",
+        "D. was made"
+      ],
+      "answer": "C. is made",
+      "explanation": "Sự thật chung dùng hiện tại đơn bị động: is + quá khứ phân từ."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "The parcel was delivered _____ a man early this afternoon.",
+      "options": [
+        "A. with",
+        "B. from",
+        "C. by",
+        "D. to"
+      ],
+      "answer": "C. by",
+      "explanation": "By đứng trước người thực hiện hành động trong câu bị động."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "The new school (A) was build (B) in less than (C) eight months (D).",
+      "options": [
+        "A. The new school",
+        "B. was build",
+        "C. in less than",
+        "D. eight months"
+      ],
+      "answer": "B. was build -> was built",
+      "explanation": "Câu bị động quá khứ dùng was/were + quá khứ phân từ."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "How much (A) money were spent (B) on the new library (C) last year (D)?",
+      "options": [
+        "A. How much",
+        "B. were spent",
+        "C. on the new library",
+        "D. last year"
+      ],
+      "answer": "B. were spent -> was spent",
+      "explanation": "Money là danh từ không đếm được nên dùng was trong câu bị động."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "The old stone bridge ________ (build) more than three hundred years ago.",
+      "answer": "was built",
+      "explanation": "Câu bị động quá khứ đơn dùng was/were + quá khứ phân từ."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "How often ________ (the lights / check) by the people who work for the town?",
+      "answer": "are the lights checked",
+      "explanation": "Câu hỏi bị động hiện tại đơn có dạng Am/Is/Are + chủ ngữ + quá khứ phân từ."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Three laptops ________ (steal) from the computer room last weekend.",
+      "answer": "were stolen",
+      "explanation": "Chủ ngữ số nhiều và hành động xảy ra trong quá khứ nên dùng were + quá khứ phân từ."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "All bags ________ (check) before people enter the office.",
+      "answer": "are checked",
+      "explanation": "Thói quen thường xuyên dùng hiện tại đơn bị động: are + quá khứ phân từ."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "These pots ________ entirely by hand in a small village near Hanoi.",
+      "options": [
+        "A. makes",
+        "B. are made",
+        "C. was make",
+        "D. is made"
+      ],
+      "answer": "B. are made",
+      "explanation": "Chủ ngữ số nhiều và hành động ở hiện tại nên dùng are + quá khứ phân từ."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "The concert hall ________ by a famous Japanese man in 2012.",
+      "options": [
+        "A. built",
+        "B. was built",
+        "C. is built",
+        "D. were built"
+      ],
+      "answer": "B. was built",
+      "explanation": "Hành động xảy ra trong quá khứ, chủ ngữ số ít nên dùng was + quá khứ phân từ."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "How much water ________ in this factory every month?",
+      "options": [
+        "A. is used",
+        "B. are used",
+        "C. uses",
+        "D. was using"
+      ],
+      "answer": "A. is used",
+      "explanation": "Water là danh từ không đếm được nên dùng is + quá khứ phân từ."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Nobody ________ in the fire yesterday, though several machines were broken.",
+      "options": [
+        "A. hurt",
+        "B. was hurt",
+        "C. were hurt",
+        "D. is hurt"
+      ],
+      "answer": "B. was hurt",
+      "explanation": "Nobody được xem là chủ ngữ số ít; câu bị động quá khứ dùng was + quá khứ phân từ."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The kitchen window (A) broke (B) by a ball (C) yesterday afternoon (D).",
+      "options": [
+        "A. The kitchen window",
+        "B. broke",
+        "C. by a ball",
+        "D. yesterday afternoon"
+      ],
+      "answer": "B. broke -> was broken",
+      "explanation": "Cửa sổ nhận hành động nên cần câu bị động quá khứ: was + quá khứ phân từ."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Every afternoon, fresh cakes (A) are bake (B) and put (C) in the front window (D).",
+      "options": [
+        "A. fresh cakes",
+        "B. are bake",
+        "C. and put",
+        "D. in the front window"
+      ],
+      "answer": "B. are bake -> are baked",
+      "explanation": "Câu bị động hiện tại đơn dùng are + quá khứ phân từ."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "This room (A) isn't use (B) very often, so we keep (C) some chairs in here (D).",
+      "options": [
+        "A. This room",
+        "B. isn't use",
+        "C. so we keep",
+        "D. some chairs in here"
+      ],
+      "answer": "B. isn't use -> isn't used",
+      "explanation": "Sau isn't trong câu bị động cần dùng quá khứ phân từ."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "The lost bag (A) was found (B) on the bus (C) with a man walking past (D).",
+      "options": [
+        "A. The lost bag",
+        "B. was found",
+        "C. on the bus",
+        "D. with a man walking past"
+      ],
+      "answer": "D. with a man walking past -> by a man walking past",
+      "explanation": "By dùng để chỉ người thực hiện hành động trong câu bị động."
+    }
+  ],
+  "43": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Don't enter the kitchen yet; the floor _____ (clean) right now.",
+      "answer": "is being cleaned",
+      "explanation": "Hiện tại tiếp diễn bị động có dạng am/is/are + being + quá khứ phân từ."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "My passport _____ (renew) recently, so I can use it for ten more years.",
+      "answer": "has been renewed",
+      "explanation": "Hiện tại hoàn thành bị động có dạng has/have + been + quá khứ phân từ."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "A new train station _____ near our area at the moment.",
+      "options": [
+        "A. is building",
+        "B. is being built",
+        "C. has built",
+        "D. was being built"
+      ],
+      "answer": "B. is being built",
+      "explanation": "Hành động đang diễn ra và chủ ngữ nhận hành động nên dùng hiện tại tiếp diễn bị động."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Nobody likes _____ waiting in a cold room for an hour.",
+      "options": [
+        "A. to keep",
+        "B. keeping",
+        "C. to be kept",
+        "D. been kept"
+      ],
+      "answer": "C. to be kept",
+      "explanation": "Sau like có thể dùng to be + quá khứ phân từ để diễn tả việc bị giữ ở đâu đó."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "The yearly report (A) has already be (B) checked by (C) the money team (D).",
+      "options": [
+        "A. The yearly report",
+        "B. has already be",
+        "C. checked by",
+        "D. the money team"
+      ],
+      "answer": "B. has already be -> has already been",
+      "explanation": "Hiện tại hoàn thành bị động cần has/have + been + quá khứ phân từ."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "When I called (A) the car shop, my car (B) was still repairing (C) by the man who fixes it (D).",
+      "options": [
+        "A. When I called",
+        "B. my car",
+        "C. was still repairing",
+        "D. by the man who fixes it"
+      ],
+      "answer": "C. was still repairing -> was still being repaired",
+      "explanation": "Quá khứ tiếp diễn bị động có dạng was/were + being + quá khứ phân từ."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Please use the back door; the main room ________ (clean) at the moment.",
+      "answer": "is being cleaned",
+      "explanation": "At the moment diễn tả hành động đang diễn ra, dùng hiện tại tiếp diễn bị động."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "All the papers ________ (already / print) and placed on the desks.",
+      "answer": "have already been printed",
+      "explanation": "Hiện tại hoàn thành bị động dùng have been + quá khứ phân từ với chủ ngữ số nhiều."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "These glass things must ________ (wrap) in paper before shipping.",
+      "answer": "be wrapped",
+      "explanation": "Sau động từ khuyết thiếu must, câu bị động dùng be + quá khứ phân từ."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "When I walked past the work site yesterday, a big machine ________ (build).",
+      "answer": "was being built",
+      "explanation": "Quá khứ tiếp diễn bị động dùng was/were + being + quá khứ phân từ."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "By the time the firefighters arrived, the fire ________ (already / put out) by people nearby.",
+      "answer": "had already been put out",
+      "explanation": "Quá khứ hoàn thành bị động dùng had been + quá khứ phân từ."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "The software update needs ________ (install) before you turn the server on again.",
+      "answer": "to be installed",
+      "explanation": "Sau need, cấu trúc bị động là to be + quá khứ phân từ."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "A new bridge ________ across the busy road right now.",
+      "options": [
+        "A. is building",
+        "B. is being built",
+        "C. has been built",
+        "D. was built"
+      ],
+      "answer": "B. is being built",
+      "explanation": "Right now diễn tả hành động đang diễn ra, dùng hiện tại tiếp diễn bị động."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Have the winners of the school contest ________ yet?",
+      "options": [
+        "A. named",
+        "B. been named",
+        "C. being named",
+        "D. be named"
+      ],
+      "answer": "B. been named",
+      "explanation": "Hiện tại hoàn thành bị động trong câu hỏi có dạng Have + chủ ngữ + been + quá khứ phân từ."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "This note is not ________ outside the office.",
+      "options": [
+        "A. to share",
+        "B. to be shared",
+        "C. sharing",
+        "D. been shared"
+      ],
+      "answer": "B. to be shared",
+      "explanation": "Cấu trúc to be + quá khứ phân từ diễn tả việc không được phép chia sẻ."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The money report (A) has already be (B) checked by (C) the manager (D).",
+      "options": [
+        "A. The money report",
+        "B. has already be",
+        "C. checked by",
+        "D. the manager"
+      ],
+      "answer": "B. has already be -> has already been",
+      "explanation": "Hiện tại hoàn thành bị động cần been sau has/have."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Don't use that wall; (A) it is (B) still painting (C) by the workers (D).",
+      "options": [
+        "A. Don't use that wall",
+        "B. it is",
+        "C. still painting",
+        "D. by the workers"
+      ],
+      "answer": "C. still painting -> still being painted",
+      "explanation": "Hành động đang diễn ra với chủ ngữ nhận hành động cần dùng hiện tại tiếp diễn bị động."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The final choice (A) will make (B) at tomorrow's meeting (C) by the head teacher (D).",
+      "options": [
+        "A. The final choice",
+        "B. will make",
+        "C. at tomorrow's meeting",
+        "D. by the head teacher"
+      ],
+      "answer": "B. will make -> will be made",
+      "explanation": "Tương lai đơn bị động có dạng will be + quá khứ phân từ."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "When we arrived at (A) the car wash, our van (B) was still washing (C) by the worker (D).",
+      "options": [
+        "A. arrived at",
+        "B. our van",
+        "C. was still washing",
+        "D. by the worker"
+      ],
+      "answer": "C. was still washing -> was still being washed",
+      "explanation": "Quá khứ tiếp diễn bị động dùng was/were + being + quá khứ phân từ."
+    }
+  ]
+}
+```

@@ -1,0 +1,141 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I ________ (apply) for a scholarship next year, so I've started writing my essays.",
+  "answer": "am going to apply",
+  "explanation": "Dùng be going to để diễn tả dự định đã có từ trước."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "My legs feel so weak after that long walk. I think I ________.",
+  "options": [
+   "A. am going to fall down",
+   "B. fall down",
+   "C. was going to fall down",
+   "D. fell down"
+  ],
+  "answer": "A. am going to fall down",
+  "explanation": "Dùng be going to để dự đoán một việc sắp xảy ra dựa trên tình trạng hiện tại."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "The sky (A) has turned completely dark and the wind (B) is very strong; it (C) is rain (D) any minute now.",
+  "options": [
+   "A. has turned",
+   "B. is very strong",
+   "C. is rain",
+   "D. any minute now"
+  ],
+  "answer": "C. is rain -> is going to rain",
+  "explanation": "Dùng is going to rain để dự đoán trời sắp mưa dựa trên dấu hiệu hiện tại."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Watch out! That pile of plates near the table ______ (fall) off!",
+  "answer": "is going to fall",
+  "explanation": "Dùng is going to để dự đoán việc sắp xảy ra dựa trên dấu hiệu nhìn thấy."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "My cousin has saved enough money and ______ (open) an online book shop next month.",
+  "answer": "is going to open",
+  "explanation": "Dùng be going to để diễn tả kế hoạch đã được chuẩn bị."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "We ______ (plant) fruit trees in the garden last Sunday, but it rained all day.",
+  "answer": "were going to plant",
+  "explanation": "Dùng was/were going to để diễn tả dự định trong quá khứ nhưng không thực hiện được."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "What ______ you ______ (do) with all those glass jars you washed this morning?",
+  "answer": "are / going to do",
+  "explanation": "Câu hỏi về dự định dùng cấu trúc am/is/are + going to + động từ nguyên mẫu."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "\"Why are you putting on your work gloves?\" — \"I ______ the plants near the gate.\"",
+  "options": [
+   "A. clean",
+   "B. am going to clean",
+   "C. was going to clean",
+   "D. cleaned"
+  ],
+  "answer": "B. am going to clean",
+  "explanation": "Dùng be going to để diễn tả kế hoạch đã có trước khi nói."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "The cyclist is riding too fast on that wet road. He ______!",
+  "options": [
+   "A. is going to fall",
+   "B. was going to fall",
+   "C. falls",
+   "D. has fallen"
+  ],
+  "answer": "A. is going to fall",
+  "explanation": "Dùng is going to để dự đoán một việc sắp xảy ra dựa trên dấu hiệu hiện tại."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Look at the water under the sink! It (A) is going to flooding (B) the whole kitchen floor (C) if we don't turn off (D) the water.",
+  "options": [
+   "A. is going to flooding",
+   "B. the whole kitchen floor",
+   "C. if we don't turn off",
+   "D. the water"
+  ],
+  "answer": "A. is going to flooding -> is going to flood",
+  "explanation": "Sau going to phải dùng động từ nguyên mẫu, không thêm -ing."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Minh (A) is going (B) make his bedroom (C) pale green during the (D) next holiday.",
+  "options": [
+   "A. is going",
+   "B. make his bedroom",
+   "C. pale green during the",
+   "D. next holiday"
+  ],
+  "answer": "A. is going -> is going to",
+  "explanation": "Cấu trúc be going to + động từ nguyên mẫu cần có từ to."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I (A) am going to (B) studied art (C) after I leave (D) high school this summer.",
+  "options": [
+   "A. am going to",
+   "B. studied art",
+   "C. after I leave",
+   "D. high school this summer"
+  ],
+  "answer": "B. studied art -> study art",
+  "explanation": "Sau going to phải dùng động từ nguyên mẫu."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "They (A) were going to (B) booked a small house near the river, (C) but all the rooms (D) were already full.",
+  "options": [
+   "A. were going to",
+   "B. booked a small house near the river",
+   "C. but all the rooms",
+   "D. were already full"
+  ],
+  "answer": "B. booked a small house near the river -> book a small house near the river",
+  "explanation": "Sau were going to phải dùng động từ nguyên mẫu."
+ }
+]

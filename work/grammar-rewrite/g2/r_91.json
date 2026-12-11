@@ -1,0 +1,194 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The twins were _______ given a desk of their own so they could study quietly.",
+  "answer": "each",
+  "explanation": "Each có thể đứng sau chủ ngữ số nhiều để nhấn mạnh từng người."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "We checked five phones in the shop, and _______ one of them had a different set of keys.",
+  "answer": "every",
+  "explanation": "Every đứng trước danh từ số ít one để chỉ từng cái trong một nhóm."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "_______ in the room must wear glasses to protect their eyes.",
+  "options": [
+   "A. Every one",
+   "B. Each of",
+   "C. Everyone",
+   "D. Every"
+  ],
+  "answer": "C. Everyone",
+  "explanation": "Everyone đứng một mình để chỉ tất cả mọi người; không dùng Every trực tiếp một mình."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "_______ the students got a small gift from their teacher yesterday.",
+  "options": [
+   "A. Every of",
+   "B. Each",
+   "C. Each of",
+   "D. Every one"
+  ],
+  "answer": "C. Each of",
+  "explanation": "Each of đứng trước the + danh từ số nhiều."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "She bought (A) three story books last week (B) and read (C) everyone of them (D) over the weekend.",
+  "options": [
+   "A. three story books",
+   "B. and read",
+   "C. everyone of them",
+   "D. over the weekend"
+  ],
+  "answer": "C. everyone of them -> every one of them",
+  "explanation": "Every one of them chỉ từng vật trong một nhóm. Everyone dùng để chỉ người."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "There is a light in _______ corner of the garden.",
+  "answer": "each",
+  "explanation": "Each đứng trước danh từ số ít corner để chỉ từng góc."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The teacher spoke to _______ student before the class ended.",
+  "answer": "each",
+  "explanation": "Each đứng trước danh từ số ít student để chỉ từng học sinh."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "The people next door water their plants _______ morning at six o'clock.",
+  "answer": "every",
+  "explanation": "Every đứng trước danh từ số ít morning để diễn tả việc xảy ra mỗi ngày."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "_______ of the twelve lessons ends with a short test.",
+  "answer": "Each",
+  "explanation": "Each of đứng trước the + danh từ số nhiều và nhấn mạnh từng phần tử."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The bus leaves from the station _______ fifteen minutes.",
+  "answer": "every",
+  "explanation": "Every fifteen minutes diễn tả hành động xảy ra sau mỗi mười lăm phút."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "_______ in the room stood up when the teacher came in.",
+  "options": [
+   "A. Every",
+   "B. Each of",
+   "C. Everyone",
+   "D. Every one"
+  ],
+  "answer": "C. Everyone",
+  "explanation": "Everyone là đại từ chỉ tất cả mọi người, có thể đứng một mình làm chủ ngữ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "These cups cost eight euros _______ at the shop.",
+  "options": [
+   "A. every",
+   "B. each",
+   "C. everyone",
+   "D. all"
+  ],
+  "answer": "B. each",
+  "explanation": "Each đứng sau danh từ số nhiều để chỉ giá của từng chiếc."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The two students _______ received a new book from their teacher.",
+  "options": [
+   "A. every",
+   "B. everyone",
+   "C. each",
+   "D. every one"
+  ],
+  "answer": "C. each",
+  "explanation": "Each đứng sau chủ ngữ số nhiều để chỉ từng người."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Almost _______ in our school has a school bag.",
+  "options": [
+   "A. every",
+   "B. each",
+   "C. everyone",
+   "D. every one"
+  ],
+  "answer": "C. everyone",
+  "explanation": "Everyone đứng một mình sau almost để chỉ gần như tất cả mọi người."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Every of (A) the children (B) got (C) a small gift (D) at the party.",
+  "options": [
+   "A. Every of",
+   "B. got",
+   "C. a small gift",
+   "D. at the party"
+  ],
+  "answer": "A. Every of -> Every one of / Each of",
+  "explanation": "Không dùng Every of. Dùng Every one of hoặc Each of trước the + danh từ số nhiều."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The man (A) checked his bag (B) carefully and held (C) a ball in (D) every hand.",
+  "options": [
+   "A. checked his bag",
+   "B. carefully and held",
+   "C. a ball in",
+   "D. every hand"
+  ],
+  "answer": "D. every hand -> each hand",
+  "explanation": "Có hai tay nên dùng each hand."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "We baked (A) two dozen (B) small cakes and (C) ate everyone of them (D) after dinner.",
+  "options": [
+   "A. two dozen",
+   "B. small cakes",
+   "C. ate everyone of them",
+   "D. after dinner"
+  ],
+  "answer": "C. ate everyone of them -> ate every one of them",
+  "explanation": "Every one of them dùng để chỉ từng chiếc bánh. Everyone chỉ người."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The hotel workers (A) cleaned (B) the rooms (C) each days (D) before lunch.",
+  "options": [
+   "A. cleaned",
+   "B. the rooms",
+   "C. each days",
+   "D. before lunch"
+  ],
+  "answer": "C. each days -> every day",
+  "explanation": "Every day đi với danh từ số ít day để chỉ mỗi ngày. Each cũng phải đi với danh từ số ít."
+ }
+]

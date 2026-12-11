@@ -1,0 +1,213 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Điền 'by' hoặc 'until': I'm going to stay at the office ___ 6:30 to work.",
+  "answer": "until",
+  "explanation": "'Until' diễn tả hành động tiếp tục đến một thời điểm trong tương lai."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'They began fixing the road in March, and it won't be ready ___ October.'",
+  "options": [
+   "A. by",
+   "B. until",
+   "C. by the time",
+   "D. for"
+  ],
+  "answer": "B. until",
+  "explanation": "'Until' diễn tả hành động kéo dài đến tháng 10."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Please (A) send me (B) the new price list (C) until (D) tomorrow morning.",
+  "options": [
+   "A. send me",
+   "B. the new price list",
+   "C. until",
+   "D. tomorrow morning"
+  ],
+  "answer": "C. until -> by",
+  "explanation": "'By' chỉ hạn chót cần hoàn thành trước hoặc vào một thời điểm."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "He (A) kept working (B) on his homework (C) by (D) 12 o'clock at night.",
+  "options": [
+   "A. kept working",
+   "B. on his homework",
+   "C. by",
+   "D. 12 o'clock at night"
+  ],
+  "answer": "C. by -> until",
+  "explanation": "'Until' diễn tả hành động tiếp tục kéo dài đến một thời điểm."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền 'by' hoặc 'until': The street market stays open _______ 12 o'clock at night on weekends.",
+  "answer": "until / till",
+  "explanation": "'Until' hoặc 'till' diễn tả thời gian hoạt động kéo dài đến một thời điểm."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: By the time we reached the top of the hill, the sky _______ (already / become) clear.",
+  "answer": "had already become",
+  "explanation": "Dùng quá khứ hoàn thành cho hành động xảy ra trước một hành động khác trong quá khứ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: By the time our friends _______ (arrive), we will have cleaned the whole garden.",
+  "answer": "arrive",
+  "explanation": "Sau 'By the time' nói về tương lai, dùng hiện tại đơn trong mệnh đề thời gian."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền 'by' hoặc 'until': Let's wait near the door _______ the rain stops.",
+  "answer": "until / till",
+  "explanation": "'Until' diễn tả việc chờ đợi tiếp tục cho đến khi trời tạnh mưa."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền 'by' hoặc 'until': Can you clean the room _______ Saturday afternoon?",
+  "answer": "by",
+  "explanation": "'By' chỉ thời hạn cuối cùng để hoàn thành một việc."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'We need to leave the place _______ 10 a.m. tomorrow.'",
+  "options": [
+   "A. until",
+   "B. by",
+   "C. till",
+   "D. during"
+  ],
+  "answer": "B. by",
+  "explanation": "'By' chỉ thời hạn phải rời đi trước hoặc đúng 10 giờ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Please stay in your seats _______ the light is turned off.'",
+  "options": [
+   "A. by",
+   "B. until",
+   "C. by the time",
+   "D. during"
+  ],
+  "answer": "B. until",
+  "explanation": "'Until' diễn tả việc ở yên tại chỗ cho đến khi đèn tắt."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. By the time the doctor arrived, the sick man had already been helped by a person nearby.",
+   "B. By the time the doctor arrived, the people already went home.",
+   "C. By the time the doctor will arrive, the sick man will feel better.",
+   "D. Until the doctor arrived, the sick man had already arrived."
+  ],
+  "answer": "A. By the time the doctor arrived, the sick man had already been helped by a person nearby.",
+  "explanation": "Câu A đúng vì dùng quá khứ hoàn thành bị động cho hành động xảy ra trước khi bác sĩ đến."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'I won't be able to answer calls _______ 4 p.m. because I'm in a class.'",
+  "options": [
+   "A. by",
+   "B. until",
+   "C. by the time",
+   "D. for"
+  ],
+  "answer": "B. until",
+  "explanation": "'Until' diễn tả việc không thể trả lời điện thoại kéo dài đến 4 giờ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '_______ I leave school next June, I will have worked here for two years.'",
+  "options": [
+   "A. Until",
+   "B. By the time",
+   "C. During",
+   "D. Till"
+  ],
+  "answer": "B. By the time",
+  "explanation": "'By the time' có nghĩa là vào lúc một sự việc xảy ra."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "You must (A) get a new school card (B) until (C) the last day of this month (D) to keep using it.",
+  "options": [
+   "A. get a new school card",
+   "B. until",
+   "C. the last day of this month",
+   "D. to keep using it"
+  ],
+  "answer": "B. until -> by",
+  "explanation": "'By' được dùng để chỉ hạn chót cần làm xong một việc."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "By the time (A) the bus (B) will arrive, (C) most people will have (D) got their bags.",
+  "options": [
+   "A. the bus",
+   "B. will arrive",
+   "C. most people will have",
+   "D. got their bags"
+  ],
+  "answer": "B. will arrive -> arrives",
+  "explanation": "Sau 'By the time' trong mệnh đề thời gian nói về tương lai, dùng hiện tại đơn."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "By the time (A) we got (B) to the cinema, (C) the first show (D) already started.",
+  "options": [
+   "A. we got",
+   "B. to the cinema",
+   "C. the first show",
+   "D. already started"
+  ],
+  "answer": "D. already started -> had already started",
+  "explanation": "Dùng quá khứ hoàn thành vì buổi chiếu bắt đầu trước khi chúng tôi đến."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Please (A) don't leave (B) the room (C) by (D) your friend comes back.",
+  "options": [
+   "A. don't leave",
+   "B. the room",
+   "C. by",
+   "D. your friend comes back"
+  ],
+  "answer": "C. by -> until",
+  "explanation": "'Until' diễn tả việc không rời đi cho đến khi bạn quay lại."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "They (A) started building (B) the new school in May, (C) and it won't open (D) by November.",
+  "options": [
+   "A. started building",
+   "B. the new school in May",
+   "C. and it won't open",
+   "D. by November"
+  ],
+  "answer": "D. by November -> until November",
+  "explanation": "'Until' diễn tả việc trường chưa mở cửa và kéo dài đến tháng 11."
+ }
+]

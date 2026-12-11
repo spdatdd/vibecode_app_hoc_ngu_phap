@@ -1,0 +1,10 @@
+Bạn là giáo viên tiếng Anh. Viết lại các câu bài tập ngữ pháp dưới đây (sách Grammar 2) để học sinh chỉ gặp từ vựng đơn giản. Mỗi câu có trường "bad" = các từ KHÔNG được dùng.
+
+Quy tắc:
+1. Bỏ hết các từ trong "bad" và mọi dạng biến đổi của chúng; thay bằng từ thông dụng trình độ A2, sửa ít nhất có thể. Không thêm từ hiếm, chuyên ngành hay tên riêng mới.
+2. Giữ nguyên "id", "type" và điểm ngữ pháp đang kiểm tra. Nếu từ cấm chính là từ đang được kiểm tra thì đổi sang từ khác theo cùng quy tắc ngữ pháp (vd contain -> have, understand -> know).
+3. multiple_choice: "answer" phải giống y hệt một phần tử trong "options".
+4. find_error: câu PHẢI còn đúng một lỗi sai cần tìm; giữ 4 nhãn (A) (B) (C) (D); option "A. xxx" phải đúng là phần chữ đứng ngay sau nhãn (A) trong câu (tương tự B, C, D), mỗi option là một cụm từ thật; "answer" dạng "B. sai -> đúng".
+5. fill_in_blank: giữ chỗ trống "______" và gợi ý trong ngoặc; nhiều chỗ trống thì đáp án cách nhau bằng " / ".
+6. Thêm trường "explanation": giải thích bằng tiếng Việt, ngắn gọn, khớp với câu mới. Bỏ trường "bad".
+7. Chỉ trả lời bằng khối code json, không viết gì thêm.

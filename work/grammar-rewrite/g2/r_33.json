@@ -1,0 +1,181 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The man fixed the Wi-Fi box an hour ago, so the internet ________ (work) well now.",
+  "answer": "should be working / should work",
+  "explanation": "Should be working diễn tả điều được mong đợi đang diễn ra; should work cũng có thể diễn tả sự mong đợi."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "You ________ to check the date on the milk before buying it.",
+  "options": [
+   "A. should",
+   "B. ought",
+   "C. must",
+   "D. had better"
+  ],
+  "answer": "B. ought",
+  "explanation": "Ought to + động từ nguyên mẫu dùng để đưa ra lời khuyên."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "You (A) ought say sorry (B) to the man next door (C) for parking your car near (D) his house.",
+  "options": [
+   "A. ought say sorry",
+   "B. to the man next door",
+   "C. for parking your car near",
+   "D. his house"
+  ],
+  "answer": "A. ought say sorry -> ought to say sorry",
+  "explanation": "Ought phải đi với to trước động từ nguyên mẫu."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "I (A) should have (B) bring a spare power bank, (C) because my phone stopped working (D) during the walk.",
+  "options": [
+   "A. should have",
+   "B. bring",
+   "C. because my phone stopped working",
+   "D. during the walk"
+  ],
+  "answer": "B. bring -> brought",
+  "explanation": "Should have + quá khứ phân từ dùng để nói về điều đáng lẽ nên làm trong quá khứ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Do you think (A) we (B) should to invite (C) Uncle Minh to the (D) family party?",
+  "options": [
+   "A. Do you think",
+   "B. should to invite",
+   "C. Uncle Minh",
+   "D. family party"
+  ],
+  "answer": "B. should to invite -> should invite",
+  "explanation": "Sau should dùng động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The driver picked up the box at 8 a.m., so it ________ (should / arrive) at your office by 12 o'clock.",
+  "answer": "should arrive",
+  "explanation": "Should + động từ nguyên mẫu diễn tả điều được mong đợi sẽ xảy ra."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "You ________ (ought / say sorry) to your friend for not sending the pictures.",
+  "answer": "ought to say sorry",
+  "explanation": "Ought to + động từ nguyên mẫu dùng để đưa ra lời khuyên."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Nam ________ (not / should / spend) all his money on video games last weekend.",
+  "answer": "shouldn't have spent",
+  "explanation": "Shouldn't have + quá khứ phân từ diễn tả điều không nên làm trong quá khứ."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Look at the dark clouds—I think you ________ (should / take) an umbrella just in case.",
+  "answer": "should take",
+  "explanation": "Should + động từ nguyên mẫu dùng để đưa ra lời khuyên."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Why is Mai still in the library? She ________ (should / write) her essay an hour ago.",
+  "answer": "should have written",
+  "explanation": "Should have + quá khứ phân từ diễn tả việc đáng lẽ nên hoàn thành trước đó."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "He ________ (should / wear) a helmet at the building site right now, not a cap.",
+  "answer": "should be wearing",
+  "explanation": "Should be + V-ing diễn tả điều được mong đợi đang diễn ra."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "We ________ the directions more carefully before putting the table together; now it's the wrong way up.",
+  "options": [
+   "A. should read",
+   "B. should have read",
+   "C. ought to read",
+   "D. shouldn't have read"
+  ],
+  "answer": "B. should have read",
+  "explanation": "Should have + quá khứ phân từ diễn tả việc đáng lẽ nên làm trong quá khứ."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Do you think I ________ take the training course in Da Nang or stay in Hanoi?",
+  "options": [
+   "A. ought",
+   "B. should",
+   "C. should to",
+   "D. oughted"
+  ],
+  "answer": "B. should",
+  "explanation": "Should + động từ nguyên mẫu dùng để hỏi ý kiến hoặc xin lời khuyên."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "They ________ told us that the road was not open; we were stuck in traffic for two hours.",
+  "options": [
+   "A. should have",
+   "B. shouldn't have",
+   "C. ought have",
+   "D. mustn't have"
+  ],
+  "answer": "A. should have",
+  "explanation": "Should have + quá khứ phân từ diễn tả điều đáng lẽ nên làm."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Children ________ to spend some time playing outside every afternoon instead of watching TV.",
+  "options": [
+   "A. should",
+   "B. ought",
+   "C. must",
+   "D. had better"
+  ],
+  "answer": "B. ought",
+  "explanation": "Ought to + động từ nguyên mẫu dùng để đưa ra lời khuyên."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "We (A) ought not (B) leave dirty dishes (C) in the kitchen sink (D) all night.",
+  "options": [
+   "A. ought not",
+   "B. leave",
+   "C. in the kitchen sink",
+   "D. all night"
+  ],
+  "answer": "A. ought not -> ought not to",
+  "explanation": "Ought not to + động từ nguyên mẫu dùng để khuyên ai không nên làm gì."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "That's not right—the bus (A) should has come (B) to stop four (C) five minutes ago (D).",
+  "options": [
+   "A. should has come",
+   "B. to stop four",
+   "C. five minutes",
+   "D. ago"
+  ],
+  "answer": "A. should has come -> should have come",
+  "explanation": "Sau should have phải dùng quá khứ phân từ; không dùng has."
+ }
+]

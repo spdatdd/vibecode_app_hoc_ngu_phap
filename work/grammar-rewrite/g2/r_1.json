@@ -1,0 +1,180 @@
+[
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I ______ a very interesting TV show about old bridges these days.",
+  "options": [
+   "A. am watching",
+   "B. watch",
+   "C. watched",
+   "D. watching"
+  ],
+  "answer": "A. am watching",
+  "explanation": "Dùng hiện tại tiếp diễn để diễn tả hành động đang diễn ra trong khoảng thời gian hiện tại."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Why ______ you ______ your warm coat inside? It's quite warm in here.",
+  "options": [
+   "A. do / wear",
+   "B. are / wearing",
+   "C. is / wearing",
+   "D. were / wearing"
+  ],
+  "answer": "B. are / wearing",
+  "explanation": "Dùng hiện tại tiếp diễn để hỏi về hành động đang diễn ra lúc nói."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Lan (A) is study (B) art (C) at a local school (D) while working part-time at a shop.",
+  "options": [
+   "A. is study",
+   "B. art",
+   "C. at a local school",
+   "D. while working part-time at a shop"
+  ],
+  "answer": "A. is study -> is studying",
+  "explanation": "Thì hiện tại tiếp diễn có cấu trúc am/is/are + V-ing. Vì vậy, is study phải sửa thành is studying."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Listen! Someone ______ (hit) the door.",
+  "answer": "is hitting",
+  "explanation": "Listen! cho biết hành động đang xảy ra lúc nói, nên dùng hiện tại tiếp diễn."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The number of people in this town ______ (grow) faster than expected this year.",
+  "answer": "is growing",
+  "explanation": "Dùng hiện tại tiếp diễn để diễn tả sự thay đổi đang diễn ra trong năm nay."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Turn down the radio, please. I ______ (try) to learn this grammar lesson.",
+  "answer": "am trying",
+  "explanation": "Dùng hiện tại tiếp diễn cho hành động đang diễn ra tại thời điểm nói."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "More people ______ (buy) bikes these days.",
+  "answer": "are buying",
+  "explanation": "Dùng hiện tại tiếp diễn để diễn tả xu hướng đang thay đổi trong hiện tại."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Where is Hoa? — She ______ (water) the flowers in the garden.",
+  "answer": "is watering",
+  "explanation": "Dùng hiện tại tiếp diễn để diễn tả hành động đang xảy ra."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Don't go into the next room yet; the man ______ the floor right now.",
+  "options": [
+   "A. cleans",
+   "B. cleaned",
+   "C. is cleaning",
+   "D. has cleaned"
+  ],
+  "answer": "C. is cleaning",
+  "explanation": "Right now là dấu hiệu của hiện tại tiếp diễn."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "My sister ______ French at a school this year.",
+  "options": [
+   "A. is learning",
+   "B. learns",
+   "C. learned",
+   "D. learning"
+  ],
+  "answer": "A. is learning",
+  "explanation": "Dùng hiện tại tiếp diễn cho hoạt động học tập đang diễn ra trong giai đoạn hiện tại."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "We ______ any new orders today because our computer system is not working.",
+  "options": [
+   "A. aren't taking",
+   "B. don't take",
+   "C. isn't taking",
+   "D. didn't take"
+  ],
+  "answer": "A. aren't taking",
+  "explanation": "Dùng hiện tại tiếp diễn ở dạng phủ định để diễn tả việc tạm thời không nhận đơn hôm nay."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Please (A) keep your voice down because (B) the students (C) take a test (D) in the next room.",
+  "options": [
+   "A. keep",
+   "B. the students",
+   "C. take",
+   "D. in the next room"
+  ],
+  "answer": "C. take -> are taking",
+  "explanation": "Hành động làm bài kiểm tra đang diễn ra ngay lúc nói, nên dùng hiện tại tiếp diễn: are + V-ing."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I (A) am write (B) a short message to (C) say thank you to (D) my host family.",
+  "options": [
+   "A. am write",
+   "B. a short message",
+   "C. say thank you",
+   "D. my host family"
+  ],
+  "answer": "A. am write -> am writing",
+  "explanation": "Cấu trúc hiện tại tiếp diễn là am/is/are + động từ thêm -ing."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Look at that man! He (A) throws the ball (B) high into the air (C) while everyone (D) is watching.",
+  "options": [
+   "A. throws",
+   "B. high into",
+   "C. while",
+   "D. is watching"
+  ],
+  "answer": "A. throws -> is throwing",
+  "explanation": "Look at là dấu hiệu cho thấy hành động đang xảy ra, vì vậy cần dùng hiện tại tiếp diễn."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The people next door (A) is painting (B) their kitchen (C) at the moment, so there's (D) a lot of noise.",
+  "options": [
+   "A. is painting",
+   "B. their kitchen",
+   "C. at the moment",
+   "D. a lot of"
+  ],
+  "answer": "A. is painting -> are painting",
+  "explanation": "The people là chủ ngữ số nhiều nên phải dùng are painting."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Are you (A) enjoy (B) the English class (C) at the school (D) this week?",
+  "options": [
+   "A. enjoy",
+   "B. the English",
+   "C. at the school",
+   "D. this week"
+  ],
+  "answer": "A. enjoy -> enjoying",
+  "explanation": "Sau are trong câu hỏi hiện tại tiếp diễn, động từ chính phải thêm -ing."
+ }
+]

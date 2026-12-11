@@ -1,0 +1,128 @@
+[
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Our bike club ______ three long rides so far this year.",
+  "options": [
+   "A. organised",
+   "B. has organised",
+   "C. organises",
+   "D. was organising"
+  ],
+  "answer": "B. has organised",
+  "explanation": "So far this year chỉ khoảng thời gian kéo dài đến hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I (A) have visited the (B) big market in Can Tho (C) with my classmates (D) last summer.",
+  "options": [
+   "A. have visited",
+   "B. the big market",
+   "C. with my classmates",
+   "D. last summer"
+  ],
+  "answer": "A. have visited -> visited",
+  "explanation": "Last summer là thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "It's 9 p.m. now. I ______ (not / drink) any coffee this morning, so I felt tired later.",
+  "answer": "didn't drink",
+  "explanation": "This morning đã kết thúc tại thời điểm nói nên dùng quá khứ đơn."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Our school ______ (organise) two days to clean the town so far this term.",
+  "answer": "has organised",
+  "explanation": "So far this term chỉ khoảng thời gian kéo dài đến hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "When I was in primary school, I ______ (walk) to class with my friends every day.",
+  "answer": "walked",
+  "explanation": "When I was in primary school chỉ thời gian trong quá khứ nên dùng quá khứ đơn."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "What time ______ the delivery man ______ (deliver) the box this afternoon? (It is now 8 p.m.)",
+  "answer": "did / deliver",
+  "explanation": "This afternoon đã kết thúc tại thời điểm nói nên dùng did + động từ nguyên mẫu."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Tuan ______ (work) at a travel shop from 2018 to 2021 before starting his own café.",
+  "answer": "worked",
+  "explanation": "From 2018 to 2021 là khoảng thời gian đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "______ did you do your piano practice last night?",
+  "options": [
+   "A. How long",
+   "B. What time",
+   "C. How many",
+   "D. Since when"
+  ],
+  "answer": "B. What time",
+  "explanation": "What time hỏi thời điểm một hành động xảy ra."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "We (A) have visited (B) the flower show in Hoi An (C) two years ago (D) with our cousins.",
+  "options": [
+   "A. have visited",
+   "B. the flower show",
+   "C. two years ago",
+   "D. with our cousins"
+  ],
+  "answer": "A. have visited -> visited",
+  "explanation": "Two years ago là mốc thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "She (A) has studied (B) art in Seoul (C) for three years (D) before returning home in 2020.",
+  "options": [
+   "A. has studied",
+   "B. art in Seoul",
+   "C. for three years",
+   "D. before returning home in 2020"
+  ],
+  "answer": "A. has studied -> studied",
+  "explanation": "Before returning home in 2020 cho biết việc học đã kết thúc trong quá khứ nên dùng quá khứ đơn."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "My brother (A) has broken (B) his arm (C) when he fell off his bike (D) last month.",
+  "options": [
+   "A. has broken",
+   "B. his arm",
+   "C. when he fell off his bike",
+   "D. last month"
+  ],
+  "answer": "A. has broken -> broke",
+  "explanation": "Last month là thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "In 2019, our town (A) has opened (B) two new parks (C) by the river (D) for local people.",
+  "options": [
+   "A. has opened",
+   "B. two new parks",
+   "C. by the river",
+   "D. for local people"
+  ],
+  "answer": "A. has opened -> opened",
+  "explanation": "In 2019 là mốc thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+ }
+]

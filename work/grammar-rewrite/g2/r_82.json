@@ -1,0 +1,166 @@
+[
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Turn off the sound on your phone (A) if you want to (B) relax (C) yourself (D) after work.",
+  "options": [
+   "A. if you want to",
+   "B. relax",
+   "C. yourself",
+   "D. after work"
+  ],
+  "answer": "C. yourself -> (bỏ yourself)",
+  "explanation": "Relax không cần đại từ phản thân; bỏ yourself."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Everyone, please (A) help (B) yourself to some (C) fresh fruit and (D) water on the table.",
+  "options": [
+   "A. help",
+   "B. yourself",
+   "C. fresh fruit",
+   "D. water"
+  ],
+  "answer": "B. yourself -> yourselves",
+  "explanation": "Khi nói với nhiều người, dùng đại từ phản thân “yourselves”."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "The teacher ______ (himself / him) called to say our class did well.",
+  "answer": "himself",
+  "explanation": "Dùng “himself” để nhấn mạnh chính người thầy đã gọi."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Did you all enjoy ______ (yourself / yourselves) at the music show last night?",
+  "answer": "yourselves",
+  "explanation": "Chủ ngữ “you all” chỉ nhiều người nên dùng “yourselves”."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "He locked ______ (him / himself) out of his home while taking out the rubbish.",
+  "answer": "himself",
+  "explanation": "Dùng đại từ phản thân “himself” khi chủ ngữ và tân ngữ cùng chỉ một người."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The little bird looked at ______ in the mirror and made a sound.",
+  "options": [
+   "A. it",
+   "B. itself",
+   "C. himself",
+   "D. themselves"
+  ],
+  "answer": "B. itself",
+  "explanation": "Chủ ngữ “the little bird” được thay bằng đại từ phản thân “itself”."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "We had a great time at the party; we really enjoyed ______.",
+  "options": [
+   "A. us",
+   "B. each other",
+   "C. ourselves",
+   "D. our"
+  ],
+  "answer": "C. ourselves",
+  "explanation": "Chủ ngữ we và tân ngữ cùng chỉ một người nên dùng ourselves."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Even though they played on different teams, the two players respected ______.",
+  "options": [
+   "A. themselves",
+   "B. each other",
+   "C. them",
+   "D. ourselves"
+  ],
+  "answer": "B. each other",
+  "explanation": "Hai người tôn trọng lẫn nhau nên dùng each other."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The children were told to ______ while the teacher went outside.",
+  "options": [
+   "A. behave themselves",
+   "B. behave them",
+   "C. behave each other",
+   "D. behave their"
+  ],
+  "answer": "A. behave themselves",
+  "explanation": "Behave themselves nghĩa là cư xử tốt."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "She blamed ______ for missing the early bus, even though she got up on time.",
+  "options": [
+   "A. her",
+   "B. herself",
+   "C. hers",
+   "D. himself"
+  ],
+  "answer": "B. herself",
+  "explanation": "Chủ ngữ she và tân ngữ cùng một người nên dùng herself."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "My grandfather (A) taught (B) him how to cook (C) by reading (D) old books.",
+  "options": [
+   "A. taught",
+   "B. him",
+   "C. how to cook",
+   "D. old books"
+  ],
+  "answer": "B. him -> himself",
+  "explanation": "Dùng “himself” khi người học và chủ ngữ “my grandfather” là cùng một người."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The two men (A) had a loud talk last week, and now they (B) aren't talking to (C) themselves at (D) all.",
+  "options": [
+   "A. had a loud talk last week",
+   "B. aren't talking to",
+   "C. themselves",
+   "D. all"
+  ],
+  "answer": "C. themselves -> each other",
+  "explanation": "Dùng “each other” khi hai người không nói chuyện với nhau."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "They built the (A) small house in the hills (B) all by (C) themself without help from (D) other people.",
+  "options": [
+   "A. small house in the hills",
+   "B. all by",
+   "C. themself",
+   "D. other people"
+  ],
+  "answer": "C. themself -> themselves",
+  "explanation": "Chủ ngữ “they” đi với đại từ phản thân “themselves”."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The people (A) served (B) them from the table while (C) the music played (D) softly.",
+  "options": [
+   "A. served",
+   "B. them",
+   "C. the music played",
+   "D. softly"
+  ],
+  "answer": "B. them -> themselves",
+  "explanation": "Dùng “themselves” khi chủ ngữ và người tự phục vụ là cùng một nhóm người."
+ }
+]

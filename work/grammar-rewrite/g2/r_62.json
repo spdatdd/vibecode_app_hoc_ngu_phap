@@ -1,0 +1,279 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My aunt insisted ______ (preposition) paying for everyone's lunch at the small restaurant.",
+  "answer": "on",
+  "explanation": "Insist on + V-ing: nhất quyết làm việc gì."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The heavy fog stopped the helicopter ______ (preposition) landing on the hill.",
+  "answer": "from",
+  "explanation": "Stop someone from + V-ing: ngăn ai làm việc gì."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The woman at the front desk ______ the people for leaving the room a little late.",
+  "options": [
+   "A. thanked",
+   "B. said sorry to",
+   "C. blamed",
+   "D. said it was OK"
+  ],
+  "answer": "D. said it was OK",
+  "explanation": "Forgive someone for doing something có nghĩa là tha thứ cho ai vì việc gì; trong câu này, đáp án diễn đạt ý tha thứ."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Daniel's friends thanked him ______ the winning goal in the last minute.",
+  "options": [
+   "A. for score",
+   "B. for scoring",
+   "C. about scoring",
+   "D. to score"
+  ],
+  "answer": "B. for scoring",
+  "explanation": "Thank someone for + V-ing: cảm ơn ai vì việc gì."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "We are thinking ______ to a quieter part of town next spring.",
+  "options": [
+   "A. to move",
+   "B. of move",
+   "C. about moving",
+   "D. on moving"
+  ],
+  "answer": "C. about moving",
+  "explanation": "Think about + V-ing: cân nhắc hoặc nghĩ đến việc gì."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "The man (A) thought the night worker (B) for stealing (C) the missing key (D) from the desk.",
+  "options": [
+   "A. The man",
+   "B. thought the night worker",
+   "C. for stealing",
+   "D. from the desk"
+  ],
+  "answer": "C. for stealing -> of stealing",
+  "explanation": "Suspect someone of + V-ing: nghi ngờ ai làm việc gì."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "After months of practice, (A) our school music group (B) finally succeeded (C) to win the local (D) music contest.",
+  "options": [
+   "A. After months of practice",
+   "B. our school music group",
+   "C. to win",
+   "D. music contest"
+  ],
+  "answer": "C. to win -> in winning",
+  "explanation": "Succeed in + V-ing: thành công trong việc gì."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The firefighters succeeded ______ (preposition) helping all the people leave the building.",
+  "answer": "in",
+  "explanation": "Succeed in + V-ing: thành công trong việc gì."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Lan said sorry ______ (preposition) her boss for sending the report an hour late.",
+  "answer": "to",
+  "explanation": "Apologize to someone: xin lỗi ai."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "The police officer blamed the young man for ______ (write) on the bus with a pen.",
+  "answer": "writing",
+  "explanation": "Blame someone for + V-ing: đổ lỗi cho ai vì việc gì."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "A sudden power cut stopped us from ______ (watch) the live tennis game.",
+  "answer": "watching",
+  "explanation": "Stop someone from + V-ing: ngăn ai làm việc gì."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "I've always dreamed ______ (preposition) opening a small bookshop by the river.",
+  "answer": "of",
+  "explanation": "Dream of + V-ing: mơ ước làm việc gì."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The customer thanked the man for ______ (fix) his computer before the big talk.",
+  "answer": "fixing",
+  "explanation": "Thank someone for + V-ing: cảm ơn ai vì việc gì."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "After thinking about the high price, we voted ______ opening a second small shop in the city.",
+  "options": [
+   "A. against",
+   "B. on",
+   "C. for",
+   "D. to"
+  ],
+  "answer": "A. against",
+  "explanation": "Vote against + V-ing: bỏ phiếu không làm việc gì."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "My parents don't really like my younger brother ______ video games late at night.",
+  "options": [
+   "A. play",
+   "B. to play",
+   "C. playing",
+   "D. played"
+  ],
+  "answer": "C. playing",
+  "explanation": "Like someone + V-ing: thích ai làm việc gì; cấu trúc này dùng V-ing."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "The coach thanked all the players ______ staying strong throughout the autumn games.",
+  "options": [
+   "A. for staying",
+   "B. on staying",
+   "C. to stay",
+   "D. of staying"
+  ],
+  "answer": "A. for staying",
+  "explanation": "Thank someone for + V-ing: cảm ơn ai vì việc gì."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The woman at the front desk said sorry for ______ our room request to the kitchen team earlier.",
+  "options": [
+   "A. not to send",
+   "B. didn't send",
+   "C. not sending",
+   "D. sending not"
+  ],
+  "answer": "C. not sending",
+  "explanation": "Apologize for + V-ing; dạng phủ định là not + V-ing."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Do you feel like ______ for a walk along the beach before dinner?",
+  "options": [
+   "A. go",
+   "B. to go",
+   "C. going",
+   "D. gone"
+  ],
+  "answer": "C. going",
+  "explanation": "Feel like + V-ing: muốn làm việc gì."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Nothing could stop the people from ______ the cave once the water went down.",
+  "options": [
+   "A. from entering",
+   "B. to enter",
+   "C. of entering",
+   "D. in entering"
+  ],
+  "answer": "A. from entering",
+  "explanation": "Prevent someone from + V-ing: ngăn ai làm việc gì."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "The company (A) blamed its old (B) worker for (C) changing the money (D) records.",
+  "options": [
+   "A. The company",
+   "B. blamed its old",
+   "C. worker for",
+   "D. changing the money records"
+  ],
+  "answer": "C. worker for -> worker of",
+  "explanation": "Accuse someone of + V-ing: buộc tội ai làm việc gì."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I'm really (A) looking forward (B) to visit (C) the market on the river (D) in Can Tho next month.",
+  "options": [
+   "A. I'm really",
+   "B. looking forward",
+   "C. to visit",
+   "D. the market on the river"
+  ],
+  "answer": "C. to visit -> to visiting",
+  "explanation": "Look forward to + V-ing: mong chờ làm việc gì."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "You should (A) say sorry your friend (B) for letting (C) your dog eat (D) her flowers.",
+  "options": [
+   "A. say sorry your friend",
+   "B. for letting",
+   "C. your dog eat",
+   "D. her flowers"
+  ],
+  "answer": "A. say sorry your friend -> say sorry to your friend",
+  "explanation": "Say sorry to someone: xin lỗi ai."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "After three tries, (A) the young man (B) finally succeeded (C) to build a water machine (D) for the garden.",
+  "options": [
+   "A. the young man",
+   "B. finally succeeded",
+   "C. to build a water machine",
+   "D. for the garden"
+  ],
+  "answer": "C. to build a water machine -> in building a water machine",
+  "explanation": "Succeed in + V-ing: thành công trong việc gì."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The heavy rain (A) stopped the people (B) to reach (C) their place to stay (D) before dark.",
+  "options": [
+   "A. The heavy rain",
+   "B. stopped the people",
+   "C. to reach",
+   "D. their place to stay"
+  ],
+  "answer": "C. to reach -> from reaching",
+  "explanation": "Stop someone from + V-ing: ngăn ai làm việc gì."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "She said it was OK (A) for her brother (B) of losing (C) the old camera she had lent (D) him.",
+  "options": [
+   "A. She said it was OK",
+   "B. for her brother",
+   "C. of losing",
+   "D. him"
+  ],
+  "answer": "C. of losing -> for losing",
+  "explanation": "Forgive someone for + V-ing: tha thứ cho ai vì việc gì."
+ }
+]

@@ -1,0 +1,179 @@
+[
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Many people are fed up ___ waiting for the bus every day.",
+  "options": [
+   "A. of",
+   "B. about",
+   "C. with",
+   "D. at"
+  ],
+  "answer": "C. with",
+  "explanation": "Dùng be fed up with để diễn tả sự chán ngán."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "The children were amazed ___ how quickly the shop became full of people in the morning.",
+  "options": [
+   "A. at",
+   "B. with",
+   "C. for",
+   "D. of"
+  ],
+  "answer": "A. at",
+  "explanation": "Dùng amazed at để diễn tả sự ngạc nhiên về điều gì."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "She is (A) getting very (B) tired with (C) walking two hours (D) every morning.",
+  "options": [
+   "A. getting very",
+   "B. tired with",
+   "C. walking two hours",
+   "D. every morning"
+  ],
+  "answer": "B. tired with -> tired of",
+  "explanation": "Dùng tired of + danh từ hoặc V-ing để diễn tả sự chán ngán."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "It was (A) very kind (B) to your friend (C) to help us (D) when we were away.",
+  "options": [
+   "A. very kind",
+   "B. to your friend",
+   "C. to help us",
+   "D. when we were away"
+  ],
+  "answer": "B. to your friend -> of your friend",
+  "explanation": "Dùng It is kind of someone to do something để khen hành động của ai."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: Are you nervous ___ speaking English in front of the class tomorrow?",
+  "answer": "about",
+  "explanation": "Dùng nervous about + danh từ hoặc V-ing."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: The new student is always polite ___ everyone in the class.",
+  "answer": "to",
+  "explanation": "Dùng polite to để nói về cách cư xử lịch sự với ai."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: Everyone in the room was surprised ___ how quickly the child finished the game.",
+  "answer": "at",
+  "explanation": "Dùng surprised at để diễn tả sự ngạc nhiên về điều gì."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'I'm getting bored ___ eating the same food every day.'",
+  "options": [
+   "A. of",
+   "B. with",
+   "C. about",
+   "D. to"
+  ],
+  "answer": "B. with",
+  "explanation": "Dùng bored with để diễn tả cảm giác chán một việc hoặc điều gì."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The teachers were very impressed ___ the young child's English.'",
+  "options": [
+   "A. about",
+   "B. for",
+   "C. by",
+   "D. to"
+  ],
+  "answer": "C. by",
+  "explanation": "Dùng impressed by để diễn tả sự ấn tượng trước ai hoặc điều gì."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Why was your father so angry ___ the broken window?'",
+  "options": [
+   "A. with",
+   "B. about",
+   "C. to",
+   "D. of"
+  ],
+  "answer": "B. about",
+  "explanation": "Dùng angry about để nói về điều khiến ai tức giận."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'She feels sorry ___ the small dogs left outside in the rain.'",
+  "options": [
+   "A. about",
+   "B. with",
+   "C. for",
+   "D. to"
+  ],
+  "answer": "C. for",
+  "explanation": "Dùng feel sorry for để diễn tả sự thương cảm với ai."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The people are very happy ___ the new park near their homes.'",
+  "options": [
+   "A. with",
+   "B. to",
+   "C. of",
+   "D. for"
+  ],
+  "answer": "A. with",
+  "explanation": "Dùng happy with để diễn tả sự hài lòng với điều gì."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "It was (A) rather rude (B) to your friend (C) to speak while she was talking (D) to the teacher.",
+  "options": [
+   "A. rather rude",
+   "B. to your friend",
+   "C. to speak",
+   "D. to the teacher"
+  ],
+  "answer": "B. to your friend -> of your friend",
+  "explanation": "Dùng It is rude of someone to do something để đánh giá hành động của ai."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "We were (A) shocked (B) with (C) the news (D) about the school.",
+  "options": [
+   "A. We were",
+   "B. shocked",
+   "C. with",
+   "D. the news"
+  ],
+  "answer": "C. with -> at",
+  "explanation": "Dùng shocked at để diễn tả sự bàng hoàng trước một sự việc."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "My brother (A) is always (B) very worried (C) with (D) his next English test.",
+  "options": [
+   "A. is always",
+   "B. very worried",
+   "C. with",
+   "D. his next English test"
+  ],
+  "answer": "C. with -> about",
+  "explanation": "Dùng worried about để diễn tả sự lo lắng về điều gì."
+ }
+]

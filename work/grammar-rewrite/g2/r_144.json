@@ -1,0 +1,247 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "He is saving ______ to buy a good used motorbike for his daily travel.",
+  "answer": "up",
+  "explanation": "Save up nghĩa là tiết kiệm tiền dần dần để mua thứ gì đó."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I always mix ______ the two twin brothers because they wear the same glasses.",
+  "answer": "up",
+  "explanation": "Mix up nghĩa là nhầm lẫn người hoặc vật này với người hoặc vật khác."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "She tore ______ the letter and threw the pieces into the bin.",
+  "answer": "up",
+  "explanation": "Tear up nghĩa là xé một thứ thành nhiều mảnh."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Let's buy some flowers to ___ Grandma ___ while she gets better in hospital.",
+  "options": [
+   "A. clean ... up",
+   "B. make ... happy",
+   "C. do ... up",
+   "D. break ... up"
+  ],
+  "answer": "B. make ... happy",
+  "explanation": "Make someone happy nghĩa là làm ai đó vui; dùng cụm này thay cho cheer someone up."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "After five years together, the couple chose to ___ and live apart.",
+  "options": [
+   "A. hold up",
+   "B. tear up",
+   "C. break up",
+   "D. put up"
+  ],
+  "answer": "C. break up",
+  "explanation": "Break up nghĩa là chia tay trong một mối quan hệ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I don't want (A) to put up (B) in this bad behaviour (C) from the new (D) team leader.",
+  "options": [
+   "A. to put up",
+   "B. in this bad behaviour",
+   "C. from the new",
+   "D. team leader"
+  ],
+  "answer": "B. in this bad behaviour -> with this bad behaviour",
+  "explanation": "Put up with nghĩa là chịu đựng, đi với giới từ with."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "If you don't (A) do in your shoes (B) before running, (C) you are going to fall (D) on the road.",
+  "options": [
+   "A. do in your shoes",
+   "B. before running",
+   "C. you are going to fall",
+   "D. on the road"
+  ],
+  "answer": "A. do in your shoes -> do up your shoes",
+  "explanation": "Do up nghĩa là buộc hoặc cài chặt giày."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Nobody (A) in the sales team (B) could come up for (C) a good name (D) for the summer sale.",
+  "options": [
+   "A. in the sales team",
+   "B. could come up for",
+   "C. a good name",
+   "D. for the summer sale"
+  ],
+  "answer": "B. could come up for -> could come up with",
+  "explanation": "Come up with nghĩa là nghĩ ra một ý tưởng hoặc tên gọi."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "I don't know how you put ______ with the traffic noise outside your bedroom window.",
+  "answer": "up",
+  "explanation": "Put up with nghĩa là chịu đựng điều gì khó chịu."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "We were held ______ in a very bad traffic jam for forty minutes.",
+  "answer": "up",
+  "explanation": "Hold up nghĩa là làm chậm trễ hoặc khiến ai phải chờ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "They bought an old house in the country and spent a year doing it ______.",
+  "answer": "up",
+  "explanation": "Do up nghĩa là sửa sang hoặc trang trí lại nhà cửa."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "It was very cold this morning, so I zipped ______ my coat up to my chin.",
+  "answer": "up",
+  "explanation": "Zip up nghĩa là kéo khóa áo lên."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Nobody wanted to bring ______ the difficult topic of money during lunch.",
+  "answer": "up",
+  "explanation": "Bring up nghĩa là đề cập hoặc bắt đầu nói về một chủ đề."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The sky was dark early in the morning, but it cleared ______ before the party in the garden.",
+  "answer": "up",
+  "explanation": "Clear up nghĩa là trời quang đãng hơn, hết mây hoặc mưa."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Our team needs to ___ a new way to put glass bottles in boxes.",
+  "options": [
+   "A. come up with",
+   "B. put up with",
+   "C. catch up with",
+   "D. make up with"
+  ],
+  "answer": "A. come up with",
+  "explanation": "Come up with nghĩa là nghĩ ra một cách hoặc ý tưởng mới."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "The workers ___ the old factory building with strong tools early in the morning.",
+  "options": [
+   "A. tore up",
+   "B. blew up",
+   "C. mixed up",
+   "D. made up"
+  ],
+  "answer": "B. blew up",
+  "explanation": "Blow up nghĩa là làm nổ hoặc phá hủy bằng một vụ nổ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "She was sad after failing her driving test, so we took her out for ice cream to ___.",
+  "options": [
+   "A. make her happy",
+   "B. mix her up",
+   "C. bring her up",
+   "D. hold her up"
+  ],
+  "answer": "A. make her happy",
+  "explanation": "Make someone happy nghĩa là làm ai đó vui lên."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Remember to ___ the air bed before your friends arrive for the night.",
+  "options": [
+   "A. blow up",
+   "B. tear up",
+   "C. save up",
+   "D. break up"
+  ],
+  "answer": "A. blow up",
+  "explanation": "Blow up nghĩa là bơm căng một vật bằng không khí."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The woman (A) at the hotel (B) got mixed out (C) with our dates (D) and gave us the wrong key.",
+  "options": [
+   "A. at the hotel",
+   "B. got mixed out",
+   "C. with our dates",
+   "D. and gave us the wrong key"
+  ],
+  "answer": "B. got mixed out -> got mixed up",
+  "explanation": "Get mixed up nghĩa là bị nhầm lẫn."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "After reading (A) the bad email, (B) he printed it out (C) and tore up it (D) into small pieces.",
+  "options": [
+   "A. the bad email",
+   "B. he printed it out",
+   "C. and tore up it",
+   "D. into small pieces"
+  ],
+  "answer": "C. and tore up it -> and tore it up",
+  "explanation": "Với đại từ it, phải đặt đại từ ở giữa động từ và tiểu từ: tear it up."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Don't worry (A) about the grey clouds—(B) the weather report says (C) it will clear out (D) soon.",
+  "options": [
+   "A. about the grey clouds",
+   "B. the weather report says",
+   "C. it will clear out",
+   "D. soon"
+  ],
+  "answer": "C. it will clear out -> it will clear up",
+  "explanation": "Clear up dùng để nói thời tiết trở nên quang đãng."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "That story (A) about a lost bag (B) sounds silly (C) and I think he (D) made up it.",
+  "options": [
+   "A. about a lost bag",
+   "B. sounds silly",
+   "C. and I think he",
+   "D. made up it"
+  ],
+  "answer": "D. made up it -> made it up",
+  "explanation": "Make up nghĩa là bịa ra. Khi tân ngữ là đại từ it, đặt it giữa make và up."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "They chose (A) to break up (B) to each other (C) after they found they wanted (D) different things in life.",
+  "options": [
+   "A. to break up",
+   "B. to each other",
+   "C. after they found they wanted",
+   "D. different things in life"
+  ],
+  "answer": "B. to each other -> with each other",
+  "explanation": "Break up with someone nghĩa là chia tay với ai đó."
+ }
+]

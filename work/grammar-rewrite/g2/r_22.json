@@ -1,0 +1,160 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Don't call Grandma right now; it's very late, so she ________ (sleep).",
+  "answer": "will be sleeping / 'll be sleeping",
+  "explanation": "Dùng tương lai tiếp diễn để diễn tả hành động sẽ đang xảy ra tại một thời điểm trong tương lai."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "We ________ never forget the kind things the people in the village did for us during the trip.",
+  "options": [
+   "A. shall",
+   "B. are",
+   "C. were",
+   "D. have"
+  ],
+  "answer": "A. shall",
+  "explanation": "Shall được dùng với chủ ngữ we để diễn tả ý tương lai."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Someone is at the door! It ________ probably be the man bringing my new keyboard.",
+  "options": [
+   "A. is",
+   "B. will",
+   "C. shall",
+   "D. does"
+  ],
+  "answer": "B. will",
+  "explanation": "Will diễn tả dự đoán hoặc suy đoán về một sự việc trong tương lai."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "I'm sure (A) she (B) shan't mind (C) waiting a few minutes (D) while you talk on the phone.",
+  "options": [
+   "A. she",
+   "B. shan't mind",
+   "C. waiting",
+   "D. while you talk on the phone"
+  ],
+  "answer": "B. shan't mind -> won't mind",
+  "explanation": "Dùng won't mind để diễn tả dự đoán rằng cô ấy sẽ không phiền."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Who do you think ______ (win) the big school game next month?",
+  "answer": "will win",
+  "explanation": "Dùng will + động từ nguyên mẫu để dự đoán về tương lai."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "There's someone at the back door—that ______ (be) the man I called to fix the sink.",
+  "answer": "will be / 'll be",
+  "explanation": "Will be được dùng để suy đoán về người hoặc sự việc ở hiện tại."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "In the coming years, bikes ______ (probably / replace) many short car trips.",
+  "answer": "will probably replace",
+  "explanation": "Dùng will + động từ nguyên mẫu để dự đoán về tương lai; probably đứng sau will."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "I ______ Lan gets the money for her studies; she has worked so hard.",
+  "options": [
+   "A. hope",
+   "B. shall",
+   "C. will hope",
+   "D. am hoping to"
+  ],
+  "answer": "A. hope",
+  "explanation": "Hope diễn tả hy vọng hoặc mong muốn; không cần dùng will trước động từ này trong câu."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "We ______ probably need another table if all twelve family members come for dinner.",
+  "options": [
+   "A. shall",
+   "B. are",
+   "C. do",
+   "D. were"
+  ],
+  "answer": "A. shall",
+  "explanation": "Shall có thể dùng với we để diễn tả dự đoán về tương lai."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "I wonder what kind of work our family members ______ in fifty years.",
+  "options": [
+   "A. shall do",
+   "B. did",
+   "C. are doing",
+   "D. will do"
+  ],
+  "answer": "D. will do",
+  "explanation": "Dùng will + động từ nguyên mẫu để nói về hoạt động trong tương lai."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "I (A) don't think (B) the man (C) won't bring (D) the box before 12 o'clock.",
+  "options": [
+   "A. don't think",
+   "B. the man",
+   "C. won't bring",
+   "D. the box before 12 o'clock"
+  ],
+  "answer": "C. won't bring -> will bring",
+  "explanation": "Sau don't think, ý phủ định đã nằm ở don't; mệnh đề sau cần dùng will bring để tránh phủ định kép."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I'm sure (A) you (B) shan't regret (C) spending one more day (D) in Ninh Binh.",
+  "options": [
+   "A. you",
+   "B. shan't regret",
+   "C. spending one more day",
+   "D. in Ninh Binh"
+  ],
+  "answer": "B. shan't regret -> won't regret",
+  "explanation": "Dùng won't regret để diễn tả dự đoán rằng bạn sẽ không hối tiếc."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Do you think (A) the new train (B) is reducing (C) the number of cars in the city (D) next year?",
+  "options": [
+   "A. the new train",
+   "B. is reducing",
+   "C. the number of cars in the city",
+   "D. next year"
+  ],
+  "answer": "B. is reducing -> will reduce",
+  "explanation": "Next year chỉ thời gian tương lai nên dùng will + động từ nguyên mẫu."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Listen to that sound (A) outside! Wait—no, (B) it's the wind, because I (C) haven't opened the window yet; it probably (D) shall be a bird outside.",
+  "options": [
+   "A. outside",
+   "B. it's the wind",
+   "C. haven't opened the window yet",
+   "D. shall be"
+  ],
+  "answer": "D. shall be -> will be",
+  "explanation": "Will be dùng để suy đoán về một sự việc; shall be không phù hợp trong câu này."
+ }
+]

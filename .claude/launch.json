@@ -1,0 +1,34 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "english-learning",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8771"
+      ],
+      "port": 8771,
+      "autoPort": false
+    },
+    {
+      "name": "vocab-review",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/vocab-images-review.mjs"
+      ],
+      "port": 8772,
+      "autoPort": false
+    },
+    {
+      "name": "icons-review",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/vocab-icons-review.mjs"
+      ],
+      "port": 8773,
+      "autoPort": false
+    }
+  ]
+}

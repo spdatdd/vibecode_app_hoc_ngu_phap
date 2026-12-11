@@ -1,0 +1,186 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "That bakery makes the _______ (good) cakes in the town.",
+  "answer": "best",
+  "explanation": "Good có dạng so sánh nhất bất quy tắc là best."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "What is the _______ (long) time you have ever walked in one day?",
+  "answer": "longest",
+  "explanation": "Dạng so sánh nhất của long là longest."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The oak is among the tallest trees _______ the world.",
+  "options": [
+   "A. of",
+   "B. in",
+   "C. at",
+   "D. on"
+  ],
+  "answer": "B. in",
+  "explanation": "Dùng in the world khi nói về một thứ trong toàn thế giới."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Their _______ son is studying art in the city.",
+  "options": [
+   "A. oldest",
+   "B. older than",
+   "C. most old",
+   "D. more old"
+  ],
+  "answer": "A. oldest",
+  "explanation": "Oldest là dạng so sánh nhất của old, dùng trước danh từ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "This library (A) has the most old (B) group of (C) old sea maps (D) in the country.",
+  "options": [
+   "A. has the most old",
+   "B. group of",
+   "C. old sea maps",
+   "D. in the country"
+  ],
+  "answer": "A. has the most old -> has the oldest",
+  "explanation": "Old là tính từ ngắn nên dạng so sánh nhất là the oldest, không dùng most old."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "He is (A) the most fastest (B) writer in our (C) small office (D) by far.",
+  "options": [
+   "A. He is",
+   "B. the most fastest",
+   "C. writer in our",
+   "D. small office"
+  ],
+  "answer": "B. the most fastest -> the fastest",
+  "explanation": "Fastest đã là dạng so sánh nhất nên không dùng thêm most."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "That food shop makes the _______ (spicy) soup in the whole market.",
+  "answer": "spiciest",
+  "explanation": "Spicy đổi y thành i rồi thêm -est để tạo dạng so sánh nhất."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Of all the people, Linh gave the _______ (convincing) talk.",
+  "answer": "most convincing",
+  "explanation": "Tính từ dài convincing dùng most để tạo dạng so sánh nhất."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "This lake is the deepest lake _______ the world.",
+  "options": [
+   "A. of",
+   "B. in",
+   "C. at",
+   "D. from"
+  ],
+  "answer": "B. in",
+  "explanation": "Dùng in the world khi nói về một thứ trong toàn thế giới."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "That was _______ film we've watched together this year.",
+  "options": [
+   "A. the most exciting",
+   "B. the more exciting",
+   "C. more exciting",
+   "D. most exciting"
+  ],
+  "answer": "A. the most exciting",
+  "explanation": "Tính từ dài exciting dùng the most để tạo dạng so sánh nhất."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Their _______ daughter has just left school.",
+  "options": [
+   "A. elder",
+   "B. oldest",
+   "C. most old",
+   "D. older"
+  ],
+  "answer": "B. oldest",
+  "explanation": "Oldest là dạng so sánh nhất của old, dùng trước danh từ."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "It's the most money our group _______ received.",
+  "options": [
+   "A. ever",
+   "B. has ever",
+   "C. had ever",
+   "D. was ever"
+  ],
+  "answer": "B. has ever",
+  "explanation": "Dùng hiện tại hoàn thành has ever received để nói về trải nghiệm tính đến hiện tại."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "This house is (A) one of (B) the oldest (C) stone building (D) in the whole town.",
+  "options": [
+   "A. one of",
+   "B. the oldest",
+   "C. stone building",
+   "D. in the whole town"
+  ],
+  "answer": "C. stone building -> stone buildings",
+  "explanation": "Sau one of the + so sánh nhất dùng danh từ số nhiều: buildings."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "He bought (A) the most cheapest (B) camera (C) at the (D) shop.",
+  "options": [
+   "A. He bought",
+   "B. the most cheapest",
+   "C. camera",
+   "D. at the"
+  ],
+  "answer": "B. the most cheapest -> the cheapest",
+  "explanation": "Cheapest đã là dạng so sánh nhất nên không dùng thêm most."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "This mountain (A) is the highest (B) mountain of (C) Vietnam by (D) height.",
+  "options": [
+   "A. This mountain",
+   "B. is the highest",
+   "C. mountain of",
+   "D. Vietnam by"
+  ],
+  "answer": "C. mountain of -> mountain in",
+  "explanation": "Dùng in Vietnam khi nói một ngọn núi nằm trong lãnh thổ Việt Nam."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "What is (A) the more (B) useful way (C) to save (D) large video files?",
+  "options": [
+   "A. What is",
+   "B. the more",
+   "C. useful way",
+   "D. to save"
+  ],
+  "answer": "B. the more -> the most",
+  "explanation": "The most + tính từ được dùng để tạo dạng so sánh nhất."
+ }
+]

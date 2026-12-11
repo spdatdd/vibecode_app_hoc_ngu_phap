@@ -1,0 +1,3367 @@
+[
+  {
+    "book": "grammar_1",
+    "unit_number": 37,
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Look! ______ a plane in the sky right after the rain.",
+        "options": [
+          "A. It is",
+          "B. There is",
+          "C. There are",
+          "D. They are"
+        ],
+        "answer": "B. There is",
+        "explanation": "Lần đầu giới thiệu sự xuất hiện của chiếc máy bay ('a plane' - số ít), dùng 'There is'."
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "How many cities ______ in Vietnam?",
+        "options": [
+          "A. is there",
+          "B. there are",
+          "C. are there",
+          "D. are they"
+        ],
+        "answer": "C. are there",
+        "explanation": "Câu hỏi với 'How many + danh từ số nhiều' ('cities') đảo 'are' lên trước 'there': 'are there'."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "There is a small café on this street. ______ famous for its milk coffee.",
+        "options": [
+          "A. There is",
+          "B. It is",
+          "C. There are",
+          "D. They are"
+        ],
+        "answer": "B. It is",
+        "explanation": "Mô tả đặc điểm ('famous for its milk coffee') của quán cà phê vừa được nhắc đến ở câu trước, dùng 'It is'."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) There is (B) five different languages (C) spoken in (D) that big school.",
+        "options": [
+          "A. There is",
+          "B. five different languages",
+          "C. spoken in",
+          "D. that big school"
+        ],
+        "answer": "A. There is -> There are",
+        "explanation": "'five different languages' là danh từ số nhiều, nên phải dùng 'There are'."
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "______ (Be / there) any shops open 24 hours in this area?",
+        "answer": "Are there",
+        "explanation": "Câu hỏi với danh từ số nhiều 'any shops', dùng 'Are there'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "______ (There / not / be) enough chairs in the meeting room for all twelve people.",
+        "answer": "There aren't / There are not",
+        "explanation": "Danh từ số nhiều 'enough chairs' ở dạng phủ định dùng 'There aren't' (hoặc 'There are not')."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "______ (There / not / be) any butter left in the fridge, so I'll use cooking oil instead.",
+        "answer": "There isn't / There is not",
+        "explanation": "'butter' là danh từ không đếm được, dạng phủ định dùng 'There isn't' (hoặc 'There is not')."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Look! ______ (There / be) two cats climbing up that tree.",
+        "answer": "There are",
+        "explanation": "Danh từ số nhiều 'two cats', dùng 'There are'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "(A) There aren't (B) no clean towels (C) in the small bathroom (D) right now.",
+        "options": [
+          "A. There aren't",
+          "B. no clean towels",
+          "C. in the small bathroom",
+          "D. right now"
+        ],
+        "answer": "B. no clean towels -> any clean towels",
+        "explanation": "Câu đã có phủ định 'aren't' nên không dùng thêm 'no' (tránh phủ định kép), phải đổi thành 'any clean towels'."
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "How many students (A) is there (B) in your English speaking club (C) this year (D) at school?",
+        "options": [
+          "A. is there",
+          "B. in your English speaking club",
+          "C. this year",
+          "D. at school"
+        ],
+        "answer": "A. is there -> are there",
+        "explanation": "'How many students' là số nhiều nên động từ 'to be' phải là 'are there'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 38,
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "______ (There / be) a big improvement in Minh's pronunciation since last year.",
+        "answer": "There has been",
+        "explanation": "'since last year' là dấu hiệu thì hiện tại hoàn thành với danh từ số ít 'a big improvement', dùng 'There has been'."
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "______ enough chairs for all the people at tomorrow's ceremony?",
+        "options": [
+          "A. Will there be",
+          "B. Are there be",
+          "C. There will be",
+          "D. Were there"
+        ],
+        "answer": "A. Will there be",
+        "explanation": "Câu hỏi thì tương lai với 'there be' ('tomorrow's ceremony'): 'Will there be...?'"
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) There has been (B) a loud noise (C) at 2 a.m. (D) last night.",
+        "options": [
+          "A. There has been",
+          "B. a loud noise",
+          "C. at 2 a.m.",
+          "D. last night"
+        ],
+        "answer": "A. There has been -> There was",
+        "explanation": "'at 2 a.m. last night' là mốc quá khứ xác định, không dùng thì hiện tại hoàn thành mà phải dùng 'There was'."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "(A) There wasn't (B) any free seats (C) left in the cinema (D) yesterday evening.",
+        "options": [
+          "A. There wasn't",
+          "B. any free seats",
+          "C. left in the cinema",
+          "D. yesterday evening"
+        ],
+        "answer": "A. There wasn't -> There weren't",
+        "explanation": "'any free seats' là danh từ số nhiều nên phải dùng 'There weren't'."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "There (A) will (B) has (C) a free class on digital marketing (D) next Friday.",
+        "options": [
+          "A. will",
+          "B. has",
+          "C. a free class",
+          "D. next Friday"
+        ],
+        "answer": "B. has -> be",
+        "explanation": "Cấu trúc tương lai của 'there' là 'there will be', không dùng 'there will has'."
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "______ (There / be) over five hundred people at the annual school party next month.",
+        "answer": "There will be",
+        "explanation": "'next month' là tương lai, dùng 'There will be'."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "______ (There / be) a significant rise in car sales over the past three years.",
+        "answer": "There has been",
+        "explanation": "'over the past three years' là hiện tại hoàn thành, danh từ số ít 'a significant rise', dùng 'There has been'."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "______ (There / be) several complaints about the noisy building site since Monday.",
+        "answer": "There have been",
+        "explanation": "'since Monday' dùng thì hiện tại hoàn thành; 'several complaints' là số nhiều nên dùng 'There have been'."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "When I opened the fridge this morning, ______ (there / be) only one apple left.",
+        "answer": "there was",
+        "explanation": "Sự việc trong quá khứ ('opened', 'this morning') với danh từ số ít 'one apple', dùng 'there was'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "______ a huge traffic jam on the main road yesterday afternoon because of a broken-down truck.",
+        "options": [
+          "A. There is",
+          "B. There was",
+          "C. There has been",
+          "D. There will be"
+        ],
+        "answer": "B. There was",
+        "explanation": "'yesterday afternoon' là mốc thời gian quá khứ xác định, dùng quá khứ đơn 'There was'."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "How many people ______ at the concert in the park last Saturday night?",
+        "options": [
+          "A. there were",
+          "B. were there",
+          "C. was there",
+          "D. have there been"
+        ],
+        "answer": "B. were there",
+        "explanation": "Câu hỏi quá khứ đơn ('last Saturday night') với 'How many people' (số nhiều), đảo 'were' lên trước 'there': 'were there'."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Will ______ a bus from the airport to the hotel?",
+        "options": [
+          "A. it be",
+          "B. there be",
+          "C. there is",
+          "D. there have"
+        ],
+        "answer": "B. there be",
+        "explanation": "Câu hỏi tương lai với 'Will' dùng cấu trúc 'Will there be...?' ('a bus from the airport to the hotel')."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "(A) There has been (B) many positive changes (C) in our town (D) over the last decade.",
+        "options": [
+          "A. There has been",
+          "B. many positive changes",
+          "C. in our town",
+          "D. over the last decade"
+        ],
+        "answer": "A. There has been -> There have been",
+        "explanation": "'many positive changes' là danh từ số nhiều nên phải dùng 'There have been'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 39,
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "______ (It / be) very foggy early this morning, so drivers turned on their lights.",
+        "answer": "It was",
+        "explanation": "Nói về thời tiết trong quá khứ ('early this morning'), dùng 'It was' với tính từ 'foggy'."
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "______ impossible to complete this 50-page report in two hours.",
+        "options": [
+          "A. There is",
+          "B. Is",
+          "C. It is",
+          "D. That are"
+        ],
+        "answer": "C. It is",
+        "explanation": "Cấu trúc 'It is + Adj + to V' ('impossible to complete') không được thiếu chủ ngữ giả 'It'."
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "How far ______ (be / it) from your house to the nearest train station?",
+        "answer": "is it",
+        "explanation": "Hỏi về khoảng cách dùng cấu trúc 'How far is it from... to...?' ('to the nearest train station')."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "______ (It / be) very kind of you to help me carry my shopping bags upstairs.",
+        "answer": "It is",
+        "explanation": "Cấu trúc 'It is + tính từ + of somebody + to V' ('kind of you to help'); không có dấu hiệu quá khứ nên dùng 'It is'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "______ about three miles from the university campus to the city library.",
+        "options": [
+          "A. There is",
+          "B. It is",
+          "C. That is",
+          "D. There are"
+        ],
+        "answer": "B. It is",
+        "explanation": "Nói về khoảng cách ('about three miles'), dùng 'It is' (không dùng 'There is')."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Take an umbrella with you! ______ outside right now.",
+        "options": [
+          "A. Is raining",
+          "B. It rains",
+          "C. It's raining",
+          "D. There's raining"
+        ],
+        "answer": "C. It's raining",
+        "explanation": "'right now' chỉ hành động đang diễn ra, thời tiết dùng chủ ngữ giả 'It': 'It's raining' (nên mới cần 'umbrella')."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "______ very windy near the sea last night, so all the boats stayed in.",
+        "options": [
+          "A. It was",
+          "B. There was",
+          "C. It were",
+          "D. Was"
+        ],
+        "answer": "A. It was",
+        "explanation": "Mô tả thời tiết với tính từ 'windy' trong quá khứ ('last night'), dùng 'It was + adj'."
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "It is (A) important (B) check (C) the date on your passport (D) before booking a flight.",
+        "options": [
+          "A. important",
+          "B. check",
+          "C. the date on your passport",
+          "D. before booking a flight"
+        ],
+        "answer": "B. check -> to check",
+        "explanation": "Cấu trúc 'It is + tính từ + to V': thiếu 'to' trước động từ 'check'."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "It is (A) difficult (B) for me (C) reading (D) long English books.",
+        "options": [
+          "A. difficult",
+          "B. for me",
+          "C. reading",
+          "D. long English books"
+        ],
+        "answer": "C. reading -> to read",
+        "explanation": "Cấu trúc 'It is + adj + for sb + to V': phải dùng 'to read' thay vì 'reading'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 40,
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "I wasn't ready for the test, but Lan ______.",
+        "options": [
+          "A. was",
+          "B. did",
+          "C. is",
+          "D. wasn't"
+        ],
+        "answer": "A. was",
+        "explanation": "Vế trước dùng 'wasn't' (be quá khứ), nên vế sau tương ứng dùng 'was' ('Lan was ready for the test')."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Can you (A) drive a car? - No, (B) I (C) don't, (D) sadly.",
+        "options": [
+          "A. drive a car",
+          "B. I",
+          "C. don't",
+          "D. sadly"
+        ],
+        "answer": "C. don't -> can't",
+        "explanation": "Câu hỏi dùng động từ khuyết thiếu 'Can', nên câu trả lời ngắn phải dùng 'can't', không dùng 'don't'."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "I don't have a car yet, but my younger brother ______.",
+        "answer": "does",
+        "explanation": "Vế trước dùng 'don't have' (hiện tại đơn), vế sau đối lập khẳng định với chủ ngữ số ít 'my younger brother', dùng trợ động từ 'does'."
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Are you going to attend the meeting tomorrow? - Yes, I ______.",
+        "answer": "am",
+        "explanation": "Câu hỏi bắt đầu bằng 'Are you...?', câu trả lời ngắn khẳng định là 'Yes, I am' (không viết tắt)."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I haven't tried Vietnamese coffee yet, but my friend ______.",
+        "answer": "has",
+        "explanation": "Vế trước dùng hiện tại hoàn thành phủ định 'haven't tried', vế sau khẳng định với chủ ngữ số ít 'my friend', dùng 'has'."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Did (A) Minh send his essay (B) on time? - (C) Yes, he (D) sent.",
+        "options": [
+          "A. Minh send his essay",
+          "B. on time?",
+          "C. Yes, he",
+          "D. sent"
+        ],
+        "answer": "D. sent -> did",
+        "explanation": "Trong câu trả lời ngắn, chỉ dùng trợ động từ 'did', không lặp lại động từ chính 'sent'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Can (A) you play tennis? - (B) Yes, (C) I (D) do.",
+        "options": [
+          "A. you play tennis?",
+          "B. Yes,",
+          "C. I",
+          "D. do"
+        ],
+        "answer": "D. do -> can",
+        "explanation": "Câu hỏi dùng 'Can', câu trả lời ngắn phải dùng lại 'can', không dùng 'do'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 41,
+    "items": [
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I don't like waking up early on weekends. - ______? I thought you always went running at 6 a.m.",
+        "options": [
+          "A. Do you",
+          "B. Don't you",
+          "C. Aren't you",
+          "D. Didn't you"
+        ],
+        "answer": "B. Don't you",
+        "explanation": "Đáp lại câu phủ định 'I don't like...' để bày tỏ ngạc nhiên, dùng 'Don't you?'."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "I bought an old camera at the market yesterday. - ______ (Did) you? How much was it?",
+        "answer": "Did",
+        "explanation": "Câu đáp lại tỏ ý ngạc nhiên/quan tâm cho câu quá khứ đơn khẳng định ('bought an old camera'), dùng 'Did you?'."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I can't ride a bicycle with one hand. - ______ (Can / not) you? I learned when I was eight.",
+        "answer": "Can't",
+        "explanation": "Câu đáp lại tỏ ý ngạc nhiên cho câu phủ định dùng 'can't ride', lặp lại 'Can't you?'."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Linh didn't attend the morning meeting, ______?",
+        "options": [
+          "A. didn't she",
+          "B. did she",
+          "C. was she",
+          "D. does she"
+        ],
+        "answer": "B. did she",
+        "explanation": "Vế trước phủ định quá khứ đơn ('didn't attend the morning meeting'), câu hỏi đuôi là khẳng định 'did she?'."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "I've never seen the sea before. - ______? Let's go to the beach this summer!",
+        "options": [
+          "A. Have you",
+          "B. Haven't you",
+          "C. Did you",
+          "D. Didn't you"
+        ],
+        "answer": "B. Haven't you",
+        "explanation": "'I've never seen' mang nghĩa phủ định ở hiện tại hoàn thành, nên câu đáp lại tỏ ý ngạc nhiên dùng 'Haven't you?'."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "She (A) hasn't done (B) her science homework yet, (C) hasn't (D) she?",
+        "options": [
+          "A. hasn't done",
+          "B. her science homework yet,",
+          "C. hasn't",
+          "D. she"
+        ],
+        "answer": "C. hasn't -> has",
+        "explanation": "Vế trước phủ định ('hasn't done'), nên câu hỏi đuôi phải khẳng định 'has she?'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 42,
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Minh never drinks coffee. - ______ (Neither / I).",
+        "answer": "Neither do I",
+        "explanation": "Câu trước chứa từ phủ định 'never' ở thì hiện tại đơn ('drinks coffee'), nên dùng 'Neither do I'."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "We won't attend the English class tomorrow. - ______ will we.",
+        "options": [
+          "A. So",
+          "B. Either",
+          "C. Nor",
+          "D. Too"
+        ],
+        "answer": "C. Nor",
+        "explanation": "Đồng tình với câu phủ định ('won't attend'), dùng 'Nor + will + we' (hoặc 'Neither')."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Nam (A) likes spicy food, (B) and (C) so (D) I do.",
+        "options": [
+          "A. likes",
+          "B. and",
+          "C. so",
+          "D. I do"
+        ],
+        "answer": "D. I do -> do I",
+        "explanation": "Cấu trúc 'So + trợ động từ + S' bắt buộc phải đảo trợ động từ lên trước chủ ngữ: 'so do I'."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "I love drinking iced tea in the summer, and my mother does ______.",
+        "answer": "too",
+        "explanation": "Đồng tình với câu khẳng định ('love drinking iced tea') và đặt ở cuối câu, dùng 'too'."
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Lan can't swim in deep water, and her little sister can't ______.",
+        "answer": "either",
+        "explanation": "Đồng tình với câu phủ định ('can't swim') và đặt ở cuối câu, dùng 'either'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "I didn't do the last math problem. - ______ (Neither / I).",
+        "answer": "Neither did I",
+        "explanation": "Đồng tình với câu phủ định quá khứ đơn ('didn't do'), dùng 'Neither + did + I': 'Neither did I'."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "We aren't going to the night market tonight, and ______ (neither / our friends).",
+        "answer": "neither are our friends",
+        "explanation": "Đồng tình với câu phủ định dùng 'to be' ('aren't going') với chủ ngữ số nhiều 'our friends': 'neither are our friends'."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "I would love to visit Japan in the spring. - ______ (So / I).",
+        "answer": "So would I",
+        "explanation": "Vế trước dùng 'would love', nên đồng tình dùng lại trợ động từ 'would': 'So would I'."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "I haven't checked my email this morning. - ______.",
+        "options": [
+          "A. Neither have I",
+          "B. So have I",
+          "C. Neither I have",
+          "D. I haven't too"
+        ],
+        "answer": "A. Neither have I",
+        "explanation": "Đồng tình với câu phủ định hiện tại hoàn thành ('haven't checked'), dùng 'Neither + have + I'."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Nam will join the clean-up at the beach tomorrow, and Minh will ______.",
+        "options": [
+          "A. either",
+          "B. neither",
+          "C. so",
+          "D. too"
+        ],
+        "answer": "D. too",
+        "explanation": "Đứng cuối câu khẳng định ('will join') để diễn tả 'cũng vậy', dùng 'too'."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "I (A) don't like crowded shopping centres, (B) and my sister (C) doesn't (D) too.",
+        "options": [
+          "A. don't like crowded shopping centres,",
+          "B. and my sister",
+          "C. doesn't",
+          "D. too"
+        ],
+        "answer": "D. too -> either",
+        "explanation": "Cuối câu phủ định phải dùng 'either', không dùng 'too'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 43,
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My sister ______ (not / like) horror films, so we chose a comedy instead.",
+        "answer": "doesn't like / does not like",
+        "explanation": "Động từ thường 'like' ở hiện tại đơn với chủ ngữ số ít 'My sister' dùng 'doesn't like'."
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "We ______ got enough chairs for twenty people.",
+        "options": [
+          "A. don't",
+          "B. haven't",
+          "C. aren't",
+          "D. didn't"
+        ],
+        "answer": "B. haven't",
+        "explanation": "Cấu trúc 'have got' phủ định trực tiếp bằng cách thêm 'not' vào 'have': 'haven't got'."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Lan ______ the housework on Sundays; she usually does it on Saturdays.",
+        "options": [
+          "A. doesn't",
+          "B. isn't do",
+          "C. doesn't do",
+          "D. didn't does"
+        ],
+        "answer": "C. doesn't do",
+        "explanation": "'do' là động từ chính ('do the housework'), nên ở hiện tại đơn ngôi thứ ba số ít phải dùng 'doesn't do'."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "I (A) haven't (B) any cash in my pocket (C) right now, so I'll pay (D) by card.",
+        "options": [
+          "A. haven't",
+          "B. any cash",
+          "C. right now",
+          "D. by card"
+        ],
+        "answer": "A. haven't -> don't have",
+        "explanation": "Khi 'have' mang nghĩa sở hữu không đi với 'got', phải mượn trợ động từ phủ định 'don't have'."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "My brother ______ (not / drink) milk because it makes him ill.",
+        "answer": "doesn't drink / does not drink",
+        "explanation": "Chủ ngữ ngôi thứ ba số ít 'My brother' ở hiện tại đơn phủ định, dùng 'doesn't drink'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Khoa ______ (not / send) his essay last night because his laptop suddenly stopped working.",
+        "answer": "didn't send / did not send",
+        "explanation": "'last night' là quá khứ đơn phủ định với động từ thường 'send', dùng 'didn't send'."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I ______ (not / have / got) enough time to cook breakfast this morning, so I bought some bread.",
+        "answer": "haven't got",
+        "explanation": "Dạng phủ định của 'have got' với chủ ngữ 'I' là 'haven't got'."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "This watch ______ (not / work) properly now; the battery dies in two hours.",
+        "answer": "doesn't work / does not work",
+        "explanation": "Chủ ngữ số ít 'This watch' ở hiện tại đơn phủ định, dùng 'doesn't work'."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "We ______ any umbrellas with us when the rain started, so we got completely wet.",
+        "options": [
+          "A. haven't",
+          "B. didn't have",
+          "C. hadn't",
+          "D. don't have"
+        ],
+        "answer": "B. didn't have",
+        "explanation": "Quá khứ đơn ('started', 'got completely wet') với động từ 'have' (mang theo/có), dùng 'didn't have'."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "______ worry about the speaking part; the teacher is very friendly.",
+        "options": [
+          "A. Not",
+          "B. Don't",
+          "C. Doesn't",
+          "D. Aren't"
+        ],
+        "answer": "B. Don't",
+        "explanation": "Câu mệnh lệnh phủ định bắt đầu bằng 'Don't + V nguyên mẫu' ('Don't worry')."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "I ______ seen my high school English teacher since I left school.",
+        "options": [
+          "A. don't",
+          "B. didn't",
+          "C. haven't",
+          "D. am not"
+        ],
+        "answer": "C. haven't",
+        "explanation": "Có 'since I left school' và phân từ hai 'seen', dùng thì hiện tại hoàn thành phủ định 'haven't'."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Nam (A) didn't (B) bought a new bag (C) because his old one (D) was still good.",
+        "options": [
+          "A. didn't",
+          "B. bought a new bag",
+          "C. because his old one",
+          "D. was still good"
+        ],
+        "answer": "B. bought a new bag -> buy a new bag",
+        "explanation": "Sau trợ động từ 'didn't' phải dùng động từ nguyên mẫu 'buy', không chia quá khứ 'bought'."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "We (A) didn't (B) did (C) the washing yesterday (D) because the washing machine broke.",
+        "options": [
+          "A. didn't",
+          "B. did",
+          "C. the washing yesterday",
+          "D. because the washing machine broke"
+        ],
+        "answer": "B. did -> do",
+        "explanation": "Sau trợ động từ 'didn't', động từ chính 'do' ('do the washing' - giặt giũ) phải ở dạng nguyên mẫu 'do', không chia 'did'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 44,
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "What ______ (Nam / do) in his free time? - He usually draws pictures.",
+        "answer": "does Nam do",
+        "explanation": "Chủ ngữ 'Nam' số ít ở hiện tại đơn; dù 'do' là động từ chính vẫn phải mượn trợ động từ 'does' trước 'Nam'."
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Why ______ (not / be) Huy at the meeting yesterday?",
+        "answer": "wasn't",
+        "explanation": "Câu hỏi phủ định với 'Why' và động từ 'be' ở quá khứ đơn ('yesterday'): dạng rút gọn 'wasn't' đứng trước chủ ngữ 'Huy'."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "What time ______ your friends arriving tonight?",
+        "options": [
+          "A. do",
+          "B. are",
+          "C. have",
+          "D. will"
+        ],
+        "answer": "B. are",
+        "explanation": "Câu hỏi thì hiện tại tiếp diễn ('arriving') với chủ ngữ số nhiều 'your friends' đảo 'are' lên trước chủ ngữ."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Why (A) you didn't (B) tell me (C) about the change of plan (D) earlier?",
+        "options": [
+          "A. you didn't",
+          "B. tell me",
+          "C. about the change of plan",
+          "D. earlier"
+        ],
+        "answer": "A. you didn't -> didn't you",
+        "explanation": "Trong câu hỏi phủ định với 'Why', trợ động từ 'didn't' phải đứng trước chủ ngữ 'you': 'Why didn't you...'."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "How (A) did (B) you (C) did (D) that math problem?",
+        "options": [
+          "A. did",
+          "B. you",
+          "C. did",
+          "D. that math problem"
+        ],
+        "answer": "C. did -> do",
+        "explanation": "Đã có trợ động từ 'did' đứng trước chủ ngữ 'you', nên động từ chính phải ở dạng nguyên mẫu 'do'."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Where ______ (you / buy) those handmade bags yesterday?",
+        "answer": "did you buy",
+        "explanation": "'yesterday' là quá khứ đơn, câu hỏi dùng trợ động từ 'did' + S + V nguyên mẫu: 'did you buy'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "______ (have / they) already sent out the cards for the wedding?",
+        "answer": "Have they",
+        "explanation": "Câu hỏi thì hiện tại hoàn thành ('already sent out'), đảo trợ động từ 'Have' lên trước chủ ngữ 'they': 'Have they'."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Where ______ the meeting be held next month?",
+        "options": [
+          "A. does",
+          "B. is",
+          "C. will",
+          "D. did"
+        ],
+        "answer": "C. will",
+        "explanation": "Phía sau có 'be held' (nguyên mẫu) và 'next month' (tương lai), dùng trợ động từ 'will'."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "(A) Does (B) your new apartment (C) has (D) a balcony with a view of the river?",
+        "options": [
+          "A. Does",
+          "B. your new apartment",
+          "C. has",
+          "D. a balcony with a view of the river"
+        ],
+        "answer": "C. has -> have",
+        "explanation": "Trong câu hỏi đã có trợ động từ 'Does', động từ chính phải ở dạng nguyên mẫu 'have', không chia 'has'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "How long (A) you have been (B) learning (C) to play the cello (D) at the music school?",
+        "options": [
+          "A. you have been",
+          "B. learning",
+          "C. to play the cello",
+          "D. at the music school"
+        ],
+        "answer": "A. you have been -> have you been",
+        "explanation": "Trong câu hỏi, trợ động từ 'have' phải đứng trước chủ ngữ 'you': 'How long have you been...?'."
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "(A) Are (B) the students (C) know (D) the answer to this question?",
+        "options": [
+          "A. Are",
+          "B. the students",
+          "C. know",
+          "D. the answer to this question"
+        ],
+        "answer": "A. Are -> Do",
+        "explanation": "Động từ chính là động từ thường dạng nguyên mẫu 'know', nên phải dùng trợ động từ 'Do', không dùng 'Are'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 45,
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "______ (What / make) that loud noise in the garden last night?",
+        "answer": "What made",
+        "explanation": "'What' làm chủ ngữ của câu hỏi quá khứ (cái gì đã gây ra tiếng động), không mượn 'did' mà dùng 'What made'."
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "______ teaches physics in your class this year?",
+        "options": [
+          "A. Who",
+          "B. What",
+          "C. Who does",
+          "D. What does"
+        ],
+        "answer": "A. Who",
+        "explanation": "Hỏi về người ('teaches physics') và từ hỏi làm chủ ngữ, nên dùng 'Who' trực tiếp trước động từ 'teaches'."
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "What ______ Nam buy at the market yesterday?",
+        "options": [
+          "A. bought",
+          "B. did",
+          "C. was",
+          "D. does"
+        ],
+        "answer": "B. did",
+        "explanation": "'What' là tân ngữ (Nam đã mua gì) và 'yesterday' là quá khứ đơn, nên mượn trợ động từ 'did' + V nguyên mẫu 'buy'."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) Who (B) did write (C) this beautiful poem (D) about spring?",
+        "options": [
+          "A. Who",
+          "B. did write",
+          "C. this beautiful poem",
+          "D. about spring"
+        ],
+        "answer": "B. did write -> wrote",
+        "explanation": "'Who' làm chủ ngữ (ai đã viết), không mượn trợ động từ 'did' mà chia trực tiếp 'wrote'."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "______ (Who / build) this beautiful wooden bridge? - A famous company from Da Nang.",
+        "answer": "Who built",
+        "explanation": "'Who' đóng vai trò chủ ngữ hỏi về người thực hiện hành động trong quá khứ, không dùng 'did': 'Who built'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "______ broke the glass vase on the living room shelf?",
+        "options": [
+          "A. Who did",
+          "B. Who",
+          "C. Whom",
+          "D. Who was"
+        ],
+        "answer": "B. Who",
+        "explanation": "Động từ 'broke' đã chia quá khứ ngay sau từ để hỏi, nên 'Who' làm chủ ngữ và không cần trợ động từ 'did'."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Who ______ you this lovely birthday gift?",
+        "options": [
+          "A. did give",
+          "B. gave",
+          "C. was give",
+          "D. giving"
+        ],
+        "answer": "B. gave",
+        "explanation": "'Who' làm chủ ngữ (ai đã tặng), nên không dùng trợ động từ 'did' mà chia trực tiếp động từ quá khứ 'gave'."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which kind of ice cream ______ your little brother prefer?",
+        "options": [
+          "A. is",
+          "B. does",
+          "C. do",
+          "D. has"
+        ],
+        "answer": "B. does",
+        "explanation": "Chủ ngữ là 'your little brother' ('Which kind of ice cream' là tân ngữ của 'prefer'), nên dùng trợ động từ 'does'."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "(A) Who (B) did draw (C) this lovely picture (D) on the school board?",
+        "options": [
+          "A. Who",
+          "B. did draw",
+          "C. this lovely picture",
+          "D. on the school board"
+        ],
+        "answer": "B. did draw -> drew",
+        "explanation": "'Who' đóng vai trò chủ ngữ nên không dùng trợ động từ 'did', chia trực tiếp 'drew'."
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "(A) What (B) did make (C) that loud noise (D) in the kitchen last night?",
+        "options": [
+          "A. What",
+          "B. did make",
+          "C. that loud noise",
+          "D. in the kitchen last night"
+        ],
+        "answer": "B. did make -> made",
+        "explanation": "'What' làm chủ ngữ hỏi cái gì đã gây ra tiếng động, không dùng 'did make', phải dùng 'made'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "(A) What (B) you bought (C) for your sister (D) on her birthday?",
+        "options": [
+          "A. What",
+          "B. you bought",
+          "C. for your sister",
+          "D. on her birthday"
+        ],
+        "answer": "B. you bought -> did you buy",
+        "explanation": "'What' là tân ngữ (chủ ngữ là 'you'), nên câu hỏi quá khứ đơn phải dùng trợ động từ 'did' + V nguyên mẫu: 'What did you buy...?'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 46,
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "______? - He's tall, friendly, and always ready to help others.",
+        "options": [
+          "A. What does Minh like",
+          "B. What is Minh like",
+          "C. How does Minh like",
+          "D. Who is Minh like"
+        ],
+        "answer": "B. What is Minh like",
+        "explanation": "Câu trả lời mô tả ngoại hình và tính cách của Minh ('tall, friendly'), nên phải hỏi bằng 'What is Minh like?'."
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "What ______ your new classmates like?",
+        "options": [
+          "A. do",
+          "B. does",
+          "C. are",
+          "D. is"
+        ],
+        "answer": "C. are",
+        "explanation": "Chủ ngữ 'your new classmates' là số nhiều, nên cấu trúc 'What + be + S + like?' dùng 'are'."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "______? - Yes, I love it, and I drink it every morning.",
+        "options": [
+          "A. What is Vietnamese coffee like",
+          "B. Do you like Vietnamese coffee",
+          "C. How is Vietnamese coffee like",
+          "D. Are you like Vietnamese coffee"
+        ],
+        "answer": "B. Do you like Vietnamese coffee",
+        "explanation": "Câu trả lời 'Yes, I love it' trả lời cho câu hỏi về sở thích 'Do you like...?'."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "______? - Yes, I really enjoy sci-fi films.",
+        "options": [
+          "A. What are sci-fi films like",
+          "B. How do you like sci-fi films",
+          "C. Do you like sci-fi films",
+          "D. What do sci-fi films look like"
+        ],
+        "answer": "C. Do you like sci-fi films",
+        "explanation": "Câu trả lời là 'Yes, I really enjoy...' nên đây là câu hỏi Có/Không với động từ 'like' (thích)."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "(A) How (B) was (C) the weather (D) like in Sapa yesterday?",
+        "options": [
+          "A. How",
+          "B. was",
+          "C. the weather",
+          "D. like"
+        ],
+        "answer": "A. How -> What",
+        "explanation": "Cấu trúc đúng là 'What was the weather like?'; không dùng 'How' cùng với 'like' ở cuối câu hỏi này."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 47,
+    "items": [
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "___ does this blue bag cost?",
+        "options": [
+          "A. How many",
+          "B. How often",
+          "C. How much",
+          "D. How far"
+        ],
+        "answer": "C. How much",
+        "explanation": "Dùng 'How much' để hỏi giá tiền của một món đồ ('this blue bag')."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "___ do you water these plants? — Twice a week.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How tall"
+        ],
+        "answer": "A. How often",
+        "explanation": "Câu trả lời 'Twice a week' chỉ tần suất, nên câu hỏi phải dùng 'How often'."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "______ colour would you prefer for the living room, cream or light grey?",
+        "answer": "Which",
+        "explanation": "Khi có sự lựa chọn giới hạn rõ ràng giữa hai màu ('cream or light grey'), ta dùng 'Which' thay vì 'What'."
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "(A) What (B) far (C) is the nearest chemist (D) from here?",
+        "options": [
+          "A. What",
+          "B. far",
+          "C. is the nearest chemist",
+          "D. from here"
+        ],
+        "answer": "A. What -> How",
+        "explanation": "Hỏi khoảng cách phải dùng 'How far...?', không dùng 'What far...?'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 48,
+    "items": [
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "It ___ take long to download this video because the internet is very fast.",
+        "options": [
+          "A. won't",
+          "B. isn't",
+          "C. wasn't",
+          "D. hasn't"
+        ],
+        "answer": "A. won't",
+        "explanation": "Với động từ thường 'take', dạng phủ định ở tương lai là 'won't take long'."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "It (A) took me (B) three days (C) reading (D) that detective novel.",
+        "options": [
+          "A. took me",
+          "B. three days",
+          "C. reading",
+          "D. that detective novel"
+        ],
+        "answer": "C. reading -> to read",
+        "explanation": "Sau 'It took me + thời gian' phải dùng 'to V' ('to read'), không dùng V-ing."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "It ______ (take) about twenty minutes to ride my bike from my house to school every morning.",
+        "answer": "takes",
+        "explanation": "Diễn tả thói quen hàng ngày ('every morning') với chủ ngữ 'It', dùng thì hiện tại đơn 'takes'."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "It took the workers two weeks ______ (clean) the whole school building.",
+        "answer": "to clean",
+        "explanation": "Cấu trúc 'It takes/took + tân ngữ + thời gian + to + V (nguyên thể)': 'to clean'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "How long will it ______ (take) you to translate this article?",
+        "answer": "take",
+        "explanation": "Sau trợ động từ 'will', động từ 'take' giữ nguyên mẫu không chia."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "How ______ does it take to bake a loaf of bread?",
+        "answer": "long",
+        "explanation": "Cụm từ hỏi thời lượng hoàn thành một việc ('to bake a loaf of bread') là 'How long does it take...?'."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "______ does it take to cook rice? - About twenty minutes.",
+        "options": [
+          "A. How far",
+          "B. How much",
+          "C. How long",
+          "D. How often"
+        ],
+        "answer": "C. How long",
+        "explanation": "Câu trả lời chỉ khoảng thời gian ('About twenty minutes'), nên hỏi bằng 'How long'."
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "It (A) takes (B) we (C) fifteen minutes (D) to make breakfast.",
+        "options": [
+          "A. takes",
+          "B. we",
+          "C. fifteen minutes",
+          "D. to make breakfast"
+        ],
+        "answer": "B. we -> us",
+        "explanation": "Sau động từ 'takes' phải dùng đại từ tân ngữ 'us', không dùng đại từ chủ ngữ 'we'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 49,
+    "items": [
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Could you tell me ______ (whether / what) there is a chemist nearby?",
+        "answer": "whether",
+        "explanation": "Chuyển từ câu hỏi Có/Không ('Is there a chemist nearby?') sang câu gián tiếp nên dùng 'whether' (hoặc 'if')."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "(A) Please tell me (B) what (C) is your email address (D) so I can send the photos.",
+        "options": [
+          "A. Please tell me",
+          "B. what",
+          "C. is your email address",
+          "D. so I can send the photos"
+        ],
+        "answer": "C. is your email address -> your email address is",
+        "explanation": "Mệnh đề gián tiếp sau 'Please tell me' phải giữ trật tự chủ ngữ trước động từ: 'your email address is'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "(A) I can't remember (B) how many (C) people did we invite (D) to the dinner.",
+        "options": [
+          "A. I can't remember",
+          "B. how many",
+          "C. people did we invite",
+          "D. to the dinner"
+        ],
+        "answer": "C. people did we invite -> people we invited",
+        "explanation": "Không dùng trợ động từ 'did' trong mệnh đề gián tiếp; viết lại thành 'people we invited'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 50,
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Tom ___ me that he had lost his keys on the bus.",
+        "answer": "told",
+        "explanation": "Có tân ngữ chỉ người 'me' đứng ngay sau động từ tường thuật nên phải dùng 'told', không dùng 'said'."
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "They said they ___ (not / have) enough time to play the game.",
+        "answer": "didn't have",
+        "explanation": "Hiện tại đơn phủ định ('don't have') lùi về quá khứ đơn thành 'didn't have'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Nga ______ that she was getting ready for her final exams.",
+        "options": [
+          "A. told",
+          "B. said",
+          "C. told me",
+          "D. said me"
+        ],
+        "answer": "B. said",
+        "explanation": "Theo sau là 'that...' (không có tân ngữ chỉ người), nên dùng 'said'. Không dùng 'told' thiếu tân ngữ hay 'said me'."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Peter said that he ______ call me back after the meeting.",
+        "options": [
+          "A. will",
+          "B. would",
+          "C. can",
+          "D. is"
+        ],
+        "answer": "B. would",
+        "explanation": "Động từ tường thuật 'said' ở quá khứ nên 'will' lùi thì thành 'would'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 51,
+    "items": [
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Why didn't you ___ me about the change of plan?",
+        "options": [
+          "A. tell",
+          "B. to tell",
+          "C. telling",
+          "D. told"
+        ],
+        "answer": "A. tell",
+        "explanation": "Sau trợ động từ 'didn't' dùng động từ nguyên thể không 'to' ('tell')."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Everyone must ___ their seat belts during the flight.",
+        "options": [
+          "A. fastening",
+          "B. to fasten",
+          "C. fastened",
+          "D. fasten"
+        ],
+        "answer": "D. fasten",
+        "explanation": "Sau động từ khuyết thiếu 'must' dùng động từ nguyên thể không 'to' ('fasten')."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "She (A) can (B) speaks (C) three languages (D) fluently.",
+        "options": [
+          "A. can",
+          "B. speaks",
+          "C. three languages",
+          "D. fluently"
+        ],
+        "answer": "B. speaks -> speak",
+        "explanation": "Sau động từ khuyết thiếu 'can' phải dùng nguyên thể không thêm '-s': 'speak'."
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Look! The children are ______ (build) a sand castle on the beach.",
+        "answer": "building",
+        "explanation": "Thì hiện tại tiếp diễn (are + V-ing) diễn tả hành động đang xảy ra ngay lúc nói ('Look!'): 'building'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Did your sister ______ (send) the wedding cards yesterday?",
+        "answer": "send",
+        "explanation": "Sau trợ động từ 'did' trong câu hỏi, động từ chính ở dạng nguyên thể không 'to': 'send'."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "My grandfather used to ______ (walk) five miles to school when he was young.",
+        "answer": "walk",
+        "explanation": "Cấu trúc 'used to + V (nguyên thể)' diễn tả thói quen trong quá khứ: 'used to walk'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Could you ______ the window? It's getting a bit hot in here.",
+        "options": [
+          "A. to open",
+          "B. opening",
+          "C. open",
+          "D. opened"
+        ],
+        "answer": "C. open",
+        "explanation": "Sau động từ khuyết thiếu 'could', dùng động từ nguyên thể không 'to': 'open'."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "He doesn't ______ enough time to complete the painting today.",
+        "options": [
+          "A. has",
+          "B. having",
+          "C. to have",
+          "D. have"
+        ],
+        "answer": "D. have",
+        "explanation": "Sau trợ động từ phủ định 'doesn't', động từ giữ nguyên thể không 'to': 'have'."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "They are going ______ a new local library near the park.",
+        "options": [
+          "A. build",
+          "B. building",
+          "C. to build",
+          "D. built"
+        ],
+        "answer": "C. to build",
+        "explanation": "Cấu trúc 'be going + to V' diễn tả dự định: 'to build'."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Why (A) didn't (B) she (C) comes (D) to the party last night?",
+        "options": [
+          "A. didn't",
+          "B. she",
+          "C. comes",
+          "D. to the party last night"
+        ],
+        "answer": "C. comes -> come",
+        "explanation": "Sau trợ động từ 'didn't', động từ chính phải ở dạng nguyên thể không 'to': 'come'."
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "My brother (A) is (B) work (C) on his science homework (D) in his room.",
+        "options": [
+          "A. is",
+          "B. work",
+          "C. on his science homework",
+          "D. in his room"
+        ],
+        "answer": "B. work -> working",
+        "explanation": "Diễn tả hành động đang diễn ra ở hiện tại tiếp diễn phải dùng 'is working'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I (A) would like (B) visiting (C) the old town of Hoi An (D) next spring.",
+        "options": [
+          "A. would like",
+          "B. visiting",
+          "C. the old town of Hoi An",
+          "D. next spring"
+        ],
+        "answer": "B. visiting -> to visit",
+        "explanation": "Sau 'would like' phải dùng 'to + V': 'would like to visit'."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "She (A) used (B) living (C) in a small town by the sea (D) before moving to Hanoi.",
+        "options": [
+          "A. used",
+          "B. living",
+          "C. in a small town by the sea",
+          "D. before moving to Hanoi"
+        ],
+        "answer": "B. living -> to live",
+        "explanation": "Cấu trúc chỉ thói quen quá khứ là 'used to + V (nguyên thể)': 'used to live'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 52,
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "She promised ___ (help) me with my English speech.",
+        "answer": "to help",
+        "explanation": "Sau động từ 'promise' dùng 'to + V' ('to help')."
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Have you finished ___ the kitchen floor yet?",
+        "options": [
+          "A. sweep",
+          "B. to sweep",
+          "C. sweeping",
+          "D. swept"
+        ],
+        "answer": "C. sweeping",
+        "explanation": "Sau động từ 'finish' dùng V-ing ('sweeping')."
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "We are planning ___ a small bookshop in this town.",
+        "options": [
+          "A. opening",
+          "B. to open",
+          "C. open",
+          "D. opened"
+        ],
+        "answer": "B. to open",
+        "explanation": "Sau động từ 'plan' dùng 'to + V' ('to open')."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I would hate ___ in a noisy street near the airport.",
+        "options": [
+          "A. live",
+          "B. living",
+          "C. to live",
+          "D. lived"
+        ],
+        "answer": "C. to live",
+        "explanation": "Sau 'would hate' bắt buộc dùng 'to + V' ('to live')."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "They (A) agreed (B) answering (C) any questions (D) about the accident.",
+        "options": [
+          "A. agreed",
+          "B. answering",
+          "C. any questions",
+          "D. about the accident"
+        ],
+        "answer": "B. answering -> to answer",
+        "explanation": "Sau động từ 'agree' phải dùng 'to + V' ('to answer')."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "He planned ______ (apply) for the scholarship after talking to his teacher.",
+        "answer": "to apply",
+        "explanation": "Động từ 'plan' theo sau bởi 'to + V': 'planned to apply'."
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Do you mind ______ (turn) down the music a little bit? I'm studying.",
+        "answer": "turning",
+        "explanation": "Động từ 'mind' (phiền) luôn đi với 'V-ing': 'mind turning'."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "We hope ______ (see) you again at the annual meeting next year.",
+        "answer": "to see",
+        "explanation": "Động từ 'hope' (hy vọng) đi với 'to + V': 'hope to see'."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "I'd love ______ (learn) how to bake traditional cakes this autumn.",
+        "answer": "to learn",
+        "explanation": "Sau 'would love' ('d love), ta luôn dùng 'to + V': 'to learn'."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "They finished ______ (clean) the room just before the bell rang.",
+        "answer": "cleaning",
+        "explanation": "Động từ 'finish' (hoàn thành) đi với 'V-ing': 'finished cleaning'."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "I really enjoy ______ along the river when the sun goes down.",
+        "options": [
+          "A. walk",
+          "B. to walk",
+          "C. walking",
+          "D. walked"
+        ],
+        "answer": "C. walking",
+        "explanation": "Động từ 'enjoy' (thích thú) luôn đi với 'V-ing': 'enjoy walking'."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The shop agreed ______ the broken phone without a receipt.",
+        "options": [
+          "A. replacing",
+          "B. to replace",
+          "C. replace",
+          "D. replaced"
+        ],
+        "answer": "B. to replace",
+        "explanation": "Động từ 'agree' (đồng ý) theo sau bởi 'to + V': 'agreed to replace'."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "She (A) enjoys (B) to draw (C) pictures in her (D) spare time.",
+        "options": [
+          "A. enjoys",
+          "B. to draw",
+          "C. pictures in her",
+          "D. spare time"
+        ],
+        "answer": "B. to draw -> drawing",
+        "explanation": "Động từ 'enjoy' phải đi với 'V-ing' ('enjoy drawing'), không dùng 'to V'."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "They (A) agreed (B) cancelling (C) the picnic in the park (D) because of the storm.",
+        "options": [
+          "A. agreed",
+          "B. cancelling",
+          "C. the picnic in the park",
+          "D. because of the storm"
+        ],
+        "answer": "B. cancelling -> to cancel",
+        "explanation": "Động từ 'agree' đi với 'to + V': 'agreed to cancel'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 53,
+    "items": [
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The sad ending of the film made several people ___.",
+        "options": [
+          "A. to cry",
+          "B. cry",
+          "C. crying",
+          "D. cried"
+        ],
+        "answer": "B. cry",
+        "explanation": "Sau 'make + tân ngữ' ('made several people') dùng động từ nguyên thể không 'to' ('cry')."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "My boss (A) wants (B) that I (C) send this report (D) before lunch.",
+        "options": [
+          "A. wants",
+          "B. that I",
+          "C. send this report",
+          "D. before lunch"
+        ],
+        "answer": "B. that I -> me to",
+        "explanation": "Không dùng 'want that S + V'; phải dùng 'want + O + to + V' ('wants me to send')."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The teacher (A) made us (B) to rewrite (C) the whole essay (D) carefully.",
+        "options": [
+          "A. made us",
+          "B. to rewrite",
+          "C. the whole essay",
+          "D. carefully"
+        ],
+        "answer": "B. to rewrite -> rewrite",
+        "explanation": "Sau 'make + tân ngữ' dùng động từ nguyên thể không 'to': 'rewrite'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "That great comedy made everyone in the cinema ______ (laugh).",
+        "answer": "laugh",
+        "explanation": "Sau 'make + tân ngữ', động từ ở dạng nguyên thể không 'to': 'made everyone laugh'."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "My older sister persuaded me ______ (join) the school football team.",
+        "answer": "to join",
+        "explanation": "Động từ 'persuade' dùng cấu trúc 'persuade + tân ngữ + to V': 'persuaded me to join'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The teacher expects all students ______ their homework on time.",
+        "options": [
+          "A. submit",
+          "B. submitting",
+          "C. to submit",
+          "D. submitted"
+        ],
+        "answer": "C. to submit",
+        "explanation": "Cấu trúc 'expect + tân ngữ + to V': 'expects all students to submit'."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Please let me ______ if you need any more chairs for the meeting.",
+        "options": [
+          "A. to know",
+          "B. knowing",
+          "C. know",
+          "D. knew"
+        ],
+        "answer": "C. know",
+        "explanation": "Sau 'let + tân ngữ' dùng động từ nguyên thể không 'to': 'let me know'."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Who taught your little brother ______ his shoes?",
+        "options": [
+          "A. tie",
+          "B. tying",
+          "C. to tie",
+          "D. tied"
+        ],
+        "answer": "C. to tie",
+        "explanation": "Cấu trúc 'teach + tân ngữ + to V': 'taught your little brother to tie'."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "I would like you ______ carefully to the rules.",
+        "options": [
+          "A. listen",
+          "B. to listen",
+          "C. listening",
+          "D. listened"
+        ],
+        "answer": "B. to listen",
+        "explanation": "Cấu trúc 'would like + tân ngữ + to V': 'would like you to listen'."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "His strict coach (A) made him (B) to run (C) five more times (D) around the field.",
+        "options": [
+          "A. made him",
+          "B. to run",
+          "C. five more times",
+          "D. around the field"
+        ],
+        "answer": "B. to run -> run",
+        "explanation": "Sau 'make + tân ngữ' không dùng 'to': 'made him run'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I (A) asked (B) my friend (C) watering (D) my plants while I was away.",
+        "options": [
+          "A. asked",
+          "B. my friend",
+          "C. watering",
+          "D. my plants while I was away"
+        ],
+        "answer": "C. watering -> to water",
+        "explanation": "Cấu trúc đúng là 'ask + tân ngữ + to V': 'asked my friend to water'."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Let's (A) to take (B) a short break (C) before we start (D) the next lesson.",
+        "options": [
+          "A. to take",
+          "B. a short break",
+          "C. before we start",
+          "D. the next lesson"
+        ],
+        "answer": "A. to take -> take",
+        "explanation": "Sau 'Let's' (= Let us) phải dùng động từ nguyên thể không 'to': 'Let's take'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 54,
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "We waited ___ the mechanic to check the brakes.",
+        "answer": "for",
+        "explanation": "Cấu trúc 'wait for + tân ngữ + to V' (chờ ai làm gì): 'waited for the mechanic to check'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Do you have enough time ______ (check) this essay before submitting it?",
+        "answer": "to check",
+        "explanation": "Cấu trúc 'have time + to V': 'enough time to check'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "I went to the hardware store ______ a new hammer.",
+        "options": [
+          "A. for buy",
+          "B. to buying",
+          "C. to buy",
+          "D. buying"
+        ],
+        "answer": "C. to buy",
+        "explanation": "Dùng 'to + V' ('to buy') để diễn tả mục đích, không dùng 'for + V'."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Lan (A) went to the market (B) for buy (C) some fresh fish (D) for dinner.",
+        "options": [
+          "A. went to the market",
+          "B. for buy",
+          "C. some fresh fish",
+          "D. for dinner"
+        ],
+        "answer": "B. for buy -> to buy",
+        "explanation": "Không dùng 'for + V (nguyên thể)' để chỉ mục đích; phải dùng 'to buy'."
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "He (A) went to the chemist's (B) to (C) some cough medicine (D) this morning.",
+        "options": [
+          "A. went to the chemist's",
+          "B. to",
+          "C. some cough medicine",
+          "D. this morning"
+        ],
+        "answer": "B. to -> for",
+        "explanation": "Trước danh từ ('some cough medicine'), phải dùng 'for', không dùng 'to' đứng một mình."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Do you (A) have (B) some water (C) for drinking (D) in your bag?",
+        "options": [
+          "A. have",
+          "B. some water",
+          "C. for drinking",
+          "D. in your bag"
+        ],
+        "answer": "C. for drinking -> to drink",
+        "explanation": "Sau danh từ ('water') chỉ mục đích dùng 'to + V': 'water to drink'."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "I'm (A) waiting (B) to my friend (C) to come (D) out of the shop.",
+        "options": [
+          "A. waiting",
+          "B. to my friend",
+          "C. to come",
+          "D. out of the shop"
+        ],
+        "answer": "B. to my friend -> for my friend",
+        "explanation": "Cấu trúc đúng là 'wait for someone to do something': 'waiting for my friend to come'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 55,
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The factory workers planned to go ___ strike for higher wages.",
+        "answer": "on",
+        "explanation": "Cụm cố định là 'go on strike' (đình công)."
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "We need to buy some food, so let's go ___ this afternoon.",
+        "options": [
+          "A. to shop",
+          "B. shop",
+          "C. shopping",
+          "D. for shopping"
+        ],
+        "answer": "C. shopping",
+        "explanation": "Cụm 'go + V-ing' cho hoạt động mua sắm là 'go shopping'."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "They went ___ around the old quarter with a local friend.",
+        "options": [
+          "A. to a tour",
+          "B. for a tour",
+          "C. on a tour",
+          "D. in a tour"
+        ],
+        "answer": "C. on a tour",
+        "explanation": "Với 'tour', ta dùng cụm 'go on a tour'."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "After work at 6 p.m., my father usually goes ______ straight away.",
+        "answer": "home",
+        "explanation": "Cụm từ 'go home' (về nhà) không dùng giới từ 'to'."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "It's already twelve o'clock at night. You should go ______ bed now.",
+        "answer": "to",
+        "explanation": "Cụm từ cố định 'go to bed' (đi ngủ)."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "They planned to ______ around the Mediterranean for their anniversary.",
+        "options": [
+          "A. go on a cruise",
+          "B. go for a cruise",
+          "C. go to a cruise",
+          "D. go cruising to"
+        ],
+        "answer": "A. go on a cruise",
+        "explanation": "Chuyến du ngoạn bằng tàu biển dùng 'go on a cruise'."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "When the weather is hot, we often go ______ in the lake.",
+        "options": [
+          "A. to swim",
+          "B. for swimming",
+          "C. swimming",
+          "D. on swim"
+        ],
+        "answer": "C. swimming",
+        "explanation": "Hoạt động bơi lội dùng cấu trúc 'go + V-ing': 'go swimming'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "My grandfather (A) often (B) goes (C) for fishing (D) at the village lake.",
+        "options": [
+          "A. often",
+          "B. goes",
+          "C. for fishing",
+          "D. at the village lake"
+        ],
+        "answer": "C. for fishing -> fishing",
+        "explanation": "Cấu trúc đúng với hoạt động câu cá là 'go fishing' (không dùng giới từ 'for' trước V-ing)."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 56,
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Take some bread with you in case you ___ hungry on the trip.",
+        "options": [
+          "A. go",
+          "B. get",
+          "C. do",
+          "D. make"
+        ],
+        "answer": "B. get",
+        "explanation": "Diễn tả sự thay đổi trạng thái ('trở nên đói') dùng 'get hungry'."
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Where did you ___ that lovely glass vase?",
+        "options": [
+          "A. get",
+          "B. go",
+          "C. do",
+          "D. arrive"
+        ],
+        "answer": "A. get",
+        "explanation": "'get + danh từ' ('get that lovely glass vase') có nghĩa là mua được, kiếm được."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Take your umbrella, or you will ______ wet on the way to school.",
+        "answer": "get",
+        "explanation": "Cấu trúc 'get + tính từ' ('get wet' = bị ướt) diễn tả sự thay đổi trạng thái."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "My older sister ______ a great job at a big bank last month.",
+        "options": [
+          "A. got",
+          "B. gets",
+          "C. is getting",
+          "D. will get"
+        ],
+        "answer": "A. got",
+        "explanation": "Có 'last month' nên chia quá khứ đơn 'got' ('get a job' = tìm/nhận được việc)."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 57,
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "I have to ___ a lot of housework before my friends arrive.",
+        "answer": "do",
+        "explanation": "Cụm cố định là 'do housework' (làm việc nhà)."
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "She is ___ a cooking course at the local sports centre.",
+        "options": [
+          "A. making",
+          "B. doing",
+          "C. getting",
+          "D. having"
+        ],
+        "answer": "B. doing",
+        "explanation": "Với khóa học ('a cooking course'), ta dùng động từ 'do': 'doing a course'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Please don't ______ any noise while your grandfather is sleeping.",
+        "answer": "make",
+        "explanation": "Cụm từ cố định 'make a noise / make noise' (gây ồn ào)."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "We always ______ our best to complete every report on time.",
+        "answer": "do",
+        "explanation": "Cụm từ cố định 'do one's best' (cố gắng hết sức)."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Let me ______ a pot of green tea for our friends.",
+        "options": [
+          "A. do",
+          "B. make",
+          "C. take",
+          "D. cook"
+        ],
+        "answer": "B. make",
+        "explanation": "Pha trà/cà phê dùng 'make tea / make coffee' ('make a pot of green tea')."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 58,
+    "items": [
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "They ___ two cats and a big dog.",
+        "options": [
+          "A. are having",
+          "B. have got",
+          "C. having",
+          "D. has got"
+        ],
+        "answer": "B. have got",
+        "explanation": "Mang nghĩa sở hữu thú cưng ở hiện tại với chủ ngữ số nhiều 'They' nên dùng 'have got' (không dùng tiếp diễn 'are having' cho sở hữu)."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "I (A) have got (B) breakfast (C) at 7 a.m. (D) every morning.",
+        "options": [
+          "A. have got",
+          "B. breakfast",
+          "C. at 7 a.m.",
+          "D. every morning"
+        ],
+        "answer": "A. have got -> have",
+        "explanation": "Khi 'have' mang nghĩa ăn sáng ('have breakfast'), tuyệt đối không dùng 'have got'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Has your sister ______ (get) a new phone yet?",
+        "answer": "got",
+        "explanation": "Cấu trúc câu hỏi sở hữu với 'have got': 'Has + S + got...?' ('Has your sister got a new phone?')."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Our friends ______ a baby daughter last week.",
+        "options": [
+          "A. have got",
+          "B. had",
+          "C. are having",
+          "D. had got"
+        ],
+        "answer": "B. had",
+        "explanation": "Có 'last week' và 'have a baby' (sinh con) là hoạt động trong quá khứ nên dùng 'had' (không dùng 'had got')."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "What time do you usually ______ lunch at school?",
+        "options": [
+          "A. have",
+          "B. have got",
+          "C. having",
+          "D. got"
+        ],
+        "answer": "A. have",
+        "explanation": "Khi mang nghĩa ăn uống ('have lunch'), tuyệt đối không dùng 'have got'."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Did (A) they (B) had (C) a good time (D) at the beach?",
+        "options": [
+          "A. they",
+          "B. had",
+          "C. a good time",
+          "D. at the beach"
+        ],
+        "answer": "B. had -> have",
+        "explanation": "Sau trợ động từ 'Did' phải dùng động từ nguyên thể 'have', không dùng 'had'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 59,
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Where is Hoa? I need to talk to ___ about the meeting.",
+        "answer": "her",
+        "explanation": "Sau giới từ 'to' dùng đại từ tân ngữ chỉ nữ là 'her' (thay cho 'Hoa')."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Mr. Tuan is our new teacher. Do you know ___?",
+        "options": [
+          "A. he",
+          "B. him",
+          "C. his",
+          "D. them"
+        ],
+        "answer": "B. him",
+        "explanation": "Đứng sau động từ 'know' làm tân ngữ chỉ nam số ít ('Mr. Tuan') nên dùng 'him'."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "______ want to thank you for all your support this year.",
+        "options": [
+          "A. Us",
+          "B. Our",
+          "C. We",
+          "D. Ours"
+        ],
+        "answer": "C. We",
+        "explanation": "Làm chủ ngữ đứng trước động từ 'want' phải dùng đại từ chủ ngữ 'We'."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "I (A) like those shoes, (B) but (C) them are (D) too big for me.",
+        "options": [
+          "A. like those shoes",
+          "B. but",
+          "C. them are",
+          "D. too big for me"
+        ],
+        "answer": "C. them are -> they are",
+        "explanation": "Làm chủ ngữ trước động từ 'are' phải dùng 'they', không dùng tân ngữ 'them'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 60,
+    "items": [
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Look at (A) that dog! (B) It's (C) tail is (D) so long.",
+        "options": [
+          "A. that dog",
+          "B. It's",
+          "C. tail is",
+          "D. so long"
+        ],
+        "answer": "B. It's -> Its",
+        "explanation": "'It's' nghĩa là 'it is'; ở đây cần tính từ sở hữu đứng trước 'tail' nên phải viết 'Its'."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Do you (A) know (B) where (C) theirs (D) office is?",
+        "options": [
+          "A. know",
+          "B. where",
+          "C. theirs",
+          "D. office is"
+        ],
+        "answer": "C. theirs -> their",
+        "explanation": "Trước danh từ 'office' phải dùng tính từ sở hữu 'their', không dùng đại từ sở hữu 'theirs'."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Nam forgot ______ bag at home, so he couldn't pay for lunch.",
+        "answer": "his",
+        "explanation": "Tính từ sở hữu tương ứng với 'Nam' (he) là 'his' ('his bag')."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Hoa and I finished ______ science homework two days early.",
+        "options": [
+          "A. we",
+          "B. us",
+          "C. our",
+          "D. ours"
+        ],
+        "answer": "C. our",
+        "explanation": "Chủ ngữ 'Hoa and I' tương đương 'we', nên tính từ sở hữu trước 'science homework' là 'our'."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "This restaurant (A) is very popular (B) because of (C) it's (D) delicious food.",
+        "options": [
+          "A. is very popular",
+          "B. because of",
+          "C. it's",
+          "D. delicious food"
+        ],
+        "answer": "C. it's -> its",
+        "explanation": "Trước danh từ 'delicious food' cần tính từ sở hữu 'its' (không có dấu nháy đơn)."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Minh (A) and his friends (B) are playing (C) they (D) new board game.",
+        "options": [
+          "A. and his friends",
+          "B. are playing",
+          "C. they",
+          "D. new board game"
+        ],
+        "answer": "C. they -> their",
+        "explanation": "Trước danh từ 'new board game' phải dùng tính từ sở hữu 'their', không dùng đại từ chủ ngữ 'they'."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "We (A) should clean (B) us (C) room (D) before dinner.",
+        "options": [
+          "A. should clean",
+          "B. us",
+          "C. room",
+          "D. before dinner"
+        ],
+        "answer": "B. us -> our",
+        "explanation": "Trước danh từ 'room' phải dùng tính từ sở hữu 'our', không dùng đại từ tân ngữ 'us'."
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "I (A) really like (B) this city, (C) and I love (D) it's old bridges.",
+        "options": [
+          "A. really like",
+          "B. this city,",
+          "C. and I love",
+          "D. it's old bridges"
+        ],
+        "answer": "D. it's old bridges -> its old bridges",
+        "explanation": "Tính từ sở hữu của 'this city' là 'its', không viết 'it's'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 61,
+    "items": [
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Your (A) English is (B) much better (C) than (D) my.",
+        "options": [
+          "A. English is",
+          "B. much better",
+          "C. than",
+          "D. my"
+        ],
+        "answer": "D. my -> mine",
+        "explanation": "Ở cuối câu không có danh từ theo sau, phải dùng đại từ sở hữu 'mine' (thay cho 'my English')."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Is this bag ___ (you), or did someone else leave it on the chair?",
+        "answer": "yours",
+        "explanation": "Không có danh từ theo sau, dùng đại từ sở hữu 'yours' (của bạn) để thay cho 'your bag'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "We stayed at a small hotel owned by an uncle of ___ (we).",
+        "answer": "ours",
+        "explanation": "Sau cấu trúc 'a/an + danh từ + of', phải dùng đại từ sở hữu 'ours' (của chúng tôi)."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Lan's report was very clear, and ___ (he) was very good too.",
+        "answer": "his",
+        "explanation": "Đại từ sở hữu của 'he' là 'his' (bài báo cáo của anh ấy, thay cho 'his report'), không thêm 's'."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Our friends' dog is noisy, whereas ___ (we) rarely barks at night.",
+        "answer": "ours",
+        "explanation": "Dùng đại từ sở hữu 'ours' thay cho 'our dog' làm chủ ngữ của mệnh đề thứ hai."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "These headphones look very nice. ___ are they?",
+        "options": [
+          "A. Who",
+          "B. Whom",
+          "C. Whose",
+          "D. Who's"
+        ],
+        "answer": "C. Whose",
+        "explanation": "Dùng 'Whose' để hỏi quyền sở hữu ('Những chiếc tai nghe này là của ai?'). 'Who's' là viết tắt của 'Who is/has'."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Last weekend we had lunch with two colleagues of ___.",
+        "options": [
+          "A. them",
+          "B. their",
+          "C. theirs",
+          "D. they"
+        ],
+        "answer": "C. theirs",
+        "explanation": "Trong cấu trúc 'two colleagues of + đại từ sở hữu', chọn 'theirs'."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "That grey suitcase isn't ___; mine has a red luggage tag on the handle.",
+        "options": [
+          "A. my",
+          "B. me",
+          "C. I",
+          "D. mine"
+        ],
+        "answer": "D. mine",
+        "explanation": "Cuối mệnh đề không có danh từ theo sau, dùng đại từ sở hữu 'mine' (thay cho 'my suitcase')."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Sarah's flight arrives at 9 a.m., while ___ doesn't land until twelve o'clock.",
+        "options": [
+          "A. our",
+          "B. us",
+          "C. ours",
+          "D. we"
+        ],
+        "answer": "C. ours",
+        "explanation": "Cần đại từ sở hữu thay cho 'our flight', nên chọn 'ours'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I (A) prefer my (B) coffee black, whereas (C) Minh likes (D) him with milk.",
+        "options": [
+          "A. prefer my",
+          "B. coffee black",
+          "C. Minh likes",
+          "D. him"
+        ],
+        "answer": "D. him -> his",
+        "explanation": "Cần đại từ sở hữu thay cho 'his coffee', nên phải dùng 'his', không dùng đại từ tân ngữ 'him'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 62,
+    "items": [
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Don't tell ___ about the birthday party!",
+        "options": [
+          "A. he",
+          "B. his",
+          "C. him",
+          "D. himself"
+        ],
+        "answer": "C. him",
+        "explanation": "Sau động từ 'tell' cần đại từ tân ngữ 'him'."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "A friend of ___ helped us fix the fence.",
+        "options": [
+          "A. we",
+          "B. us",
+          "C. our",
+          "D. ours"
+        ],
+        "answer": "D. ours",
+        "explanation": "Cấu trúc 'a friend of + đại từ sở hữu' nên chọn 'ours'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "We need to complete ___ (we) science report before Friday.",
+        "answer": "our",
+        "explanation": "Đứng trước cụm danh từ 'science report', dùng tính từ sở hữu 'our'."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "I love that café because ___ (it) cakes are always fresh.",
+        "answer": "its",
+        "explanation": "Đứng trước danh từ 'cakes' để chỉ sở hữu của 'that café', dùng tính từ sở hữu 'its' (không có dấu nháy đơn)."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "___ are planning to clean ___ living room this weekend.",
+        "options": [
+          "A. Us / our",
+          "B. We / our",
+          "C. We / ours",
+          "D. Our / us"
+        ],
+        "answer": "B. We / our",
+        "explanation": "Chỗ trống đầu làm chủ ngữ nên dùng 'We'; chỗ trống thứ hai đứng trước danh từ 'living room' nên dùng tính từ sở hữu 'our'."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The cat licked ___ paws after walking in the rain.",
+        "options": [
+          "A. it",
+          "B. it's",
+          "C. its",
+          "D. itself"
+        ],
+        "answer": "C. its",
+        "explanation": "Đứng trước danh từ 'paws', dùng tính từ sở hữu 'its'. 'It's' là viết tắt của 'it is/has'."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Him (A) and his brother (B) usually ride (C) to school (D) together.",
+        "options": [
+          "A. Him",
+          "B. usually ride",
+          "C. to school",
+          "D. together"
+        ],
+        "answer": "A. Him -> He",
+        "explanation": "Đứng ở vị trí chủ ngữ, phải dùng đại từ chủ ngữ 'He', không dùng đại từ tân ngữ 'Him'."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Please (A) send the (B) new plan to (C) Nam and (D) I before twelve o'clock.",
+        "options": [
+          "A. send the",
+          "B. new plan",
+          "C. Nam and",
+          "D. I"
+        ],
+        "answer": "D. I -> me",
+        "explanation": "Đứng sau giới từ 'to', phải dùng đại từ tân ngữ 'me', không dùng 'I'."
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The hotel (A) is famous for (B) it's big pool (C) and friendly (D) staff.",
+        "options": [
+          "A. is famous for",
+          "B. it's",
+          "C. and friendly",
+          "D. staff"
+        ],
+        "answer": "B. it's -> its",
+        "explanation": "Trước danh từ 'big pool' phải dùng tính từ sở hữu 'its', không dùng 'it's' (it is)."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Our (A) garden is small, (B) so we (C) often visit (D) theirs big garden.",
+        "options": [
+          "A. garden is small",
+          "B. so we",
+          "C. often visit",
+          "D. theirs"
+        ],
+        "answer": "D. theirs -> their",
+        "explanation": "Trước cụm danh từ 'big garden' phải dùng tính từ sở hữu 'their', không dùng đại từ sở hữu 'theirs'."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "This (A) seat is (B) taken, so (C) please take (D) my instead.",
+        "options": [
+          "A. seat is",
+          "B. taken",
+          "C. please take",
+          "D. my"
+        ],
+        "answer": "D. my -> mine",
+        "explanation": "Không có danh từ theo sau, phải dùng đại từ sở hữu 'mine' thay cho 'my seat'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 63,
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My grandfather built that wooden table by ___.",
+        "answer": "himself",
+        "explanation": "Chủ ngữ là 'My grandfather' (nam số ít) nên dùng 'by himself' (tự mình làm)."
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "We couldn't repair the washing machine ___, so we called a mechanic.",
+        "options": [
+          "A. us",
+          "B. ourselves",
+          "C. our",
+          "D. each other"
+        ],
+        "answer": "B. ourselves",
+        "explanation": "Chủ ngữ là 'We' (số nhiều) nên đại từ phản thân đúng là 'ourselves'."
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Take good care of ___, kids, while we are at the meeting.",
+        "options": [
+          "A. yourself",
+          "B. yourselves",
+          "C. themselves",
+          "D. you"
+        ],
+        "answer": "B. yourselves",
+        "explanation": "Gọi nhiều đứa trẻ ('kids') nên ngôi 'you' ở dạng số nhiều là 'yourselves'."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "He (A) taught (B) herself (C) how to play (D) the guitar.",
+        "options": [
+          "A. taught",
+          "B. herself",
+          "C. how to play",
+          "D. the guitar"
+        ],
+        "answer": "B. herself -> himself",
+        "explanation": "Chủ ngữ là 'He' nên đại từ phản thân phải là 'himself', không dùng 'herself'."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "They (A) cleaned (B) the whole living room (C) by (D) himself.",
+        "options": [
+          "A. cleaned",
+          "B. the whole living room",
+          "C. by",
+          "D. himself"
+        ],
+        "answer": "D. himself -> themselves",
+        "explanation": "Chủ ngữ là 'They' (số nhiều) nên đại từ phản thân phải là 'themselves', không dùng 'himself'."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "I locked ___ out of the apartment by mistake this morning.",
+        "answer": "myself",
+        "explanation": "Chủ ngữ là 'I' và tân ngữ chỉ chính người nói, dùng đại từ phản thân 'myself'."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The door opens by ___ when someone walks near it.",
+        "answer": "itself",
+        "explanation": "Chủ ngữ là vật số ít 'The door', dùng 'itself' (by itself = tự động)."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Don't worry about the children—they can help ___ to snacks and drinks.",
+        "answer": "themselves",
+        "explanation": "Chủ ngữ là 'they' ('the children'), nên dùng 'themselves' (help themselves = tự nhiên dùng đồ)."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The little child managed to tie his shoes all by ___.",
+        "options": [
+          "A. him",
+          "B. his",
+          "C. himself",
+          "D. itself"
+        ],
+        "answer": "C. himself",
+        "explanation": "'By himself' nghĩa là tự mình làm không cần ai giúp; 'his shoes' cho thấy chủ ngữ là nam nên dùng 'himself'."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "She introduced ___ to the other students as soon as she moved in.",
+        "options": [
+          "A. her",
+          "B. hers",
+          "C. herself",
+          "D. myself"
+        ],
+        "answer": "C. herself",
+        "explanation": "Chủ ngữ là 'She', hành động hướng về chính mình nên dùng 'herself'."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Be careful (A) when you (B) iron your shirt, or (C) you will burn (D) you.",
+        "options": [
+          "A. when you",
+          "B. iron your shirt",
+          "C. you will burn",
+          "D. you"
+        ],
+        "answer": "D. you -> yourself",
+        "explanation": "Chủ ngữ và tân ngữ là cùng một người ('you'), nên phải dùng đại từ phản thân 'yourself', không dùng 'you'."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "We (A) really enjoyed (B) us at (C) the beach picnic (D) last Saturday.",
+        "options": [
+          "A. really enjoyed",
+          "B. us",
+          "C. the beach picnic",
+          "D. last Saturday"
+        ],
+        "answer": "B. us -> ourselves",
+        "explanation": "Chủ ngữ là 'We' và hành động hướng về chính mình ('enjoy oneself'), nên phải dùng 'ourselves', không dùng 'us'."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "I (A) prefer travelling (B) by me (C) because I can (D) go where I want.",
+        "options": [
+          "A. prefer travelling",
+          "B. by me",
+          "C. because I can",
+          "D. go where I want"
+        ],
+        "answer": "B. by me -> by myself",
+        "explanation": "Nghĩa 'một mình' là 'by myself', không nói 'by me'."
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The (A) players were proud of (B) himself after (C) winning the (D) regional tournament.",
+        "options": [
+          "A. players were proud of",
+          "B. himself",
+          "C. winning the",
+          "D. regional tournament"
+        ],
+        "answer": "B. himself -> themselves",
+        "explanation": "Chủ ngữ 'The players' là số nhiều, nên đại từ phản thân phải là 'themselves', không dùng 'himself'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 64,
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Whose umbrella is this? — I think it's ___.",
+        "options": [
+          "A. Sarah",
+          "B. Sarah is",
+          "C. Sarah's",
+          "D. of Sarah"
+        ],
+        "answer": "C. Sarah's",
+        "explanation": "Lược bỏ danh từ 'umbrella' khi đã rõ nghĩa, dùng 'Sarah's'."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The ___ (children) park behind the library is very safe.",
+        "answer": "children's",
+        "explanation": "'Children' là danh từ số nhiều bất quy tắc không tận cùng bằng '-s', nên thêm 's: 'children's park'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Whose jacket is on the sofa? — I think it's ___.",
+        "options": [
+          "A. of Tuan",
+          "B. Tuan is",
+          "C. Tuan's",
+          "D. Tuan"
+        ],
+        "answer": "C. Tuan's",
+        "explanation": "Có thể dùng 'Tuan's' đứng một mình khi danh từ ('jacket') đã được hiểu ngầm."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The ___ department is on the second floor of the shopping centre.",
+        "options": [
+          "A. men's",
+          "B. mens'",
+          "C. man'",
+          "D. mens's"
+        ],
+        "answer": "A. men's",
+        "explanation": "'Men' là số nhiều bất quy tắc không tận cùng bằng '-s', nên sở hữu cách là 'men's'."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "That's ___ shared bedroom; they both keep their books there.",
+        "options": [
+          "A. Mai's and Lan's",
+          "B. Mai and Lan's",
+          "C. of Mai and Lan",
+          "D. Mai's and Lan"
+        ],
+        "answer": "B. Mai and Lan's",
+        "explanation": "Khi hai người cùng sở hữu chung một thứ ('shared bedroom'), chỉ thêm -'s vào tên người thứ hai."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "My (A) cousins's bicycles are (B) parked together (C) beside the (D) front gate.",
+        "options": [
+          "A. cousins's",
+          "B. parked together",
+          "C. beside the",
+          "D. front gate"
+        ],
+        "answer": "A. cousins's -> cousins'",
+        "explanation": "'Cousins' là danh từ số nhiều đã có '-s', nên chỉ thêm dấu nháy đơn: 'cousins''."
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I really (A) admire (B) the kindness of (C) my sister (D) with young kids.",
+        "options": [
+          "A. admire",
+          "B. the kindness of",
+          "C. my sister",
+          "D. with young kids"
+        ],
+        "answer": "B. the kindness of -> my sister's kindness",
+        "explanation": "Với người ('my sister'), dùng sở hữu cách 'my sister's kindness' (tự nhiên và đúng chuẩn hơn 'the kindness of my sister')."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Look at (A) the price's coat (B) in that (C) window—it's way (D) too high.",
+        "options": [
+          "A. the price's coat",
+          "B. in that",
+          "C. window—it's way",
+          "D. too high"
+        ],
+        "answer": "A. the price's coat -> the price of the coat",
+        "explanation": "Với danh từ chỉ vật ('coat'), phải dùng cấu trúc 'the price of the coat'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The (A) childrens' bags (B) were lined up (C) outside the (D) school door.",
+        "options": [
+          "A. childrens'",
+          "B. were lined up",
+          "C. outside the",
+          "D. school door"
+        ],
+        "answer": "A. childrens' -> children's",
+        "explanation": "'Children' là số nhiều bất quy tắc không kết thúc bằng '-s', nên sở hữu cách là 'children's'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 65,
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Nam always carries ___ umbrella in his bag during the rainy season.",
+        "answer": "an",
+        "explanation": "'Umbrella' bắt đầu bằng âm nguyên âm /ʌ/, nên dùng mạo từ 'an'."
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Vietnam is ___ long country with a lot of beautiful beaches.",
+        "options": [
+          "A. a",
+          "B. an",
+          "C. the",
+          "D. one"
+        ],
+        "answer": "A. a",
+        "explanation": "Đứng trước cụm 'long country' (danh từ đếm được số ít, giới thiệu lần đầu), 'long' bắt đầu bằng phụ âm /l/, nên dùng 'a'."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "She is (A) an honest person (B) who always helps (C) the students at (D) an university near here.",
+        "options": [
+          "A. an honest",
+          "B. who",
+          "C. the students",
+          "D. an university"
+        ],
+        "answer": "D. an university -> a university",
+        "explanation": "'University' phát âm bắt đầu bằng âm phụ âm /j/, do đó phải dùng 'a university' thay vì 'an'."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "A chicken (A) is (B) bird that (C) cannot fly (D) very far.",
+        "options": [
+          "A. is",
+          "B. bird",
+          "C. cannot fly",
+          "D. very far"
+        ],
+        "answer": "B. bird -> a bird",
+        "explanation": "Khi định nghĩa bản chất của sự vật/con vật số ít ('A chicken'), cần dùng mạo từ 'a/an' trước danh từ ('a bird')."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "My cousin wants to become ___ architect when she leaves university.",
+        "answer": "an",
+        "explanation": "'Architect' bắt đầu bằng âm nguyên âm /ɑː/ và là nghề nghiệp số ít, nên dùng 'an'."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "He is studying at ___ university in Australia this year.",
+        "answer": "a",
+        "explanation": "'University' bắt đầu bằng âm phụ âm /j/ (/juːnɪˈvɜːrsəti/), nên dùng 'a', không dùng 'an'."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "That was ___ unusual film, but I really enjoyed the ending.",
+        "answer": "an",
+        "explanation": "'Unusual' bắt đầu bằng âm nguyên âm /ʌ/, khác với 'university' (/j/), nên dùng 'an'."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "She bought ___ interesting book with her first salary.",
+        "answer": "an",
+        "explanation": "Tính từ 'interesting' đứng trước danh từ đếm được số ít 'book' và bắt đầu bằng âm nguyên âm /ɪ/, nên dùng 'an'."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "A horse is ___ fast animal that can run for many hours.",
+        "answer": "a",
+        "explanation": "'Fast' bắt đầu bằng âm phụ âm /f/ và bổ nghĩa cho danh từ số ít 'animal', nên dùng 'a'."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Prague is ___ with hundreds of historic bridges and buildings.",
+        "options": [
+          "A. European city",
+          "B. an European city",
+          "C. a European city",
+          "D. one European city"
+        ],
+        "answer": "C. a European city",
+        "explanation": "'European' phát âm bắt đầu bằng âm /j/ (/jʊərəˈpiːən/), nên dùng 'a', không dùng 'an'."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "He (A) bought (B) an used bicycle (C) from his friend (D) for a low price.",
+        "options": [
+          "A. bought",
+          "B. an used bicycle",
+          "C. from his friend",
+          "D. for a low price"
+        ],
+        "answer": "B. an used bicycle -> a used bicycle",
+        "explanation": "'Used' bắt đầu bằng âm phụ âm /j/ (/juːzd/), nên phải dùng 'a', không dùng 'an'."
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Can you (A) wait (B) a hour? I still (C) have to write (D) this email.",
+        "options": [
+          "A. wait",
+          "B. a hour",
+          "C. have to write",
+          "D. this email"
+        ],
+        "answer": "B. a hour -> an hour",
+        "explanation": "'Hour' có chữ 'h' câm, bắt đầu bằng âm nguyên âm, nên phải dùng 'an hour'."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "A (A) dolphin is (B) intelligent sea animal (C) that lives (D) in groups.",
+        "options": [
+          "A. dolphin is",
+          "B. intelligent sea animal",
+          "C. that lives",
+          "D. in groups"
+        ],
+        "answer": "B. intelligent sea animal -> an intelligent sea animal",
+        "explanation": "Danh từ đếm được số ít 'sea animal' cần mạo từ; 'intelligent' bắt đầu bằng âm /ɪ/ nên dùng 'an'."
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "She (A) carries (B) an useful bag (C) whenever she travels (D) abroad.",
+        "options": [
+          "A. carries",
+          "B. an useful bag",
+          "C. whenever she travels",
+          "D. abroad"
+        ],
+        "answer": "B. an useful bag -> a useful bag",
+        "explanation": "'Useful' phát âm là /ˈjuːsfl/ (bắt đầu bằng âm phụ âm /j/), nên phải dùng 'a useful bag'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 66,
+    "items": [
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "How many ___ are waiting in the hall right now?",
+        "options": [
+          "A. person",
+          "B. persons",
+          "C. people",
+          "D. peoples"
+        ],
+        "answer": "C. people",
+        "explanation": "Sau 'how many' dùng danh từ số nhiều; số nhiều thông dụng của 'person' là 'people'."
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "My ___ hurt after walking ten miles around the old town.",
+        "options": [
+          "A. foot",
+          "B. foots",
+          "C. feet",
+          "D. feets"
+        ],
+        "answer": "C. feet",
+        "explanation": "Số nhiều bất quy tắc của 'foot' là 'feet', đi với động từ số nhiều 'hurt'."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "We saw five colourful ___ swimming in the lake.",
+        "options": [
+          "A. fish",
+          "B. fishs",
+          "C. a fish",
+          "D. a fishes"
+        ],
+        "answer": "A. fish",
+        "explanation": "'Fish' có dạng số nhiều thông dụng giữ nguyên là 'fish' ('five colourful fish')."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "She (A) lost her (B) glass at (C) the beach (D) yesterday afternoon.",
+        "options": [
+          "A. lost",
+          "B. glass",
+          "C. the beach",
+          "D. yesterday afternoon"
+        ],
+        "answer": "B. glass -> glasses",
+        "explanation": "Kính đeo mắt gồm hai mắt kính ghép lại nên luôn ở dạng số nhiều là 'glasses'."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "A lot of (A) people in (B) my town (C) speaks both (D) Vietnamese and English.",
+        "options": [
+          "A. people",
+          "B. my town",
+          "C. speaks",
+          "D. Vietnamese and English"
+        ],
+        "answer": "C. speaks -> speak",
+        "explanation": "'People' là danh từ số nhiều, do đó động từ phải chia ở dạng số nhiều ('speak', không thêm -s)."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Autumn is coming, and the ___ (leaf) on the trees are turning brown.",
+        "answer": "leaves",
+        "explanation": "Danh từ tận cùng bằng '-f' ('leaf') đổi sang số nhiều thành '-ves': 'leaves'."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "There are twelve ___ (box) of bowls in the kitchen.",
+        "answer": "boxes",
+        "explanation": "Danh từ tận cùng bằng '-x' ('box') thêm '-es' ở dạng số nhiều: 'boxes'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Several ___ (woman) from our town joined the city run.",
+        "answer": "women",
+        "explanation": "'Woman' có dạng số nhiều bất quy tắc là 'women'."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The farmer keeps more than forty ___ (sheep) on his farm in the hills.",
+        "answer": "sheep",
+        "explanation": "'Sheep' có dạng số ít và số nhiều giống hệt nhau: 'sheep'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Could you hand me ___ from the desk drawer? I need to cut this paper.",
+        "options": [
+          "A. a scissors",
+          "B. one scissors",
+          "C. a pair of scissors",
+          "D. a pairs of scissors"
+        ],
+        "answer": "C. a pair of scissors",
+        "explanation": "'Scissors' (cái kéo) là danh từ luôn ở dạng số nhiều; muốn đếm một cái phải dùng 'a pair of scissors'."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "We heard noises on the roof and later found two ___.",
+        "options": [
+          "A. mouse",
+          "B. mouses",
+          "C. mice",
+          "D. mices"
+        ],
+        "answer": "C. mice",
+        "explanation": "Số nhiều bất quy tắc của 'mouse' là 'mice' ('two mice')."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "These ___ are too tight for me; I need a larger size.",
+        "options": [
+          "A. pair of jeans",
+          "B. jeans",
+          "C. a jeans",
+          "D. jeans pair"
+        ],
+        "answer": "B. jeans",
+        "explanation": "'Jeans' luôn ở dạng số nhiều và đi với 'These' + động từ 'are'."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The ___ looking into the traffic accident right now.",
+        "options": [
+          "A. police is",
+          "B. police are",
+          "C. polices are",
+          "D. polices is"
+        ],
+        "answer": "B. police are",
+        "explanation": "'The police' luôn mang nghĩa số nhiều, không thêm 's', và đi với động từ chia ở số nhiều ('are')."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "I need (A) to buy (B) a new trousers (C) for my (D) job interview.",
+        "options": [
+          "A. to buy",
+          "B. a new trousers",
+          "C. for my",
+          "D. job interview"
+        ],
+        "answer": "B. a new trousers -> a new pair of trousers",
+        "explanation": "'Trousers' luôn ở dạng số nhiều, không dùng với 'a'; muốn nói một chiếc quần dùng 'a new pair of trousers'."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Two (A) mans in (B) dark suits (C) entered the (D) meeting room.",
+        "options": [
+          "A. mans",
+          "B. dark suits",
+          "C. entered the",
+          "D. meeting room"
+        ],
+        "answer": "A. mans -> men",
+        "explanation": "Số nhiều bất quy tắc của 'man' là 'men', không phải 'mans'."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "My (A) foots were (B) sore after (C) hiking up (D) the mountain path.",
+        "options": [
+          "A. foots",
+          "B. sore after",
+          "C. hiking up",
+          "D. the mountain path"
+        ],
+        "answer": "A. foots -> feet",
+        "explanation": "Số nhiều bất quy tắc của 'foot' là 'feet', không thêm 's'."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 67,
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Mai always drinks a ___ of coffee before starting her morning classes.",
+        "answer": "cup",
+        "explanation": "Dùng đơn vị vật chứa 'cup' trong cụm 'a cup of coffee' cho danh từ không đếm được 'coffee'."
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "He went out in the rain without ___.",
+        "options": [
+          "A. umbrella",
+          "B. an umbrella",
+          "C. umbrellas",
+          "D. some umbrella"
+        ],
+        "answer": "B. an umbrella",
+        "explanation": "'Umbrella' là danh từ đếm được số ít, bắt buộc phải có mạo từ đứng trước; vì bắt đầu bằng nguyên âm nên dùng 'an umbrella'."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Would you like ___ of cheese with your bread?",
+        "options": [
+          "A. a piece",
+          "B. a cheese",
+          "C. some cheeses",
+          "D. two piece"
+        ],
+        "answer": "A. a piece",
+        "explanation": "Dùng cụm định lượng 'a piece of cheese' cho danh từ không đếm được 'cheese'."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "I forgot (A) to bring (B) bag, so (C) I couldn't buy (D) the train ticket.",
+        "options": [
+          "A. to bring",
+          "B. bag",
+          "C. I couldn't buy",
+          "D. the train ticket"
+        ],
+        "answer": "B. bag -> my bag",
+        "explanation": "'Bag' là danh từ đếm được số ít, không được đứng trơ trọi một mình mà phải có từ hạn định như 'my bag' hoặc 'a bag'."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "We need ___ butter to make the cake—let's check the fridge.",
+        "answer": "some",
+        "explanation": "'Butter' là danh từ không đếm được, trong câu khẳng định dùng 'some' (không dùng 'a')."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "I'm going to the shop to buy ___ envelopes and a ruler.",
+        "answer": "some",
+        "explanation": "'Envelopes' là danh từ đếm được số nhiều, dùng 'some' để chỉ một vài chiếc."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "We (A) bought (B) some fresh rices (C) and vegetables at (D) the market.",
+        "options": [
+          "A. bought",
+          "B. some fresh rices",
+          "C. and vegetables at",
+          "D. the market"
+        ],
+        "answer": "B. some fresh rices -> some fresh rice",
+        "explanation": "'Rice' là danh từ không đếm được, không thêm 's': 'some fresh rice'."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "There (A) are too (B) many waters (C) on the kitchen floor (D) near the door.",
+        "options": [
+          "A. are too",
+          "B. many waters",
+          "C. on the kitchen floor",
+          "D. near the door"
+        ],
+        "answer": "B. many waters -> much water",
+        "explanation": "'Water' là danh từ không đếm được, không thêm 's' và phải dùng 'much', không dùng 'many' (câu đúng: 'There is too much water...')."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 68,
+    "items": [
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I had ___ for lunch at school today.",
+        "options": [
+          "A. a chicken",
+          "B. some chicken",
+          "C. many chicken",
+          "D. chickens"
+        ],
+        "answer": "B. some chicken",
+        "explanation": "Khi nói về món thịt gà để ăn, 'chicken' là danh từ không đếm được ('some chicken')."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Waiter, there's ___ (a hair / hair) in my bowl of soup!",
+        "answer": "a hair",
+        "explanation": "Khi chỉ một sợi tóc cụ thể (đếm được), dùng 'a hair'; còn 'hair' không đếm được chỉ cả mái tóc."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "I bought ___ (a paper / some paper) at the shop to read the sports page.",
+        "answer": "a paper",
+        "explanation": "'A paper' nghĩa là một tờ báo (đếm được), khác với 'paper' (giấy viết, không đếm được)."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Could you give me ___ (some / an) advice on how to study for the exam?",
+        "answer": "some",
+        "explanation": "'Advice' (lời khuyên) luôn là danh từ không đếm được, không dùng 'an', mà dùng 'some' hoặc 'a piece of'."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The hotel has ___ (a / no) room for one more person tonight because it's fully booked.",
+        "answer": "no",
+        "explanation": "Ở đây 'room' mang nghĩa 'chỗ trống' (không đếm được); khách sạn đã kín chỗ ('fully booked') nên dùng 'no room'."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "I'm looking for ___ about train times to Hue.",
+        "options": [
+          "A. an information",
+          "B. informations",
+          "C. some information",
+          "D. many information"
+        ],
+        "answer": "C. some information",
+        "explanation": "'Information' là danh từ không đếm được, không có dạng số nhiều và không dùng với 'an/many'."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "They bought ___ for their new dining room.",
+        "options": [
+          "A. new furnitures",
+          "B. a new furniture",
+          "C. some new furniture",
+          "D. many furniture"
+        ],
+        "answer": "C. some new furniture",
+        "explanation": "'Furniture' (đồ nội thất) luôn không đếm được, không thêm 's' và không dùng 'a/many'."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "I (A) have (B) many works to (C) do before (D) I can go home.",
+        "options": [
+          "A. have",
+          "B. many works",
+          "C. do before",
+          "D. I can go home"
+        ],
+        "answer": "B. many works -> a lot of work",
+        "explanation": "'Work' (công việc) là danh từ không đếm được, không thêm 's' và không dùng với 'many' (dùng 'a lot of work' hoặc 'much work')."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "He (A) gave me (B) two advices (C) that helped me (D) fix the problem.",
+        "options": [
+          "A. gave me",
+          "B. two advices",
+          "C. that helped me",
+          "D. fix the problem"
+        ],
+        "answer": "B. two advices -> two pieces of advice",
+        "explanation": "'Advice' không đếm được, không thêm 's'; muốn đếm phải dùng 'two pieces of advice'."
+      }
+    ]
+  }
+]

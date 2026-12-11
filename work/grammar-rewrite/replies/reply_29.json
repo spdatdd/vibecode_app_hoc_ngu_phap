@@ -1,0 +1,471 @@
+```
+{
+  "120": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Điền 'by' hoặc 'until': I'm going to stay at the office ___ 6:30 to finish my work.",
+      "answer": "until",
+      "explanation": "'Until' diễn tả hành động tiếp tục đến một thời điểm trong tương lai."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'They began fixing the road in March, and it won't be ready ___ October.'",
+      "options": ["A. by", "B. until", "C. by the time", "D. for"],
+      "answer": "B. until",
+      "explanation": "'Until' diễn tả hành động kéo dài đến tháng 10."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Please (A) send me (B) the new price list (C) until (D) tomorrow morning.",
+      "options": ["A. send me", "B. the new price list", "C. until", "D. tomorrow morning"],
+      "answer": "C. until -> by",
+      "explanation": "'By' chỉ hạn chót cần hoàn thành trước hoặc vào một thời điểm."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "He (A) kept working (B) on his homework (C) by (D) 12 o'clock at night.",
+      "options": ["A. kept working", "B. on his homework", "C. by", "D. 12 o'clock at night"],
+      "answer": "C. by -> until",
+      "explanation": "'Until' diễn tả hành động tiếp tục kéo dài đến một thời điểm."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền 'by' hoặc 'until': The street market stays open _______ 12 o'clock at night on weekends.",
+      "answer": "until / till",
+      "explanation": "'Until' hoặc 'till' diễn tả thời gian hoạt động kéo dài đến một thời điểm."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: By the time we reached the top of the hill, the sky _______ (already / become) clear.",
+      "answer": "had already become",
+      "explanation": "Dùng quá khứ hoàn thành cho hành động xảy ra trước một hành động khác trong quá khứ."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: By the time our friends _______ (arrive), we will have cleaned the whole garden.",
+      "answer": "arrive",
+      "explanation": "Sau 'By the time' nói về tương lai, dùng hiện tại đơn trong mệnh đề thời gian."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền 'by' hoặc 'until': Let's wait near the door _______ the rain stops.",
+      "answer": "until / till",
+      "explanation": "'Until' diễn tả việc chờ đợi tiếp tục cho đến khi trời tạnh mưa."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Điền 'by' hoặc 'until': Can you paint the wall _______ Saturday afternoon?",
+      "answer": "by",
+      "explanation": "'By' chỉ thời hạn cuối cùng để hoàn thành một việc."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'We need to leave the place _______ 10 a.m. tomorrow.'",
+      "options": ["A. until", "B. by", "C. till", "D. during"],
+      "answer": "B. by",
+      "explanation": "'By' chỉ thời hạn phải rời đi trước hoặc đúng 10 giờ."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Please stay in your seats _______ the light is turned off.'",
+      "options": ["A. by", "B. until", "C. by the time", "D. during"],
+      "answer": "B. until",
+      "explanation": "'Until' diễn tả việc ở yên tại chỗ cho đến khi đèn tắt."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. By the time the doctor arrived, the sick man had already been helped by a person nearby.",
+        "B. By the time the doctor arrived, the people already went home.",
+        "C. By the time the doctor will arrive, the sick man will feel better.",
+        "D. Until the doctor arrived, the sick man had already arrived."
+      ],
+      "answer": "A. By the time the doctor arrived, the sick man had already been helped by a person nearby.",
+      "explanation": "Câu A đúng vì dùng quá khứ hoàn thành bị động cho hành động xảy ra trước khi bác sĩ đến."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'I won't be able to answer calls _______ 4 p.m. because I'm in a class.'",
+      "options": ["A. by", "B. until", "C. by the time", "D. for"],
+      "answer": "B. until",
+      "explanation": "'Until' diễn tả việc không thể trả lời điện thoại kéo dài đến 4 giờ."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '_______ I leave school next June, I will have worked here for two years.'",
+      "options": ["A. Until", "B. By the time", "C. During", "D. Till"],
+      "answer": "B. By the time",
+      "explanation": "'By the time' có nghĩa là vào lúc một sự việc xảy ra."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "You must (A) get a new school card (B) until (C) the last day of this month (D) to keep using it.",
+      "options": ["A. get a new school card", "B. until", "C. the last day of this month", "D. to keep using it"],
+      "answer": "B. until -> by",
+      "explanation": "'By' được dùng để chỉ hạn chót cần làm xong một việc."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "By the time (A) the bus (B) will arrive, (C) most people will have (D) got their bags.",
+      "options": ["A. the bus", "B. will arrive", "C. most people will have", "D. got their bags"],
+      "answer": "B. will arrive -> arrives",
+      "explanation": "Sau 'By the time' trong mệnh đề thời gian nói về tương lai, dùng hiện tại đơn."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "By the time (A) we got (B) to the cinema, (C) the first show (D) already started.",
+      "options": ["A. we got", "B. to the cinema", "C. the first show", "D. already started"],
+      "answer": "D. already started -> had already started",
+      "explanation": "Dùng quá khứ hoàn thành vì buổi chiếu bắt đầu trước khi chúng tôi đến."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Please (A) don't leave (B) the room (C) by (D) your friend comes back.",
+      "options": ["A. don't leave", "B. the room", "C. by", "D. your friend comes back"],
+      "answer": "C. by -> until",
+      "explanation": "'Until' diễn tả việc không rời đi cho đến khi bạn quay lại."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "They (A) started building (B) the new school in May, (C) and it won't open (D) by November.",
+      "options": ["A. started building", "B. the new school in May", "C. and it won't open", "D. by November"],
+      "answer": "D. by November -> until November",
+      "explanation": "'Until' diễn tả việc trường chưa mở cửa và kéo dài đến tháng 11."
+    }
+  ],
+  "121": [
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Our town (A) has a big party (B) in (C) every October (D) to welcome the cool weather.",
+      "options": ["A. has a big party", "B. in", "C. every October", "D. to welcome the cool weather"],
+      "answer": "B. in -> (bỏ 'in')",
+      "explanation": "Không dùng giới từ trước 'every October' khi nói về thời gian lặp lại."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Điền 'at', 'on' hoặc 'in': The school club meets ___ 12 o'clock at night when everyone is free.",
+      "answer": "at",
+      "explanation": "Dùng 'at' trước giờ cụ thể."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền 'at', 'on' hoặc 'in': Small cars became much more popular ___ the 2020s.",
+      "answer": "in",
+      "explanation": "Dùng 'in' trước các khoảng thời gian dài như thập kỷ."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Điền 'at', 'on' hoặc 'in': Heavy rain often makes roads busy ___ the morning in the summer.",
+      "answer": "in",
+      "explanation": "Dùng 'in' trước các buổi trong ngày như 'in the morning'."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'We usually have a small meal ___ 12 o'clock before going back to work.'",
+      "options": ["A. in", "B. at", "C. on", "D. by"],
+      "answer": "B. at",
+      "explanation": "Dùng 'at' trước một giờ cụ thể."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+      "options": [
+        "A. Let's meet at this Friday afternoon.",
+        "B. Let's meet on this Friday afternoon.",
+        "C. Let's meet this Friday afternoon.",
+        "D. Let's meet in this Friday afternoon."
+      ],
+      "answer": "C. Let's meet this Friday afternoon.",
+      "explanation": "Không dùng giới từ trước các cụm thời gian có 'this', 'next', 'last'."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'She managed to do all her homework ___ four days.'",
+      "options": ["A. at", "B. on", "C. in", "D. during"],
+      "answer": "C. in",
+      "explanation": "Dùng 'in' để nói một việc được hoàn thành trong khoảng thời gian bao lâu."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The library (A) stays open (B) until 10 p.m. (C) in (D) Monday to Friday.",
+      "options": ["A. stays", "B. until", "C. in", "D. Monday to Friday"],
+      "answer": "C. in -> on",
+      "explanation": "Dùng 'on' trước các ngày trong tuần."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Did you (A) get any messages (B) from your teacher (C) at (D) Thursday morning?",
+      "options": ["A. get", "B. from", "C. at", "D. Thursday morning"],
+      "answer": "C. at -> on",
+      "explanation": "Dùng 'on' trước ngày cụ thể hoặc buổi sáng của một ngày cụ thể."
+    }
+  ],
+  "122": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Điền 'at the end' hoặc 'in the end': Workers usually get extra money ___ of December.",
+      "answer": "at the end",
+      "explanation": "'At the end of' chỉ thời điểm cuối của một khoảng thời gian."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'We talked about where to eat, and ___ we had some food at home.'",
+      "options": ["A. at the end", "B. in the end", "C. on time", "D. at the end of"],
+      "answer": "B. in the end",
+      "explanation": "'In the end' có nghĩa là cuối cùng, sau khi đã suy nghĩ hoặc thử nhiều cách."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "(A) In the end of (B) the school year, (C) teachers gave students (D) many books.",
+      "options": ["A. In the end of", "B. the school year", "C. teachers gave students", "D. many books"],
+      "answer": "A. In the end of -> At the end of",
+      "explanation": "Dùng 'at the end of' trước danh từ chỉ một khoảng thời gian."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "Our bus (A) was ready (B) at 8 a.m., and (C) it left (D) in time.",
+      "options": ["A. was ready", "B. at 8 a.m.", "C. it left", "D. in time"],
+      "answer": "D. in time -> on time",
+      "explanation": "'On time' có nghĩa là đúng giờ theo lịch đã định."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền 'at the end' hoặc 'in the end': There is a short list of books ___ of the school book.",
+      "answer": "at the end",
+      "explanation": "'At the end of' chỉ vị trí ở phần cuối của một cuốn sách."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Điền 'at the end' hoặc 'in the end': I tried to fix the computer myself for an hour, but ___ I asked a man for help.",
+      "answer": "in the end",
+      "explanation": "'In the end' diễn tả kết quả cuối cùng sau một quá trình."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền 'on time' hoặc 'in time': If you give your homework ___, you won't lose any points.",
+      "answer": "on time",
+      "explanation": "'On time' nghĩa là đúng hạn hoặc đúng giờ đã quy định."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Điền 'on time' hoặc 'in time': The fire team came ___ to stop the fire from reaching the next house.",
+      "answer": "in time",
+      "explanation": "'In time' nghĩa là kịp lúc để làm được việc gì đó."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'We waited for the rain to stop for forty minutes, and ___ we went home on foot.'",
+      "options": ["A. at the end", "B. in the end", "C. on time", "D. at last of"],
+      "answer": "B. in the end",
+      "explanation": "'In the end' diễn tả kết quả cuối cùng sau khi chờ đợi."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The school day has a clear plan, so every student must be ready ___.'",
+      "options": ["A. in the end", "B. at the end", "C. on time", "D. in time"],
+      "answer": "C. on time",
+      "explanation": "'On time' nghĩa là đúng giờ theo kế hoạch."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+      "options": [
+        "A. In the end of the road, there is a small shop.",
+        "B. At the end of the road, there is a small shop.",
+        "C. On the end of the road, there is a small shop.",
+        "D. By the end of the road, there is a small shop."
+      ],
+      "answer": "B. At the end of the road, there is a small shop.",
+      "explanation": "'At the end of' dùng để chỉ vị trí ở cuối con đường."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The doctor got to the place ___ to save the man's life.'",
+      "options": ["A. on time", "B. in time", "C. at the end", "D. in the end"],
+      "answer": "B. in time",
+      "explanation": "'In time' có nghĩa là đến kịp lúc để cứu người."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The teacher (A) always starts (B) his first class (C) at 8 a.m. (D) in time.",
+      "options": ["A. always starts", "B. his first class", "C. at 8 a.m.", "D. in time"],
+      "answer": "D. in time -> on time",
+      "explanation": "'On time' được dùng khi một việc diễn ra đúng giờ đã định."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "(A) In the end of (B) the story, (C) the main boy goes (D) to live in a small town.",
+      "options": ["A. In the end of", "B. the story", "C. the main boy goes", "D. to live in a small town"],
+      "answer": "A. In the end of -> At the end of",
+      "explanation": "Dùng 'at the end of' để nói về phần cuối của một câu chuyện."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "We had (A) many problems (B) during the work, (C) but (D) at the end everything was fine.",
+      "options": ["A. many problems", "B. during the work", "C. but", "D. at the end"],
+      "answer": "D. at the end -> in the end",
+      "explanation": "'In the end' diễn tả kết quả cuối cùng; 'at the end' chỉ thời điểm hoặc vị trí cuối."
+    }
+  ],
+  "123": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Điền 'in', 'at' hoặc 'on': There is a nice picture ___ the front of the food box.",
+      "answer": "on",
+      "explanation": "Dùng 'on' để nói một thứ nằm trên bề mặt phía trước của vật."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Điền 'in', 'at' hoặc 'on': Please write your name ___ the line at the bottom.",
+      "answer": "on",
+      "explanation": "Dùng 'on' khi viết trên một đường kẻ."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "There was (A) a cat (B) sitting (C) in (D) the wall above my bed.",
+      "options": ["A. a cat", "B. sitting", "C. in", "D. the wall"],
+      "answer": "C. in -> on",
+      "explanation": "Dùng 'on' khi nói một vật hoặc người ở trên bề mặt của tường."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "We put (A) a small note (B) at (C) the board (D) near the door.",
+      "options": ["A. a small note", "B. at", "C. the board", "D. near the door"],
+      "answer": "B. at -> on",
+      "explanation": "Dùng 'on' khi một tờ giấy được đặt hoặc dán trên bề mặt bảng."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Điền 'in', 'at' hoặc 'on': There are several nice pictures hanging ___ the wall of my room.",
+      "answer": "on",
+      "explanation": "Dùng 'on' để nói tranh được treo trên bề mặt tường."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền 'in', 'at' hoặc 'on': Keep the fresh food ___ a small bowl of cold water.",
+      "answer": "in",
+      "explanation": "Dùng 'in' khi một vật nằm bên trong một vật chứa."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền 'in', 'at' hoặc 'on': Someone is hitting ___ the front door; could you see who it is?",
+      "answer": "at",
+      "explanation": "Dùng 'at' trong cụm 'hit at the door' để chỉ hành động tác động vào cửa."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền 'in', 'at' hoặc 'on': Turn left ___ the next road crossing and you will see the shop.",
+      "answer": "at",
+      "explanation": "Dùng 'at' để chỉ một địa điểm cụ thể."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Vienna is a big city next to the Danube River.'",
+      "options": ["A. in", "B. on", "C. at", "D. inside"],
+      "answer": "B. on",
+      "explanation": "Dùng 'on' để nói một thành phố nằm bên một con sông."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The man is standing ___ the desk near the front door.'",
+      "options": ["A. in", "B. on", "C. at", "D. into"],
+      "answer": "C. at",
+      "explanation": "Dùng 'at' để chỉ vị trí của một người tại một địa điểm cụ thể."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'There is a small hole ___ the bottom of this cup.'",
+      "options": ["A. in", "B. on", "C. at", "D. to"],
+      "answer": "C. at",
+      "explanation": "Dùng 'at the bottom of' để chỉ vị trí ở đáy của một vật."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'I saw a small mark ___ the screen of my new phone.'",
+      "options": ["A. in", "B. at", "C. on", "D. inside"],
+      "answer": "C. on",
+      "explanation": "Dùng 'on' khi một dấu nhỏ xuất hiện trên bề mặt màn hình."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The birds were sitting quietly ___ the water.'",
+      "options": ["A. in", "B. on", "C. at", "D. by"],
+      "answer": "B. on",
+      "explanation": "Dùng 'on' khi nói chim ở trên mặt nước."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "My grandmother (A) spends hours (B) sitting (C) on (D) her old chair.",
+      "options": ["A. spends hours", "B. sitting", "C. on", "D. her old chair"],
+      "answer": "C. on -> in",
+      "explanation": "Dùng 'in' với một số loại ghế có chỗ ngồi sâu, như 'sit in an armchair'."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "The people (A) stopped to rest (B) in (C) the top (D) of the hill.",
+      "options": ["A. stopped to rest", "B. in", "C. the top", "D. of the hill"],
+      "answer": "B. in -> at",
+      "explanation": "Dùng 'at the top of' để chỉ vị trí ở đỉnh của ngọn đồi."
+    }
+  ]
+}
+```

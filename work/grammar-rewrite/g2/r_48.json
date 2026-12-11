@@ -1,0 +1,160 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Good to see you here! Maria said you _____ sick in bed today.",
+  "options": [
+   "A. are",
+   "B. were",
+   "C. will be",
+   "D. have been"
+  ],
+  "answer": "B. were",
+  "explanation": "Lùi thì trong câu tường thuật: hiện tại đơn chuyển thành quá khứ đơn."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The sign at the door told people _____ their shoes before going in.",
+  "options": [
+   "A. remove",
+   "B. removing",
+   "C. to remove",
+   "D. removed"
+  ],
+  "answer": "C. to remove",
+  "explanation": "Cấu trúc tell someone to do something."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "The teacher told (A) that the short essay (B) was due (C) on Friday afternoon (D).",
+  "options": [
+   "A. told",
+   "B. that the short essay",
+   "C. was due",
+   "D. on Friday afternoon"
+  ],
+  "answer": "A. told -> said",
+  "explanation": "Dùng say that khi không nhắc đến người nghe; tell cần có tân ngữ chỉ người."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "My dentist advised (A) me to not eat (B) too many sweet cakes (C) at night (D).",
+  "options": [
+   "A. advised",
+   "B. me to not eat",
+   "C. too many sweet cakes",
+   "D. at night"
+  ],
+  "answer": "B. me to not eat -> me not to eat",
+  "explanation": "Trong cấu trúc advise someone, not đứng trước to."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Please don't _____ (say/tell) anyone that I'm planning a party for Linh.",
+  "answer": "tell",
+  "explanation": "Dùng tell someone khi nói với một người."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The man asked the students _____ (not/touch) the glass boxes.",
+  "answer": "not to touch",
+  "explanation": "Cấu trúc ask someone not to do something."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "What did your boss _____ (say/tell) about the new plan?",
+  "answer": "say",
+  "explanation": "Dùng say khi không có tân ngữ chỉ người ngay sau động từ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "The man told the swimmers _____ (stay) inside the white lines.",
+  "answer": "to stay",
+  "explanation": "Cấu trúc tell someone to do something."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "The bus driver asked people _____ their bags before the trip.",
+  "options": [
+   "A. check",
+   "B. checking",
+   "C. to check",
+   "D. checked"
+  ],
+  "answer": "C. to check",
+  "explanation": "Sau ask someone dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Could you _____ me what time the last bus leaves?",
+  "options": [
+   "A. say",
+   "B. tell",
+   "C. speak",
+   "D. talk"
+  ],
+  "answer": "B. tell",
+  "explanation": "Cấu trúc tell someone something."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "In yesterday's class, the teacher _____ that the Earth goes around the Sun once a year.",
+  "options": [
+   "A. told",
+   "B. said",
+   "C. said us",
+   "D. told to us"
+  ],
+  "answer": "B. said",
+  "explanation": "Dùng said that để thuật lại lời nói mà không có tân ngữ chỉ người."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "He told to me (A) that the shop (B) was closed (C) for lunch until two o'clock (D).",
+  "options": [
+   "A. told to me",
+   "B. that the shop",
+   "C. was closed",
+   "D. for lunch until two o'clock"
+  ],
+  "answer": "A. told to me -> told me",
+  "explanation": "Tell đi trực tiếp với người nghe, không dùng to trước tân ngữ."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "My aunt (A) said us that (B) we could pick (C) fresh apples from the garden (D).",
+  "options": [
+   "A. My aunt",
+   "B. said us that",
+   "C. we could pick",
+   "D. fresh apples from the garden"
+  ],
+  "answer": "B. said us that -> told us that",
+  "explanation": "Dùng tell someone that, không dùng say someone that."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The police officer (A) told that everyone (B) had to move (C) behind the wall (D).",
+  "options": [
+   "A. The police officer",
+   "B. told that everyone",
+   "C. had to move",
+   "D. behind the wall"
+  ],
+  "answer": "B. told that everyone -> said that everyone",
+  "explanation": "Dùng say that khi không có người nghe làm tân ngữ."
+ }
+]

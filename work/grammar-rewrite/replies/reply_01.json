@@ -1,0 +1,483 @@
+```
+{
+  "8": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "People ______ (collect) over two hundred plastic bottles so far.",
+      "answer": "have collected",
+      "explanation": "People là chủ ngữ số nhiều; dùng have + quá khứ phân từ trong thì hiện tại hoàn thành."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Trang ______ three cups of tea today, and it's only 12 o'clock.",
+      "options": ["A. drank", "B. has drunk", "C. drinks", "D. is drinking"],
+      "answer": "B. has drunk",
+      "explanation": "Today là khoảng thời gian chưa kết thúc nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Everything is going well; we ______ any problems in the last few days.",
+      "options": ["A. didn't have", "B. haven't had", "C. don't have", "D. hadn't had"],
+      "answer": "B. haven't had",
+      "explanation": "In the last few days chỉ khoảng thời gian kéo dài đến hiện tại, dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "It's the first time my younger brother (A) flies (B) on a plane, so he (C) looks very (D) excited.",
+      "options": ["A. flies", "B. on a plane", "C. looks very", "D. excited"],
+      "answer": "A. flies -> has flown",
+      "explanation": "It's the first time đi với thì hiện tại hoàn thành."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "I (A) don't read any books (B) recently because I've been (C) too busy studying for (D) my exams.",
+      "options": ["A. don't read", "B. any books", "C. too busy studying for", "D. my exams"],
+      "answer": "A. don't read -> haven't read",
+      "explanation": "Recently diễn tả khoảng thời gian gần đây kéo dài đến hiện tại, dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Have you ever ______ (eat) mango ice cream?",
+      "answer": "eaten",
+      "explanation": "Ever thường dùng trong câu hỏi trải nghiệm; sau have dùng quá khứ phân từ eaten."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "It's the best speech I ______ (ever / hear).",
+      "answer": "have ever heard",
+      "explanation": "So sánh nhất kết hợp với trải nghiệm đến hiện tại thường dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "This is the first time our school team ______ the school prize.",
+      "options": ["A. wins", "B. won", "C. is winning", "D. has won"],
+      "answer": "D. has won",
+      "explanation": "This is the first time đi với thì hiện tại hoàn thành."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "We ______ three shows this month, and we plan to see one more on Sunday.",
+      "options": ["A. visited", "B. are visiting", "C. have visited", "D. visit"],
+      "answer": "C. have visited",
+      "explanation": "This month là khoảng thời gian chưa kết thúc nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "This is the first time (A) my grandfather (B) tastes (C) green tea ice cream, and he (D) loves it.",
+      "options": ["A. my grandfather", "B. tastes", "C. green tea ice cream", "D. loves it"],
+      "answer": "B. tastes -> has tasted",
+      "explanation": "This is the first time yêu cầu thì hiện tại hoàn thành."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Have you (A) ever (B) rode a horse (C) along a mountain path (D) before?",
+      "options": ["A. ever", "B. rode a horse", "C. along a mountain path", "D. before"],
+      "answer": "B. rode a horse -> ridden a horse",
+      "explanation": "Sau have dùng quá khứ phân từ; ride có dạng quá khứ phân từ là ridden."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Everything (A) goes well (B) so far this year, and (C) the students are (D) very active.",
+      "options": ["A. goes well", "B. so far this year", "C. the students are", "D. very active"],
+      "answer": "A. goes well -> has gone well",
+      "explanation": "So far diễn tả khoảng thời gian từ trước đến hiện tại, dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "I (A) didn't drink (B) any fizzy drinks (C) today because I'm trying to cut down (D) on sugar.",
+      "options": ["A. didn't drink", "B. any fizzy drinks", "C. today", "D. on sugar"],
+      "answer": "A. didn't drink -> haven't drunk",
+      "explanation": "Today chưa kết thúc nên dùng hiện tại hoàn thành để nói về việc chưa uống."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "People (A) haven't had (B) any trouble with (C) their new roof (D) in the last few weeks ago.",
+      "options": ["A. haven't had", "B. any trouble with", "C. their new roof", "D. in the last few weeks ago"],
+      "answer": "D. in the last few weeks ago -> in the last few weeks",
+      "explanation": "In the last few weeks không đi với ago vì hai cách diễn đạt thời gian này không dùng cùng nhau."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "It's the fourth time (A) the delivery truck (B) is breaking down (C) on this high (D) mountain road.",
+      "options": ["A. the delivery truck", "B. is breaking down", "C. on this high", "D. mountain road"],
+      "answer": "B. is breaking down -> has broken down",
+      "explanation": "It's the fourth time đi với thì hiện tại hoàn thành."
+    }
+  ],
+  "9": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "It ______ (snow) heavily since this morning, and the roads are completely white.",
+      "answer": "has been snowing",
+      "explanation": "Since chỉ thời điểm bắt đầu; hành động kéo dài đến hiện tại dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "The kitchen smells (A) wonderful because Dad (B) has been bake (C) sweet rolls (D) since six o'clock.",
+      "options": ["A. wonderful", "B. has been bake", "C. sweet rolls", "D. since six o'clock"],
+      "answer": "B. has been bake -> has been baking",
+      "explanation": "Hiện tại hoàn thành tiếp diễn có cấu trúc has/have been + V-ing."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "How long (A) are you (B) working on this (C) school poster, and when do you (D) plan to stop?",
+      "options": ["A. are you", "B. working on this", "C. school poster", "D. plan to stop"],
+      "answer": "A. are you -> have you been",
+      "explanation": "How long hỏi khoảng thời gian kéo dài đến hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Your hands are very dirty! ______ you ______ (clean) the garden wall?",
+      "answer": "Have / been cleaning",
+      "explanation": "Hành động vừa diễn ra và có kết quả ở hiện tại dùng Have + been + V-ing."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "How long ______ it ______ (rain) like this?",
+      "answer": "has / been raining",
+      "explanation": "Hỏi hành động kéo dài bao lâu đến hiện tại dùng has been + V-ing."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Every weekend this year, Linh ______ (work) at the animal care place near her house.",
+      "answer": "has been working",
+      "explanation": "Hành động lặp lại từ đầu năm đến hiện tại dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Why are your clothes so dirty? — I ______ in the garden.",
+      "options": ["A. am working", "B. have been working", "C. worked", "D. work"],
+      "answer": "B. have been working",
+      "explanation": "Hành động vừa diễn ra và để lại kết quả ở hiện tại dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "My parents ______ to fix their old bike since 8 a.m., and it still won't work.",
+      "options": ["A. are trying", "B. were trying", "C. have been trying", "D. try"],
+      "answer": "C. have been trying",
+      "explanation": "Since 8 a.m. cho biết hành động bắt đầu trong quá khứ và vẫn tiếp diễn."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "How long ______ your uncle ______ in that small village?",
+      "options": ["A. has / been living", "B. is / living", "C. does / live", "D. did / live"],
+      "answer": "A. has / been living",
+      "explanation": "How long hỏi thời gian sống kéo dài đến hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "I ______ Spanish podcasts on the bus for the past six months.",
+      "options": ["A. am listening to", "B. have been listening to", "C. listened to", "D. listen to"],
+      "answer": "B. have been listening to",
+      "explanation": "For the past six months diễn tả hành động kéo dài đến hiện tại."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "My brother (A) is repairing (B) his bike at home (C) since ten o'clock (D) this morning.",
+      "options": ["A. is repairing", "B. his bike at home", "C. since ten o'clock", "D. this morning"],
+      "answer": "A. is repairing -> has been repairing",
+      "explanation": "Since ten o'clock chỉ thời điểm bắt đầu trong quá khứ, cần dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "How long (A) are you (B) learning (C) to play the classical guitar (D) at that music club?",
+      "options": ["A. are you", "B. learning", "C. to play the classical guitar", "D. at that music club"],
+      "answer": "A. are you -> have you been",
+      "explanation": "How long hỏi hành động kéo dài đến hiện tại, dùng have/has been + V-ing."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "She (A) have been baking (B) cakes all afternoon, (C) so the whole flat (D) smells very sweet.",
+      "options": ["A. have been baking", "B. cakes all afternoon", "C. so the whole flat", "D. smells very sweet"],
+      "answer": "A. have been baking -> has been baking",
+      "explanation": "Chủ ngữ She là ngôi thứ ba số ít nên dùng has been + V-ing."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "We (A) have been waited (B) for the bus (C) for nearly half an hour (D) in the cold.",
+      "options": ["A. have been waited", "B. for the bus", "C. for nearly half an hour", "D. in the cold"],
+      "answer": "A. have been waited -> have been waiting",
+      "explanation": "Hiện tại hoàn thành tiếp diễn dùng have been + V-ing, không dùng quá khứ phân từ sau been."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Tuan looks (A) very tired because he (B) has studying (C) for his school test (D) since 6 a.m.",
+      "options": ["A. very tired", "B. has studying", "C. for his school test", "D. since 6 a.m."],
+      "answer": "B. has studying -> has been studying",
+      "explanation": "Hành động học kéo dài từ 6 giờ đến hiện tại dùng has been + V-ing."
+    }
+  ],
+  "10": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "I ______ (have) this small bag since my birthday.",
+      "answer": "have had",
+      "explanation": "Have chỉ trạng thái sở hữu nên dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Look at the wall! My dad ______ the living room, and it's finally dry.",
+      "options": ["A. has been decorating", "B. has decorated", "C. is decorating", "D. decorates"],
+      "answer": "B. has decorated",
+      "explanation": "Công việc đã hoàn thành và có kết quả ở hiện tại nên dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "How long ______ your sister ______ cups?",
+      "options": ["A. has / made", "B. has / been making", "C. is / making", "D. did / make"],
+      "answer": "B. has / been making",
+      "explanation": "How long hỏi hành động kéo dài đến hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "How much money ______ the local group ______ for people who need a warm place to stay?",
+      "options": ["A. has / been raising", "B. has / raised", "C. is / raising", "D. did / raise"],
+      "answer": "B. has / raised",
+      "explanation": "Hỏi số tiền đã gây quỹ được đến hiện tại, dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "They (A) have been having that (B) family car (C) for nearly (D) twelve years.",
+      "options": ["A. have been having", "B. family car", "C. for nearly", "D. twelve years"],
+      "answer": "A. have been having -> have had",
+      "explanation": "Have chỉ trạng thái sở hữu nên không dùng ở thì hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Lan ______ (read) that story book all evening, and she ______ (already / complete) ten pages.",
+      "answer": "has been reading / has already completed",
+      "explanation": "Hành động đọc kéo dài dùng hiện tại hoàn thành tiếp diễn; kết quả đã hoàn thành dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Look! The street artist ______ (draw) a big picture on the road; it looks complete now.",
+      "answer": "has drawn",
+      "explanation": "Bức tranh đã hoàn thành và có kết quả ở hiện tại nên dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "My aunt ______ (bake) all morning for the school fair; she's still in the kitchen.",
+      "answer": "has been baking",
+      "explanation": "Hành động kéo dài suốt buổi sáng và vẫn đang tiếp diễn dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "How long ______ your cousin ______ for that delivery company?",
+      "options": ["A. has / been working", "B. has / been worked", "C. did / work", "D. is / working"],
+      "answer": "A. has / been working",
+      "explanation": "How long hỏi khoảng thời gian làm việc kéo dài đến hiện tại."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "I ______ this pair of walking shoes for five years, and they are still very good.",
+      "options": ["A. have been having", "B. am having", "C. have had", "D. had"],
+      "answer": "C. have had",
+      "explanation": "Have chỉ trạng thái sở hữu nên dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "How many times ______ you ______ that film about sea life?",
+      "options": ["A. have / been watching", "B. have / watched", "C. are / watching", "D. did / watched"],
+      "answer": "B. have / watched",
+      "explanation": "How many times hỏi số lần trải nghiệm, dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Someone ______ my cake! There's only half a piece left in the fridge.",
+      "options": ["A. has eaten", "B. has been eating", "C. ate", "D. eats"],
+      "answer": "B. has been eating",
+      "explanation": "Hành động ăn vừa diễn ra và để lại kết quả ở hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "We ______ to fix the broken roof all week, and we've finally closed the last hole.",
+      "options": ["A. have been trying", "B. have tried", "C. tried", "D. are trying"],
+      "answer": "A. have been trying",
+      "explanation": "For all week diễn tả hành động kéo dài trong một khoảng thời gian đến hiện tại."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "How long (A) have you (B) been believing (C) in that old local (D) story?",
+      "options": ["A. have you", "B. been believing", "C. in that old local", "D. story"],
+      "answer": "B. been believing -> believed",
+      "explanation": "Believe là động từ chỉ trạng thái nên thường dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "How many (A) laps (B) have you (C) been running (D) this morning?",
+      "options": ["A. laps", "B. have you", "C. been running", "D. this morning"],
+      "answer": "C. been running -> run",
+      "explanation": "How many laps hỏi số vòng đã chạy, nhấn mạnh kết quả nên dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Look! Someone (A) has been breaking (B) the wooden chair (C) in the park; one leg is (D) completely broken.",
+      "options": ["A. has been breaking", "B. the wooden chair", "C. in the park", "D. completely broken"],
+      "answer": "A. has been breaking -> has broken",
+      "explanation": "Hành động làm gãy đã xảy ra và có kết quả rõ ràng ở hiện tại nên dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "How much money (A) have the people (B) been collecting (C) for people after the flood (D) this week?",
+      "options": ["A. have the people", "B. been collecting", "C. for people after the flood", "D. this week"],
+      "answer": "B. been collecting -> collected",
+      "explanation": "How much money hỏi số tiền đã thu được, nhấn mạnh kết quả nên dùng hiện tại hoàn thành đơn."
+    }
+  ],
+  "11": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "How long ______ your aunt ______ (be) a member of the local music group?",
+      "answer": "has / been",
+      "explanation": "Be là động từ chỉ trạng thái; hỏi khoảng thời gian đến hiện tại dùng has been."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "I ______ (not / eat) food from that shop since we returned from our trip.",
+      "answer": "haven't eaten",
+      "explanation": "Since chỉ thời điểm bắt đầu trong quá khứ; dùng hiện tại hoàn thành để nói về việc chưa ăn từ lúc đó."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "We ______ any snow in this small town for over twenty years.",
+      "options": ["A. didn't see", "B. haven't seen", "C. don't see", "D. haven't been seeing"],
+      "answer": "B. haven't seen",
+      "explanation": "For over twenty years chỉ khoảng thời gian kéo dài đến hiện tại, dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "How long (A) are you (B) waiting for the (C) repair man (D) to arrive?",
+      "options": ["A. are you", "B. waiting for the", "C. repair man", "D. to arrive"],
+      "answer": "A. are you -> have you been",
+      "explanation": "How long hỏi hành động chờ kéo dài đến hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "We ______ (not / hear) from our old classmate since we left school.",
+      "answer": "haven't heard",
+      "explanation": "Since we left school chỉ mốc thời gian trong quá khứ; dùng haven't + quá khứ phân từ."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "How long ______ you ______ (wait) at the doctor's office? Has the nurse called your name yet?",
+      "answer": "have / been waiting",
+      "explanation": "Hành động chờ đang kéo dài đến hiện tại nên dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "My brother ______ (have) a sore throat since Tuesday morning.",
+      "answer": "has had",
+      "explanation": "Have chỉ trạng thái nên dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "How long ______ the people on your street ______ (keep) bees on their house roofs?",
+      "answer": "have / been keeping",
+      "explanation": "How long hỏi hành động nuôi ong kéo dài đến hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "How long ______ the repair man ______ to fix the air conditioner?",
+      "options": ["A. has / been trying", "B. is / trying", "C. does / try", "D. was / trying"],
+      "answer": "A. has / been trying",
+      "explanation": "How long hỏi hành động cố gắng kéo dài đến hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "How long ______ your cousin ______ a car?",
+      "options": ["A. is / having", "B. does / have", "C. has / had", "D. has / been having"],
+      "answer": "C. has / had",
+      "explanation": "Have chỉ trạng thái sở hữu nên dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "How long (A) is your brother (B) married to (C) his college (D) wife?",
+      "options": ["A. is your brother", "B. married to", "C. his college", "D. wife"],
+      "answer": "A. is your brother -> has your brother been",
+      "explanation": "Be married to là trạng thái kéo dài đến hiện tại; câu hỏi dùng has been."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "How long (A) are the students (B) learning (C) the new song (D) in the school hall?",
+      "options": ["A. are the students", "B. learning", "C. the new song", "D. in the school hall"],
+      "answer": "A. are the students -> have the students been",
+      "explanation": "How long hỏi hành động học kéo dài đến hiện tại, dùng hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "My aunt (A) has always been preferring (B) tea (C) to cold water (D) after lunch.",
+      "options": ["A. has always been preferring", "B. tea", "C. to cold water", "D. after lunch"],
+      "answer": "A. has always been preferring -> has always preferred",
+      "explanation": "Prefer là động từ chỉ trạng thái nên dùng hiện tại hoàn thành đơn."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "We (A) are living in this (B) flat in town (C) since our daughter (D) started primary school.",
+      "options": ["A. are living", "B. flat in town", "C. since our daughter", "D. started primary school"],
+      "answer": "A. are living -> have lived",
+      "explanation": "Since chỉ thời điểm bắt đầu trong quá khứ; trạng thái sống kéo dài đến hiện tại dùng hiện tại hoàn thành."
+    }
+  ]
+}
+```

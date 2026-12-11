@@ -1,0 +1,233 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My shoulders hurt yesterday evening because I ______ (carry) a heavy bag all afternoon.",
+  "answer": "had been carrying",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn để diễn tả hành động kéo dài trước một thời điểm trong quá khứ."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Before she sold her bike, she ______ (have) it for six years.",
+  "answer": "had had",
+  "explanation": "Dùng quá khứ hoàn thành để diễn tả việc sở hữu đã kéo dài trước một hành động trong quá khứ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "When I walked into the room, Phuong ______ a picture.",
+  "options": [
+   "A. had been making",
+   "B. was making",
+   "C. has made",
+   "D. makes"
+  ],
+  "answer": "B. was making",
+  "explanation": "Dùng quá khứ tiếp diễn cho hành động đang xảy ra khi một hành động khác xen vào."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Linh's hair was very wet (A) when she came inside because she (B) has been walking (C) home in the (D) heavy rain.",
+  "options": [
+   "A. when she came",
+   "B. has been walking",
+   "C. home",
+   "D. heavy rain"
+  ],
+  "answer": "B. has been walking -> had been walking",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn vì việc đi bộ xảy ra trước thời điểm cô ấy về nhà trong quá khứ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "They (A) had been run in the (B) city park for an hour (C) when it suddenly (D) started to rain.",
+  "options": [
+   "A. had been run",
+   "B. city park",
+   "C. when it suddenly",
+   "D. started to rain"
+  ],
+  "answer": "A. had been run -> had been running",
+  "explanation": "Sau had been cần dùng động từ thêm -ing trong thì quá khứ hoàn thành tiếp diễn."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The road was wet because it ______ (rain) for hours before we went out.",
+  "answer": "had been raining",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn để nhấn mạnh hành động mưa kéo dài trước một thời điểm trong quá khứ."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "By the time the man arrived, the office workers ______ (try) to turn the computer on for forty minutes.",
+  "answer": "had been trying",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn với khoảng thời gian kéo dài trước một thời điểm trong quá khứ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "My eyes hurt late at night because I ______ (work) on computer files without a break.",
+  "answer": "had been working",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn để giải thích nguyên nhân của tình trạng trong quá khứ."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "When the museum closed, the man in charge ______ (own) those old maps for over ten years.",
+  "answer": "had owned",
+  "explanation": "Dùng quá khứ hoàn thành để diễn tả việc sở hữu đã tồn tại trước một thời điểm trong quá khứ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Everything in the room was dirty because the man ______ (cut) wood for hours.",
+  "answer": "had been cutting",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn để diễn tả hành động kéo dài và để lại kết quả trong quá khứ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "When I opened the door, the dog was barking loudly; it ______ at a cat on the wall.",
+  "options": [
+   "A. had been barking",
+   "B. was barking",
+   "C. has been barking",
+   "D. is barking"
+  ],
+  "answer": "A. had been barking",
+  "explanation": "Quá khứ hoàn thành tiếp diễn nhấn mạnh hành động đã diễn ra trước thời điểm người nói mở cửa."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "We ______ along the road for nearly two hours before we saw a petrol station.",
+  "options": [
+   "A. have been driving",
+   "B. are driving",
+   "C. had been driving",
+   "D. were driving"
+  ],
+  "answer": "C. had been driving",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn cho hành động kéo dài trước một hành động khác trong quá khứ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Before he moved to Da Nang, Tuan ______ in Hue since he was a child.",
+  "options": [
+   "A. had been living",
+   "B. was living",
+   "C. has been living",
+   "D. lives"
+  ],
+  "answer": "A. had been living",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn với since để diễn tả việc sống kéo dài trước khi chuyển đi."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The children finally reached the top of the hill; they ______ up the hill since early morning.",
+  "options": [
+   "A. were walking",
+   "B. has been walking",
+   "C. walked",
+   "D. had been walking"
+  ],
+  "answer": "D. had been walking",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn để nhấn mạnh hành động đi bộ kéo dài trước khi đến nơi."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Her hands (A) were dirty because she (B) has been making (C) small bowls by hand (D) all afternoon.",
+  "options": [
+   "A. were dirty",
+   "B. has been making",
+   "C. small bowls by hand",
+   "D. all afternoon"
+  ],
+  "answer": "B. has been making -> had been making",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn vì hành động làm bát diễn ra trước thời điểm tay bị bẩn trong quá khứ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "I (A) had been knowing his story (B) for months until I (C) found the papers (D) in his desk.",
+  "options": [
+   "A. had been knowing",
+   "B. for months",
+   "C. found the papers",
+   "D. in his desk"
+  ],
+  "answer": "A. had been knowing -> had known",
+  "explanation": "Động từ know không thường dùng ở thì tiếp diễn; cần dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "They (A) had been practise the (B) first part of the show for three hours (C) when the man in charge (D) called a break.",
+  "options": [
+   "A. had been practise",
+   "B. first part of the show",
+   "C. when the man in charge",
+   "D. called a break"
+  ],
+  "answer": "A. had been practise -> had been practising",
+  "explanation": "Sau had been cần dùng động từ thêm -ing."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "How long (A) had she (B) waited at the doctor's office (C) before the nurse (D) called her name?",
+  "options": [
+   "A. had she",
+   "B. waited at the doctor's office",
+   "C. before the nurse",
+   "D. called her name"
+  ],
+  "answer": "B. waited at the doctor's office -> been waiting at the doctor's office",
+  "explanation": "Câu hỏi về khoảng thời gian của hành động kéo dài cần dùng had been + V-ing."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The grass (A) was still wet (B) this morning because the water system (C) had running (D) all night.",
+  "options": [
+   "A. was still wet",
+   "B. this morning",
+   "C. had running",
+   "D. all night"
+  ],
+  "answer": "C. had running -> had been running",
+  "explanation": "Quá khứ hoàn thành tiếp diễn có cấu trúc had been + V-ing."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Minh (A) felt very tired yesterday evening (B) since he (C) was working in the garden (D) for four hours.",
+  "options": [
+   "A. felt very tired",
+   "B. since he",
+   "C. was working in the garden",
+   "D. for four hours"
+  ],
+  "answer": "C. was working in the garden -> had been working in the garden",
+  "explanation": "Dùng quá khứ hoàn thành tiếp diễn để nhấn mạnh hành động làm vườn kéo dài trước lúc Minh mệt."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "When we (A) arrived at the boat stop, the men (B) had been already taking (C) boxes of fish (D) off the boat.",
+  "options": [
+   "A. arrived at",
+   "B. had been already taking",
+   "C. boxes of fish",
+   "D. off the boat"
+  ],
+  "answer": "B. had been already taking -> had already been taking",
+  "explanation": "Trạng từ already đứng sau had và trước been trong thì quá khứ hoàn thành tiếp diễn."
+ }
+]

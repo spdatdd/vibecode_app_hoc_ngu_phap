@@ -1,0 +1,161 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "It is vital that every passenger ________ (be) seated before the boat leaves the shore.",
+  "answer": "be / should be",
+  "explanation": "Sau It is vital that dùng động từ nguyên mẫu; có thể dùng should be."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The school asked that the old shop ________ changed into a place for local art.",
+  "options": [
+   "A. is",
+   "B. be",
+   "C. to be",
+   "D. was being"
+  ],
+  "answer": "B. be",
+  "explanation": "Sau asked that trong cấu trúc giả định dùng động từ nguyên mẫu be."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "It's odd that Binh ________ so quiet today; he usually talks a lot in class.",
+  "options": [
+   "A. should be",
+   "B. to be",
+   "C. being",
+   "D. is be"
+  ],
+  "answer": "A. should be",
+  "explanation": "Should be có thể dùng sau It's odd that để diễn tả sự ngạc nhiên."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "\"Do you think I should wear this warm sweater to the beach?\" — \"No, I ________ wear something lighter.\"",
+  "options": [
+   "A. should",
+   "B. ought",
+   "C. insisted",
+   "D. wanted"
+  ],
+  "answer": "A. should",
+  "explanation": "Should + động từ nguyên mẫu dùng để đưa ra lời khuyên."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The man leading our trip (A) suggested us (B) to visit the night market (C) after dinner (D) for local food.",
+  "options": [
+   "A. suggested us",
+   "B. to visit",
+   "C. after dinner",
+   "D. for local food"
+  ],
+  "answer": "A. suggested us -> suggested that we",
+  "explanation": "Suggest không dùng trực tiếp với tân ngữ + to V; có thể dùng suggest that + chủ ngữ + động từ nguyên mẫu."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "It is important (A) that the person who applies (B) sends (C) all the papers (D) before Friday.",
+  "options": [
+   "A. It is important",
+   "B. that the person who applies",
+   "C. sends",
+   "D. all the papers"
+  ],
+  "answer": "C. sends -> send / should send",
+  "explanation": "Sau It is important that dùng động từ nguyên mẫu hoặc should + động từ nguyên mẫu."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The boss insisted that every worker ________ (wear) eye covers in the room.",
+  "answer": "(should) wear",
+  "explanation": "Sau insist that dùng động từ nguyên mẫu hoặc should + động từ nguyên mẫu."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Minh suggested ________ (rent) bikes to see the old town instead of taking a bus.",
+  "answer": "renting",
+  "explanation": "Suggest + V-ing dùng để đưa ra lời đề nghị."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "________ (if / should) the parcel arrive while I'm out, please ask the person next door to sign for it.",
+  "answer": "If ... should",
+  "explanation": "If ... should diễn tả một khả năng có thể xảy ra trong câu điều kiện."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "The manager recommended that the team ________ (not / launch) the app before fixing the sign-in problem.",
+  "answer": "(should) not launch",
+  "explanation": "Sau recommend that dùng (should) + động từ nguyên mẫu; dạng phủ định là (should) not + động từ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "It's odd that Hoa ________ (miss) the music class today; she never skips it.",
+  "answer": "(should) miss",
+  "explanation": "Should + động từ nguyên mẫu có thể dùng sau It's odd that để diễn tả sự ngạc nhiên."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "\"Should I buy this used laptop?\" — \"No, I ________ buy a new one.\"",
+  "options": [
+   "A. shouldn't",
+   "B. should",
+   "C. must",
+   "D. ought"
+  ],
+  "answer": "B. should",
+  "explanation": "Should + động từ nguyên mẫu dùng để đưa ra lời khuyên."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "It is important (A) that each person (B) signs (C) their name at the front door (D).",
+  "options": [
+   "A. It is important",
+   "B. that each person",
+   "C. signs",
+   "D. their name at the front door"
+  ],
+  "answer": "C. signs -> (should) sign",
+  "explanation": "Sau It is important that dùng động từ nguyên mẫu hoặc should + động từ nguyên mẫu."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "If you (A) should needs (B) more towels, (C) please call the hotel staff (D) at number 102.",
+  "options": [
+   "A. should needs",
+   "B. more towels",
+   "C. please call the hotel staff",
+   "D. at number 102"
+  ],
+  "answer": "A. should needs -> should need",
+  "explanation": "Sau should phải dùng động từ nguyên mẫu need, không thêm -s."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "She suggested (A) to move (B) the yearly fun run (C) to next month (D).",
+  "options": [
+   "A. She suggested",
+   "B. to move",
+   "C. the yearly fun run",
+   "D. to next month"
+  ],
+  "answer": "B. to move -> moving",
+  "explanation": "Suggest + V-ing dùng để đưa ra lời đề nghị."
+ }
+]

@@ -1,0 +1,220 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "______ (Most / The most) small shops in this town get many customers in summer.",
+  "answer": "Most",
+  "explanation": "Most đứng trước danh từ số nhiều khi nói về phần lớn người hoặc vật nói chung."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Did you enjoy ______ (coffee / the coffee) we bought from that shop in Da Lat?",
+  "answer": "the coffee",
+  "explanation": "Dùng the khi nói về cà phê cụ thể đã được nhắc đến."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "My younger sister is really keen on ______ (history / the history) and wants to work in a museum.",
+  "answer": "history",
+  "explanation": "Không dùng the trước tên môn học khi nói chung."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "______ can be dangerous if you don't wear the right clothes.",
+  "options": [
+   "A. The rock climbing",
+   "B. Rock climbing",
+   "C. A rock climbing",
+   "D. The climbing of rock"
+  ],
+  "answer": "B. Rock climbing",
+  "explanation": "Không dùng mạo từ trước tên hoạt động khi nói chung."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I prefer ______ to sweet food in the morning.",
+  "options": [
+   "A. the salty food",
+   "B. salty food",
+   "C. a salty food",
+   "D. salty foods the"
+  ],
+  "answer": "B. salty food",
+  "explanation": "Không dùng mạo từ trước danh từ không đếm được khi nói chung."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "______ we met last week sent us a very useful report.",
+  "options": [
+   "A. Teachers",
+   "B. Some the teachers",
+   "C. The teachers",
+   "D. An teachers"
+  ],
+  "answer": "C. The teachers",
+  "explanation": "Dùng the khi nói đến nhóm giáo viên cụ thể mà người nghe đã biết."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "(A) The classical music often helps (B) students study better when they are (C) getting ready for (D) tests.",
+  "options": [
+   "A. The classical music",
+   "B. students study better",
+   "C. getting ready for",
+   "D. tests"
+  ],
+  "answer": "A. The classical music -> Classical music",
+  "explanation": "Không dùng the trước tên thể loại âm nhạc khi nói chung."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "(A) The most workers in our company (B) go to work (C) by bus or (D) by train.",
+  "options": [
+   "A. The most workers",
+   "B. go to work",
+   "C. by bus or",
+   "D. by train"
+  ],
+  "answer": "A. The most workers -> Most workers",
+  "explanation": "Dùng Most, không dùng The most, khi nói về phần lớn người nói chung."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "I don't really trust (A) the people who (B) often make promises (C) that they never plan (D) to keep.",
+  "options": [
+   "A. the people",
+   "B. often make promises",
+   "C. that they never plan",
+   "D. to keep"
+  ],
+  "answer": "A. the people -> people",
+  "explanation": "Không dùng the khi nói chung về một nhóm người không xác định."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "______ (Dolphins / The dolphins) are very smart animals.",
+  "answer": "Dolphins",
+  "explanation": "Không dùng the trước danh từ số nhiều khi nói chung về một loài."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Did you enjoy ______ (music / the music) that the band played at the party?",
+  "answer": "the music",
+  "explanation": "Dùng the khi nói về bản nhạc cụ thể đã được nhắc đến."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "______ (Most / The most) young people in this town ride bikes to school.",
+  "answer": "Most",
+  "explanation": "Most đứng trước danh từ số nhiều khi nói về phần lớn người nói chung."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "______ (Flowers / The flowers) in my grandmother's garden look best in April.",
+  "answer": "The flowers",
+  "explanation": "Dùng the vì cụm in my grandmother's garden xác định rõ những bông hoa nào."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "______ can be hard if you have to drive in heavy rain for hours.",
+  "options": [
+   "A. The driving",
+   "B. Driving",
+   "C. A driving",
+   "D. Drives"
+  ],
+  "answer": "B. Driving",
+  "explanation": "Driving là danh động từ làm chủ ngữ, không dùng mạo từ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "______ who live next door to us are cleaning the street this Sunday.",
+  "options": [
+   "A. People",
+   "B. The people",
+   "C. A people",
+   "D. Most people"
+  ],
+  "answer": "B. The people",
+  "explanation": "Dùng the khi nói đến những người cụ thể sống cạnh nhà chúng ta."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "______ of the students in our class brought their own computers.",
+  "options": [
+   "A. The most",
+   "B. Most",
+   "C. Almost",
+   "D. Mostly"
+  ],
+  "answer": "B. Most",
+  "explanation": "Most of + the/these/my + danh từ số nhiều dùng để chỉ phần lớn một nhóm xác định."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "We are learning about ______ of old countries in our history class this term.",
+  "options": [
+   "A. art",
+   "B. the art",
+   "C. an art",
+   "D. arts"
+  ],
+  "answer": "B. the art",
+  "explanation": "Dùng the khi nói về nghệ thuật của những quốc gia cụ thể được xác định trong câu."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "______ has changed a lot since the internet became part of daily life.",
+  "options": [
+   "A. The communication",
+   "B. Communication",
+   "C. A communication",
+   "D. Communications"
+  ],
+  "answer": "B. Communication",
+  "explanation": "Không dùng the trước danh từ không đếm được khi nói về khái niệm chung."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "(A) The most shops (B) near the river (C) sell fresh food (D) every evening.",
+  "options": [
+   "A. The most shops",
+   "B. near the river",
+   "C. sell fresh food",
+   "D. every evening"
+  ],
+  "answer": "A. The most shops -> Most shops",
+  "explanation": "Dùng Most, không dùng The most, khi nói về phần lớn cửa hàng nói chung."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "(A) The kindness is (B) an important quality (C) for anyone working (D) with children.",
+  "options": [
+   "A. The kindness is",
+   "B. an important quality",
+   "C. for anyone working",
+   "D. with children"
+  ],
+  "answer": "A. The kindness is -> Kindness is",
+  "explanation": "Không dùng the trước danh từ trừu tượng khi nói về ý nghĩa chung."
+ }
+]

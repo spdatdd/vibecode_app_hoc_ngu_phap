@@ -1,0 +1,172 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Yesterday the main bridge was closed, so people going to work ________ (take) a longer way.",
+  "answer": "had to take",
+  "explanation": "Had to diễn tả sự cần thiết hoặc bắt buộc trong quá khứ."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "________ you ________ (work) late last Saturday to write the report?",
+  "answer": "Did / have to work",
+  "explanation": "Câu hỏi về sự cần thiết trong quá khứ dùng Did + chủ ngữ + have to + động từ nguyên mẫu."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "You ________ touch that hot oven; it's very dangerous!",
+  "options": [
+   "A. don't have to",
+   "B. mustn't",
+   "C. didn't have to",
+   "D. haven't got to"
+  ],
+  "answer": "B. mustn't",
+  "explanation": "Mustn't diễn tả sự cấm đoán hoặc điều không được phép làm."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "If the computer update fails again, we ________ call the people who help with computer problems.",
+  "options": [
+   "A. will must",
+   "B. will have to",
+   "C. musted",
+   "D. having to"
+  ],
+  "answer": "B. will have to",
+  "explanation": "Will have to diễn tả sự cần thiết hoặc bắt buộc trong tương lai."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Sign on the museum wall: \"Taking photos with a flash ________ not be allowed inside the old room.\"",
+  "options": [
+   "A. has to",
+   "B. must",
+   "C. got to",
+   "D. does"
+  ],
+  "answer": "B. must",
+  "explanation": "Must not diễn tả điều bị cấm."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "My brother ________ wear the same clothes at his new job; he can wear normal clothes.",
+  "options": [
+   "A. mustn't",
+   "B. doesn't have to",
+   "C. hasn't to",
+   "D. don't have to"
+  ],
+  "answer": "B. doesn't have to",
+  "explanation": "Doesn't have to diễn tả việc không cần thiết phải làm."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Last night I (A) must stay up (B) until 1 a.m. (C) to pack my bags (D) for the trip.",
+  "options": [
+   "A. must stay up",
+   "B. until 1 a.m.",
+   "C. to pack my bags",
+   "D. for the trip"
+  ],
+  "answer": "A. must stay up -> had to stay up",
+  "explanation": "Had to được dùng để diễn tả sự bắt buộc trong quá khứ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "You ________ park in front of the fire station; the police will take your car away.",
+  "options": [
+   "A. don't have to",
+   "B. mustn't",
+   "C. didn't have to",
+   "D. haven't to"
+  ],
+  "answer": "B. mustn't",
+  "explanation": "Mustn't diễn tả sự cấm đoán."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "The big garden is free to enter on Tuesdays, so people ________ buy a ticket.",
+  "options": [
+   "A. mustn't",
+   "B. don't have to",
+   "C. couldn't",
+   "D. had to"
+  ],
+  "answer": "B. don't have to",
+  "explanation": "Don't have to diễn tả việc không cần phải làm."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Since the power went out, the cooks ________ make all the food on gas cookers yesterday.",
+  "options": [
+   "A. must",
+   "B. have to",
+   "C. had to",
+   "D. musted"
+  ],
+  "answer": "C. had to",
+  "explanation": "Had to diễn tả sự cần thiết trong quá khứ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "You ________ tell anyone the secret number for this box—keep it private.",
+  "options": [
+   "A. don't have to",
+   "B. didn't have to",
+   "C. mustn't",
+   "D. haven't got to"
+  ],
+  "answer": "C. mustn't",
+  "explanation": "Mustn't diễn tả điều bị cấm hoặc không được phép làm."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Does (A) your brother (B) has to wear (C) a tie when he meets people at work (D) every day?",
+  "options": [
+   "A. Does",
+   "B. your brother",
+   "C. has to wear",
+   "D. a tie when he meets people at work"
+  ],
+  "answer": "C. has to wear -> have to wear",
+  "explanation": "Sau does dùng have to, không dùng has to."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Since the printer (A) broke down, (B) did you had to (C) print the papers (D) at a shop?",
+  "options": [
+   "A. broke down",
+   "B. did you had to",
+   "C. print the papers",
+   "D. at a shop"
+  ],
+  "answer": "B. did you had to -> did you have to",
+  "explanation": "Sau did dùng have to ở dạng nguyên mẫu."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "You (A) mustn't (B) bring your own computer to the meeting; (C) the people in charge will give (D) computers to everyone.",
+  "options": [
+   "A. mustn't",
+   "B. bring",
+   "C. the people in charge will give",
+   "D. computers to everyone"
+  ],
+  "answer": "A. mustn't -> don't have to",
+  "explanation": "Don't have to diễn tả việc không cần thiết phải mang máy tính; mustn't lại có nghĩa là bị cấm."
+ }
+]

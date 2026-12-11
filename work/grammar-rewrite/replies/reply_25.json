@@ -1,0 +1,600 @@
+```
+{
+  "104": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "It's _______ an unusual plan, but the round roof works well in cold weather.",
+      "answer": "quite",
+      "explanation": "Quite đứng trước cụm danh từ để nhấn mạnh mức độ."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "We spent _______ time cleaning the room last weekend.",
+      "options": ["A. pretty a lot", "B. fairly a lot", "C. quite a lot of", "D. rather a lot"],
+      "answer": "C. quite a lot of",
+      "explanation": "Quite a lot of đứng trước danh từ không đếm được time."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "I _______ agree with your idea about making the form easier.",
+      "options": ["A. pretty", "B. fairly", "C. quite", "D. a little"],
+      "answer": "C. quite",
+      "explanation": "Quite có thể đứng trước động từ agree để nhấn mạnh sự đồng ý."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "The test was _______ hard—harder than we thought.",
+      "options": ["A. rather", "B. fairly", "C. completely", "D. quite a"],
+      "answer": "A. rather",
+      "explanation": "Rather đứng trước tính từ hard để nhấn mạnh mức độ."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "She lives (A) in pretty an old (B) house (C) near the town (D) park.",
+      "options": ["A. in pretty an old", "B. house", "C. near the town", "D. park"],
+      "answer": "A. in pretty an old -> in a pretty old",
+      "explanation": "Pretty đứng trước tính từ, còn a đứng trước cụm tính từ và danh từ."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "I pretty like (A) listening to (B) guitar music (C) while I study (D) at night.",
+      "options": ["A. I pretty like", "B. listening to", "C. guitar music", "D. at night"],
+      "answer": "A. I pretty like -> I quite like",
+      "explanation": "Quite có thể bổ nghĩa cho động từ like; pretty không dùng theo cách này."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "It's _______ a hard game, so take your time to put the pieces together.",
+      "answer": "quite",
+      "explanation": "Quite đứng trước cụm danh từ a hard game."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "The soup isn't _______ hot enough yet; leave it on the fire for two more minutes.",
+      "answer": "quite",
+      "explanation": "Quite đứng trước hot enough để diễn tả chưa hoàn toàn đủ nóng."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "I _______ enjoyed the film, though the story was a little too fast.",
+      "answer": "quite",
+      "explanation": "Quite đứng trước động từ enjoyed để nhấn mạnh mức độ yêu thích."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "You're _______ right—we did forget to bring the tent!",
+      "answer": "quite",
+      "explanation": "Quite đứng trước tính từ right để nhấn mạnh sự đúng đắn."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "The room upstairs was _______ dirty because nobody went in for five years.",
+      "answer": "rather",
+      "explanation": "Rather đứng trước tính từ dirty để nhấn mạnh mức độ."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "We had _______ at the music party last weekend.",
+      "options": ["A. pretty a good time", "B. quite a good time", "C. fairly a good time", "D. a quite good time"],
+      "answer": "B. quite a good time",
+      "explanation": "Cấu trúc đúng là have quite a good time."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "The words are _______ clear, though a few pictures would make them better.",
+      "options": ["A. fairly", "B. quite a", "C. rather than", "D. pretty of"],
+      "answer": "A. fairly",
+      "explanation": "Fairly đứng trước tính từ clear để chỉ mức độ khá."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "There's _______ work to do before Monday.",
+      "options": ["A. pretty a lot", "B. fairly a lot", "C. quite a lot of", "D. rather a many"],
+      "answer": "C. quite a lot of",
+      "explanation": "Quite a lot of dùng trước danh từ không đếm được work."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "They stayed (A) at pretty a nice (B) hotel (C) near the cold (D) lake.",
+      "options": ["A. at pretty a nice", "B. hotel", "C. near the cold", "D. lake"],
+      "answer": "A. at pretty a nice -> at a pretty nice",
+      "explanation": "Pretty đứng trước tính từ nice; mạo từ a đứng trước cụm tính từ và danh từ."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "I fairly agree (A) with your idea (B) to move the class (C) to Tuesday (D) morning.",
+      "options": ["A. I fairly agree", "B. with your idea", "C. to move the class", "D. morning"],
+      "answer": "A. I fairly agree -> I quite agree",
+      "explanation": "Quite có thể bổ nghĩa cho agree, còn fairly không dùng tự nhiên trong cấu trúc này."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "It is (A) pretty impossible (B) to read that old (C) sign without (D) a light.",
+      "options": ["A. pretty impossible", "B. to read that old", "C. sign without", "D. a light"],
+      "answer": "A. pretty impossible -> quite impossible",
+      "explanation": "Pretty không thường được dùng để bổ nghĩa cho tính từ mang nghĩa tuyệt đối impossible."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "She pretty (A) enjoyed the art (B) class even though (C) her cup broke (D) in the oven.",
+      "options": ["A. She pretty", "B. class even though", "C. her cup broke", "D. in the oven"],
+      "answer": "A. She pretty -> She quite",
+      "explanation": "Quite có thể đứng trước động từ enjoyed; pretty không dùng theo cách này."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "That's (A) fairly a high (B) price for one (C) music ticket in the (D) back row.",
+      "options": ["A. fairly a high", "B. price for one", "C. music ticket in the", "D. back row"],
+      "answer": "A. fairly a high -> a fairly high",
+      "explanation": "Fairly đứng trước tính từ high, còn a đứng trước cả cụm tính từ và danh từ."
+    }
+  ],
+  "105": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "This cotton shirt feels much _______ (soft) than the other one.",
+      "answer": "softer",
+      "explanation": "Tính từ ngắn soft thêm -er để tạo dạng so sánh hơn."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The road behind the school is _______ than the main road.",
+      "options": ["A. narrowest", "B. more narrower", "C. narrower", "D. most narrow"],
+      "answer": "C. narrower",
+      "explanation": "Tính từ ngắn narrow thêm -er để tạo dạng so sánh hơn."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Do you have any _______ questions before we start the class?",
+      "options": ["A. far", "B. further", "C. most far", "D. more far"],
+      "answer": "B. further",
+      "explanation": "Further có nghĩa là thêm nữa, thường dùng trước questions."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Her English has become much _______ since she started learning every day.",
+      "options": ["A. gooder", "B. more good", "C. better", "D. weller"],
+      "answer": "C. better",
+      "explanation": "Good có dạng so sánh hơn bất quy tắc là better."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "The second game was _______ than the first one.",
+      "options": ["A. more happy", "B. happier", "C. happyer", "D. more happier"],
+      "answer": "B. happier",
+      "explanation": "Tính từ kết thúc bằng phụ âm + y đổi y thành i rồi thêm -er."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "The new bike (A) goes up high hills (B) more easily and (C) quietlier than (D) the old one.",
+      "options": ["A. goes up high hills", "B. more easily and", "C. quietlier than", "D. the old one"],
+      "answer": "C. quietlier than -> more quietly than",
+      "explanation": "Quietly là trạng từ dài nên dùng more quietly trong so sánh hơn."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "Please let me know (A) if there are (B) any farther news (C) about the plane (D) time.",
+      "options": ["A. let me know", "B. any farther news", "C. about the plane", "D. time"],
+      "answer": "B. any farther news -> any further news",
+      "explanation": "Further dùng với nghĩa thêm thông tin; farther thường chỉ khoảng cách."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "The road by the sea is much _______ (beautiful) than the road in the town.",
+      "answer": "more beautiful",
+      "explanation": "Tính từ dài beautiful dùng more + tính từ trong so sánh hơn."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "This winter has been much _______ (cold) than last year.",
+      "answer": "colder",
+      "explanation": "Tính từ ngắn cold thêm -er để tạo dạng so sánh hơn."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "This room is _______ (bright) now that we have new lights.",
+      "answer": "brighter",
+      "explanation": "Tính từ ngắn bright thêm -er để tạo dạng so sánh hơn."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "You'll do the work _______ (easily) if you write the steps down first.",
+      "answer": "more easily",
+      "explanation": "Easily là trạng từ dài nên dùng more easily trong so sánh hơn."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "The small road is _______ than the main road at busy times.",
+      "options": ["A. quiet", "B. quieter", "C. more quieter", "D. quietlier"],
+      "answer": "B. quieter",
+      "explanation": "Tính từ ngắn quiet thêm -er để tạo dạng so sánh hơn."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Please ask our office if you need _______ help.",
+      "options": ["A. far", "B. further", "C. more far", "D. most far"],
+      "answer": "B. further",
+      "explanation": "Further có nghĩa là thêm nữa khi nói về sự giúp đỡ."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "The second road was _______ than we thought.",
+      "options": ["A. wide", "B. more wider", "C. wider", "D. widest"],
+      "answer": "C. wider",
+      "explanation": "Tính từ ngắn wide thêm -r để tạo dạng so sánh hơn."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "This coat is _______ than my old one.",
+      "options": ["A. heavy", "B. more heavy", "C. heavier", "D. more heavier"],
+      "answer": "C. heavier",
+      "explanation": "Tính từ kết thúc bằng phụ âm + y đổi y thành i rồi thêm -er."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The new kettle (A) heats water (B) more faster (C) than our old (D) one.",
+      "options": ["A. heats water", "B. more faster", "C. than our old", "D. one"],
+      "answer": "B. more faster -> faster",
+      "explanation": "Faster đã là dạng so sánh hơn nên không dùng thêm more."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "We chose (A) to go by bus (B) because it was (C) more safer than (D) going by car.",
+      "options": ["A. to go by bus", "B. because it was", "C. more safer than", "D. going by car"],
+      "answer": "C. more safer than -> safer than",
+      "explanation": "Safer đã là dạng so sánh hơn nên không dùng thêm more."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "She explained (A) the new class rules (B) clearlier than (C) the last (D) teacher did.",
+      "options": ["A. the new class rules", "B. clearlier than", "C. the last", "D. teacher did"],
+      "answer": "B. clearlier than -> more clearly than",
+      "explanation": "Clearly là trạng từ dài nên dùng more clearly trong so sánh hơn."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "If you need (A) any farther news (B) about the school trip, (C) please call (D) the office.",
+      "options": ["A. any farther news", "B. about the school trip", "C. please call", "D. the office"],
+      "answer": "A. any farther news -> any further news",
+      "explanation": "Further dùng với nghĩa thêm tin tức; farther thường chỉ khoảng cách."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "My younger brother (A) is much gooder (B) at maths (C) than I am (D) at English.",
+      "options": ["A. is much gooder", "B. at maths", "C. than I am", "D. at English"],
+      "answer": "A. is much gooder -> is much better",
+      "explanation": "Good có dạng so sánh hơn bất quy tắc là better."
+    }
+  ],
+  "106": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "The more carefully you check your work, the _______ (few) mistakes you will make.",
+      "answer": "fewer",
+      "explanation": "Fewer là dạng so sánh hơn của few, dùng với danh từ đếm được số nhiều."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "This phone is _______ lighter than the one I used last year.",
+      "options": ["A. very", "B. far", "C. too", "D. so"],
+      "answer": "B. far",
+      "explanation": "Far có thể đứng trước tính từ so sánh hơn để nhấn mạnh mức độ."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "_______ we leave, the less traffic there will be on the road.",
+      "options": ["A. Earlier", "B. The earliest", "C. The earlier", "D. More early"],
+      "answer": "C. The earlier",
+      "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn diễn tả hai sự việc thay đổi cùng nhau."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "My cousin is four years _______ than I am.",
+      "options": ["A. elder", "B. older", "C. eldest", "D. more old"],
+      "answer": "B. older",
+      "explanation": "Older là dạng so sánh hơn của old khi nói về tuổi."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Small cars are becoming _______ popular with young people.",
+      "options": ["A. more and more", "B. much and much", "C. most and most", "D. many and many"],
+      "answer": "A. more and more",
+      "explanation": "More and more + tính từ diễn tả mức độ ngày càng tăng."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "The harder (A) the game becomes, (B) the interesting (C) it gets for (D) young players.",
+      "options": ["A. The harder", "B. the game becomes", "C. the interesting", "D. young players"],
+      "answer": "C. the interesting -> the more interesting",
+      "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn cần more trước tính từ dài interesting."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "This road is _______ (much / beautiful) than the road by the sea.",
+      "answer": "much more beautiful",
+      "explanation": "Much đứng trước dạng so sánh hơn để nhấn mạnh; tính từ dài dùng more."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "The _______ (loud) the music was, the harder it was to talk.",
+      "answer": "louder",
+      "explanation": "Tính từ ngắn loud thêm -er để tạo dạng so sánh hơn."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "My _______ (old) sister works in a hospital in the city.",
+      "answer": "elder / older",
+      "explanation": "Elder và older đều có thể dùng trước danh từ để nói về người chị lớn tuổi hơn."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Could you speak _______ (a bit / slow)? I can't hear every word.",
+      "answer": "a bit more slowly",
+      "explanation": "A bit đứng trước dạng so sánh hơn để nhấn mạnh một mức độ nhỏ; slowly dùng more."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Do you think this answer is _______ clearer than the first one?",
+      "options": ["A. any", "B. very", "C. so", "D. quite"],
+      "answer": "A. any",
+      "explanation": "Any có thể đứng trước tính từ so sánh hơn trong câu hỏi."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Living in the city has become _______ costly over the past five years.",
+      "options": ["A. more and more", "B. much and much", "C. most and most", "D. more than more"],
+      "answer": "A. more and more",
+      "explanation": "More and more + tính từ diễn tả mức độ ngày càng tăng."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "_______ you study, the better your English will become.",
+      "options": ["A. More regularly", "B. The more regularly", "C. The most regularly", "D. As regularly"],
+      "answer": "B. The more regularly",
+      "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn diễn tả hai sự việc thay đổi cùng nhau."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "We decided to leave a little _______ because it might rain.",
+      "options": ["A. early", "B. earliest", "C. earlier", "D. more early"],
+      "answer": "C. earlier",
+      "explanation": "Earlier là dạng so sánh hơn của early."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Although they are twins, Minh is ten minutes _______ than his brother.",
+      "options": ["A. elder", "B. older", "C. eldest", "D. more old"],
+      "answer": "B. older",
+      "explanation": "Older được dùng để so sánh tuổi giữa hai người."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "This kettle (A) heats water (B) very quicker (C) than the old (D) one.",
+      "options": ["A. heats water", "B. very quicker", "C. than the old", "D. one"],
+      "answer": "B. very quicker -> much quicker",
+      "explanation": "Much dùng để nhấn mạnh tính từ so sánh hơn; very không dùng theo cách này."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "The more (A) books she read, (B) the excited (C) she became about (D) the story.",
+      "options": ["A. The more", "B. books she read", "C. the excited", "D. she became about"],
+      "answer": "C. the excited -> the more excited",
+      "explanation": "Tính từ dài excited cần more để tạo dạng so sánh hơn trong cấu trúc này."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "After taking (A) the medicine, (B) he didn't feel (C) no better (D) at all.",
+      "options": ["A. the medicine", "B. he didn't feel", "C. no better", "D. at all"],
+      "answer": "C. no better -> any better",
+      "explanation": "Trong câu phủ định, dùng any better thay cho no better để tránh phủ định kép."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "The new (A) computer program (B) is slightly (C) more easy to use (D) than the old one.",
+      "options": ["A. computer program", "B. is slightly", "C. more easy to use", "D. than the old one"],
+      "answer": "C. more easy to use -> easier to use",
+      "explanation": "Easy đổi y thành i rồi thêm -er để tạo dạng so sánh hơn."
+    }
+  ],
+  "107": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Please send the form back _______ soon as you can.",
+      "answer": "as",
+      "explanation": "Cấu trúc as soon as có nghĩa là sớm nhất có thể."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Her bicycle is the same as _______ I saw in the shop.",
+      "answer": "the one",
+      "explanation": "The same as dùng để so sánh hai thứ giống nhau."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The film wasn't _______ good as the first one.",
+      "options": ["A. more", "B. as", "C. than", "D. like"],
+      "answer": "B. as",
+      "explanation": "Cấu trúc so sánh bằng ở câu phủ định là not as + tính từ + as."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "We spent _______ money on food this month as we did last month.",
+      "options": ["A. as much", "B. so much", "C. as many", "D. more"],
+      "answer": "A. as much",
+      "explanation": "Money là danh từ không đếm được nên dùng as much as."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "The new printer works _______ than the old one.",
+      "options": ["A. less noisy", "B. not as noisy", "C. less noisily", "D. as noisily"],
+      "answer": "C. less noisily",
+      "explanation": "Less + trạng từ dùng để diễn tả mức độ ít hơn; noisily bổ nghĩa cho động từ works."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "My winter coat (A) is the exact (B) same colour like (C) the scarf you (D) made.",
+      "options": ["A. My winter coat", "B. is the exact", "C. same colour like", "D. the scarf you"],
+      "answer": "C. same colour like -> same colour as",
+      "explanation": "Cấu trúc đúng là the same ... as, không dùng the same ... like."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "This cup isn't _______ large as the one you bought yesterday.",
+      "answer": "as / so",
+      "explanation": "Trong câu phủ định, có thể dùng not as ... as hoặc not so ... as."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "The film was _______ (interesting) than the book.",
+      "answer": "less interesting",
+      "explanation": "Less + tính từ diễn tả mức độ ít hơn."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "The afternoon class wasn't _______ good as the morning class.",
+      "options": ["A. more", "B. so", "C. than", "D. like"],
+      "answer": "B. so",
+      "explanation": "Cấu trúc so sánh bằng ở câu phủ định là not so + tính từ + as."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Even though we're twins, my sister doesn't look the same _______.",
+      "options": ["A. like me", "B. as me", "C. than me", "D. to me"],
+      "answer": "B. as me",
+      "explanation": "Cấu trúc the same as dùng để nói hai người hoặc vật giống nhau."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "She speaks English _______ than anyone else in our class.",
+      "options": ["A. as clearly", "B. less careful", "C. less carefully", "D. not so clear"],
+      "answer": "C. less carefully",
+      "explanation": "Less + trạng từ carefully dùng để diễn tả cách nói kém cẩn thận hơn."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "We didn't invite _______ people to the party as we had planned.",
+      "options": ["A. as much", "B. as many", "C. so much", "D. the same"],
+      "answer": "B. as many",
+      "explanation": "People là danh từ đếm được số nhiều nên dùng as many as."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "Her bag (A) is the exact (B) same kind (C) than the one (D) I lost last week.",
+      "options": ["A. Her bag", "B. is the exact", "C. same kind", "D. than the one"],
+      "answer": "D. than the one -> as the one",
+      "explanation": "Cấu trúc đúng là the same kind as."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "This bike (A) costs twice (B) as many as (C) a normal (D) car.",
+      "options": ["A. This bike", "B. costs twice", "C. as many as", "D. a normal"],
+      "answer": "C. as many as -> as much as",
+      "explanation": "Money hoặc giá tiền là lượng không đếm được nên dùng as much as."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The train (A) is so comfortable (B) as the bus, (C) though it takes (D) a little longer.",
+      "options": ["A. The train", "B. is so comfortable", "C. as the bus", "D. though it takes"],
+      "answer": "B. is so comfortable -> is as comfortable",
+      "explanation": "So sánh bằng trong câu khẳng định dùng as + tính từ + as."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Nobody in the class (A) can sing (B) songs as well (C) like Maria (D) can.",
+      "options": ["A. Nobody in the class", "B. can sing", "C. songs as well", "D. like Maria"],
+      "answer": "D. like Maria -> as Maria",
+      "explanation": "Cấu trúc so sánh bằng dùng as ... as, không dùng as ... like."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "You should take (A) as fewer (B) heavy bags (C) as you can (D) on the trip.",
+      "options": ["A. You should take", "B. as fewer", "C. heavy bags", "D. as you can"],
+      "answer": "B. as fewer -> as few",
+      "explanation": "Few dùng với danh từ đếm được số nhiều; cấu trúc as ... as giữ nguyên dạng few."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "My writing (A) isn't as clear (B) as my sister, (C) so I prefer (D) using a computer.",
+      "options": ["A. My writing", "B. isn't as clear", "C. as my sister", "D. so I prefer"],
+      "answer": "C. as my sister -> as my sister's",
+      "explanation": "Cần dùng sở hữu cách my sister's để thay cho my sister's writing."
+    }
+  ]
+}
+```

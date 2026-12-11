@@ -1,0 +1,133 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "If you have ______ questions about the test, please ask your teacher.",
+  "options": [
+   "A. some",
+   "B. any",
+   "C. no",
+   "D. anything"
+  ],
+  "answer": "B. any",
+  "explanation": "Dùng any trong câu điều kiện khi nói về một số lượng không xác định."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "He did not accept ______ help from his friends even though the job was big.",
+  "options": [
+   "A. some",
+   "B. any",
+   "C. no",
+   "D. many"
+  ],
+  "answer": "B. any",
+  "explanation": "Dùng any trong câu phủ định trước danh từ không đếm được."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I tried to get (A) some money from the bank machine, (B) but it didn't have (C) some cash (D) left inside.",
+  "options": [
+   "A. some money",
+   "B. but it didn't have",
+   "C. some cash",
+   "D. left inside"
+  ],
+  "answer": "C. some cash -> any cash",
+  "explanation": "Dùng any thay cho some trong câu phủ định."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "She did the work without ______ (some / any) help from her classmates.",
+  "answer": "any",
+  "explanation": "Dùng any trong câu có ý phủ định với without."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "I didn't buy ______ (something / anything) at the night market because everything cost too much.",
+  "answer": "anything",
+  "explanation": "Dùng anything trong câu phủ định."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "If anyone wants to join the school team, ______ should sign up before Friday.",
+  "options": [
+   "A. he",
+   "B. they",
+   "C. we",
+   "D. it"
+  ],
+  "answer": "B. they",
+  "explanation": "Có thể dùng they để thay cho anyone khi không xác định giới tính."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "What kind of music do you want to listen to? — Oh, ______; I like all kinds.",
+  "options": [
+   "A. something",
+   "B. anything",
+   "C. nothing",
+   "D. some"
+  ],
+  "answer": "B. anything",
+  "explanation": "Dùng anything trong câu trả lời mang nghĩa lựa chọn nào cũng được."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Could you lend me ______ envelopes? I need to send these cards.",
+  "options": [
+   "A. any",
+   "B. some",
+   "C. anything",
+   "D. something"
+  ],
+  "answer": "B. some",
+  "explanation": "Dùng some trong lời đề nghị hoặc yêu cầu."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Did you notice (A) something unusual when you (B) walked past (C) the old house (D) last night?",
+  "options": [
+   "A. something unusual",
+   "B. walked past",
+   "C. the old house",
+   "D. last night"
+  ],
+  "answer": "A. something unusual -> anything unusual",
+  "explanation": "Dùng anything trong câu hỏi thông thường."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The man (A) did not give us (B) some information about (C) the other people's (D) rooms.",
+  "options": [
+   "A. did not give us",
+   "B. some information",
+   "C. the other people's",
+   "D. rooms"
+  ],
+  "answer": "B. some information -> any information",
+  "explanation": "Dùng any trước danh từ không đếm được trong câu phủ định."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "If (A) somebody forgets (B) his name, (C) they can write (D) it on a card.",
+  "options": [
+   "A. somebody forgets",
+   "B. his name",
+   "C. they can write",
+   "D. it on a card"
+  ],
+  "answer": "B. his name -> their name",
+  "explanation": "Dùng tính từ sở hữu their để phù hợp với đại từ they."
+ }
+]

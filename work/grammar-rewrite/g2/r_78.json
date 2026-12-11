@@ -1,0 +1,174 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My brother-in-law works for ______ (Toyota / the Toyota) at its car factory.",
+  "answer": "Toyota",
+  "explanation": "Tên công ty thường không dùng mạo từ."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Our house is on ______ (Oxford Street / the Oxford Street), right above a bookshop.",
+  "answer": "Oxford Street",
+  "explanation": "Tên đường thường không dùng mạo từ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Did you watch the film on ______ last night?",
+  "options": [
+   "A. BBC",
+   "B. the BBC",
+   "C. a BBC",
+   "D. BBC's"
+  ],
+  "answer": "B. the BBC",
+  "explanation": "Tên đài phát thanh hoặc truyền hình “the BBC” có mạo từ “the”."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "We spent the afternoon looking at old things at ______ (British Museum / the British Museum).",
+  "answer": "the British Museum",
+  "explanation": "Tên bảo tàng này dùng mạo từ “the”."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "I usually read ______ (Guardian / the Guardian) on my phone after work.",
+  "answer": "the Guardian",
+  "explanation": "Tên một số tờ báo có mạo từ “the”."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "There is a small Italian bakery on ______ (Baker Street / the Baker Street) near the corner.",
+  "answer": "Baker Street",
+  "explanation": "Tên đường thường không dùng mạo từ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "We booked a room at ______ (Marriott Hotel / the Marriott Hotel) for our meeting.",
+  "answer": "the Marriott Hotel",
+  "explanation": "Tên khách sạn có từ “Hotel” thường dùng mạo từ “the” trong cách gọi này."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Which sentence is grammatically correct?",
+  "options": [
+   "A. Let's meet near the Times Square at seven.",
+   "B. He flew into the Heathrow Airport last night.",
+   "C. We walked past Buckingham Palace on our way to the park.",
+   "D. She walked across the Tower Bridge."
+  ],
+  "answer": "C. We walked past Buckingham Palace on our way to the park.",
+  "explanation": "Tên cung điện như Buckingham Palace không dùng the."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "We will meet at ______ on Sunday afternoon.",
+  "options": [
+   "A. the Tower Bridge",
+   "B. Tower Bridge",
+   "C. a Tower Bridge",
+   "D. Bridge of Tower"
+  ],
+  "answer": "B. Tower Bridge",
+  "explanation": "Tên cầu riêng như Tower Bridge không dùng mạo từ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Members of ______ voted to make new rules for all member countries.",
+  "options": [
+   "A. European Parliament",
+   "B. the European Parliament",
+   "C. a European Parliament",
+   "D. Parliament European"
+  ],
+  "answer": "B. the European Parliament",
+  "explanation": "Tên cơ quan này dùng mạo từ “the”."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "We went for a walk in ______ before having breakfast.",
+  "options": [
+   "A. the Hyde Park",
+   "B. a Hyde Park",
+   "C. Hyde Park",
+   "D. Park Hyde"
+  ],
+  "answer": "C. Hyde Park",
+  "explanation": "Tên công viên Hyde Park không dùng mạo từ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "My father has used ______ for more than twenty years.",
+  "options": [
+   "A. the Google",
+   "B. a Google",
+   "C. Google",
+   "D. Google's the"
+  ],
+  "answer": "C. Google",
+  "explanation": "Tên công ty không dùng mạo từ."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Every morning, people wait outside (A) the McDonald's near (B) Union Street to get (C) a cup of (D) coffee.",
+  "options": [
+   "A. the McDonald's",
+   "B. Union Street to get",
+   "C. a cup of",
+   "D. coffee"
+  ],
+  "answer": "A. the McDonald's -> McDonald's",
+  "explanation": "Tên nhà hàng McDonald's không dùng mạo từ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "During our trip to the city, we took (A) a tour of (B) White House and visited (C) the Lincoln Memorial (D) nearby.",
+  "options": [
+   "A. a tour of",
+   "B. White House",
+   "C. the Lincoln Memorial",
+   "D. nearby"
+  ],
+  "answer": "B. White House -> the White House",
+  "explanation": "Tên Nhà Trắng cần có mạo từ “the”."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The show is at (A) Royal Academy of Arts on (B) Piccadilly until (C) the end of (D) November.",
+  "options": [
+   "A. Royal Academy of Arts",
+   "B. Piccadilly until",
+   "C. the end of",
+   "D. November"
+  ],
+  "answer": "A. Royal Academy of Arts -> the Royal Academy of Arts",
+  "explanation": "Tên tổ chức này cần có mạo từ “the”."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "He read a story in (A) New York Times about (B) old bridges in (C) a big city in (D) Europe.",
+  "options": [
+   "A. New York Times",
+   "B. old bridges in",
+   "C. a big city in",
+   "D. Europe"
+  ],
+  "answer": "A. New York Times -> the New York Times",
+  "explanation": "Tên tờ báo “the New York Times” cần có mạo từ “the”."
+ }
+]

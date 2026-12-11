@@ -1,0 +1,252 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Why isn't Khanh answering his phone? He ________ (be) in a noisy place.",
+  "answer": "may be / might be",
+  "explanation": "May be hoặc might be diễn tả một khả năng có thể đúng ở hiện tại."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The package hasn't arrived yet; the man who brings it ________ (take) it to the wrong building yesterday.",
+  "answer": "may have taken / might have taken",
+  "explanation": "May have hoặc might have + quá khứ phân từ diễn tả một khả năng trong quá khứ."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Let's bring a paper copy too; the machine for showing pictures ________ (not / work) in that old room.",
+  "answer": "might not work / may not work",
+  "explanation": "May not hoặc might not + động từ nguyên mẫu diễn tả một khả năng có thể không xảy ra."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "________ the train was late because of the bad weather, so let's wait another ten minutes.",
+  "options": [
+   "A. May be",
+   "B. It could be that",
+   "C. Might be",
+   "D. Could be"
+  ],
+  "answer": "B. It could be that",
+  "explanation": "It could be that + mệnh đề diễn tả một khả năng."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Look at those marks in the garden. A cat ________ through the fence last night.",
+  "options": [
+   "A. may climb",
+   "B. might have climbed",
+   "C. may be climbing",
+   "D. might climbing"
+  ],
+  "answer": "B. might have climbed",
+  "explanation": "Might have + quá khứ phân từ diễn tả một khả năng đã xảy ra trong quá khứ."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "This key ________ belong to the small house, though I'm not completely sure.",
+  "options": [
+   "A. must",
+   "B. may",
+   "C. can't",
+   "D. may to"
+  ],
+  "answer": "B. may",
+  "explanation": "May + động từ nguyên mẫu diễn tả một khả năng ở hiện tại."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The museum (A) may is closed (B) on Mondays (C) so we should check (D) its website before leaving.",
+  "options": [
+   "A. may is closed",
+   "B. on Mondays",
+   "C. so we should check",
+   "D. its website before leaving"
+  ],
+  "answer": "A. may is closed -> may be closed",
+  "explanation": "Sau may phải dùng động từ nguyên mẫu be, không dùng is."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "I don't know why Tuan (A) is late; he (B) might missed (C) the 7:30 bus (D) from the station.",
+  "options": [
+   "A. is late",
+   "B. might missed",
+   "C. the 7:30 bus",
+   "D. from the station"
+  ],
+  "answer": "B. might missed -> might have missed",
+  "explanation": "Sau might have cần dùng quá khứ phân từ để diễn tả khả năng trong quá khứ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "She (A) may not has (B) got our letter yet (C) because the mail service (D) is slow this week.",
+  "options": [
+   "A. may not has",
+   "B. got our letter yet",
+   "C. because the mail service",
+   "D. is slow this week"
+  ],
+  "answer": "A. may not has -> may not have",
+  "explanation": "Sau may not dùng động từ nguyên mẫu have, không dùng has."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Take a warm coat with you—the air in the bus ______ (be) quite cold.",
+  "answer": "may be / might be",
+  "explanation": "May be hoặc might be diễn tả một khả năng ở hiện tại."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Why wasn't Tuan at the morning meeting? — I'm not sure; he ______ (sleep too long).",
+  "answer": "may have slept too long / might have slept too long",
+  "explanation": "May have hoặc might have + quá khứ phân từ diễn tả khả năng đã xảy ra trong quá khứ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Let's call the museum first; the special show ______ (not / be) open to everyone today.",
+  "answer": "may not be / might not be",
+  "explanation": "May not be hoặc might not be diễn tả khả năng một nơi không mở cửa cho mọi người."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "I haven't chosen where to go for the long weekend. I ______ visit my uncle in Buon Ma Thuot.",
+  "options": [
+   "A. might",
+   "B. must",
+   "C. can't",
+   "D. may to"
+  ],
+  "answer": "A. might",
+  "explanation": "Might + động từ nguyên mẫu diễn tả một dự định chưa chắc chắn."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "________ the bakery ran out of bread early today, so let's check the shop across the street.",
+  "options": [
+   "A. May be",
+   "B. Might be",
+   "C. It could be that",
+   "D. May"
+  ],
+  "answer": "C. It could be that",
+  "explanation": "It could be that + mệnh đề diễn tả một khả năng."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Lan looks very tired today; she ______ well last night.",
+  "options": [
+   "A. might not sleep",
+   "B. may not have slept",
+   "C. couldn't sleep have",
+   "D. may not slept"
+  ],
+  "answer": "B. may not have slept",
+  "explanation": "May not have + quá khứ phân từ diễn tả khả năng một việc đã không xảy ra trong quá khứ."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Wait a few minutes before going into his room; he ______ on the phone.",
+  "options": [
+   "A. might be",
+   "B. might been",
+   "C. might have",
+   "D. may to be"
+  ],
+  "answer": "A. might be",
+  "explanation": "Might be diễn tả khả năng một người đang ở trong một tình huống nào đó."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The missing folder isn't on my desk; someone ______ it in the big cupboard yesterday.",
+  "options": [
+   "A. might put",
+   "B. may be putting",
+   "C. might have put",
+   "D. may puts"
+  ],
+  "answer": "C. might have put",
+  "explanation": "Might have put diễn tả khả năng một người đã đặt thứ gì đó ở đâu trong quá khứ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Be careful walking on the path—the ground ______ slippery after the rain.",
+  "options": [
+   "A. can to be",
+   "B. may be",
+   "C. might have",
+   "D. may to be"
+  ],
+  "answer": "B. may be",
+  "explanation": "May be diễn tả khả năng mặt đất trơn ở hiện tại."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "This bottle (A) may is old (B) already (C) so let's check the date (D) on the bottom.",
+  "options": [
+   "A. may is old",
+   "B. already",
+   "C. so let's check the date",
+   "D. on the bottom"
+  ],
+  "answer": "A. may is old -> may be old",
+  "explanation": "Sau may phải dùng động từ nguyên mẫu be, không dùng is."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Why didn't Nam answer the phone? He (A) might (B) fell asleep (C) on the sofa (D) while watching TV.",
+  "options": [
+   "A. might",
+   "B. fell asleep",
+   "C. on the sofa",
+   "D. while watching TV"
+  ],
+  "answer": "B. fell asleep -> have fallen asleep",
+  "explanation": "Sau might khi suy đoán về quá khứ, dùng have + quá khứ phân từ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Don't throw that key out; it (A) might belongs (B) to the old lock (C) on the garden (D) door.",
+  "options": [
+   "A. might belongs",
+   "B. to the old lock",
+   "C. on the garden",
+   "D. door"
+  ],
+  "answer": "A. might belongs -> might belong",
+  "explanation": "Sau might dùng động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "He (A) mightn't to come (B) to the party tonight (C) if he has to do (D) his work.",
+  "options": [
+   "A. mightn't to come",
+   "B. to the party tonight",
+   "C. if he has to do",
+   "D. his work"
+  ],
+  "answer": "A. mightn't to come -> might not come",
+  "explanation": "Sau might not dùng động từ nguyên mẫu không có to."
+ }
+]

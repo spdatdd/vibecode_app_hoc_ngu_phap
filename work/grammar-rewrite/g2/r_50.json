@@ -1,0 +1,94 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I don't remember what time _____ (the class / start) yesterday.",
+  "answer": "the class started",
+  "explanation": "Dùng quá khứ đơn started vì sự việc xảy ra yesterday."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The woman asked the man how long _____.",
+  "options": [
+   "A. would he stay",
+   "B. he would stay",
+   "C. will he stay",
+   "D. is he staying"
+  ],
+  "answer": "B. he would stay",
+  "explanation": "Câu hỏi gián tiếp dùng trật tự chủ ngữ trước động từ."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Can you tell me how much _____ to rent a bike for a day?",
+  "options": [
+   "A. does it cost",
+   "B. it costs",
+   "C. costs it",
+   "D. did it cost"
+  ],
+  "answer": "B. it costs",
+  "explanation": "Câu hỏi gián tiếp dùng trật tự câu kể: chủ ngữ + động từ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Do you have any idea (A) where did (B) they put (C) the chairs (D)?",
+  "options": [
+   "A. Do you have any idea",
+   "B. where did",
+   "C. they put",
+   "D. the chairs"
+  ],
+  "answer": "B. where did -> where",
+  "explanation": "Câu hỏi gián tiếp không đảo trợ động từ did lên trước chủ ngữ."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "She asked me (A) what was (B) my best food (C) at that place (D).",
+  "options": [
+   "A. She asked me",
+   "B. what was",
+   "C. my best food",
+   "D. at that place"
+  ],
+  "answer": "B. what was -> what my best food was",
+  "explanation": "Câu hỏi gián tiếp dùng trật tự chủ ngữ + động từ."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Do you know what time _____ (the shop / close) on Sundays?",
+  "answer": "the shop closes",
+  "explanation": "Dùng hiện tại đơn closes để nói về giờ đóng cửa thường lệ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "She asked me (A) where did I buy (B) those cups (C) for the kitchen (D).",
+  "options": [
+   "A. She asked me",
+   "B. where did I buy",
+   "C. those cups",
+   "D. for the kitchen"
+  ],
+  "answer": "B. where did I buy -> where I had bought",
+  "explanation": "Câu hỏi gián tiếp không đảo trợ động từ; khi động từ tường thuật ở quá khứ, có thể lùi thì về quá khứ hoàn thành."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I wonder (A) that (B) he will accept (C) our plan for the dinner (D).",
+  "options": [
+   "A. I wonder",
+   "B. that",
+   "C. he will accept",
+   "D. our plan for the dinner"
+  ],
+  "answer": "B. that -> if / whether",
+  "explanation": "Dùng if hoặc whether để mở đầu câu hỏi gián tiếp dạng có/không."
+ }
+]

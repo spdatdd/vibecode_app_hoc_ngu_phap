@@ -1,0 +1,173 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "I ______ (not / know) the answer to this question.",
+  "answer": "don't know",
+  "explanation": "Know diễn tả trạng thái nên thường dùng ở thì hiện tại đơn; phủ định dùng don't."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "We ______ (think) about getting a dog next month.",
+  "answer": "are thinking",
+  "explanation": "Think mang nghĩa đang cân nhắc một việc nên có thể dùng hiện tại tiếp diễn."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "This food ______ (taste) very good.",
+  "answer": "tastes",
+  "explanation": "Taste diễn tả cảm nhận về hương vị nên dùng hiện tại đơn; chủ ngữ số ít nên thêm -s."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "I usually ______ full of energy after I walk in the morning.",
+  "options": [
+   "A. am feeling",
+   "B. feel",
+   "C. feels",
+   "D. feeling"
+  ],
+  "answer": "B. feel",
+  "explanation": "Feel diễn tả trạng thái hoặc cảm giác nên thường dùng hiện tại đơn."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "(A) Are you knowing (B) the answer to (C) this question (D) now?",
+  "options": [
+   "A. Are you knowing",
+   "B. the answer to",
+   "C. this question",
+   "D. now"
+  ],
+  "answer": "A. Are you knowing -> Do you know",
+  "explanation": "Know là động từ chỉ trạng thái, không thường dùng ở thì hiện tại tiếp diễn. Câu hỏi hiện tại đơn dùng Do you know."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The box (A) is having (B) several glass cups (C) inside (D) the room.",
+  "options": [
+   "A. is having",
+   "B. several glass cups",
+   "C. inside",
+   "D. the room"
+  ],
+  "answer": "A. is having -> has",
+  "explanation": "Have diễn tả đồ vật có hoặc chứa thứ gì đó nên dùng hiện tại đơn."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "That green drink ______ (smell) very good! What did you put in it?",
+  "answer": "smells",
+  "explanation": "Smell diễn tả đặc điểm hoặc mùi của đồ uống nên dùng hiện tại đơn."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "This drink ______ of ginger, lemon, and water.",
+  "options": [
+   "A. is consisting",
+   "B. consist",
+   "C. consists",
+   "D. are consisting"
+  ],
+  "answer": "C. consists",
+  "explanation": "Consist of diễn tả thành phần cấu tạo nên một thứ, thường dùng ở hiện tại đơn."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "I ______ you're right about taking this road; the road ahead looks busy.",
+  "options": [
+   "A. am supposing",
+   "B. suppose",
+   "C. supposes",
+   "D. was supposing"
+  ],
+  "answer": "B. suppose",
+  "explanation": "Suppose diễn tả suy nghĩ hoặc ý kiến nên thường dùng hiện tại đơn."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Although the words look difficult, they actually ______ very simple.",
+  "options": [
+   "A. seem",
+   "B. are seeming",
+   "C. seems",
+   "D. is seeming"
+  ],
+  "answer": "A. seem",
+  "explanation": "Seem là động từ chỉ trạng thái nên thường dùng hiện tại đơn."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "I (A) am not knowing (B) the time when the plane leaves, (C) so let's look at (D) the airline app.",
+  "options": [
+   "A. am not knowing",
+   "B. the time when the plane leaves",
+   "C. so let's look at",
+   "D. the airline app"
+  ],
+  "answer": "A. am not knowing -> don't know",
+  "explanation": "Know là động từ chỉ trạng thái nên không dùng hiện tại tiếp diễn. Dùng don't know với chủ ngữ I."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "What (A) is this new (B) word (C) meaning in (D) Vietnamese?",
+  "options": [
+   "A. is this new",
+   "B. word",
+   "C. meaning",
+   "D. Vietnamese"
+  ],
+  "answer": "A. is this new -> does this new",
+  "explanation": "Mean là động từ chỉ ý nghĩa, dùng hiện tại đơn. Câu hỏi với chủ ngữ số ít cần does, và động từ phải ở dạng nguyên mẫu: What does this new word mean?"
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I (A) am thinking (B) that our group needs (C) two more days (D) to test the new thing.",
+  "options": [
+   "A. am thinking",
+   "B. that our group",
+   "C. two more days",
+   "D. to test"
+  ],
+  "answer": "A. am thinking -> think",
+  "explanation": "Think mang nghĩa có ý kiến hoặc tin rằng thì dùng hiện tại đơn, không dùng hiện tại tiếp diễn."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "(A) Are you recognising (B) that tall man standing (C) near the bus stop (D) over there?",
+  "options": [
+   "A. Are you recognising",
+   "B. that tall man standing",
+   "C. near the bus stop",
+   "D. over there"
+  ],
+  "answer": "A. Are you recognising -> Do you recognise",
+  "explanation": "Recognise là động từ chỉ trạng thái nhận ra, thường dùng ở thì hiện tại đơn."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "This wooden box (A) is having (B) twenty-four bottles of juice (C) inside (D) the house.",
+  "options": [
+   "A. is having",
+   "B. twenty-four bottles of juice",
+   "C. inside",
+   "D. the house"
+  ],
+  "answer": "A. is having -> has",
+  "explanation": "Have diễn tả đồ vật có hoặc chứa thứ gì đó nên dùng hiện tại đơn."
+ }
+]

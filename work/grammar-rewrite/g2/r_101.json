@@ -1,0 +1,187 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Even though the words were in French, I understood them quite _______ (good).",
+  "answer": "well",
+  "explanation": "Dùng well là trạng từ của good để bổ nghĩa cho understood."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The man ran _______ to get home before lunch.",
+  "options": [
+   "A. fastly",
+   "B. fast",
+   "C. hardly",
+   "D. lately"
+  ],
+  "answer": "B. fast",
+  "explanation": "Fast vừa là tính từ vừa là trạng từ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "It is _______ likely that the shop is closed on Sunday.",
+  "options": [
+   "A. hard",
+   "B. hardly",
+   "C. well",
+   "D. late"
+  ],
+  "answer": "B. hardly",
+  "explanation": "Hardly nghĩa là hầu như không."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Although she studied _______ for the English test, she felt calm on test day.",
+  "options": [
+   "A. hardly",
+   "B. hard",
+   "C. good",
+   "D. lately"
+  ],
+  "answer": "B. hard",
+  "explanation": "Hard là trạng từ mang nghĩa chăm chỉ, không thêm -ly."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Our class (A) did very (B) good during (C) the school game (D) last Saturday.",
+  "options": [
+   "A. did very",
+   "B. good",
+   "C. during",
+   "D. the school game"
+  ],
+  "answer": "B. good -> well",
+  "explanation": "Sau động từ did cần trạng từ well để chỉ cách thực hiện."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The new bus (A) goes very fastly (B) between the town (C) and the city (D) every morning.",
+  "options": [
+   "A. goes very",
+   "B. fastly",
+   "C. between the town",
+   "D. every morning"
+  ],
+  "answer": "B. fastly -> fast",
+  "explanation": "Fast là trạng từ đúng, không dùng fastly."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "I've been sleeping much better _______ (late) since I stopped drinking tea at night.",
+  "answer": "lately",
+  "explanation": "Lately là trạng từ chỉ thời gian gần đây."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "The children walked _______ (fast) to get home before the rain started.",
+  "answer": "fast",
+  "explanation": "Fast là trạng từ chỉ cách thức di chuyển nhanh."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "They worked _______ (hard) all weekend to clean the school.",
+  "answer": "hard",
+  "explanation": "Hard là trạng từ chỉ cách thức làm việc chăm chỉ."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "My grandfather speaks English very _______ (good) for someone who never lived abroad.",
+  "answer": "well",
+  "explanation": "Well là trạng từ của good, bổ nghĩa cho speaks."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "She _______ ever checks her phone during the day.",
+  "answer": "hardly",
+  "explanation": "Hardly ever có nghĩa là hầu như không bao giờ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Why are you home so _______? Did the class end early?",
+  "options": [
+   "A. lately",
+   "B. early",
+   "C. fastly",
+   "D. hardly"
+  ],
+  "answer": "B. early",
+  "explanation": "Early là trạng từ chỉ thời gian sớm."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The boat moved _______ through the water.",
+  "options": [
+   "A. fastly",
+   "B. fast",
+   "C. more fastly",
+   "D. hardly"
+  ],
+  "answer": "B. fast",
+  "explanation": "Fast là trạng từ đúng, không thêm đuôi -ly."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "I could (A) hardly not hear (B) the teacher (C) over the loud music (D) in the room.",
+  "options": [
+   "A. could",
+   "B. hardly not hear",
+   "C. the teacher",
+   "D. over the loud music"
+  ],
+  "answer": "B. hardly not hear -> hardly hear",
+  "explanation": "Hardly đã mang nghĩa phủ định nên không dùng thêm not."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The new machine (A) makes small (B) boxes very fastly (C) without stopping (D) at all.",
+  "options": [
+   "A. makes small",
+   "B. boxes very fastly",
+   "C. without stopping",
+   "D. at all"
+  ],
+  "answer": "B. boxes very fastly -> boxes very fast",
+  "explanation": "Fast là trạng từ đúng, không dùng fastly."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "She has been (A) working hardly (B) on her English (C) all week (D) at home.",
+  "options": [
+   "A. has been",
+   "B. working hardly",
+   "C. on her English",
+   "D. all week"
+  ],
+  "answer": "B. working hardly -> working hard",
+  "explanation": "Hard mang nghĩa chăm chỉ; hardly mang nghĩa hầu như không."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Have you (A) visited any (B) good shops (C) late in the (D) town?",
+  "options": [
+   "A. visited any",
+   "B. good shops",
+   "C. late in the",
+   "D. town"
+  ],
+  "answer": "C. late in the -> lately in the",
+  "explanation": "Lately mang nghĩa gần đây, phù hợp với câu hỏi về trải nghiệm."
+ }
+]

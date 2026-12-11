@@ -1,0 +1,154 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The stadium had no people because the show ______ an hour earlier.",
+  "options": [
+   "A. has ended",
+   "B. had ended",
+   "C. ended",
+   "D. was ending"
+  ],
+  "answer": "B. had ended",
+  "explanation": "Buổi diễn kết thúc trước một thời điểm trong quá khứ nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "When I called Tuan yesterday, he was still at work, though he ______ his report to the boss soon afterwards.",
+  "options": [
+   "A. had sent",
+   "B. sent",
+   "C. has sent",
+   "D. sends"
+  ],
+  "answer": "B. sent",
+  "explanation": "Soon afterwards chỉ hành động xảy ra sau cuộc gọi trong quá khứ nên dùng quá khứ đơn."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "By the time the firemen (A) arrived, the people next door (B) already put out (C) the small kitchen (D) fire.",
+  "options": [
+   "A. arrived",
+   "B. already put out",
+   "C. the small kitchen",
+   "D. fire"
+  ],
+  "answer": "B. already put out -> had already put out",
+  "explanation": "Hành động dập lửa xảy ra trước khi lính cứu hỏa đến nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "By the time we reached the cinema, the film ______ (already / start).",
+  "answer": "had already started",
+  "explanation": "Phim bắt đầu trước khi chúng tôi đến nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "I wasn't hungry at 7 p.m. because I ______ (just / have) a big bowl of soup.",
+  "answer": "had just had",
+  "explanation": "Việc ăn xảy ra trước thời điểm 7 giờ tối trong quá khứ nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "When I opened the fridge, I saw that someone ______ (eat) the last piece of cake.",
+  "answer": "had eaten",
+  "explanation": "Việc ăn bánh xảy ra trước khi tôi mở tủ lạnh nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The people got lost because they ______ (forget) to get a map before they left.",
+  "answer": "had forgotten",
+  "explanation": "Việc quên lấy bản đồ xảy ra trước khi họ bị lạc nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "After the people ______ (leave), we cleaned the living room and washed the glasses.",
+  "answer": "had left",
+  "explanation": "Việc rời đi xảy ra trước hành động dọn dẹp nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "We arrived at the bakery at 5 p.m., but they ______ all the bread.",
+  "options": [
+   "A. already sold",
+   "B. have already sold",
+   "C. had already sold",
+   "D. were already selling"
+  ],
+  "answer": "C. had already sold",
+  "explanation": "Bánh đã được bán hết trước khi chúng tôi đến nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "As soon as I got off the bus, I realised I ______ my bag on the bus.",
+  "options": [
+   "A. left",
+   "B. have left",
+   "C. had left",
+   "D. was leaving"
+  ],
+  "answer": "C. had left",
+  "explanation": "Việc để quên túi xảy ra trước khi tôi nhận ra nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "When we got back (A) to the place where we were staying, we found (B) that a dog (C) has eaten (D) our food.",
+  "options": [
+   "A. got back",
+   "B. to the place where we were staying",
+   "C. has eaten",
+   "D. our food"
+  ],
+  "answer": "C. has eaten -> had eaten",
+  "explanation": "Con chó ăn thức ăn trước khi chúng tôi quay lại nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "By the time the doctor (A) arrived at the place, (B) a man (C) already gave the boy (D) some help.",
+  "options": [
+   "A. arrived at the place",
+   "B. a man",
+   "C. already gave the boy",
+   "D. some help"
+  ],
+  "answer": "C. already gave the boy -> had already given the boy",
+  "explanation": "Việc giúp cậu bé xảy ra trước khi bác sĩ đến nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Tuan looked (A) very calm (B) during the test because he (C) has studied (D) hard for weeks.",
+  "options": [
+   "A. very calm",
+   "B. during the test",
+   "C. has studied",
+   "D. hard for weeks"
+  ],
+  "answer": "C. has studied -> had studied",
+  "explanation": "Việc học đã diễn ra trước thời điểm làm bài kiểm tra trong quá khứ nên dùng quá khứ hoàn thành."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "They didn't need (A) a map in Hoi An (B) because they (C) have visited the old town (D) twice before.",
+  "options": [
+   "A. a map in Hoi An",
+   "B. because they",
+   "C. have visited the old town",
+   "D. twice before"
+  ],
+  "answer": "C. have visited the old town -> had visited the old town",
+  "explanation": "Những lần thăm trước đó xảy ra trước thời điểm họ không cần bản đồ nên dùng quá khứ hoàn thành."
+ }
+]

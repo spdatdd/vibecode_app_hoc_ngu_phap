@@ -1,0 +1,87 @@
+[
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. Are you going to say sorry? — No, I will never.",
+   "B. Are you going to say sorry? — No, I never will.",
+   "C. Are you going to say sorry? — No, never I will.",
+   "D. Are you going to say sorry? — No, I won't never."
+  ],
+  "answer": "B. Are you going to say sorry? — No, I never will.",
+  "explanation": "Never đứng trước động từ khuyết thiếu will."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "The children (A) were (B) tired, and (C) they (D) also were hungry.",
+  "options": [
+   "A. were",
+   "B. tired, and",
+   "C. they",
+   "D. also were hungry"
+  ],
+  "answer": "D. also were hungry -> were also hungry",
+  "explanation": "Also thường đứng sau động từ be."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Sắp xếp lại cụm từ trong ngoặc: My brother ___ (seldom / eats) fast food at home.",
+  "answer": "seldom eats",
+  "explanation": "Trạng từ chỉ tần suất thường đứng trước động từ thường."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Chọn câu có vị trí trạng từ đúng:",
+  "options": [
+   "A. My friends are always ready for class in the morning.",
+   "B. My friends always are ready for class in the morning.",
+   "C. Always my friends are ready for class in the morning.",
+   "D. My friends are ready always for class in the morning."
+  ],
+  "answer": "A. My friends are always ready for class in the morning.",
+  "explanation": "Always đứng sau động từ be và trước tính từ ready."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. The children have been all given a new book.",
+   "B. The children have all been given a new book.",
+   "C. The children all have been given a new book.",
+   "D. All the children have been given a new book."
+  ],
+  "answer": "B. The children have all been given a new book.",
+  "explanation": "All thường đứng sau trợ động từ have trong thì hiện tại hoàn thành."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "They (A) won't (B) probably agree (C) to move the (D) class.",
+  "options": [
+   "A. They",
+   "B. won't",
+   "C. probably agree",
+   "D. to move the"
+  ],
+  "answer": "C. probably agree -> probably won't agree",
+  "explanation": "Probably thường đứng trước động từ chính; với won't, probably đứng giữa chủ ngữ và won't."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "I (A) can (B) hear hardly (C) a word when he (D) speaks like that.",
+  "options": [
+   "A. I",
+   "B. can",
+   "C. hear hardly",
+   "D. a word when he"
+  ],
+  "answer": "C. hear hardly -> hardly hear",
+  "explanation": "Hardly đứng trước động từ thường nhưng sau động từ khuyết thiếu can."
+ }
+]

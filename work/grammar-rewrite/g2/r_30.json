@@ -1,0 +1,160 @@
+[
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "We haven't booked a room yet, so we ________ staying with my cousin in Da Lat.",
+  "options": [
+   "A. might be",
+   "B. might been",
+   "C. might as well",
+   "D. may to be"
+  ],
+  "answer": "A. might be",
+  "explanation": "Might be + V-ing diễn tả một khả năng có thể xảy ra."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Take another memory card; we ________ enough space for all the videos.",
+  "options": [
+   "A. might not have",
+   "B. may not having",
+   "C. mightn't to have",
+   "D. not might have"
+  ],
+  "answer": "A. might not have",
+  "explanation": "Might not have diễn tả khả năng không có đủ thứ gì đó."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "If he (A) spoke louder when he talks to people, they (B) may understand (C) his main words (D) much better.",
+  "options": [
+   "A. spoke louder",
+   "B. may understand",
+   "C. his main words",
+   "D. much better"
+  ],
+  "answer": "B. may understand -> might understand",
+  "explanation": "Trong câu điều kiện loại 2, mệnh đề chính dùng might để diễn tả kết quả có thể xảy ra."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "If I had a bigger balcony, I ______ (grow) tomatoes and flowers.",
+  "answer": "might grow",
+  "explanation": "Câu điều kiện loại 2 dùng might + động từ nguyên mẫu để diễn tả kết quả có thể xảy ra."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "If the company paid for the move, Hoa ______ (consider) going to work at the Da Nang office.",
+  "answer": "might consider",
+  "explanation": "Might + động từ nguyên mẫu diễn tả kết quả có thể xảy ra trong câu điều kiện loại 2."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Since nobody else is going to use this ticket, you ______ as well take it.",
+  "answer": "might / may",
+  "explanation": "Might as well hoặc may as well dùng để nói rằng nên làm một việc vì đó là lựa chọn hợp lý."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "We haven't chosen the place yet; we ______ (hold) the class at the town hall.",
+  "answer": "may be holding / might be holding",
+  "explanation": "May be hoặc might be + V-ing diễn tả một kế hoạch có thể xảy ra."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Bring another battery; the weather is cold, so your camera ______ use more power than usual.",
+  "options": [
+   "A. might well to",
+   "B. may",
+   "C. might as well",
+   "D. may be"
+  ],
+  "answer": "B. may",
+  "explanation": "May + động từ nguyên mẫu diễn tả khả năng có thể xảy ra."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "If I (A) knew how to play the piano, I (B) may join (C) the music group (D) this autumn.",
+  "options": [
+   "A. knew how to play",
+   "B. may join",
+   "C. the music group",
+   "D. this autumn"
+  ],
+  "answer": "B. may join -> might join",
+  "explanation": "Trong câu điều kiện loại 2, dùng might thay cho may để diễn tả kết quả giả định."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "The boat (A) doesn't leave for an hour, so we (B) might as well (C) to walk along (D) the river.",
+  "options": [
+   "A. doesn't leave",
+   "B. might as well",
+   "C. to walk along",
+   "D. the river"
+  ],
+  "answer": "C. to walk along -> walk along",
+  "explanation": "Sau might as well dùng động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I (A) may be (B) work from home (C) next Wednesday (D) while the workers fix the kitchen sink.",
+  "options": [
+   "A. may be",
+   "B. work from home",
+   "C. next Wednesday",
+   "D. while the workers fix the kitchen sink"
+  ],
+  "answer": "B. work from home -> working from home",
+  "explanation": "Sau may be trong cấu trúc diễn tả khả năng một hành động đang diễn ra, dùng V-ing."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "If you (A) watered those plants more often, they (B) may not look (C) so dry and old (D) right now.",
+  "options": [
+   "A. watered those plants",
+   "B. may not look",
+   "C. so dry and old",
+   "D. right now"
+  ],
+  "answer": "B. may not look -> might not look",
+  "explanation": "Trong câu điều kiện loại 2, dùng might not để diễn tả kết quả giả định."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Since the rain (A) won't stop soon, we (B) may well as (C) stay inside and play (D) a game.",
+  "options": [
+   "A. won't stop soon",
+   "B. may well as",
+   "C. stay inside and play",
+   "D. a game"
+  ],
+  "answer": "B. may well as -> may as well",
+  "explanation": "Cấu trúc đúng là may as well + động từ nguyên mẫu."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "At 8 p.m. tonight, Minh (A) might be (B) watched the game (C) at his friend's house (D) in the town center.",
+  "options": [
+   "A. might be",
+   "B. watched the game",
+   "C. at his friend's house",
+   "D. in the town center"
+  ],
+  "answer": "B. watched the game -> watching the game",
+  "explanation": "Sau might be trong cấu trúc diễn tả hành động có thể đang diễn ra, dùng V-ing."
+ }
+]

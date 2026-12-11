@@ -1,0 +1,446 @@
+{
+  "12": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "______ (when / how long) did the people next door move into the flat upstairs?",
+      "answer": "When",
+      "explanation": "When hỏi thời điểm xảy ra hành động trong quá khứ."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "They've been practising the school song ______.",
+      "options": ["A. for all afternoon", "B. all afternoon", "C. since all afternoon", "D. during all afternoon"],
+      "answer": "B. all afternoon",
+      "explanation": "All afternoon chỉ khoảng thời gian kéo dài; không dùng giới từ for hoặc since trước cụm này."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "We have been (A) waiting for the (B) bus (C) since forty-five (D) minutes.",
+      "options": ["A. waiting for the", "B. bus", "C. since", "D. minutes"],
+      "answer": "C. since -> for",
+      "explanation": "For đi với khoảng thời gian; since đi với thời điểm bắt đầu."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "When (A) have you (B) bought that (C) new coat (D) with the hood?",
+      "options": ["A. have you", "B. bought that", "C. new coat", "D. with the hood"],
+      "answer": "A. have you -> did you",
+      "explanation": "When hỏi thời điểm cụ thể trong quá khứ nên dùng did you."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "My cousin has been working at a place by the sea ______ 2019.",
+      "answer": "since",
+      "explanation": "Since đi với mốc thời gian bắt đầu."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "______ (when / how long) did you buy that old film camera?",
+      "answer": "When",
+      "explanation": "When hỏi thời điểm mua trong quá khứ."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "It's been six months since I last ______ (visit) my old town.",
+      "answer": "visited",
+      "explanation": "Sau since trong cấu trúc It's been ... since, dùng quá khứ đơn."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "______ did your brother start his new job at the building company?",
+      "options": ["A. How long", "B. Since when", "C. When", "D. For how long"],
+      "answer": "C. When",
+      "explanation": "When hỏi thời điểm bắt đầu một hành động."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "People have been clearing fallen tree branches from the park path ______.",
+      "options": ["A. for all day", "B. since all day", "C. all day", "D. all day ago"],
+      "answer": "C. all day",
+      "explanation": "All day có thể đứng cuối câu để chỉ khoảng thời gian hành động kéo dài."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "My aunt has owned that small shop ______ ages.",
+      "options": ["A. since", "B. for", "C. from", "D. during"],
+      "answer": "B. for",
+      "explanation": "For đi với khoảng thời gian như ages."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "They have been (A) fixing the old bus station (B) since (C) eight months, and it (D) will open again in June.",
+      "options": ["A. fixing", "B. the old bus station", "C. since", "D. will open again in June"],
+      "answer": "C. since -> for",
+      "explanation": "Eight months là khoảng thời gian nên dùng for."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "How long (A) did you (B) buy that small bike (C) that you ride (D) to work?",
+      "options": ["A. How long", "B. did you", "C. buy that small bike", "D. that you ride"],
+      "answer": "A. How long -> When",
+      "explanation": "Buy là hành động xảy ra tại một thời điểm, vì vậy dùng When thay vì How long."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "She has been (A) learning to write beautifully (B) for (C) she was a teenager (D) in Hue.",
+      "options": ["A. learning to write beautifully", "B. for", "C. she was a teenager", "D. in Hue"],
+      "answer": "B. for -> since",
+      "explanation": "Since đi với mệnh đề chỉ thời điểm bắt đầu."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "We haven't (A) had a family party (B) at the beach (C) for (D) last summer.",
+      "options": ["A. had a family party", "B. at the beach", "C. for", "D. last summer"],
+      "answer": "C. for -> since",
+      "explanation": "Last summer là mốc thời gian nên dùng since."
+    }
+  ],
+  "13": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "The man ______ (find) a new way to make things in 1928.",
+      "answer": "found",
+      "explanation": "In 1928 là thời điểm trong quá khứ đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "A: My brother has hurt his arm! — B: Oh no! How ______ it ______ (start)?",
+      "answer": "did / start",
+      "explanation": "Hỏi sự việc đã xảy ra trong quá khứ dùng did + động từ nguyên mẫu."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "I can't open my bike because I ______ (lose) the small key.",
+      "answer": "have lost",
+      "explanation": "Việc mất chìa khóa có kết quả ở hiện tại nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Who ______ the first printing machine in Europe in the 1400s?",
+      "options": ["A. has invented", "B. invented", "C. invents", "D. was inventing"],
+      "answer": "B. invented",
+      "explanation": "In the 1400s chỉ thời gian trong quá khứ đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "My laptop ______ working well again, so I can use it now.",
+      "options": ["A. has started", "B. started", "C. is starting", "D. starts"],
+      "answer": "A. has started",
+      "explanation": "Hành động vừa có kết quả ở hiện tại nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Leonardo da Vinci (A) has made the (B) Mona Lisa in the (C) early 1500s (D) of his life.",
+      "options": ["A. has made", "B. the Mona Lisa", "C. early 1500s", "D. of his life"],
+      "answer": "A. has made -> made",
+      "explanation": "Early 1500s là thời gian trong quá khứ đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "The lights (A) went out across the street, so the whole area (B) is very dark (C) right now and we (D) need a torch.",
+      "options": ["A. went out", "B. is very dark", "C. right now", "D. need a torch"],
+      "answer": "A. went out -> have gone out",
+      "explanation": "Sự việc vừa xảy ra và ảnh hưởng đến hiện tại nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "The two brothers ______ (make) the first flight in 1903.",
+      "answer": "made",
+      "explanation": "In 1903 là thời điểm quá khứ đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "I ______ (twist) my ankle; I can hardly stand on it right now.",
+      "answer": "have twisted",
+      "explanation": "Việc bị đau xảy ra và có kết quả ở hiện tại nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "The shop on the corner ______ (close) down, so we'll have to buy bread somewhere else from now on.",
+      "answer": "has closed",
+      "explanation": "Cửa hàng đã đóng cửa và kết quả còn ở hiện tại nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Look at the garden! The storm ______ down two branches from the tree.",
+      "options": ["A. knocked", "B. has knocked", "C. knocks", "D. was knocking"],
+      "answer": "B. has knocked",
+      "explanation": "Cành cây bị gãy có kết quả rõ ràng ở hiện tại nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "People in Egypt long ago ______ plant stems to make a kind of paper.",
+      "options": ["A. have used", "B. use", "C. used", "D. are using"],
+      "answer": "C. used",
+      "explanation": "Long ago chỉ thời gian trong quá khứ nên dùng quá khứ đơn."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The man (A) has made (B) a useful light bulb (C) in the late 1800s (D) for people.",
+      "options": ["A. has made", "B. a useful light bulb", "C. in the late 1800s", "D. for people"],
+      "answer": "A. has made -> made",
+      "explanation": "In the late 1800s chỉ thời gian trong quá khứ đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "A: I've painted the hall! — B: It looks great! What colour (A) have you (B) choose (C) for the (D) walls?",
+      "options": ["A. have you", "B. choose", "C. for the", "D. walls"],
+      "answer": "B. choose -> chosen",
+      "explanation": "Sau have phải dùng quá khứ phân từ; choose có dạng quá khứ phân từ là chosen."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Someone (A) spilled coffee (B) on the table, (C) and the mark (D) is still wet right now.",
+      "options": ["A. spilled coffee", "B. on the table", "C. and the mark", "D. is still wet right now"],
+      "answer": "A. spilled coffee -> has spilled coffee",
+      "explanation": "Sự việc vừa xảy ra và kết quả vẫn còn ở hiện tại nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "In the 1960s, people (A) have made (B) the first kind (C) of computer (D) mouse.",
+      "options": ["A. have made", "B. the first kind", "C. of computer", "D. mouse"],
+      "answer": "A. have made -> made",
+      "explanation": "In the 1960s là thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "I (A) have bought (B) a new coat last week, (C) and it kept me (D) dry during yesterday's rain.",
+      "options": ["A. have bought", "B. a new coat last week", "C. and it kept me", "D. dry during yesterday's rain"],
+      "answer": "A. have bought -> bought",
+      "explanation": "Last week là thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+    }
+  ],
+  "14": [
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Our bike club ______ three long rides so far this year.",
+      "options": ["A. organised", "B. has organised", "C. organises", "D. was organising"],
+      "answer": "B. has organised",
+      "explanation": "So far this year chỉ khoảng thời gian kéo dài đến hiện tại nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "I (A) have visited the (B) big market in Can Tho (C) with my classmates (D) last summer.",
+      "options": ["A. have visited", "B. the big market", "C. with my classmates", "D. last summer"],
+      "answer": "A. have visited -> visited",
+      "explanation": "Last summer là thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "It's 9 p.m. now. I ______ (not / drink) any coffee this morning, so I felt tired later.",
+      "answer": "didn't drink",
+      "explanation": "This morning đã kết thúc tại thời điểm nói nên dùng quá khứ đơn."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Our school ______ (organise) two days to clean the town so far this term.",
+      "answer": "has organised",
+      "explanation": "So far this term chỉ khoảng thời gian kéo dài đến hiện tại nên dùng hiện tại hoàn thành."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "When I was in primary school, I ______ (walk) to class with my friends every day.",
+      "answer": "walked",
+      "explanation": "When I was in primary school chỉ thời gian trong quá khứ nên dùng quá khứ đơn."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "What time ______ the delivery man ______ (deliver) the box this afternoon? (It is now 8 p.m.)",
+      "answer": "did / deliver",
+      "explanation": "This afternoon đã kết thúc tại thời điểm nói nên dùng did + động từ nguyên mẫu."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Tuan ______ (work) at a travel shop from 2018 to 2021 before starting his own café.",
+      "answer": "worked",
+      "explanation": "From 2018 to 2021 là khoảng thời gian đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "______ did you do your piano practice last night?",
+      "options": ["A. How long", "B. What time", "C. How many", "D. Since when"],
+      "answer": "B. What time",
+      "explanation": "What time hỏi thời điểm một hành động xảy ra."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "We (A) have visited (B) the flower show in Hoi An (C) two years ago (D) with our cousins.",
+      "options": ["A. have visited", "B. the flower show", "C. two years ago", "D. with our cousins"],
+      "answer": "A. have visited -> visited",
+      "explanation": "Two years ago là mốc thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "She (A) has studied (B) art in Seoul (C) for three years (D) before returning home in 2020.",
+      "options": ["A. has studied", "B. art in Seoul", "C. for three years", "D. before returning home in 2020"],
+      "answer": "A. has studied -> studied",
+      "explanation": "Before returning home in 2020 cho biết việc học đã kết thúc trong quá khứ nên dùng quá khứ đơn."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "My brother (A) has broken (B) his arm (C) when he fell off his bike (D) last month.",
+      "options": ["A. has broken", "B. his arm", "C. when he fell off his bike", "D. last month"],
+      "answer": "A. has broken -> broke",
+      "explanation": "Last month là thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "In 2019, our town (A) has opened (B) two new parks (C) by the river (D) for local people.",
+      "options": ["A. has opened", "B. two new parks", "C. by the river", "D. for local people"],
+      "answer": "A. has opened -> opened",
+      "explanation": "In 2019 là mốc thời gian quá khứ đã kết thúc nên dùng quá khứ đơn."
+    }
+  ],
+  "15": [
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The stadium had no people because the show ______ an hour earlier.",
+      "options": ["A. has ended", "B. had ended", "C. ended", "D. was ending"],
+      "answer": "B. had ended",
+      "explanation": "Buổi diễn kết thúc trước một thời điểm trong quá khứ nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "When I called Tuan yesterday, he was still at work, though he ______ his report soon afterwards.",
+      "options": ["A. had finished", "B. finished", "C. has finished", "D. finishes"],
+      "answer": "B. finished",
+      "explanation": "Soon afterwards chỉ hành động xảy ra sau cuộc gọi trong quá khứ nên dùng quá khứ đơn."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "By the time the firemen (A) arrived, the people next door (B) already put out (C) the small kitchen (D) fire.",
+      "options": ["A. arrived", "B. already put out", "C. the small kitchen", "D. fire"],
+      "answer": "B. already put out -> had already put out",
+      "explanation": "Hành động dập lửa xảy ra trước khi lính cứu hỏa đến nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "By the time we reached the cinema, the film ______ (already / start).",
+      "answer": "had already started",
+      "explanation": "Phim bắt đầu trước khi chúng tôi đến nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "I wasn't hungry at 7 p.m. because I ______ (just / have) a big bowl of soup.",
+      "answer": "had just had",
+      "explanation": "Việc ăn xảy ra trước thời điểm 7 giờ tối trong quá khứ nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "When I opened the fridge, I saw that someone ______ (eat) the last piece of cake.",
+      "answer": "had eaten",
+      "explanation": "Việc ăn bánh xảy ra trước khi tôi mở tủ lạnh nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "The people got lost because they ______ (forget) to get a map before they left.",
+      "answer": "had forgotten",
+      "explanation": "Việc quên lấy bản đồ xảy ra trước khi họ bị lạc nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "After the people ______ (leave), we cleaned the living room and washed the glasses.",
+      "answer": "had left",
+      "explanation": "Việc rời đi xảy ra trước hành động dọn dẹp nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "We arrived at the bakery at 5 p.m., but they ______ all the bread.",
+      "options": ["A. already sold", "B. have already sold", "C. had already sold", "D. were already selling"],
+      "answer": "C. had already sold",
+      "explanation": "Bánh đã được bán hết trước khi chúng tôi đến nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "As soon as I got off the bus, I realised I ______ my bag on the bus.",
+      "options": ["A. left", "B. have left", "C. had left", "D. was leaving"],
+      "answer": "C. had left",
+      "explanation": "Việc để quên túi xảy ra trước khi tôi nhận ra nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "When we got back (A) to the place where we were staying, we found (B) that a dog (C) has eaten (D) our food.",
+      "options": ["A. got back", "B. to the place where we were staying", "C. has eaten", "D. our food"],
+      "answer": "C. has eaten -> had eaten",
+      "explanation": "Con chó ăn thức ăn trước khi chúng tôi quay lại nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "By the time the doctor (A) arrived at the place, (B) a man (C) already gave the boy (D) some help.",
+      "options": ["A. arrived at the place", "B. a man", "C. already gave the boy", "D. some help"],
+      "answer": "C. already gave the boy -> had already given the boy",
+      "explanation": "Việc giúp cậu bé xảy ra trước khi bác sĩ đến nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Tuan looked (A) very calm (B) during the test because he (C) has studied (D) hard for weeks.",
+      "options": ["A. very calm", "B. during the test", "C. has studied", "D. hard for weeks"],
+      "answer": "C. has studied -> had studied",
+      "explanation": "Việc học đã diễn ra trước thời điểm làm bài kiểm tra trong quá khứ nên dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "They didn't need (A) a guide in Hoi An (B) because they (C) have visited the old town (D) twice before.",
+      "options": ["A. a guide in Hoi An", "B. because they", "C. have visited the old town", "D. twice before"],
+      "answer": "C. have visited the old town -> had visited the old town",
+      "explanation": "Những lần thăm trước đó xảy ra trước thời điểm họ không cần hướng dẫn viên nên dùng quá khứ hoàn thành."
+    }
+  ]
+}

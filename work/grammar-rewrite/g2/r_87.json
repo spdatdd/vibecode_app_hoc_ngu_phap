@@ -1,0 +1,145 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "______ people came to the talk because of the heavy rain.",
+  "options": [
+   "A. very few",
+   "B. a few",
+   "C. very little",
+   "D. a little"
+  ],
+  "answer": "A. very few",
+  "explanation": "Dùng very few trước danh từ đếm được số nhiều để chỉ số lượng rất ít."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Only ______ students in our class know how to swim.",
+  "options": [
+   "A. few",
+   "B. a few",
+   "C. a little",
+   "D. little"
+  ],
+  "answer": "B. a few",
+  "explanation": "Dùng a few trước danh từ đếm được số nhiều để chỉ một vài người."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Which sentence sounds most natural in spoken English?",
+  "options": [
+   "A. We drank much water after a long walk.",
+   "B. We drank a lot of water after a long walk.",
+   "C. We drank many water after a long walk.",
+   "D. We drank a few water after a long walk."
+  ],
+  "answer": "B. We drank a lot of water after a long walk.",
+  "explanation": "A lot of thường được dùng trong câu khẳng định trước danh từ không đếm được."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I have (A) only little time left for people who (B) come late without (C) sending a short (D) message.",
+  "options": [
+   "A. only little",
+   "B. come late",
+   "C. sending a short",
+   "D. message"
+  ],
+  "answer": "A. only little -> only a little",
+  "explanation": "Dùng a little trước danh từ không đếm được để chỉ một lượng nhỏ."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "How (A) much letters do you usually (B) get from friends (C) during a normal (D) week?",
+  "options": [
+   "A. much letters",
+   "B. get from friends",
+   "C. during a normal",
+   "D. week"
+  ],
+  "answer": "A. much letters -> many letters",
+  "explanation": "Dùng many trước danh từ đếm được số nhiều."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "There's no need to go to the shop; we still have ______ rice and bread at home.",
+  "options": [
+   "A. many",
+   "B. a few",
+   "C. a lot of",
+   "D. much"
+  ],
+  "answer": "C. a lot of",
+  "explanation": "Dùng a lot of trước cả danh từ đếm được số nhiều và danh từ không đếm được."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Only (A) few people were on (B) the bus after it (C) stopped at the (D) town center.",
+  "options": [
+   "A. few people",
+   "B. the bus after it",
+   "C. stopped at the",
+   "D. town center"
+  ],
+  "answer": "A. few people -> a few people",
+  "explanation": "Dùng a few trước danh từ đếm được số nhiều khi muốn nói có một vài người."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "She doesn't have (A) many time to do (B) her homework, (C) but she works (D) very fast.",
+  "options": [
+   "A. many time",
+   "B. her homework",
+   "C. but she works",
+   "D. very fast"
+  ],
+  "answer": "A. many time -> much time",
+  "explanation": "Dùng much trước danh từ không đếm được."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "We spent (A) much money on (B) a new kitchen last year, (C) and it looks (D) very nice.",
+  "options": [
+   "A. much money",
+   "B. a new kitchen last year",
+   "C. and it looks",
+   "D. very nice"
+  ],
+  "answer": "A. much money -> a lot of money",
+  "explanation": "Trong câu khẳng định thông thường, a lot of tự nhiên hơn much trước danh từ không đếm được."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Because there was no rain, there was (A) very few water in (B) the lake for (C) the plants in the (D) fields.",
+  "options": [
+   "A. very few water",
+   "B. the lake for",
+   "C. the plants in the",
+   "D. fields"
+  ],
+  "answer": "A. very few water -> very little water",
+  "explanation": "Dùng very little trước danh từ không đếm được."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "You don't need to bring (A) more food; there is (B) plenty food and drink (C) already packed in (D) the bag.",
+  "options": [
+   "A. more food",
+   "B. plenty food and drink",
+   "C. already packed in",
+   "D. the bag"
+  ],
+  "answer": "B. plenty food and drink -> plenty of food and drink",
+  "explanation": "Cấu trúc đúng là plenty of + danh từ."
+ }
+]

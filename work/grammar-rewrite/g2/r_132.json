@@ -1,0 +1,174 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Could you please tell ___ the man to the police officer?",
+  "answer": "to",
+  "explanation": "Dùng tell someone something hoặc tell something to someone. Ở đây dùng tell the man to the police officer không đúng; câu cần kiểm tra giới từ to phải được diễn đạt lại."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Why are those children laughing ___ the old man's big shoes?",
+  "options": [
+   "A. to",
+   "B. for",
+   "C. at",
+   "D. with"
+  ],
+  "answer": "C. at",
+  "explanation": "Dùng laugh at để diễn tả việc cười ai hoặc điều gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The man (A) explained us (B) the story of (C) the old bridge (D) before we went over it.",
+  "options": [
+   "A. The man",
+   "B. explained us",
+   "C. the story of",
+   "D. before we went over it"
+  ],
+  "answer": "B. explained us -> explained to us",
+  "explanation": "Dùng explain something to someone, không dùng explain someone something."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "I wanted (A) to thank to my teacher (B) for all the help (C) she gave me (D) last year.",
+  "options": [
+   "A. to thank to my teacher",
+   "B. for all the help",
+   "C. she gave me",
+   "D. last year"
+  ],
+  "answer": "A. to thank to my teacher -> to thank my teacher",
+  "explanation": "Động từ thank đi trực tiếp với người nhận lời cảm ơn, không dùng to."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (to / at / -): I need to say sorry ___ my friends for the noise last night.",
+  "answer": "to",
+  "explanation": "Dùng apologise to someone để xin lỗi ai."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (to / at / -): Please listen carefully ___ the teacher before the class starts.",
+  "answer": "to",
+  "explanation": "Dùng listen to someone hoặc something."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (to / at / -): Did you remember to email ___ your friend about the new time?",
+  "answer": "-",
+  "explanation": "Email someone không cần giới từ to."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (to / at / -): The child caught the ball and threw it ___ a friend near the school.",
+  "answer": "to",
+  "explanation": "Dùng throw something to someone để diễn tả ném vật về phía ai."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (to / at / -): Can you explain this easy question ___ me?",
+  "answer": "to",
+  "explanation": "Dùng explain something to someone."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+  "options": [
+   "A. Could you answer to my question, please?",
+   "B. Could you answer at my question, please?",
+   "C. Could you answer my question, please?",
+   "D. Could you answer for my question, please?"
+  ],
+  "answer": "C. Could you answer my question, please?",
+  "explanation": "Answer là ngoại động từ nên đi trực tiếp với tân ngữ, không cần giới từ."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'We ___ the waiter for the food after we finished eating.'",
+  "options": [
+   "A. asked",
+   "B. asked to",
+   "C. talked",
+   "D. spoke"
+  ],
+  "answer": "A. asked",
+  "explanation": "Dùng ask someone for something để yêu cầu ai đưa cho thứ gì."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'I promised to write ___ my friend in Japan every month.'",
+  "options": [
+   "A. at",
+   "B. to",
+   "C. for",
+   "D. with"
+  ],
+  "answer": "B. to",
+  "explanation": "Dùng write to someone để nói về việc viết thư cho ai."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The man (A) explained us (B) the child's coat (C) very well (D) at the police station.",
+  "options": [
+   "A. explained us",
+   "B. the child's coat",
+   "C. very well",
+   "D. at the police station"
+  ],
+  "answer": "A. explained us -> explained to us",
+  "explanation": "Dùng explain something to someone, không dùng explain someone something."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Don't throw (A) stones (B) to (C) the birds (D) in the park!",
+  "options": [
+   "A. Don't throw",
+   "B. stones",
+   "C. to",
+   "D. the birds"
+  ],
+  "answer": "C. to -> at",
+  "explanation": "Dùng throw something at someone hoặc something khi ném về phía mục tiêu."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Why are you (A) looking (B) to (C) that big box (D) so carefully?",
+  "options": [
+   "A. Why are you",
+   "B. looking",
+   "C. to",
+   "D. that big box"
+  ],
+  "answer": "C. to -> at",
+  "explanation": "Dùng look at để diễn tả việc nhìn vào ai hoặc vật gì."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "We should (A) ask to the man at the door (B) whether the room (C) is free (D) this afternoon.",
+  "options": [
+   "A. We should",
+   "B. ask to the man at the door",
+   "C. whether the room",
+   "D. is free"
+  ],
+  "answer": "B. ask to the man at the door -> ask the man at the door",
+  "explanation": "Ask someone không cần giới từ to khi hỏi hoặc yêu cầu ai."
+ }
+]

@@ -1,0 +1,739 @@
+```
+{
+  "112": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Hoàn thành câu với 'even' và dạng so sánh hơn của 'small': This second-hand bike is ___ than the one we saw in the shop. (small)",
+      "answer": "even smaller",
+      "explanation": "'Even' đứng trước tính từ so sánh hơn để nhấn mạnh mức độ so sánh."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Chọn câu có nghĩa phù hợp: 'I'm going to buy that shirt ___ it costs a lot of money.'",
+      "options": [
+        "A. even",
+        "B. even if",
+        "C. even when",
+        "D. not even"
+      ],
+      "answer": "B. even if",
+      "explanation": "'Even if' có nghĩa là ngay cả khi, dùng để diễn tả một điều kiện không làm thay đổi quyết định."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "The new computer (A) works (B) even more faster (C) than the (D) old one.",
+      "options": [
+        "A. works",
+        "B. even more faster",
+        "C. than the",
+        "D. old one"
+      ],
+      "answer": "B. even more faster -> even faster",
+      "explanation": "Không dùng 'more' với tính từ so sánh hơn đã có đuôi '-er'."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (even / even though / even if): Everybody laughed at the funny story, _______ the old teacher.",
+      "answer": "even",
+      "explanation": "'Even' đứng trước danh từ để nhấn mạnh rằng cả người ít có khả năng nhất cũng tham gia."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (even / even though / even if): _______ it rains tomorrow, we will still go for a walk.",
+      "answer": "Even if",
+      "explanation": "'Even if' diễn tả một điều kiện giả định nhưng kết quả vẫn không thay đổi."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Hoàn thành câu với 'even' và dạng so sánh hơn của 'quiet': This new bus is _______ than the old one. (quiet)",
+      "answer": "even quieter",
+      "explanation": "'Even' đứng trước tính từ so sánh hơn 'quieter' để nhấn mạnh sự khác biệt."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (even / even though / even when): _______ he is very tired after work, he always reads to his daughter.",
+      "answer": "Even when",
+      "explanation": "'Even when' có nghĩa là ngay cả khi, diễn tả một tình huống lặp lại."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (even / not even / even though): She couldn't _______ remember where she had left her bag.",
+      "answer": "even",
+      "explanation": "'Even' đứng trước động từ chính để nhấn mạnh rằng cô ấy thậm chí không thể nhớ."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (even / even though / even if): _______ the steps were very short, everyone made the table without problems.",
+      "answer": "Even though",
+      "explanation": "'Even though' đứng trước một mệnh đề có chủ ngữ và động từ để diễn tả sự tương phản."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'He is so stubborn that he _______ says sorry when he makes a clear mistake.'",
+      "options": [
+        "A. never even",
+        "B. even never",
+        "C. not even",
+        "D. even not"
+      ],
+      "answer": "A. never even",
+      "explanation": "'Never even' có nghĩa là không bao giờ thậm chí làm một việc gì đó. Trật tự đúng là trạng từ tần suất đứng trước 'even'."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'We'll have to do this work tonight, _______ we have to stay awake until very late.'",
+      "options": [
+        "A. even",
+        "B. even if",
+        "C. even though",
+        "D. not even"
+      ],
+      "answer": "B. even if",
+      "explanation": "'Even if' diễn tả một điều kiện giả định: dù phải thức khuya, chúng tôi vẫn phải làm việc."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. She wears sunglasses even at home.",
+        "B. She wears even sunglasses at home.",
+        "C. Even she wears sunglasses at home.",
+        "D. She even wears sunglasses at home."
+      ],
+      "answer": "A. She wears sunglasses even at home.",
+      "explanation": "'Even' đứng trước cụm từ muốn nhấn mạnh. Câu A nhấn mạnh nơi cô ấy đeo kính."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "This light bag (A) is (B) even more lighter (C) than the big one (D) we bought.",
+      "options": [
+        "A. is",
+        "B. even more lighter",
+        "C. than the big one",
+        "D. we bought"
+      ],
+      "answer": "B. even more lighter -> even lighter",
+      "explanation": "Không dùng đồng thời 'more' và đuôi '-er' trong cấu trúc so sánh hơn."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "I don't think (A) anyone in the group, (B) even not (C) the best student, knows (D) the right answer.",
+      "options": [
+        "A. anyone in the group",
+        "B. even not",
+        "C. the best student, knows",
+        "D. the right answer"
+      ],
+      "answer": "B. even not -> not even",
+      "explanation": "'Not even' là trật tự đúng, mang nghĩa thậm chí không."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "He (A) promised to (B) go to the school party (C) even though (D) it rains tomorrow.",
+      "options": [
+        "A. promised to",
+        "B. go to the school party",
+        "C. even though",
+        "D. it rains tomorrow"
+      ],
+      "answer": "C. even though -> even if",
+      "explanation": "'Even if' dùng cho điều kiện giả định trong tương lai. 'Even though' dùng cho sự thật."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "The food (A) was not very good (B) that I (C) didn't even eat (D) half of my meal.",
+      "options": [
+        "A. was not very good",
+        "B. that I",
+        "C. didn't even eat",
+        "D. half of my meal"
+      ],
+      "answer": "B. that I -> so I",
+      "explanation": "Không dùng 'that' sau mệnh đề này. Dùng 'so' để nối nguyên nhân và kết quả."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "She (A) can't read, (B) and she (C) even refuses (D) to go to school.",
+      "options": [
+        "A. can't read",
+        "B. and she",
+        "C. even refuses",
+        "D. to go to school"
+      ],
+      "answer": "C. even refuses -> refuses even",
+      "explanation": "Trong cấu trúc này, 'even' đứng trước động từ chính để nhấn mạnh hành động."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "That new lamp (A) gives (B) even bright (C) light than the old one (D) in my room.",
+      "options": [
+        "A. gives",
+        "B. even bright",
+        "C. light than the old one",
+        "D. in my room"
+      ],
+      "answer": "B. even bright -> even brighter",
+      "explanation": "Trước 'than' cần dùng tính từ so sánh hơn 'brighter'."
+    }
+  ],
+  "113": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Điền 'although' hoặc 'despite': ___ the cold weather, they decided to eat lunch outside.",
+      "answer": "Despite",
+      "explanation": "'Despite' đứng trước cụm danh từ 'the cold weather', không đứng trực tiếp trước một mệnh đề."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. Despite of the rain, everyone stayed at home.",
+        "B. In spite of the rain, everyone stayed at home.",
+        "C. Although the rain, everyone stayed at home.",
+        "D. Despite the rain was heavy, everyone stayed at home."
+      ],
+      "answer": "B. In spite of the rain, everyone stayed at home.",
+      "explanation": "'In spite of' đi với danh từ hoặc cụm danh từ. Không dùng 'of' sau 'despite'."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '___ having a lot of work, Tom always calls his parents on Sundays.'",
+      "options": [
+        "A. Although",
+        "B. Even though",
+        "C. In spite of",
+        "D. Because of"
+      ],
+      "answer": "C. In spite of",
+      "explanation": "'In spite of' đứng trước V-ing để diễn tả sự tương phản."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Chọn từ phù hợp nhất: '___ he said sorry, she still felt sad.'",
+      "options": [
+        "A. Despite",
+        "B. In spite of",
+        "C. Even though",
+        "D. Because"
+      ],
+      "answer": "C. Even though",
+      "explanation": "'Even though' đứng trước một mệnh đề có chủ ngữ và động từ."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "(A) Although (B) his bad leg, (C) he walked (D) to the park.",
+      "options": [
+        "A. Although",
+        "B. his bad leg",
+        "C. he walked",
+        "D. to the park"
+      ],
+      "answer": "A. Although -> Despite / In spite of",
+      "explanation": "'Although' phải đi với một mệnh đề. Trước cụm danh từ 'his bad leg', dùng 'despite' hoặc 'in spite of'."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Điền 'although' hoặc 'despite': _______ having no training, he can fix old clocks very well.",
+      "answer": "Despite",
+      "explanation": "'Despite' đi với V-ing 'having', không đi trực tiếp với một mệnh đề."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Điền 'in spite of' hoặc 'even though': We enjoyed the picnic _______ the strong wind.",
+      "answer": "in spite of",
+      "explanation": "'In spite of' đứng trước cụm danh từ 'the strong wind'."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền 'although' hoặc 'despite': She took the new job _______ the fact that it took nearly an hour to get there.",
+      "answer": "despite",
+      "explanation": "'Despite the fact that' là cấu trúc đúng, có nghĩa là mặc dù."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Điền 'despite' hoặc 'though': _______ all our plans, the TV stopped working during the show.",
+      "answer": "Despite",
+      "explanation": "'Despite' đứng trước cụm danh từ 'all our plans'."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. Despite she was tired, Lan stayed up to paint.",
+        "B. Although her tiredness, Lan stayed up to paint.",
+        "C. In spite of being tired, Lan stayed up to paint.",
+        "D. Despite of being tired, Lan stayed up to paint."
+      ],
+      "answer": "C. In spite of being tired, Lan stayed up to paint.",
+      "explanation": "'In spite of' đi với V-ing. Không dùng 'despite of' hoặc 'although' trực tiếp trước cụm danh từ."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '_______ the long walk, the old people reached the top of the hill before lunch.'",
+      "options": [
+        "A. Although",
+        "B. Even though",
+        "C. Despite",
+        "D. Though"
+      ],
+      "answer": "C. Despite",
+      "explanation": "'Despite' đứng trước cụm danh từ 'the long walk'."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'I knew my old friend at once _______ the fact that we hadn't met for ten years.'",
+      "options": [
+        "A. although",
+        "B. in spite of",
+        "C. though",
+        "D. even though"
+      ],
+      "answer": "B. in spite of",
+      "explanation": "'In spite of the fact that' là cấu trúc đúng trước một mệnh đề."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "(A) In spite (B) the heavy rain, (C) the buses (D) arrived on time.",
+      "options": [
+        "A. In spite",
+        "B. the heavy rain",
+        "C. the buses",
+        "D. arrived on time"
+      ],
+      "answer": "A. In spite -> In spite of",
+      "explanation": "'In spite' phải có 'of' khi đứng trước danh từ hoặc cụm danh từ."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "(A) Despite of (B) having a small problem, (C) she finished (D) the long walk.",
+      "options": [
+        "A. Despite of",
+        "B. having a small problem",
+        "C. she finished",
+        "D. the long walk"
+      ],
+      "answer": "A. Despite of -> Despite",
+      "explanation": "'Despite' không đi với 'of'. Dùng 'despite + V-ing'."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "(A) Although (B) the loud music (C) next door, the baby (D) slept well.",
+      "options": [
+        "A. Although",
+        "B. the loud music",
+        "C. next door, the baby",
+        "D. slept well"
+      ],
+      "answer": "A. Although -> Despite / In spite of",
+      "explanation": "'Although' cần một mệnh đề theo sau. Trước cụm danh từ dùng 'despite' hoặc 'in spite of'."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Even though (A) the food looked bad, (B) but (C) it was very (D) good to eat.",
+      "options": [
+        "A. the food looked bad",
+        "B. but",
+        "C. it was very",
+        "D. good to eat"
+      ],
+      "answer": "B. but -> (bỏ 'but')",
+      "explanation": "Không dùng đồng thời 'even though' và 'but' để nối hai mệnh đề tương phản."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Despite (A) he said sorry (B) two times, his friend (C) did not want to (D) listen to him.",
+      "options": [
+        "A. he said sorry",
+        "B. two times, his friend",
+        "C. did not want to",
+        "D. listen to him"
+      ],
+      "answer": "A. he said sorry -> the fact that he said sorry",
+      "explanation": "'Despite' không đứng trực tiếp trước một mệnh đề. Dùng 'despite the fact that + mệnh đề'."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "The new phone (A) is not very costly. (B) Its screen (C) is not very clear, (D) although.",
+      "options": [
+        "A. is not very costly",
+        "B. Its screen",
+        "C. is not very clear",
+        "D. although"
+      ],
+      "answer": "D. although -> though",
+      "explanation": "'Though' có thể đứng ở cuối câu để diễn tả sự tương phản. 'Although' thường đứng đầu mệnh đề."
+    }
+  ],
+  "114": [
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "She (A) kept the paper (B) in her bag (C) in case she (D) needs to change the shoes.",
+      "options": [
+        "A. kept the paper",
+        "B. in her bag",
+        "C. in case she",
+        "D. needs"
+      ],
+      "answer": "D. needs -> needed",
+      "explanation": "Khi mệnh đề chính ở quá khứ, động từ sau 'in case' cũng thường được lùi về quá khứ."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: Take another pair of socks in case your feet _______ (get) wet when you walk.",
+      "answer": "get",
+      "explanation": "Sau 'in case' khi nói về khả năng trong tương lai, dùng thì hiện tại đơn."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền 'in case' hoặc 'in case of': Keep a fire tool in the kitchen _______ a fire.",
+      "answer": "in case of",
+      "explanation": "'In case of' đứng trước danh từ hoặc cụm danh từ."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: She wrote the phone number on paper in case she _______ (forget) it.",
+      "answer": "forgot",
+      "explanation": "Mệnh đề chính ở quá khứ nên dùng quá khứ đơn 'forgot' sau 'in case'."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Điền 'if' hoặc 'in case': We'll buy some more chairs _______ more people come than we thought.",
+      "answer": "in case",
+      "explanation": "'In case' diễn tả việc chuẩn bị trước cho một khả năng có thể xảy ra."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền 'if' hoặc 'in case': Tell me _______ you want to have dinner with us tonight.",
+      "answer": "if",
+      "explanation": "'If' dùng để diễn tả điều kiện: hãy nói với tôi nếu bạn muốn ăn tối cùng chúng tôi."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: I've brought a small machine just in case the room _______ (be) too warm.",
+      "answer": "is",
+      "explanation": "Sau 'in case' nói về khả năng trong tương lai, dùng hiện tại đơn 'is'."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Điền 'in case' hoặc 'in case of': _______ heavy rain, the school party will move to the town hall.",
+      "answer": "In case of",
+      "explanation": "'In case of' đứng trước cụm danh từ 'heavy rain'."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Please call this number _______ any problems during the meeting.'",
+      "options": [
+        "A. in case",
+        "B. in case of",
+        "C. just in case",
+        "D. if"
+      ],
+      "answer": "B. in case of",
+      "explanation": "'In case of' đứng trước danh từ 'any problems', mang nghĩa trong trường hợp có vấn đề."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '_______ you see Tom at the party, please say hello to him.'",
+      "options": [
+        "A. In case of",
+        "B. In case",
+        "C. If",
+        "D. Just in case"
+      ],
+      "answer": "C. If",
+      "explanation": "'If' dùng để diễn tả điều kiện có thể xảy ra: nếu bạn gặp Tom."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'I'll take a small bag _______ it rains.'",
+      "options": [
+        "A. just in case",
+        "B. in case of",
+        "C. if only",
+        "D. unless"
+      ],
+      "answer": "A. just in case",
+      "explanation": "'Just in case' diễn tả việc chuẩn bị trước cho một tình huống có thể xảy ra."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "She (A) carried a small light (B) in her bag (C) in case the lights (D) go out that night.",
+      "options": [
+        "A. carried a small light",
+        "B. in her bag",
+        "C. in case the lights",
+        "D. go out that night"
+      ],
+      "answer": "D. go out that night -> went out that night",
+      "explanation": "Mệnh đề chính ở quá khứ nên động từ sau 'in case' được lùi về quá khứ đơn."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "The school (A) keeps more food (B) in the kitchen (C) in case (D) a storm.",
+      "options": [
+        "A. keeps more food",
+        "B. in the kitchen",
+        "C. in case",
+        "D. a storm"
+      ],
+      "answer": "C. in case -> in case of",
+      "explanation": "'In case of' đứng trước danh từ 'a storm'."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "I'll (A) write down (B) your phone number (C) in case I will have (D) more questions.",
+      "options": [
+        "A. write down",
+        "B. your phone number",
+        "C. in case I will have",
+        "D. more questions"
+      ],
+      "answer": "C. in case I will have -> in case I have",
+      "explanation": "Sau 'in case' khi nói về tương lai, dùng hiện tại đơn, không dùng 'will'."
+    }
+  ],
+  "115": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: We'll cancel the boat trip unless the wind ___ (stop) by lunchtime.",
+      "answer": "stops",
+      "explanation": "'Unless' có nghĩa là trừ khi. Trong mệnh đề điều kiện nói về tương lai, dùng hiện tại đơn."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Hoàn thành câu với 'provided': You may enter the room ___ you wear eye glasses.",
+      "answer": "provided",
+      "explanation": "'Provided' có nghĩa là với điều kiện là, dùng để đưa ra điều kiện."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The owner lets people keep pets in the flat ___ they do not make too much noise.'",
+      "options": [
+        "A. unless",
+        "B. so long as",
+        "C. in case of",
+        "D. despite"
+      ],
+      "answer": "B. so long as",
+      "explanation": "'So long as' có nghĩa là miễn là, với điều kiện là."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '___ it stops raining soon, the road to the hill will stay closed.'",
+      "options": [
+        "A. Provided",
+        "B. As long as",
+        "C. Unless",
+        "D. Providing that"
+      ],
+      "answer": "C. Unless",
+      "explanation": "'Unless' có nghĩa là trừ khi. Câu có nghĩa: trừ khi trời ngừng mưa, con đường vẫn đóng."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Unless (A) the man (B) will come (C) in ten minutes, we'll have to (D) do it another day.",
+      "options": [
+        "A. the man",
+        "B. will come",
+        "C. in ten minutes",
+        "D. do it another day"
+      ],
+      "answer": "B. will come -> comes",
+      "explanation": "Sau 'unless' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn, không dùng 'will'."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "You can (A) use the room (B) until 9 p.m. (C) providing that you (D) will clean it afterward.",
+      "options": [
+        "A. use the room",
+        "B. until 9 p.m.",
+        "C. providing that you",
+        "D. will clean it"
+      ],
+      "answer": "D. will clean it -> clean it",
+      "explanation": "Sau 'providing that' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: We can use my uncle's boat tomorrow provided the river _______ (stay) calm.",
+      "answer": "stays",
+      "explanation": "Sau 'provided' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn. Chủ ngữ số ít nên thêm '-s'."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: Unless the box _______ (come) by 5 p.m., we'll have to call the shop.",
+      "answer": "comes",
+      "explanation": "Sau 'unless' dùng hiện tại đơn khi nói về điều kiện tương lai. Chủ ngữ số ít nên thêm '-s'."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: Providing that everyone _______ (agree) to the plan, we can start on Monday.",
+      "answer": "agrees",
+      "explanation": "'Providing that' dùng để nêu điều kiện. Chủ ngữ 'everyone' là số ít nên động từ thêm '-s'."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The shop will pay for repairs _______ you keep the paper that shows you bought it.'",
+      "options": [
+        "A. unless",
+        "B. as long as",
+        "C. in case of",
+        "D. despite"
+      ],
+      "answer": "B. as long as",
+      "explanation": "'As long as' có nghĩa là miễn là, diễn tả một điều kiện cần đáp ứng."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Nobody can go into the room _______ they have a special card.'",
+      "options": [
+        "A. provided",
+        "B. as long as",
+        "C. unless",
+        "D. so long as"
+      ],
+      "answer": "C. unless",
+      "explanation": "'Unless' có nghĩa là trừ khi. Câu có nghĩa: không ai được vào phòng trừ khi có thẻ đặc biệt."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. I'll not speak to him unless he says sorry.",
+        "B. I'll not speak to him unless he won't say sorry.",
+        "C. I'll not speak to him unless he doesn't say sorry.",
+        "D. I'll not speak to him provided he says sorry."
+      ],
+      "answer": "A. I'll not speak to him unless he says sorry.",
+      "explanation": "Sau 'unless' dùng hiện tại đơn. Không dùng 'will' hoặc dạng phủ định không cần thiết trong mệnh đề này."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "Unless (A) the players (B) won't play (C) more often, the game (D) will be moved to another day.",
+      "options": [
+        "A. the players",
+        "B. won't play",
+        "C. more often",
+        "D. will be moved to another day"
+      ],
+      "answer": "B. won't play -> play",
+      "explanation": "Sau 'unless' không dùng 'won't'. Dùng hiện tại đơn để diễn tả điều kiện tương lai."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "You can (A) have the party (B) in our home (C) as long as you (D) will clean up later.",
+      "options": [
+        "A. have the party",
+        "B. in our home",
+        "C. as long as you",
+        "D. will clean up"
+      ],
+      "answer": "D. will clean up -> clean up",
+      "explanation": "Sau 'as long as' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "He (A) does not want to (B) sign the paper (C) unless the words (D) aren't changed.",
+      "options": [
+        "A. does not want to",
+        "B. sign the paper",
+        "C. unless the words",
+        "D. aren't changed"
+      ],
+      "answer": "D. aren't changed -> are changed",
+      "explanation": "'Unless' đã mang nghĩa phủ định. Vì vậy, dùng 'are changed' để diễn tả điều kiện cần thiết."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Provided (A) that the weather (B) will stay sunny, (C) we'll have (D) the party outside.",
+      "options": [
+        "A. that the weather",
+        "B. will stay sunny",
+        "C. we'll have",
+        "D. the party outside"
+      ],
+      "answer": "B. will stay sunny -> stays sunny",
+      "explanation": "Sau 'provided that' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "So long (A) you follow (B) the simple rules, (C) the game is (D) very safe.",
+      "options": [
+        "A. So long",
+        "B. you follow",
+        "C. the simple rules",
+        "D. very safe"
+      ],
+      "answer": "A. So long -> So long as",
+      "explanation": "Cụm từ đúng là 'so long as', có nghĩa là miễn là."
+    }
+  ]
+}
+```

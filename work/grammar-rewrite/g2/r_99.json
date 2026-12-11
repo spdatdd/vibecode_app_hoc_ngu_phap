@@ -1,0 +1,260 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The tea smells _______ (good) on a cold day.",
+  "answer": "good",
+  "explanation": "Sau động từ chỉ giác quan smells dùng tính từ."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "We plan to do our work over _______ (next / two / the) days.",
+  "answer": "the next two",
+  "explanation": "Thứ tự đúng: the next two days."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The men have been working _______ all morning.",
+  "options": [
+   "A. hard",
+   "B. hardly",
+   "C. look hard",
+   "D. seem hard"
+  ],
+  "answer": "A. hard",
+  "explanation": "Hard vừa là tính từ vừa là trạng từ, bổ nghĩa cho working."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "They have a _______ dog.",
+  "options": [
+   "A. brown and white small",
+   "B. small brown white",
+   "C. small brown and white",
+   "D. white brown small"
+  ],
+  "answer": "C. small brown and white",
+  "explanation": "Tính từ kích thước small đứng trước màu sắc brown and white."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Your idea about going to school by bus _______ very good.",
+  "options": [
+   "A. sounds",
+   "B. sounds like",
+   "C. sounding",
+   "D. is sounding"
+  ],
+  "answer": "A. sounds",
+  "explanation": "Sound là động từ nối, theo sau là tính từ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "He bought (A) a leather black (B) bag (C) before his trip (D) to Ha Noi.",
+  "options": [
+   "A. bought",
+   "B. a leather black",
+   "C. bag",
+   "D. before his trip"
+  ],
+  "answer": "B. a leather black -> a black leather",
+  "explanation": "Thứ tự đúng là màu sắc black đứng trước chất liệu leather."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "During (A) the two first days (B) of the trip, (C) we stayed at home (D) and watched TV.",
+  "options": [
+   "A. the two first days",
+   "B. of the trip",
+   "C. we stayed at home",
+   "D. and watched TV"
+  ],
+  "answer": "A. the two first days -> the first two days",
+  "explanation": "First đứng trước số lượng two trong cụm the first two days."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "They stayed in a _______ (stone / nice / small) house near the sea.",
+  "answer": "nice small stone",
+  "explanation": "Thứ tự tính từ đúng là ý kiến, kích thước rồi đến chất liệu."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "This soup tastes _______ (good) with some salt.",
+  "answer": "good",
+  "explanation": "Sau động từ chỉ vị giác tastes dùng tính từ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "We spent most of our time during _______ (last / three / the) days of the month.",
+  "answer": "the last three",
+  "explanation": "Thứ tự đúng là the last three + danh từ số nhiều."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "She carried a _______ (leather / old / brown) bag to school every day.",
+  "answer": "old brown leather",
+  "explanation": "Thứ tự tính từ đúng là tuổi, màu sắc rồi đến chất liệu."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Your idea for a new school club _______ (sound) very good.",
+  "answer": "sounds",
+  "explanation": "Chủ ngữ số ít your idea nên động từ sound thêm s."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The shop has a _______ (glass / round / blue) cup.",
+  "answer": "round blue glass",
+  "explanation": "Thứ tự tính từ đúng là hình dáng, màu sắc rồi đến chất liệu."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "After the rain, the air felt very _______ (fresh).",
+  "answer": "fresh",
+  "explanation": "Sau động từ nối felt dùng tính từ fresh."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "The curtains in the old room look _______ under the lights.",
+  "options": [
+   "A. wonderfully",
+   "B. wonderful",
+   "C. wonder",
+   "D. more wonderfully"
+  ],
+  "answer": "B. wonderful",
+  "explanation": "Look là động từ nối nên theo sau là tính từ wonderful."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "We are expecting rain over _______ of the school year.",
+  "options": [
+   "A. the two first weeks",
+   "B. first the two weeks",
+   "C. the first two weeks",
+   "D. two the first weeks"
+  ],
+  "answer": "C. the first two weeks",
+  "explanation": "Thứ tự đúng là the first two + danh từ số nhiều."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "She bought a _______ dress at the shop.",
+  "options": [
+   "A. cotton big red",
+   "B. big red cotton",
+   "C. red big cotton",
+   "D. big cotton red"
+  ],
+  "answer": "B. big red cotton",
+  "explanation": "Thứ tự tính từ đúng là kích thước, màu sắc rồi đến chất liệu."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The hot food smells _______ from the kitchen.",
+  "options": [
+   "A. wonderfully",
+   "B. wonderful",
+   "C. wonder",
+   "D. wondered"
+  ],
+  "answer": "B. wonderful",
+  "explanation": "Sau động từ chỉ khứu giác smells dùng tính từ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "They have a _______ house near the sea.",
+  "options": [
+   "A. French nice old",
+   "B. old nice French",
+   "C. nice old French",
+   "D. nice French old"
+  ],
+  "answer": "C. nice old French",
+  "explanation": "Thứ tự tính từ đúng là ý kiến, tuổi rồi đến nguồn gốc."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "She wore (A) a silk red (B) dress (C) to the school (D) party.",
+  "options": [
+   "A. wore",
+   "B. a silk red",
+   "C. dress",
+   "D. to the school"
+  ],
+  "answer": "B. a silk red -> a red silk",
+  "explanation": "Màu sắc red đứng trước chất liệu silk."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "During (A) the three next days, (B) the school will (C) have many new classes (D) for children.",
+  "options": [
+   "A. the three next days",
+   "B. the school will",
+   "C. have many new classes",
+   "D. for children"
+  ],
+  "answer": "A. the three next days -> the next three days",
+  "explanation": "Next đứng trước số lượng three trong cụm the next three days."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "They found (A) a metal small (B) round box (C) under the bed (D) in the room.",
+  "options": [
+   "A. found",
+   "B. a metal small",
+   "C. round box",
+   "D. under the bed"
+  ],
+  "answer": "B. a metal small -> a small round metal",
+  "explanation": "Thứ tự tính từ đúng là kích thước, hình dáng rồi đến chất liệu."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The woman looked (A) happily (B) before going (C) into the room (D) with her mother.",
+  "options": [
+   "A. happily",
+   "B. before going",
+   "C. into the room",
+   "D. with her mother"
+  ],
+  "answer": "A. happily -> happy",
+  "explanation": "Sau look dùng tính từ: looked happy."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "He drives (A) a German old (B) red car (C) to work (D) every day.",
+  "options": [
+   "A. drives",
+   "B. a German old",
+   "C. red car",
+   "D. to work"
+  ],
+  "answer": "B. a German old -> an old German",
+  "explanation": "Thứ tự tính từ đúng là tuổi old đứng trước nguồn gốc German."
+ }
+]

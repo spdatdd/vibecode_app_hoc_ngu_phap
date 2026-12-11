@@ -1,0 +1,201 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Don't enter the kitchen yet; the floor _____ (clean) right now.",
+  "answer": "is being cleaned",
+  "explanation": "Hiện tại tiếp diễn bị động có dạng am/is/are + being + quá khứ phân từ."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "My passport _____ (renew) recently, so I can use it for ten more years.",
+  "answer": "has been renewed",
+  "explanation": "Hiện tại hoàn thành bị động có dạng has/have + been + quá khứ phân từ."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "A new train station _____ near our area at the moment.",
+  "options": [
+   "A. is building",
+   "B. is being built",
+   "C. has built",
+   "D. was being built"
+  ],
+  "answer": "B. is being built",
+  "explanation": "Hành động đang diễn ra và chủ ngữ nhận hành động nên dùng hiện tại tiếp diễn bị động."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Nobody likes _____ waiting in a cold room for an hour.",
+  "options": [
+   "A. to keep",
+   "B. keeping",
+   "C. to be kept",
+   "D. been kept"
+  ],
+  "answer": "C. to be kept",
+  "explanation": "Sau like có thể dùng to be + quá khứ phân từ để diễn tả việc bị giữ ở đâu đó."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The yearly report (A) has already be (B) checked by (C) the money team (D).",
+  "options": [
+   "A. The yearly report",
+   "B. has already be",
+   "C. checked by",
+   "D. the money team"
+  ],
+  "answer": "B. has already be -> has already been",
+  "explanation": "Hiện tại hoàn thành bị động cần has/have + been + quá khứ phân từ."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "When I called (A) the car shop, my car (B) was still repairing (C) by the man who fixes it (D).",
+  "options": [
+   "A. When I called",
+   "B. my car",
+   "C. was still repairing",
+   "D. by the man who fixes it"
+  ],
+  "answer": "C. was still repairing -> was still being repaired",
+  "explanation": "Quá khứ tiếp diễn bị động có dạng was/were + being + quá khứ phân từ."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Please use the back door; the main room ________ (clean) at the moment.",
+  "answer": "is being cleaned",
+  "explanation": "At the moment diễn tả hành động đang diễn ra, dùng hiện tại tiếp diễn bị động."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "All the papers ________ (already / print) and placed on the desks.",
+  "answer": "have already been printed",
+  "explanation": "Hiện tại hoàn thành bị động dùng have been + quá khứ phân từ với chủ ngữ số nhiều."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "These glass things must ________ (wrap) in paper before shipping.",
+  "answer": "be wrapped",
+  "explanation": "Sau động từ khuyết thiếu must, câu bị động dùng be + quá khứ phân từ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "When I walked past the work site yesterday, a big machine ________ (build).",
+  "answer": "was being built",
+  "explanation": "Quá khứ tiếp diễn bị động dùng was/were + being + quá khứ phân từ."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "By the time the firefighters arrived, the fire ________ (already / put out) by people nearby.",
+  "answer": "had already been put out",
+  "explanation": "Quá khứ hoàn thành bị động dùng had been + quá khứ phân từ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The software update needs ________ (install) before you turn the server on again.",
+  "answer": "to be installed",
+  "explanation": "Sau need, cấu trúc bị động là to be + quá khứ phân từ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "A new bridge ________ across the busy road right now.",
+  "options": [
+   "A. is building",
+   "B. is being built",
+   "C. has been built",
+   "D. was built"
+  ],
+  "answer": "B. is being built",
+  "explanation": "Right now diễn tả hành động đang diễn ra, dùng hiện tại tiếp diễn bị động."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Have the winners of the school contest ________ yet?",
+  "options": [
+   "A. named",
+   "B. been named",
+   "C. being named",
+   "D. be named"
+  ],
+  "answer": "B. been named",
+  "explanation": "Hiện tại hoàn thành bị động trong câu hỏi có dạng Have + chủ ngữ + been + quá khứ phân từ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "This note is not ________ outside the office.",
+  "options": [
+   "A. to share",
+   "B. to be shared",
+   "C. sharing",
+   "D. been shared"
+  ],
+  "answer": "B. to be shared",
+  "explanation": "Cấu trúc to be + quá khứ phân từ diễn tả việc không được phép chia sẻ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The money report (A) has already be (B) checked by (C) the manager (D).",
+  "options": [
+   "A. The money report",
+   "B. has already be",
+   "C. checked by",
+   "D. the manager"
+  ],
+  "answer": "B. has already be -> has already been",
+  "explanation": "Hiện tại hoàn thành bị động cần been sau has/have."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Don't use that wall; (A) it is (B) still painting (C) by the workers (D).",
+  "options": [
+   "A. Don't use that wall",
+   "B. it is",
+   "C. still painting",
+   "D. by the workers"
+  ],
+  "answer": "C. still painting -> still being painted",
+  "explanation": "Hành động đang diễn ra với chủ ngữ nhận hành động cần dùng hiện tại tiếp diễn bị động."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The final choice (A) will make (B) at tomorrow's meeting (C) by the head teacher (D).",
+  "options": [
+   "A. The final choice",
+   "B. will make",
+   "C. at tomorrow's meeting",
+   "D. by the head teacher"
+  ],
+  "answer": "B. will make -> will be made",
+  "explanation": "Tương lai đơn bị động có dạng will be + quá khứ phân từ."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "When we arrived at (A) the car wash, our van (B) was still washing (C) by the worker (D).",
+  "options": [
+   "A. arrived at",
+   "B. our van",
+   "C. was still washing",
+   "D. by the worker"
+  ],
+  "answer": "C. was still washing -> was still being washed",
+  "explanation": "Quá khứ tiếp diễn bị động dùng was/were + being + quá khứ phân từ."
+ }
+]

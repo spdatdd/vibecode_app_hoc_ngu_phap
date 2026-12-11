@@ -1,0 +1,625 @@
+```
+{
+  "132": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Could you please tell ___ the man to the police officer?",
+      "answer": "to",
+      "explanation": "Dùng tell someone something hoặc tell something to someone. Ở đây dùng tell the man to the police officer không đúng; câu cần kiểm tra giới từ to phải được diễn đạt lại."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Why are those children laughing ___ the funny man's big shoes?",
+      "options": ["A. to", "B. for", "C. at", "D. with"],
+      "answer": "C. at",
+      "explanation": "Dùng laugh at để diễn tả việc cười ai hoặc điều gì."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "The man (A) explained us (B) the story of (C) the old bridge (D) before we went over it.",
+      "options": ["A. The man", "B. explained us", "C. the story of", "D. before we went over it"],
+      "answer": "B. explained us -> explained to us",
+      "explanation": "Dùng explain something to someone, không dùng explain someone something."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "I wanted (A) to thank to my teacher (B) for all the help (C) she gave me (D) last year.",
+      "options": ["A. to thank to my teacher", "B. for all the help", "C. she gave me", "D. last year"],
+      "answer": "A. to thank to my teacher -> to thank my teacher",
+      "explanation": "Động từ thank đi trực tiếp với người nhận lời cảm ơn, không dùng to."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp (to / at / -): I need to say sorry ___ my friends for the noise last night.",
+      "answer": "to",
+      "explanation": "Dùng apologise to someone để xin lỗi ai."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp (to / at / -): Please listen carefully ___ the teacher before the class starts.",
+      "answer": "to",
+      "explanation": "Dùng listen to someone hoặc something."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp (to / at / -): Did you remember to email ___ your friend about the new time?",
+      "answer": "-",
+      "explanation": "Email someone không cần giới từ to."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp (to / at / -): The boy caught the ball and threw it ___ his friend near the school.",
+      "answer": "to",
+      "explanation": "Dùng throw something to someone để diễn tả ném vật về phía ai."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp (to / at / -): Can you explain this easy question ___ me?",
+      "answer": "to",
+      "explanation": "Dùng explain something to someone."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+      "options": [
+        "A. Could you answer to my question, please?",
+        "B. Could you answer at my question, please?",
+        "C. Could you answer my question, please?",
+        "D. Could you answer for my question, please?"
+      ],
+      "answer": "C. Could you answer my question, please?",
+      "explanation": "Answer là ngoại động từ nên đi trực tiếp với tân ngữ, không cần giới từ."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'We ___ the waiter for the food after we finished eating.'",
+      "options": ["A. asked", "B. asked to", "C. talked", "D. spoke"],
+      "answer": "A. asked",
+      "explanation": "Dùng ask someone for something để yêu cầu ai đưa cho thứ gì."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'I promised to write ___ my friend in Japan every month.'",
+      "options": ["A. at", "B. to", "C. for", "D. with"],
+      "answer": "B. to",
+      "explanation": "Dùng write to someone để nói về việc viết thư cho ai."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The man (A) described us (B) the boy's coat (C) very well (D) at the police station.",
+      "options": ["A. The man", "B. described us", "C. the boy's coat", "D. very well"],
+      "answer": "B. described us -> described to us",
+      "explanation": "Dùng describe something to someone, không dùng describe someone something."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Don't throw (A) stones (B) to (C) the birds (D) in the park!",
+      "options": ["A. Don't throw", "B. stones", "C. to", "D. the birds"],
+      "answer": "C. to -> at",
+      "explanation": "Dùng throw something at someone hoặc something khi ném về phía mục tiêu."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Why are you (A) looking (B) to (C) that big box (D) so carefully?",
+      "options": ["A. Why are you", "B. looking", "C. to", "D. that big box"],
+      "answer": "C. to -> at",
+      "explanation": "Dùng look at để diễn tả việc nhìn vào ai hoặc vật gì."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "We should (A) ask to the man at the door (B) whether the room (C) is free (D) this afternoon.",
+      "options": ["A. We should", "B. ask to the man at the door", "C. whether the room", "D. is free"],
+      "answer": "B. ask to the man at the door -> ask the man at the door",
+      "explanation": "Ask someone không cần giới từ to khi hỏi hoặc yêu cầu ai."
+    }
+  ],
+  "133": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "The men at the door looked through every bag ___ things they could not take inside.",
+      "answer": "for",
+      "explanation": "Dùng search for để diễn tả việc tìm kiếm thứ gì."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Who is going to look ___ the two children while their parents are away?",
+      "answer": "after",
+      "explanation": "Dùng look after để diễn tả việc chăm sóc ai."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "If you don't know where the museum is, let's ___ a man who lives here the way.",
+      "options": ["A. ask for", "B. ask to", "C. ask", "D. ask about"],
+      "answer": "C. ask",
+      "explanation": "Dùng ask someone something, không cần giới từ trước người được hỏi."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "She really ___ nature and does not use plastic bags.",
+      "options": ["A. cares about", "B. cares for", "C. cares of", "D. cares after"],
+      "answer": "A. cares about",
+      "explanation": "Care about có nghĩa là quan tâm đến điều gì."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "During the class, (A) the teachers (B) discussed about (C) new ways to keep (D) the school clean.",
+      "options": ["A. During the class", "B. the teachers", "C. discussed about", "D. new ways to keep"],
+      "answer": "C. discussed about -> discussed",
+      "explanation": "Discuss là ngoại động từ, không dùng giới từ about phía sau."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp (about / for / of / after / -): The town must do something ___ the heavy traffic on this road.",
+      "answer": "about",
+      "explanation": "Do something about something có nghĩa là làm gì đó để giải quyết vấn đề."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp (about / for / of / after / -): The teachers will discuss ___ the money before the meeting.",
+      "answer": "-",
+      "explanation": "Discuss không đi với giới từ trước tân ngữ."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp (about / for / of / after / -): Could you take care ___ my flowers while I'm away next week?",
+      "answer": "of",
+      "explanation": "Dùng take care of để diễn tả việc chăm sóc ai hoặc vật gì."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp (about / for / of / after / -): Have you read anything ___ the new school near our town?",
+      "answer": "about",
+      "explanation": "Dùng read about để nói về việc đọc thông tin về điều gì."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The police looked through the old house ___ the missing bag.'",
+      "options": ["A. about", "B. after", "C. for", "D. of"],
+      "answer": "C. for",
+      "explanation": "Dùng search for hoặc look for để diễn tả việc tìm kiếm."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+      "options": [
+        "A. Let's discuss about the new school plan.",
+        "B. Let's discuss on the new school plan.",
+        "C. Let's discuss the new school plan.",
+        "D. Let's discuss for the new school plan."
+      ],
+      "answer": "C. Let's discuss the new school plan.",
+      "explanation": "Discuss đi trực tiếp với tân ngữ, không cần giới từ."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'She is too busy with her work to ___ what other people say.'",
+      "options": ["A. care about", "B. care for", "C. care of", "D. look after"],
+      "answer": "A. care about",
+      "explanation": "Care about có nghĩa là quan tâm đến điều gì."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "The people next door (A) asked us (B) to look for (C) their dog while they (D) were away.",
+      "options": ["A. The people next door", "B. asked us", "C. to look for", "D. their dog"],
+      "answer": "C. to look for -> to look after",
+      "explanation": "Look after có nghĩa là chăm sóc; look for có nghĩa là tìm kiếm."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "We need (A) to discuss (B) about (C) the time of the meeting (D) with the other people.",
+      "options": ["A. We need", "B. to discuss", "C. about", "D. the time of the meeting"],
+      "answer": "C. about -> (bỏ 'about')",
+      "explanation": "Discuss không cần giới từ about trước tân ngữ."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "I'm (A) looking after (B) a nice place (C) where I can sit (D) and read a book.",
+      "options": ["A. I'm", "B. looking after", "C. a nice place", "D. where I can sit"],
+      "answer": "B. looking after -> looking for",
+      "explanation": "Look for có nghĩa là tìm kiếm; look after có nghĩa là chăm sóc."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "He wants (A) to apply (B) to (C) a job at that shop (D) near his house.",
+      "options": ["A. He wants", "B. to apply", "C. to", "D. a job at that shop"],
+      "answer": "C. to -> for",
+      "explanation": "Dùng apply for a job để nói về việc xin việc."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Someone (A) should do (B) something (C) for (D) the broken lights on this road.",
+      "options": ["A. Someone", "B. should do", "C. something", "D. for"],
+      "answer": "D. for -> about",
+      "explanation": "Dùng do something about something để nói về việc giải quyết một vấn đề."
+    }
+  ],
+  "134": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "That old song immediately reminds me ___ our trip to the lake last summer.",
+      "answer": "of",
+      "explanation": "Dùng remind someone of something để gợi nhớ cho ai về điều gì."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "The boy stopped and complained ___ a bad pain in his leg.",
+      "answer": "of",
+      "explanation": "Dùng complain of để nói về việc than phiền về một triệu chứng hoặc cơn đau."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Who first ___ the idea of making the old train road into a park?",
+      "options": ["A. thought about", "B. thought of", "C. thought on", "D. thought for"],
+      "answer": "B. thought of",
+      "explanation": "Think of có nghĩa là nghĩ ra một ý tưởng."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "We haven't ___ our uncle since he went away by boat.",
+      "options": ["A. heard of", "B. heard about", "C. heard from", "D. heard to"],
+      "answer": "C. heard from",
+      "explanation": "Hear from có nghĩa là nhận được tin từ ai."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "I wouldn't (A) dream about (B) stopping you (C) while you are making (D) a video.",
+      "options": ["A. I wouldn't", "B. dream about", "C. stopping you", "D. while you are making"],
+      "answer": "B. dream about -> dream of",
+      "explanation": "Dream of + V-ing diễn tả việc nghĩ đến hoặc có ý định làm điều gì."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "What did you (A) think about (B) the man's (C) talk at the school (D) this morning?",
+      "options": ["A. What did you", "B. think about", "C. the man's", "D. talk at the school"],
+      "answer": "B. think about -> think of",
+      "explanation": "Think of được dùng để hỏi ý kiến hoặc cảm nhận về điều gì."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Have you ever heard ___ a small town called Hallstatt in Austria?",
+      "answer": "of",
+      "explanation": "Hear of có nghĩa là đã từng nghe nói đến ai hoặc điều gì."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "We need time to think ___ the money offer before signing the paper.",
+      "answer": "about",
+      "explanation": "Think about có nghĩa là suy nghĩ, cân nhắc về điều gì."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Some people complained ___ the air in the train not being cold enough.",
+      "answer": "about",
+      "explanation": "Dùng complain about để nói về việc phàn nàn một vấn đề."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "The smell of hot food always reminds me ___ winter nights at home.",
+      "answer": "of",
+      "explanation": "Dùng remind someone of something để gợi nhớ về điều gì."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "She has always dreamt ___ opening a small cake shop near the river.",
+      "answer": "of",
+      "explanation": "Dùng dream of + V-ing để nói về ước mơ làm điều gì."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "What do you ___ the new picture on the wall of the town library?",
+      "options": ["A. think of", "B. think on", "C. think with", "D. think for"],
+      "answer": "A. think of",
+      "explanation": "Think of được dùng để hỏi ý kiến về một người hoặc vật."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "The old man complained ___ feeling sick after standing up too quickly.",
+      "options": ["A. about", "B. for", "C. of", "D. with"],
+      "answer": "C. of",
+      "explanation": "Dùng complain of để nói về triệu chứng hoặc cảm giác khó chịu."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "That kind young man ___ my brother when he first started working here.",
+      "options": ["A. reminds me about", "B. reminds me to", "C. reminds me of", "D. reminds me for"],
+      "answer": "C. reminds me of",
+      "explanation": "Remind someone of someone có nghĩa là khiến ai nhớ đến một người."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "I can't give you an answer now, so let me ___ your idea this weekend.",
+      "options": ["A. think about", "B. think of", "C. hear of", "D. remind of"],
+      "answer": "A. think about",
+      "explanation": "Think about có nghĩa là suy nghĩ kỹ về điều gì."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "I'm glad (A) we finally (B) heard of (C) our old friend (D) after five years.",
+      "options": ["A. I'm glad", "B. we finally", "C. heard of", "D. our old friend"],
+      "answer": "C. heard of -> heard from",
+      "explanation": "Hear from có nghĩa là nhận được tin từ ai."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Thank you (A) for reminding me (B) of doing (C) my homework (D) before Friday.",
+      "options": ["A. Thank you", "B. for reminding me", "C. of doing", "D. my homework"],
+      "answer": "C. of doing -> about doing",
+      "explanation": "Remind someone about something dùng để nhắc ai về một việc cần làm."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "During the race, (A) some runners (B) complained about (C) bad pain (D) in their legs.",
+      "options": ["A. During the race", "B. some runners", "C. complained about", "D. bad pain"],
+      "answer": "C. complained about -> complained of",
+      "explanation": "Complain of thường dùng khi nói về đau đớn hoặc triệu chứng."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Nobody (A) at the school (B) had ever (C) heard about (D) that man before today.",
+      "options": ["A. Nobody", "B. at the school", "C. had ever", "D. heard about"],
+      "answer": "D. heard about -> heard of",
+      "explanation": "Hear of có nghĩa là nghe nói đến ai hoặc điều gì."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Every time (A) I see (B) a red bike, (C) it reminds me (D) about my grandfather's old shop.",
+      "options": ["A. Every time", "B. I see", "C. a red bike", "D. about my grandfather's old shop"],
+      "answer": "D. about my grandfather's old shop -> of my grandfather's old shop",
+      "explanation": "Dùng remind someone of something để nói về điều gợi nhớ."
+    }
+  ],
+  "135": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "My grandparents don't agree ___ children using phones at the dinner table.",
+      "answer": "with",
+      "explanation": "Cấu trúc agree with someone/something diễn tả sự đồng ý. Tuy nhiên, câu gốc kiểm tra approve of nên cần dùng một cấu trúc tương đương phù hợp."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "He suffers ___ a bad cold every winter when the weather gets cold.",
+      "answer": "from",
+      "explanation": "Dùng suffer from để nói về việc mắc bệnh hoặc chịu đựng một vấn đề."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "It's hard to live ___ a small amount of money in a big city.",
+      "answer": "on",
+      "explanation": "Dùng live on để nói về việc sống bằng một khoản tiền."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The teacher praised the children ___ their good work.",
+      "options": ["A. for", "B. on", "C. about", "D. of"],
+      "answer": "B. on",
+      "explanation": "Dùng compliment someone on something để khen ai về điều gì."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "The police thought the man ___ taking the money.",
+      "options": ["A. for", "B. with", "C. of", "D. on"],
+      "answer": "C. of",
+      "explanation": "Dùng suspect someone of + V-ing để nói nghi ngờ ai làm việc gì."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "I'll never forgive him ___ telling lies about my family.",
+      "options": ["A. of", "B. on", "C. for", "D. from"],
+      "answer": "C. for",
+      "explanation": "Dùng forgive someone for something hoặc V-ing để tha thứ cho ai vì việc gì."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Because he parked (A) in the wrong place, (B) he had to (C) pay for a large fine (D) last week.",
+      "options": ["A. Because he parked", "B. in the wrong place", "C. pay for a large fine", "D. last week"],
+      "answer": "C. pay for a large fine -> pay a large fine",
+      "explanation": "Pay a fine không dùng giới từ for."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Don't blame (A) the broken computer (B) for the boy; (C) it stopped working because (D) there was no power.",
+      "options": ["A. Don't blame", "B. the broken computer", "C. for the boy", "D. it stopped working because"],
+      "answer": "C. for the boy -> on the boy",
+      "explanation": "Dùng blame something on someone để đổ lỗi cho ai về điều gì."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "We must all thank the people who helped us ___ spending their Sunday cleaning the park.",
+      "answer": "for",
+      "explanation": "Dùng thank someone for + danh từ hoặc V-ing để cảm ơn ai vì điều gì."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "This cream helps protect your skin ___ the strong sun in summer.",
+      "answer": "from",
+      "explanation": "Dùng protect something from something để nói về việc bảo vệ khỏi điều gì."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "The teacher praised the young boy ___ getting two answers right in the test.",
+      "answer": "on",
+      "explanation": "Dùng congratulate someone on + V-ing để chúc mừng ai về thành tích. Câu mới cần giữ điểm ngữ pháp này."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Some people said that the town leaders were ___ hiding the report.",
+      "answer": "of",
+      "explanation": "Dùng accuse someone of + V-ing để buộc tội ai làm việc gì."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Whether we have the picnic inside or outside depends ___ the weather tomorrow.",
+      "answer": "on",
+      "explanation": "Dùng depend on để nói về sự phụ thuộc vào điều gì."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "The cook said sorry ___ the people for the long wait before dinner.",
+      "answer": "to",
+      "explanation": "Dùng apologise to someone để xin lỗi ai."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "The bag for the trip consists ___ a light, a whistle, some bandages and clean water.",
+      "answer": "of",
+      "explanation": "Dùng consist of để nói về các thành phần tạo nên một thứ."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "It's not fair to ___ the whole delay on one person when many people made mistakes.",
+      "options": ["A. accuse", "B. blame", "C. suspect", "D. forgive"],
+      "answer": "B. blame",
+      "explanation": "Dùng blame something on someone để đổ lỗi cho ai về điều gì."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Many small birds ___ seeds and fruit during the cold winter months.",
+      "options": ["A. live on", "B. live from", "C. live for", "D. live of"],
+      "answer": "A. live on",
+      "explanation": "Dùng live on để nói về thức ăn mà động vật hoặc con người sống nhờ."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Could you tell me how much you had to ___ the phone bill last month?'",
+      "options": ["A. pay for", "B. pay", "C. pay on", "D. pay of"],
+      "answer": "B. pay",
+      "explanation": "Pay something không cần giới từ khi tân ngữ là khoản tiền hoặc hóa đơn."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Many people in the past ___ a lack of food and poor living conditions.",
+      "options": ["A. died from", "B. died for", "C. died of", "D. died on"],
+      "answer": "C. died of",
+      "explanation": "Dùng die of để nói về nguyên nhân gây ra cái chết như bệnh tật hoặc thiếu ăn."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Her parents strongly ___ her choice to leave her job and work at home.",
+      "options": ["A. disapproved of", "B. disapproved from", "C. disapproved for", "D. disapproved on"],
+      "answer": "A. disapproved of",
+      "explanation": "Dùng disapprove of để diễn tả sự không đồng tình với điều gì."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The police (A) suspected the man (B) for taking (C) money from the shop (D) last year.",
+      "options": ["A. The police", "B. suspected the man", "C. for taking", "D. money from the shop"],
+      "answer": "C. for taking -> of taking",
+      "explanation": "Dùng suspect someone of + V-ing."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Everyone in the shop (A) praised Anna (B) for her good work (C) for the school book (D) cover.",
+      "options": ["A. Everyone in the shop", "B. praised Anna", "C. for her good work", "D. for the school book"],
+      "answer": "C. for her good work -> on her good work",
+      "explanation": "Dùng compliment someone on something để khen ai về điều gì."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Thick curtains (A) can protect (B) the table and chairs (C) against damage, or protect them of (D) strong sunlight.",
+      "options": ["A. Thick curtains", "B. can protect", "C. the table and chairs", "D. against damage, or protect them of"],
+      "answer": "D. against damage, or protect them of -> from",
+      "explanation": "Dùng protect someone or something from something để nói về việc bảo vệ khỏi tác động xấu."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Don't blame (A) the teacher (B) on the bad result; (C) we did not study (D) enough.",
+      "options": ["A. Don't blame", "B. the teacher", "C. on the bad result", "D. we did not study"],
+      "answer": "C. on the bad result -> for the bad result",
+      "explanation": "Dùng blame someone for something để đổ lỗi cho ai vì điều gì."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "My aunt (A) has suffered (B) of a bad cold (C) ever since she (D) started her new job.",
+      "options": ["A. My aunt", "B. has suffered", "C. of a bad cold", "D. ever since she"],
+      "answer": "C. of a bad cold -> from a bad cold",
+      "explanation": "Dùng suffer from để nói về việc mắc bệnh hoặc chịu đựng vấn đề."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "You can (A) always rely (B) at your teacher (C) to give you good advice (D) before an important test.",
+      "options": ["A. You can", "B. always rely", "C. at your teacher", "D. to give you good advice"],
+      "answer": "C. at your teacher -> on your teacher",
+      "explanation": "Dùng rely on someone để nói về việc tin tưởng và dựa vào ai."
+    }
+  ]
+}
+```

@@ -1,0 +1,4784 @@
+[
+  {
+    "book": "grammar_2",
+    "unit_number": 103,
+    "title": "enough and too",
+    "focus": "Unit này hướng dẫn vị trí của 'enough' (sau tính từ/trạng từ, trước danh từ) và 'too' (quá mức cần thiết), cách kết hợp với 'for + đối tượng' và 'to + V', cùng quy tắc không lặp lại tân ngữ ở cuối câu. | '`enough`' đứng sau tính từ hoặc trạng từ, đứng trước danh từ, hoặc đứng một mình thay cho danh từ. => Adj / Adv + enough | enough + N | động từ + enough (đứng một mình) | '`too`' mang nghĩa 'quá mức cần thiết' (thường mang ý tiêu cực), đối lập với '`not ... enough`'. Trước danh từ, dùng '`too much`' (không đếm được) hoặc '`too many`' (đếm được số nhiều). => too + Adj / Adv | too much + N(không đếm được) | too many + N(số nhiều) | Cả '`enough`' và '`too`' đều có thể đi kèm '`for` + đối tượng' và/hoặc '`to` + động từ nguyên mẫu'. => too + Adj/Adv + (for sb) + to V | Adj/Adv + enough + (for sb) + to V | Trong cấu trúc '`too + Adj + to V`' hoặc '`not + Adj + enough + to V`', nếu tân ngữ của",
+    "other_questions_in_unit": [
+      "There were _______ many suitcases in the hallway, so we tripped over them.",
+      "The wooden crate was _______ for one person to lift alone.",
+      "This coffee is too bitter _______.",
+      "He didn't speak _______ for the microphone to pick up his voice.",
+      "We didn't have (A) money enough (B) to upgrade our seats (C) to business class (D) on the return flight.",
+      "There is _______ much salt in this broth for my taste.",
+      "He didn't run fast _______ to catch the 7:15 commuter train.",
+      "We didn't have _______ (time / enough) to visit the sculpture garden before closing.",
+      "These winter gloves are _______ small for my hands; I need a medium pair.",
+      "The cellar was _______ for us to store the wooden furniture safely.",
+      "This herbal tea is still too hot _______.",
+      "Did the delivery van arrive _______ for the morning market?",
+      "There were (A) too much people (B) waiting at the (C) ticket counter, so we (D) bought online."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My handwriting isn't neat _______ (enough) for the optical scanner to read.",
+        "answer": "enough",
+        "explanation": "'enough' đứng sau tính từ 'neat': 'neat enough'.",
+        "out_of_scope": [
+          "handwriting",
+          "neat",
+          "optical"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Do we have _______ (flour / enough) to bake two loaves of rye bread?",
+        "answer": "enough flour",
+        "explanation": "'enough' đứng trước danh từ 'flour': 'enough flour'.",
+        "out_of_scope": [
+          "rye"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I couldn't finish the essay because I didn't have _______.",
+        "options": [
+          "A. time enough",
+          "B. enough time",
+          "C. too time",
+          "D. enough of time"
+        ],
+        "answer": "B. enough time",
+        "explanation": "'enough' đứng trước danh từ không đếm được 'time'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "These hiking boots (A) are comfortable enough (B) to wear them (C) on a ten-mile (D) mountain trek.",
+        "options": [
+          "A. comfortable enough",
+          "B. to wear them",
+          "C. on a ten-mile",
+          "D. mountain trek"
+        ],
+        "answer": "B. to wear them -> to wear",
+        "explanation": "Không lặp lại tân ngữ 'them' ở cuối khi chủ ngữ đã là 'These hiking boots'.",
+        "out_of_scope": [
+          "trek"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The instructions (A) were too much complicated (B) for first-time users (C) to follow without (D) a diagram.",
+        "options": [
+          "A. too much complicated",
+          "B. for first-time users",
+          "C. to follow without",
+          "D. a diagram"
+        ],
+        "answer": "A. too much complicated -> too complicated",
+        "explanation": "Trước tính từ 'complicated', chỉ dùng 'too' (không dùng 'too much').",
+        "out_of_scope": [
+          "instructions",
+          "users"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The shelf isn't sturdy _______ (enough) to hold all these hardcover encyclopedias.",
+        "answer": "enough",
+        "explanation": "'enough' đứng sau tính từ ('sturdy enough').",
+        "out_of_scope": [
+          "hardcover"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Do you have _______ (chairs / enough) for all twelve dinner guests?",
+        "answer": "enough chairs",
+        "explanation": "'enough' đứng trước danh từ ('enough chairs').",
+        "out_of_scope": [
+          "guests"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The corridor is _______ narrow for two wheelchairs to pass at the same time.",
+        "answer": "too",
+        "explanation": "Cấu trúc 'too + adj + for somebody + to V' (quá hẹp để hai xe lăn đi qua cùng lúc).",
+        "out_of_scope": [
+          "corridor"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "They couldn't adopt a large dog because their flat wasn't _______.",
+        "options": [
+          "A. enough spacious",
+          "B. spacious enough",
+          "C. too spacious",
+          "D. spaciously enough"
+        ],
+        "answer": "B. spacious enough",
+        "explanation": "'enough' đứng sau tính từ 'spacious'.",
+        "out_of_scope": [
+          "adopt"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "We had to cancel the picnic because there were _______ mosquitoes near the pond.",
+        "options": [
+          "A. enough",
+          "B. too much",
+          "C. too many",
+          "D. very much"
+        ],
+        "answer": "C. too many",
+        "explanation": "'mosquitoes' là danh từ đếm được số nhiều nên dùng 'too many'.",
+        "out_of_scope": [
+          "pond"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The suitcase was _______ to fit in the overhead compartment.",
+        "options": [
+          "A. bulky enough",
+          "B. too bulky",
+          "C. bulky too",
+          "D. too much bulky"
+        ],
+        "answer": "B. too bulky",
+        "explanation": "'too + adj + to V' mang nghĩa 'quá cồng kềnh nên không thể để vừa khoang hành lý'.",
+        "out_of_scope": [
+          "compartment"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The soup (A) wasn't enough warm (B) to serve to (C) the guests, so I reheated (D) it.",
+        "options": [
+          "A. wasn't enough warm",
+          "B. to serve to",
+          "C. the guests, so I reheated",
+          "D. it"
+        ],
+        "answer": "A. wasn't enough warm -> wasn't warm enough",
+        "explanation": "'enough' phải đứng sau tính từ: 'warm enough', không đứng trước.",
+        "out_of_scope": [
+          "guests",
+          "reheated"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "This math problem (A) is too difficult (B) to solve it (C) without a scientific (D) calculator.",
+        "options": [
+          "A. is too difficult",
+          "B. to solve it",
+          "C. without a scientific",
+          "D. calculator"
+        ],
+        "answer": "B. to solve it -> to solve",
+        "explanation": "Chủ ngữ 'This math problem' đã là tân ngữ logic của 'solve', nên không lặp lại 'it'.",
+        "out_of_scope": [
+          "solve"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "We didn't bring (A) batteries enough (B) for the camping (C) lanterns on our (D) trip.",
+        "options": [
+          "A. batteries enough",
+          "B. for the camping",
+          "C. lanterns on our",
+          "D. trip"
+        ],
+        "answer": "A. batteries enough -> enough batteries",
+        "explanation": "'enough' phải đứng trước danh từ ('enough batteries'), không đứng sau.",
+        "out_of_scope": [
+          "lanterns"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The museum's (A) audio commentary (B) was too much fast (C) for beginners (D) to follow.",
+        "options": [
+          "A. audio commentary",
+          "B. was too much fast",
+          "C. for beginners",
+          "D. to follow"
+        ],
+        "answer": "B. was too much fast -> was too fast",
+        "explanation": "Không dùng 'too much' trước tính từ ('fast'); chỉ dùng 'too fast' (hoặc 'much too fast').",
+        "out_of_scope": [
+          "commentary",
+          "beginners"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "She speaks (A) clear enough (B) for everyone in (C) the auditorium (D) to understand.",
+        "options": [
+          "A. clear enough",
+          "B. for everyone in",
+          "C. the auditorium",
+          "D. to understand"
+        ],
+        "answer": "A. clear enough -> clearly enough",
+        "explanation": "Bổ nghĩa cho động từ 'speaks' phải dùng trạng từ 'clearly' trước 'enough'.",
+        "out_of_scope": [
+          "auditorium",
+          "understand"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The wooden bench (A) is strong enough (B) for three adults (C) to sit on it (D) comfortably.",
+        "options": [
+          "A. is strong enough",
+          "B. for three adults",
+          "C. to sit on it",
+          "D. comfortably"
+        ],
+        "answer": "C. to sit on it -> to sit on",
+        "explanation": "Không lặp lại đại từ 'it' sau giới từ 'on' khi chủ ngữ câu đã là 'The wooden bench'.",
+        "out_of_scope": [
+          "bench",
+          "comfortably"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 104,
+    "title": "quite, pretty, rather and fairly",
+    "focus": "Unit này phân biệt sắc thái và vị trí của bốn trạng từ chỉ mức độ 'quite', 'pretty', 'rather' và 'fairly' (từ 'tàm tạm' đến 'khá' và nghĩa 'hoàn toàn' của 'quite'). | '`quite`' và '`pretty`' có mức độ tương đương nhau (nghĩa là 'khá', mạnh hơn '`a little`' nhưng yếu hơn '`very`'), trong đó '`pretty`' mang tính thân mật, dùng chủ yếu trong văn nói. => quite / pretty + Adj / Adv | '`quite`' đứng trước '`a/an`' ('`quite an old house`'), còn '`pretty`' đứng sau '`a`' ('`a pretty good job`'). Ngoài ra, '`quite`' còn dùng được với '`a/an` + danh từ', '`quite a lot (of)`' và động từ ('`I quite like`...'). => quite + a/an + (Adj) + N | a + pretty + Adj + N | quite + V | '`rather`' có mức độ tương đương '`quite/pretty`' nhưng thường dùng cho ý tiêu cực, hoặc dùng cho ý tích cực với sắc thái 'ngạc nhiên, bất ngờ hơn mong đợi'. => rather + Adj/Adv (ý tiêu cực hoặc tích cực gây bất ngờ) | '`fairly`'",
+    "other_questions_in_unit": [
+      "The parcel isn't _______ ready yet; I still need to tape the corners.",
+      "That's a _______ (pretty / quite) reasonable price for a handmade leather bag.",
+      "The hotel room was _______ clean, though the carpet looked a bit worn.",
+      "It's (A) fairly impossible (B) to catch (C) the 6 a.m. ferry without (D) a taxi.",
+      "That's a _______ (pretty / quite) good price for a solid oak dining table.",
+      "She has _______ a few rare stamps in her collection from the 1950s.",
+      "I'm _______ sure I locked the back door before we left for the station.",
+      "The hotel breakfast was _______ disappointing compared with the photos online.",
+      "I _______ like the colour of the kitchen tiles, even if they weren't my first choice.",
+      "My luggage (A) isn't pretty (B) light enough (C) to carry up four (D) flights of stairs.",
+      "We waited (A) for a quite (B) long time (C) at the customs desk (D) after landing."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "It's _______ an unusual design, but the curved roof works well in heavy snow.",
+        "answer": "quite",
+        "explanation": "Đứng trước mạo từ 'an' ('quite an unusual design'), ta dùng 'quite' (không dùng 'pretty' hay 'fairly').",
+        "out_of_scope": [
+          "design",
+          "curved"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "We spent _______ of time reorganising the storage room last weekend.",
+        "options": [
+          "A. pretty a lot",
+          "B. fairly a lot",
+          "C. quite a lot",
+          "D. rather a lot of"
+        ],
+        "answer": "C. quite a lot",
+        "explanation": "Chỉ có 'quite' kết hợp thành cụm 'quite a lot of' (trước 'of time').",
+        "out_of_scope": [
+          "reorganising",
+          "storage"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "I _______ agree with your point about simplifying the checkout form.",
+        "options": [
+          "A. pretty",
+          "B. fairly",
+          "C. quite",
+          "D. a little"
+        ],
+        "answer": "C. quite",
+        "explanation": "'quite agree' mang nghĩa 'hoàn toàn đồng ý'; 'pretty' và 'fairly' không đi với động từ 'agree' theo cách này.",
+        "out_of_scope": [
+          "simplifying"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The test was _______ difficult—harder than any of us had anticipated.",
+        "options": [
+          "A. rather",
+          "B. fairly",
+          "C. completely",
+          "D. quite a"
+        ],
+        "answer": "A. rather",
+        "explanation": "'rather' thường dùng cho tính chất tiêu cực hoặc vượt mức mong đợi ('rather difficult').",
+        "out_of_scope": [
+          "anticipated"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "She lives (A) in pretty an old (B) stone townhouse (C) near the botanical (D) gardens.",
+        "options": [
+          "A. in pretty an old",
+          "B. stone townhouse",
+          "C. near the botanical",
+          "D. gardens"
+        ],
+        "answer": "A. in pretty an old -> in quite an old / in a pretty old",
+        "explanation": "'pretty' không đứng trước 'a/an'; phải viết 'a pretty old' hoặc dùng 'quite an old'.",
+        "out_of_scope": [
+          "townhouse"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "I pretty like (A) listening to (B) acoustic guitar music (C) while studying (D) late at night.",
+        "options": [
+          "A. I pretty like",
+          "B. listening to",
+          "C. acoustic guitar music",
+          "D. late at night"
+        ],
+        "answer": "A. I pretty like -> I quite like",
+        "explanation": "Không dùng 'pretty' trước động từ 'like'; phải dùng 'quite' ('I quite like').",
+        "out_of_scope": [
+          "acoustic"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "It's _______ an intricate puzzle, so take your time sorting the edge pieces.",
+        "answer": "quite",
+        "explanation": "Cấu trúc 'quite a/an + adj + danh từ đếm được số ít' ('quite' đứng trước 'a/an').",
+        "out_of_scope": [
+          "intricate",
+          "puzzle",
+          "edge"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The soup isn't _______ hot enough yet; leave it on the stove for two more minutes.",
+        "answer": "quite",
+        "explanation": "Trong câu phủ định ('not quite'), chỉ dùng 'quite' (= chưa hoàn toàn), không dùng 'pretty/rather/fairly'.",
+        "out_of_scope": [
+          "stove"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "I _______ enjoyed the documentary, though the narration felt a bit rushed.",
+        "answer": "quite",
+        "explanation": "'quite' có thể đứng trước động từ ('quite enjoyed', 'quite like') để chỉ mức độ vừa phải; 'pretty' và 'fairly' không đứng trước động từ như vậy.",
+        "out_of_scope": [
+          "narration"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "You're _______ right—we did forget to pack the tent pegs!",
+        "answer": "quite",
+        "explanation": "Trước tính từ mang nghĩa tuyệt đối ('right', 'sure', 'impossible'), 'quite' mang nghĩa 'hoàn toàn'.",
+        "out_of_scope": [
+          "pegs"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The attic was _______ dusty, which isn't surprising since nobody opened it for five years.",
+        "answer": "rather",
+        "explanation": "'rather' thường dùng với tính từ mang sắc thái tiêu cực hoặc không mong muốn ('dusty').",
+        "out_of_scope": [
+          "dusty",
+          "surprising"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "We had _______ at the coastal jazz festival last weekend.",
+        "options": [
+          "A. pretty a good time",
+          "B. quite a good time",
+          "C. fairly a good time",
+          "D. a quite good time"
+        ],
+        "answer": "B. quite a good time",
+        "explanation": "'quite' đứng trước mạo từ 'a/an' ('quite a good time'), còn 'pretty' và 'fairly' đứng sau 'a'.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The instructions are _______ clear, though a few diagrams would make them even better.",
+        "options": [
+          "A. fairly",
+          "B. quite a",
+          "C. rather than",
+          "D. pretty of"
+        ],
+        "answer": "A. fairly",
+        "explanation": "'fairly' (= khá, tương đối) dùng với tính từ 'clear' để chỉ mức độ chấp nhận được.",
+        "out_of_scope": [
+          "instructions"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "There's _______ of work to finish before the auditor arrives on Monday.",
+        "options": [
+          "A. pretty a lot",
+          "B. fairly a lot",
+          "C. quite a lot",
+          "D. rather a many"
+        ],
+        "answer": "C. quite a lot",
+        "explanation": "Cụm cố định 'quite a lot of' (khá nhiều).",
+        "out_of_scope": [
+          "finish",
+          "auditor"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "They stayed (A) at pretty a cosy (B) mountain lodge (C) overlooking the frozen (D) lake.",
+        "options": [
+          "A. at pretty a cosy",
+          "B. mountain lodge",
+          "C. overlooking the frozen",
+          "D. lake"
+        ],
+        "answer": "A. at pretty a cosy -> at a pretty cosy / at quite a cosy",
+        "explanation": "'pretty' đứng sau mạo từ 'a' ('a pretty cosy...'); chỉ 'quite' (và đôi khi 'rather') đứng trước 'a'.",
+        "out_of_scope": [
+          "cosy",
+          "lodge",
+          "overlooking"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "I fairly agree (A) with your suggestion (B) to move the weekly (C) briefing to Tuesday (D) mornings.",
+        "options": [
+          "A. I fairly agree",
+          "B. with your suggestion",
+          "C. to move the weekly",
+          "D. mornings"
+        ],
+        "answer": "A. I fairly agree -> I quite agree",
+        "explanation": "'fairly' không đi với động từ 'agree'; phải dùng 'quite agree' (hoàn toàn đồng ý).",
+        "out_of_scope": [
+          "briefing"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "It is (A) pretty impossible (B) to read that faded (C) signpost without (D) a flashlight.",
+        "options": [
+          "A. pretty impossible",
+          "B. to read that faded",
+          "C. signpost without",
+          "D. a flashlight"
+        ],
+        "answer": "A. pretty impossible -> quite impossible",
+        "explanation": "Trước tính từ tuyệt đối ('impossible', 'amazing', 'certain'), dùng 'quite' (= hoàn toàn), không dùng 'pretty' hay 'fairly'.",
+        "out_of_scope": [
+          "faded",
+          "signpost"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "She pretty (A) enjoyed the pottery (B) workshop even though (C) her bowl cracked (D) in the kiln.",
+        "options": [
+          "A. She pretty",
+          "B. workshop even though",
+          "C. her bowl cracked",
+          "D. in the kiln"
+        ],
+        "answer": "A. She pretty -> She quite",
+        "explanation": "'pretty' không đứng trước động từ như 'enjoy'; phải dùng 'quite enjoyed'.",
+        "out_of_scope": [
+          "workshop",
+          "kiln"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "That's (A) fairly a steep (B) price for a single (C) concert ticket in the (D) balcony.",
+        "options": [
+          "A. fairly a steep",
+          "B. price for a single",
+          "C. concert ticket in the",
+          "D. balcony"
+        ],
+        "answer": "A. fairly a steep -> a fairly steep / quite a steep",
+        "explanation": "'fairly' đứng sau mạo từ 'a' ('a fairly steep price'), không đứng trước 'a'.",
+        "out_of_scope": [
+          "steep"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 105,
+    "title": "Comparative 1 (cheaper, more expensive etc.)",
+    "focus": "Unit này hệ thống hóa cách thành lập dạng so sánh hơn: thêm '-er' cho từ ngắn và từ hai âm tiết đuôi '-y', dùng 'more ...' cho từ dài và trạng từ đuôi '-ly', các từ hai âm tiết dùng được cả hai dạng và nhóm bất quy tắc. | Dùng đuôi '`-er`' cho tính từ/trạng từ một âm tiết (`cheaper`, `thinner`, `faster`) và tính từ hai âm tiết tận cùng bằng '`-y`' (đổi '`-y`' thành '`-ier`': `luckier`, `easier`, `busier`). => Từ ngắn + -er | Từ 2 âm tiết đuôi -y -> -ier | Dùng '`more ...`' cho tính từ dài (từ hai âm tiết trở lên, trừ đuôi '`-y`') và hầu hết các trạng từ tận cùng bằng '`-ly`' (`more serious`, `more slowly`, `more carefully`). => more + tính từ dài / trạng từ đuôi -ly | Một số tính từ hai âm tiết có thể dùng cả đuôi '`-er`' lẫn '`more ...`': '`clever`', '`narrow`', '`quiet`', '`shallow`', '`simple`'. => cleverer / more clever | quieter / more quiet | simpler / more simple | Các dạng so sán",
+    "other_questions_in_unit": [
+      "Traffic on the ring road was _______ (bad) this Friday than last week.",
+      "If you pack _______ (carefully), you'll fit everything into a single carry-on bag.",
+      "Our new office (A) is more spacious (B) and more brighter (C) than the basement room (D) we used before.",
+      "Could you speak a bit _______ (slowly) so everyone on the call can take notes?",
+      "My headache feels _______ (bad) today than it did yesterday evening.",
+      "The new battery lasts _______ (long) than the original one.",
+      "Her Spanish has become _______ since she started reading novels aloud.",
+      "Could you arrive slightly _______ tomorrow so we can test the projector?",
+      "The weather (A) in April was (B) badder than (C) we had expected (D) for spring.",
+      "This updated (A) textbook is (B) far more simpler (C) to follow than (D) the first edition."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "This cotton shirt feels much _______ (soft) than the synthetic one.",
+        "answer": "softer",
+        "explanation": "'soft' là tính từ một âm tiết, thêm '-er' thành 'softer'.",
+        "out_of_scope": [
+          "synthetic"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The alley behind the theatre is _______ than the main avenue.",
+        "options": [
+          "A. narrowest",
+          "B. more narrower",
+          "C. narrower",
+          "D. most narrow"
+        ],
+        "answer": "C. narrower",
+        "explanation": "'narrow' có thể dùng 'narrower' hoặc 'more narrow', không kết hợp cả 'more' và '-er'.",
+        "out_of_scope": [
+          "alley"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Do you have any _______ questions before we begin the lab demonstration?",
+        "options": [
+          "A. farther",
+          "B. further",
+          "C. far",
+          "D. more far"
+        ],
+        "answer": "B. further",
+        "explanation": "Với nghĩa 'thêm nữa' (= additional/more), chỉ dùng 'further' ('further questions'), không dùng 'farther'.",
+        "out_of_scope": [
+          "demonstration",
+          "farther"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Her pronunciation has become noticeably _______ since she joined the debate club.",
+        "options": [
+          "A. gooder",
+          "B. more good",
+          "C. better",
+          "D. weller"
+        ],
+        "answer": "C. better",
+        "explanation": "Dạng so sánh hơn của 'good' là 'better'.",
+        "out_of_scope": [
+          "noticeably",
+          "debate"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The second puzzle in the booklet was _______ than the first one.",
+        "options": [
+          "A. more tricky",
+          "B. trickier",
+          "C. trickyer",
+          "D. more trickier"
+        ],
+        "answer": "B. trickier",
+        "explanation": "'tricky' là tính từ 2 âm tiết đuôi '-y', đổi '-y' thành '-ier': 'trickier'.",
+        "out_of_scope": [
+          "puzzle",
+          "booklet",
+          "tricky",
+          "trickier",
+          "trickyer"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The new electric scooter (A) climbs steep hills (B) more easily and (C) quietlier than (D) the older model.",
+        "options": [
+          "A. climbs steep hills",
+          "B. more easily",
+          "C. quietlier",
+          "D. the older model"
+        ],
+        "answer": "C. quietlier -> more quietly",
+        "explanation": "Trạng từ đuôi '-ly' ('quietly') phải dùng 'more quietly', không thêm '-er'.",
+        "out_of_scope": [
+          "electric",
+          "scooter",
+          "steep",
+          "model"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Please let me know (A) if there are (B) any farther updates (C) regarding the flight (D) schedule.",
+        "options": [
+          "A. let me know",
+          "B. any farther updates",
+          "C. regarding the flight",
+          "D. schedule"
+        ],
+        "answer": "B. any farther updates -> any further updates",
+        "explanation": "Với nghĩa 'cập nhật thêm', phải dùng 'further', không dùng 'farther' (vốn chỉ khoảng cách địa lý).",
+        "out_of_scope": [
+          "farther",
+          "schedule"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The coastal highway is much _______ (scenic) than the inland expressway.",
+        "answer": "more scenic",
+        "explanation": "Tính từ dài 'scenic' (2 âm tiết, không kết thúc bằng -y/-er/-ow/-le) dùng 'more scenic' ở dạng so sánh hơn.",
+        "out_of_scope": [
+          "coastal",
+          "highway",
+          "scenic",
+          "inland",
+          "expressway"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "This winter has been noticeably _______ (cold) than last year.",
+        "answer": "colder",
+        "explanation": "Tính từ ngắn 1 âm tiết 'cold' thêm '-er' thành 'colder'.",
+        "out_of_scope": [
+          "noticeably"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "This hallway is _______ (bright) now that we replaced the old bulbs with LEDs.",
+        "answer": "brighter",
+        "explanation": "Tính từ ngắn 'bright' thêm '-er' thành 'brighter'.",
+        "out_of_scope": [
+          "leds"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "You'll solve the riddle _______ (easily) if you write the clues down first.",
+        "answer": "more easily",
+        "explanation": "Trạng từ đuôi '-ly' ('easily') dùng 'more easily' ở dạng so sánh hơn.",
+        "out_of_scope": [
+          "solve"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The side street is _______ than the main boulevard during rush hour.",
+        "options": [
+          "A. quiet",
+          "B. quieter",
+          "C. more quieter",
+          "D. quietlier"
+        ],
+        "answer": "B. quieter",
+        "explanation": "'quiet' là tính từ 2 âm tiết có thể thêm '-er' thành 'quieter', không dùng 'more quieter'.",
+        "out_of_scope": [
+          "boulevard"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Please contact our reception desk if you require _______ assistance.",
+        "options": [
+          "A. farther",
+          "B. further",
+          "C. more far",
+          "D. farthest"
+        ],
+        "answer": "B. further",
+        "explanation": "'further' (= thêm nữa, bổ sung) dùng cho nghĩa trừu tượng ('further assistance'), không dùng 'farther' (chỉ khoảng cách vật lý).",
+        "out_of_scope": [
+          "farther",
+          "farthest"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The second hiking trail was _______ than the map suggested.",
+        "options": [
+          "A. steep",
+          "B. more steeper",
+          "C. steeper",
+          "D. steepest"
+        ],
+        "answer": "C. steeper",
+        "explanation": "Tính từ 1 âm tiết 'steep' thêm '-er' thành 'steeper'.",
+        "out_of_scope": [
+          "trail",
+          "steep",
+          "steeper",
+          "steepest"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "This woollen coat is _______ than my waterproof parka.",
+        "options": [
+          "A. heavy",
+          "B. more heavy",
+          "C. heavier",
+          "D. more heavier"
+        ],
+        "answer": "C. heavier",
+        "explanation": "Tính từ 2 âm tiết tận cùng bằng '-y' ('heavy') đổi thành 'heavier'.",
+        "out_of_scope": [
+          "waterproof",
+          "parka"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The new electric kettle (A) boils water (B) more faster (C) than our old (D) stainless-steel one.",
+        "options": [
+          "A. boils water",
+          "B. more faster",
+          "C. than our old",
+          "D. stainless-steel one"
+        ],
+        "answer": "B. more faster -> faster",
+        "explanation": "Không dùng so sánh kép 'more faster'; chỉ dùng 'faster'.",
+        "out_of_scope": [
+          "electric",
+          "stainless",
+          "steel"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "We decided (A) to take the ferry (B) because it was (C) more cheaper than (D) flying.",
+        "options": [
+          "A. to take the ferry",
+          "B. because it was",
+          "C. more cheaper than",
+          "D. flying"
+        ],
+        "answer": "C. more cheaper than -> cheaper than",
+        "explanation": "Không dùng 'more' trước tính từ đã thêm '-er' ('cheaper').",
+        "out_of_scope": [
+          "decided",
+          "cheaper"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "She explained (A) the new lab rules (B) clearlier than (C) the previous (D) coordinator had.",
+        "options": [
+          "A. the new lab rules",
+          "B. clearlier than",
+          "C. the previous",
+          "D. coordinator had"
+        ],
+        "answer": "B. clearlier than -> more clearly than",
+        "explanation": "Trạng từ đuôi '-ly' ('clearly') phải dùng 'more clearly', không thêm '-ier' thành 'clearlier'.",
+        "out_of_scope": [
+          "clearlier",
+          "coordinator"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "If you need (A) any farther information (B) about the summer camp, (C) please email (D) the office.",
+        "options": [
+          "A. any farther information",
+          "B. about the summer camp",
+          "C. please email",
+          "D. the office"
+        ],
+        "answer": "A. any farther information -> any further information",
+        "explanation": "Khi nói 'thông tin thêm', phải dùng 'further information', không dùng 'farther'.",
+        "out_of_scope": [
+          "farther",
+          "camp"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "My younger brother (A) is much gooder (B) at mental arithmetic (C) than I am (D) at geometry.",
+        "options": [
+          "A. is much gooder",
+          "B. at mental arithmetic",
+          "C. than I am",
+          "D. at geometry"
+        ],
+        "answer": "A. is much gooder -> is much better",
+        "explanation": "Dạng so sánh hơn của 'good' là 'better', không dùng 'gooder'.",
+        "out_of_scope": [
+          "geometry"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 106,
+    "title": "Comparative 2 (much better / any better etc.)",
+    "focus": "Unit này hướng dẫn cách nhấn mạnh mức độ trước dạng so sánh hơn ('much/a lot/far' vs 'a bit/slightly'), dùng 'any/no' trước so sánh hơn, lặp lại so sánh hơn chỉ sự biến đổi liên tục, cấu trúc 'the ... the ...' và phân biệt 'older/elder'. | Nhấn mạnh mức độ chênh lệch lớn trước dạng so sánh hơn bằng '`much`', '`a lot`', '`far`'; nhấn mạnh mức độ nhỏ bằng '`a bit`', '`a little`', '`slightly`'. (Không dùng '`very`' trước so sánh hơn). => much / a lot / far / a bit / a little / slightly + dạng so sánh hơn | Dùng '`any`' (trong câu phủ định/nghi vấn) hoặc '`no`' trước so sánh hơn để diễn đạt 'chẳng hơn chút nào'. => not ... any + so sánh hơn | no + so sánh hơn + than ... | Lặp lại dạng so sánh hơn ('`better and better`', '`more and more + adj/noun`') để diễn tả sự thay đổi liên tục theo thời gian. => Adj-er and Adj-er | more and more + Adj/N | Cấu trúc '`the + so sánh hơn ..., the + so sánh h",
+    "other_questions_in_unit": [
+      "Is your ankle feeling _______ better after resting it all afternoon?",
+      "With practice, speaking in front of a crowd gets _______ and easier.",
+      "The repaired laptop (A) runs very faster (B) now that we (C) installed a solid-state (D) drive.",
+      "Although (A) my brother looks tall, (B) he is actually (C) three years elder (D) than my sister.",
+      "I waited twenty minutes, and the bus was _______ nearer than when I arrived.",
+      "As autumn approaches, the evenings are getting _______ (short) and shorter.",
+      "The more time you spend revising your notes, the _______ (confident) you will feel during the interview.",
+      "After replacing the old battery, my tablet lasts _______ longer than before.",
+      "My cousin (A) is five years (B) elder (C) than my youngest (D) sister.",
+      "With each (A) passing month, (B) the traffic in this district (C) gets worse and (D) worst.",
+      "Sooner (A) we submit (B) the visa application, (C) the sooner we will (D) receive a response."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The more carefully you proofread your essay, the _______ (few) mistakes you will make.",
+        "answer": "fewer",
+        "explanation": "Cấu trúc 'The + so sánh hơn..., the + so sánh hơn...': 'the fewer mistakes'.",
+        "out_of_scope": [
+          "proofread"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "This portable charger is _______ lighter than the one I used last year.",
+        "options": [
+          "A. very",
+          "B. far",
+          "C. too",
+          "D. so"
+        ],
+        "answer": "B. far",
+        "explanation": "Dùng 'far' (hoặc 'much/a lot') để nhấn mạnh trước dạng so sánh hơn 'lighter'; không dùng 'very', 'too' hay 'so'.",
+        "out_of_scope": [
+          "portable"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "_______ we set off, the less traffic we'll encounter on the bridge.",
+        "options": [
+          "A. Earlier",
+          "B. The earliest",
+          "C. The earlier",
+          "D. More early"
+        ],
+        "answer": "C. The earlier",
+        "explanation": "Cấu trúc đối xứng 'The + so sánh hơn..., the + so sánh hơn...'.",
+        "out_of_scope": [
+          "encounter"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "My cousin is four years _______ than I am.",
+        "options": [
+          "A. elder",
+          "B. older",
+          "C. eldest",
+          "D. more old"
+        ],
+        "answer": "B. older",
+        "explanation": "Khi đi với 'than', chỉ dùng 'older', không dùng 'elder'.",
+        "out_of_scope": [
+          "eldest"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Remote-controlled drones are becoming _______ popular among wildlife photographers.",
+        "options": [
+          "A. more and more",
+          "B. much and much",
+          "C. most and most",
+          "D. many and many"
+        ],
+        "answer": "A. more and more",
+        "explanation": "Tính từ dài 'popular' lặp lại theo cấu trúc 'more and more popular'.",
+        "out_of_scope": [
+          "drones"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The harder (A) the puzzle becomes, (B) the interesting (C) it gets for (D) experienced players.",
+        "options": [
+          "A. The harder",
+          "B. the puzzle becomes",
+          "C. the interesting",
+          "D. experienced players"
+        ],
+        "answer": "C. the interesting -> the more interesting",
+        "explanation": "Vế thứ hai trong cấu trúc 'the ... the ...' phải ở dạng so sánh hơn: 'the more interesting'.",
+        "out_of_scope": [
+          "puzzle"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "This route through the valley is _______ (much / scenic) than the coastal highway.",
+        "answer": "much more scenic",
+        "explanation": "Dùng 'much' để nhấn mạnh mức độ chênh lệch lớn trước tính từ dài ở dạng so sánh hơn ('more scenic').",
+        "out_of_scope": [
+          "scenic",
+          "coastal",
+          "highway"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The _______ (loud) the music played, the harder it became to hold a conversation.",
+        "answer": "louder",
+        "explanation": "Cấu trúc so sánh kép 'The + so sánh hơn ..., the + so sánh hơn ...': 'The louder ..., the harder ...'.",
+        "out_of_scope": [
+          "conversation"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "My _______ (old) sister works as a marine biologist in Nha Trang.",
+        "answer": "elder / older",
+        "explanation": "Trước danh từ chỉ thành viên trong gia đình ('sister'), có thể dùng 'elder' hoặc 'older'.",
+        "out_of_scope": [
+          "marine",
+          "biologist"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Could you speak _______ (a bit / slow)? I can't catch all the technical terms.",
+        "answer": "a bit more slowly",
+        "explanation": "Dùng 'a bit' trước dạng so sánh hơn của trạng từ dài 'more slowly' để chỉ mức độ chênh lệch nhỏ.",
+        "out_of_scope": [
+          "technical"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Do you think this second draft is _______ clearer than the first one?",
+        "options": [
+          "A. any",
+          "B. very",
+          "C. so",
+          "D. quite"
+        ],
+        "answer": "A. any",
+        "explanation": "Trong câu hỏi, dùng 'any' trước dạng so sánh hơn ('any clearer') để hỏi xem có rõ hơn chút nào không.",
+        "out_of_scope": [
+          "draft"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Renting a studio downtown has become _______ expensive over the past five years.",
+        "options": [
+          "A. more and more",
+          "B. much and much",
+          "C. most and most",
+          "D. more than more"
+        ],
+        "answer": "A. more and more",
+        "explanation": "Với tính từ dài 'expensive', dùng 'more and more + adj' để diễn tả mức độ tăng dần liên tục.",
+        "out_of_scope": [
+          "downtown",
+          "expensive"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "_______ you water those seedlings, the faster they will sprout.",
+        "options": [
+          "A. More regularly",
+          "B. The more regularly",
+          "C. The most regularly",
+          "D. As regularly"
+        ],
+        "answer": "B. The more regularly",
+        "explanation": "Cấu trúc so sánh kép bắt đầu bằng 'The + so sánh hơn' ('The more regularly ..., the faster ...').",
+        "out_of_scope": [
+          "seedlings",
+          "sprout"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "We decided to leave a little _______ because the weather forecast warned of fog.",
+        "options": [
+          "A. early",
+          "B. earliest",
+          "C. earlier",
+          "D. more early"
+        ],
+        "answer": "C. earlier",
+        "explanation": "Sau 'a little' dùng dạng so sánh hơn 'earlier' (trạng từ ngắn không dùng 'more early').",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Although they are twins, Minh is ten minutes _______ than his brother.",
+        "options": [
+          "A. elder",
+          "B. older",
+          "C. eldest",
+          "D. more old"
+        ],
+        "answer": "B. older",
+        "explanation": "Khi có 'than' theo sau, bắt buộc dùng 'older', không dùng 'elder'.",
+        "out_of_scope": [
+          "eldest"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "This electric kettle (A) boils water (B) very quicker (C) than the old (D) stainless-steel one.",
+        "options": [
+          "A. boils water",
+          "B. very quicker",
+          "C. than the old",
+          "D. stainless-steel one"
+        ],
+        "answer": "B. very quicker -> much quicker",
+        "explanation": "Không dùng 'very' trước dạng so sánh hơn; phải dùng 'much / far / a lot'.",
+        "out_of_scope": [
+          "electric",
+          "stainless",
+          "steel"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The more (A) chapters she read, (B) the excited (C) she became about (D) the mystery.",
+        "options": [
+          "A. The more",
+          "B. the excited",
+          "C. she became about",
+          "D. the mystery"
+        ],
+        "answer": "B. the excited -> the more excited",
+        "explanation": "Trong cấu trúc 'the ... the ...', vế sau cần dạng so sánh hơn 'the more excited'.",
+        "out_of_scope": [
+          "mystery"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "After taking (A) the painkiller, (B) he didn't feel (C) no better (D) at all.",
+        "options": [
+          "A. the painkiller",
+          "B. he didn't feel",
+          "C. no better",
+          "D. at all"
+        ],
+        "answer": "C. no better -> any better",
+        "explanation": "Trong câu đã có phủ định 'didn't', phải dùng 'any better' thay vì 'no better' để tránh phủ định kép.",
+        "out_of_scope": [
+          "painkiller"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The new (A) accounting software (B) is slightly (C) more easy to use (D) than the previous version.",
+        "options": [
+          "A. accounting software",
+          "B. is slightly",
+          "C. more easy to use",
+          "D. than the previous version"
+        ],
+        "answer": "C. more easy to use -> easier to use",
+        "explanation": "Tính từ 2 âm tiết tận cùng bằng '-y' ('easy') chuyển thành 'easier' ở dạng so sánh hơn, không dùng 'more easy'.",
+        "out_of_scope": [
+          "version"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 107,
+    "title": "Comparative 3 (as ... as / than)",
+    "focus": "Unit này hướng dẫn cấu trúc so sánh bằng 'as ... as' và không bằng 'not as/so ... as' (tương đương 'less ... than'), cấu trúc gấp bội, cụm 'the same as' và cách chọn đại từ sau 'than' hoặc 'as'. | Dùng '`not as ... as`' (hoặc '`not so ... as`', tương đương '`less ... than`') để diễn đạt sự không bằng nhau. => not as/so + Adj/Adv + as | less + Adj/Adv + than | Trong câu khẳng định và câu hỏi, dùng '`as ... as`' (không dùng '`so ... as`'). Cấu trúc gấp bội cũng dùng '`twice as ... as`', '`three times as ... as`'. => as + Adj/Adv + as | twice / three times + as + Adj/Adv + as | Cụm so sánh giống nhau là '`the same as`' (không dùng '`the same like`'). => the same + (danh từ) + as ... | Sau '`than`' hoặc '`as`', dùng đại từ tân ngữ ('`than me`', '`as him`') trong văn nói tự nhiên, hoặc dùng 'chủ ngữ + trợ động từ' ('`than I am`', '`as he can`'), tránh dùng đại từ chủ ngữ đứng trơ trọi một mìn",
+    "other_questions_in_unit": [
+      "This wooden loft is twice _______ spacious as my previous apartment.",
+      "You arrived at the studio fifteen minutes earlier _______.",
+      "The second-hand bike (A) costs half (B) as many as (C) a brand-new one (D) from the dealer.",
+      "She ran (A) so fast as (B) she could to catch (C) the last bus (D) to the suburbs.",
+      "Their new office is three times as big _______ their previous studio.",
+      "Our train tickets cost the _______ price as yours, even though we booked later.",
+      "I don't drink as _______ (much/many) coffee as I used to when I worked night shifts.",
+      "Please call the reception desk as _______ as your flight lands.",
+      "He doesn't have as _______ (much/many) free weekends as his colleagues.",
+      "My brother can swim twice _______ I can.",
+      "He is two years younger _______.",
+      "She earns (A) half as much (B) money than (C) her colleague in (D) the sales division."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Please send the signed form back _______ soon as possible.",
+        "answer": "as",
+        "explanation": "Cụm cố định trong câu khẳng định/mệnh lệnh là 'as soon as possible'.",
+        "out_of_scope": [
+          "possible"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Her bicycle is the same model _______ the one displayed in the shop window.",
+        "answer": "as",
+        "explanation": "Cấu trúc đúng là 'the same ... as', không dùng 'like'.",
+        "out_of_scope": [
+          "model"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The sequel wasn't _______ gripping as the original thriller.",
+        "options": [
+          "A. more",
+          "B. as",
+          "C. than",
+          "D. like"
+        ],
+        "answer": "B. as",
+        "explanation": "Câu phủ định dùng 'not as/so ... as': 'wasn't as gripping as'.",
+        "out_of_scope": [
+          "sequel"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "We spent _______ money on groceries this month as we did last month.",
+        "options": [
+          "A. as much",
+          "B. so much",
+          "C. as many",
+          "D. more"
+        ],
+        "answer": "A. as much",
+        "explanation": "Câu khẳng định với danh từ không đếm được 'money', dùng 'as much ... as'.",
+        "out_of_scope": [
+          "groceries"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The new printer operates _______ than the older laser model.",
+        "options": [
+          "A. less noisy",
+          "B. not as noisy",
+          "C. less noisily",
+          "D. as noisily"
+        ],
+        "answer": "C. less noisily",
+        "explanation": "Bổ nghĩa cho động từ 'operates' và có 'than' phía sau, dùng trạng từ 'less noisily'.",
+        "out_of_scope": [
+          "model"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "My winter coat (A) is the exact (B) same colour like (C) the scarf you (D) knitted.",
+        "options": [
+          "A. the exact",
+          "B. same colour like",
+          "C. the scarf you",
+          "D. knitted"
+        ],
+        "answer": "B. same colour like -> same colour as",
+        "explanation": "Sau 'the same' phải dùng 'as', không dùng 'like'.",
+        "out_of_scope": [
+          "exact"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "This ceramic mug isn't _______ large as the travel tumbler you bought yesterday.",
+        "answer": "as / so",
+        "explanation": "Trong câu phủ định so sánh không bằng, dùng 'not as ... as' hoặc 'not so ... as'.",
+        "out_of_scope": [
+          "ceramic",
+          "tumbler"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The documentary was _______ (interesting) than the book it was based on.",
+        "answer": "less interesting",
+        "explanation": "Dùng 'less + tính từ + than' để diễn đạt 'ít ... hơn' (tương đương 'not as interesting as').",
+        "out_of_scope": [
+          "based"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The afternoon lecture wasn't _______ engaging as the morning workshop.",
+        "options": [
+          "A. more",
+          "B. so",
+          "C. than",
+          "D. like"
+        ],
+        "answer": "B. so",
+        "explanation": "Trong câu phủ định, có thể dùng 'not so ... as' hoặc 'not as ... as'.",
+        "out_of_scope": [
+          "engaging",
+          "workshop"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Even though we're twins, my sister doesn't have the same hobbies _______.",
+        "options": [
+          "A. like me",
+          "B. as me",
+          "C. than me",
+          "D. to me"
+        ],
+        "answer": "B. as me",
+        "explanation": "Cụm 'the same ... as' đi với giới từ/liên từ 'as', không dùng 'like' hay 'than'.",
+        "out_of_scope": [
+          "hobbies"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "She speaks French _______ than anyone else in our department.",
+        "options": [
+          "A. as fluently",
+          "B. less hesitant",
+          "C. less hesitantly",
+          "D. not so fluently"
+        ],
+        "answer": "C. less hesitantly",
+        "explanation": "Bổ nghĩa cho động từ 'speaks' cần trạng từ 'hesitantly' và đứng trước 'than' dùng 'less hesitantly'.",
+        "out_of_scope": [
+          "hesitant",
+          "hesitantly"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "We didn't invite _______ guests to the housewarming party as we had planned.",
+        "options": [
+          "A. as much",
+          "B. as many",
+          "C. so much",
+          "D. the same"
+        ],
+        "answer": "B. as many",
+        "explanation": "'guests' là danh từ đếm được số nhiều nên dùng 'as many'.",
+        "out_of_scope": [
+          "guests",
+          "housewarming"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Her backpack (A) is the exact (B) same brand (C) than the one (D) I lost last month.",
+        "options": [
+          "A. is the exact",
+          "B. same brand",
+          "C. than the one",
+          "D. I lost last month"
+        ],
+        "answer": "C. than the one -> as the one",
+        "explanation": "Sau 'the same' phải dùng 'as', không dùng 'than'.",
+        "out_of_scope": [
+          "backpack",
+          "exact"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "This electric scooter (A) costs twice (B) as many as (C) a standard folding (D) bicycle.",
+        "options": [
+          "A. costs twice",
+          "B. as many as",
+          "C. a standard folding",
+          "D. bicycle"
+        ],
+        "answer": "B. as many as -> as much as",
+        "explanation": "Khi nói về giá tiền (không đếm được), phải dùng 'as much as', không dùng 'as many as'.",
+        "out_of_scope": [
+          "electric",
+          "scooter",
+          "standard"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The coastal train (A) is so comfortable (B) as the express coach, (C) though it takes (D) slightly longer.",
+        "options": [
+          "A. is so comfortable",
+          "B. as the express coach",
+          "C. though it takes",
+          "D. slightly longer"
+        ],
+        "answer": "A. is so comfortable -> is as comfortable",
+        "explanation": "Trong câu khẳng định so sánh bằng, dùng 'as ... as', không dùng 'so ... as'.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Nobody in the choir (A) can reach (B) notes as high (C) like Maria (D) does.",
+        "options": [
+          "A. can reach",
+          "B. notes as high",
+          "C. like Maria",
+          "D. does"
+        ],
+        "answer": "C. like Maria -> as Maria",
+        "explanation": "Cấu trúc so sánh bằng phải là 'as high as', không dùng 'like'.",
+        "out_of_scope": [
+          "choir"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "You should pack (A) as fewer (B) heavy items (C) as possible for (D) the trek.",
+        "options": [
+          "A. as fewer",
+          "B. heavy items",
+          "C. as possible for",
+          "D. the trek"
+        ],
+        "answer": "A. as fewer -> as few",
+        "explanation": "Trong cấu trúc 'as ... as possible', dùng tính từ nguyên mẫu 'few', không dùng dạng so sánh hơn 'fewer'.",
+        "out_of_scope": [
+          "possible",
+          "trek"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "My handwriting (A) isn't as neat (B) as my sister, (C) so I prefer (D) typing my notes.",
+        "options": [
+          "A. isn't as neat",
+          "B. as my sister",
+          "C. so I prefer",
+          "D. typing my notes"
+        ],
+        "answer": "B. as my sister -> as my sister's",
+        "explanation": "So sánh chữ viết của tôi với chữ viết của chị tôi ('my sister's'), không so sánh chữ viết với người.",
+        "out_of_scope": [
+          "handwriting",
+          "neat"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 108,
+    "title": "Superlative (the longest / the most enjoyable etc.)",
+    "focus": "Unit này trình bày cách thành lập so sánh nhất ('-est' cho từ ngắn, 'most ...' cho từ dài, dạng bất quy tắc), việc dùng 'the' hoặc tính từ sở hữu, phân biệt 'oldest/eldest', giới từ 'in/of' sau so sánh nhất và cách kết hợp với thì hiện tại hoàn thành + 'ever'. | So sánh nhất dùng '`-est`' cho từ ngắn/từ 2 âm tiết đuôi '`-y`' ('`longest`', '`easiest`') và '`most ...`' cho từ dài ('`most enjoyable`'). Các dạng bất quy tắc là '`good`' -> '`best`', '`bad`' -> '`worst`', '`far`' -> '`furthest/farthest`'. => Từ ngắn + -est | most + từ dài | best / worst / furthest | Thường đặt '`the`' hoặc tính từ sở hữu ('`my`', '`your`', '`our`'...) trước dạng so sánh nhất. => the / my / your / their + dạng so sánh nhất + (N) | '`oldest`' là dạng so sánh nhất chuẩn cho cả người và vật; '`eldest`' chỉ dùng cho thành viên trong gia đình (và vẫn có thể thay bằng '`oldest`'). => the oldest (người & vật) | the el",
+    "other_questions_in_unit": [
+      "Yesterday was the coldest day _______ the winter so far.",
+      "That was the _______ thunderstorm we've experienced in a decade.",
+      "It's the most practical advice anyone _______ me about managing time.",
+      "She chose (A) the quietest corner (B) of the café (C) in order to read (D) in peace.",
+      "August is usually the driest month _______ the year in this region.",
+      "That was the _______ (bad) traffic jam I have ever been stuck in.",
+      "This is the most fascinating museum I _______ (ever / visit).",
+      "Who is the _______ (tall) player in the national volleyball team?",
+      "He is my _______ (old) cousin on my mother's side.",
+      "Which is the _______ route from the airport to the city centre?",
+      "Saturday was the busiest day _______ the festival.",
+      "She is (A) the most smartest (B) student in our (C) advanced physics (D) seminar.",
+      "That was (A) the happiest (B) evening in (C) my entire (D) life.",
+      "It's the most (A) practical solution (B) that anyone (C) ever suggested (D) so far."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "That bakery makes the _______ (good) almond croissants in the neighbourhood.",
+        "answer": "best",
+        "explanation": "Dạng so sánh nhất bất quy tắc của 'good' là 'best'.",
+        "out_of_scope": [
+          "almond"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "What is the _______ (far) you have ever cycled in a single day?",
+        "answer": "furthest",
+        "explanation": "Dạng so sánh nhất của 'far' là 'furthest' (hoặc 'farthest').",
+        "out_of_scope": [
+          "cycled",
+          "furthest"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The redwood is among the tallest trees _______ the world.",
+        "options": [
+          "A. of",
+          "B. in",
+          "C. at",
+          "D. on"
+        ],
+        "answer": "B. in",
+        "explanation": "Sau so sánh nhất với nơi chốn ('the world'), ta dùng giới từ 'in'.",
+        "out_of_scope": [
+          "redwood"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Their _______ son is studying architecture in Edinburgh.",
+        "options": [
+          "A. eldest",
+          "B. elder than",
+          "C. most old",
+          "D. more old"
+        ],
+        "answer": "A. eldest",
+        "explanation": "'eldest' dùng cho thành viên lớn tuổi nhất trong gia đình (hoặc dùng 'oldest').",
+        "out_of_scope": [
+          "eldest"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "This library (A) holds the eldest (B) collection of (C) maritime maps (D) in the country.",
+        "options": [
+          "A. the eldest",
+          "B. collection of",
+          "C. maritime maps",
+          "D. in the country"
+        ],
+        "answer": "A. the eldest -> the oldest",
+        "explanation": "'eldest' chỉ dùng cho thành viên trong gia đình; với đồ vật ('collection'), phải dùng 'oldest'.",
+        "out_of_scope": [
+          "eldest",
+          "maritime"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "He is (A) the most fastest (B) typist in our (C) administrative office (D) by far.",
+        "options": [
+          "A. the most fastest",
+          "B. typist in our",
+          "C. administrative office",
+          "D. by far"
+        ],
+        "answer": "A. the most fastest -> the fastest",
+        "explanation": "Không dùng so sánh nhất kép 'most fastest'; chỉ dùng 'the fastest'.",
+        "out_of_scope": [
+          "typist",
+          "administrative"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "That street stall serves the _______ (spicy) papaya salad in the entire market.",
+        "answer": "spiciest",
+        "explanation": "Tính từ 2 âm tiết tận cùng bằng '-y' ('spicy') tạo so sánh nhất bằng cách đổi '-y' thành '-iest'.",
+        "out_of_scope": [
+          "papaya"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Of all the candidates, Linh gave the _______ (convincing) presentation.",
+        "answer": "most convincing",
+        "explanation": "'convincing' là tính từ dài nên dùng 'most convincing'.",
+        "out_of_scope": [
+          "presentation"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Lake Baikal is the deepest freshwater lake _______ the world.",
+        "options": [
+          "A. of",
+          "B. in",
+          "C. at",
+          "D. from"
+        ],
+        "answer": "B. in",
+        "explanation": "Sau so sánh nhất với nơi chốn ('the world'), dùng giới từ 'in'.",
+        "out_of_scope": [
+          "freshwater"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "That was _______ film we've watched together this year.",
+        "options": [
+          "A. the most funny",
+          "B. the funniest",
+          "C. funnier",
+          "D. most funniest"
+        ],
+        "answer": "B. the funniest",
+        "explanation": "'funny' là tính từ 2 âm tiết đuôi '-y' nên dạng so sánh nhất là 'the funniest'.",
+        "out_of_scope": [
+          "funny",
+          "funniest",
+          "funnier"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Their _______ daughter has just graduated from medical school.",
+        "options": [
+          "A. elder",
+          "B. eldest",
+          "C. most old",
+          "D. older"
+        ],
+        "answer": "B. eldest",
+        "explanation": "Sau tính từ sở hữu 'Their', dùng 'eldest' (hoặc 'oldest') để chỉ người con lớn nhất trong nhà; 'elder/older' là so sánh hơn.",
+        "out_of_scope": [
+          "eldest"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "It's the most generous donation our charity _______ received.",
+        "options": [
+          "A. ever",
+          "B. has ever",
+          "C. had ever",
+          "D. was ever"
+        ],
+        "answer": "B. has ever",
+        "explanation": "Cấu trúc 'It's the + so sánh nhất ... + S + has/have ever + V3'.",
+        "out_of_scope": [
+          "donation",
+          "charity"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "This cathedral (A) is one of (B) the eldest stone buildings (C) in the whole (D) province.",
+        "options": [
+          "A. is one of",
+          "B. the eldest stone buildings",
+          "C. in the whole",
+          "D. province"
+        ],
+        "answer": "B. the eldest stone buildings -> the oldest stone buildings",
+        "explanation": "Không dùng 'eldest' cho đồ vật/tòa nhà; chỉ dùng 'oldest'.",
+        "out_of_scope": [
+          "eldest",
+          "province"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "He bought (A) the expensivest (B) camera lens (C) available at (D) the electronics fair.",
+        "options": [
+          "A. the expensivest",
+          "B. camera lens",
+          "C. available at",
+          "D. the electronics fair"
+        ],
+        "answer": "A. the expensivest -> the most expensive",
+        "explanation": "'expensive' là tính từ dài nên phải dùng 'the most expensive', không thêm '-est'.",
+        "out_of_scope": [
+          "expensivest",
+          "electronics"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Mount Fansipan (A) is the highest (B) peak of (C) Vietnam by (D) elevation.",
+        "options": [
+          "A. is the highest",
+          "B. peak of",
+          "C. Vietnam by",
+          "D. elevation"
+        ],
+        "answer": "B. peak of -> peak in",
+        "explanation": "Sau so sánh nhất với địa danh ('Vietnam'), dùng giới từ 'in', không dùng 'of'.",
+        "out_of_scope": [
+          "elevation"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "What is (A) the more (B) reliable method (C) for backing up (D) large video files?",
+        "options": [
+          "A. the more",
+          "B. reliable method",
+          "C. for backing up",
+          "D. large video files"
+        ],
+        "answer": "A. the more -> the most",
+        "explanation": "Hỏi về phương pháp đáng tin cậy nhất trong tất cả phải dùng so sánh nhất 'the most reliable'.",
+        "out_of_scope": [
+          "method"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 109,
+    "title": "Word order 1: verb + object; place and time",
+    "focus": "Unit 109 hướng dẫn trật tự từ cơ bản trong câu tiếng Anh: động từ đi liền với tân ngữ, tiếp theo là trạng ngữ chỉ nơi chốn và cuối cùng là trạng ngữ chỉ thời gian (hoặc đưa thời gian lên đầu câu để nhấn mạnh). | Động từ và tân ngữ luôn đi liền nhau, không chen trạng từ hoặc cụm từ bổ nghĩa khác vào giữa động từ và tân ngữ. => Subject + Verb + Object (+ Adverb) | Động từ và cụm chỉ nơi chốn thường đi liền nhau; nếu câu có tân ngữ thì trật tự là `động từ + tân ngữ + nơi chốn`. => Verb + (Object) + Place | Trạng ngữ chỉ thời gian thường đứng sau trạng ngữ chỉ nơi chốn ở cuối câu. => Verb + (Object) + Place + Time | Có thể đưa cụm trạng ngữ chỉ thời gian lên đầu câu để nhấn mạnh mốc thời gian. => Time + (,) + Subject + Verb + (Object) + (Place)",
+    "other_questions_in_unit": [
+      "Sắp xếp lại cụm từ trong ngoặc: She ___ (very much / likes / classical music).",
+      "Sắp xếp lại cụm từ trong ngoặc: Please put ___ (on the shelf / the dictionary).",
+      "Sắp xếp lại cụm từ trong ngoặc: We arrived ___ (yesterday evening / at the hotel).",
+      "Chọn câu có trật tự từ đúng nhất:",
+      "Chọn câu có trật tự từ đúng nhất:",
+      "Chọn câu có trật tự từ đúng nhất:",
+      "Chọn câu đúng ngữ pháp:",
+      "Sắp xếp lại cụm từ trong ngoặc: My father ___ (the newspaper / every morning / reads).",
+      "Sắp xếp lại cụm từ trong ngoặc: They met ___ (at a bookshop / last autumn).",
+      "Sắp xếp lại cụm từ trong ngoặc: We ___ (very much / enjoyed / the jazz concert).",
+      "Sắp xếp lại cụm từ trong ngoặc: I'm going ___ (on Monday / to Ha Long Bay).",
+      "Sắp xếp lại cụm từ trong ngoặc: Did you ___ (at the library / your umbrella / forget)?",
+      "Chọn câu có trật tự từ đúng nhất:",
+      "Chọn câu có trật tự từ đúng nhất:",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu có trật tự từ đúng nhất:",
+      "The students (A) walked (B) yesterday afternoon (C) to the botanical garden (D) together.",
+      "I (A) like (B) very much (C) the quiet atmosphere (D) of this café.",
+      "They (A) arrived (B) at 7:30 a.m. (C) at the train station (D) with their luggage.",
+      "Have you (A) seen (B) anywhere (C) my reading glasses (D) this morning?"
+    ],
+    "items": [
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Anna (A) likes (B) very much (C) spicy noodles (D) from Thailand.",
+        "options": [
+          "A. likes",
+          "B. very much",
+          "C. spicy noodles",
+          "D. from Thailand"
+        ],
+        "answer": "B. very much -> likes spicy noodles from Thailand very much",
+        "explanation": "Không đặt 'very much' giữa động từ 'likes' và tân ngữ 'spicy noodles from Thailand'.",
+        "out_of_scope": [
+          "noodles"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The courier (A) delivered (B) at noon (C) the heavy parcel (D) to my office.",
+        "options": [
+          "A. delivered",
+          "B. at noon",
+          "C. the heavy parcel",
+          "D. to my office"
+        ],
+        "answer": "B. at noon -> delivered the heavy parcel to my office at noon",
+        "explanation": "Trật tự đúng phải là động từ + tân ngữ ('the heavy parcel') + nơi chốn ('to my office') + thời gian ('at noon').",
+        "out_of_scope": [
+          "courier",
+          "noon"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Our neighbors (A) go (B) every summer (C) to a quiet village (D) by the sea.",
+        "options": [
+          "A. go",
+          "B. every summer",
+          "C. to a quiet village",
+          "D. by the sea"
+        ],
+        "answer": "B. every summer -> go to a quiet village by the sea every summer",
+        "explanation": "Trạng ngữ chỉ nơi chốn ('to a quiet village by the sea') đứng trước trạng ngữ chỉ thời gian ('every summer').",
+        "out_of_scope": [
+          "neighbors"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Sắp xếp lại cụm từ trong ngoặc: Please leave ___ (by the front door / your muddy boots).",
+        "answer": "your muddy boots by the front door",
+        "explanation": "Tân ngữ 'your muddy boots' đứng ngay sau động từ 'leave', tiếp theo là nơi chốn 'by the front door'.",
+        "out_of_scope": [
+          "muddy"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Sắp xếp lại cụm từ trong ngoặc: She ___ (to the airport / her cousin / drove) at dawn.",
+        "answer": "drove her cousin to the airport",
+        "explanation": "Động từ 'drove' đi liền với tân ngữ 'her cousin', rồi mới đến nơi chốn 'to the airport'.",
+        "out_of_scope": [
+          "dawn"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn câu có trật tự từ tự nhiên nhất:",
+        "options": [
+          "A. Next Saturday, I'm attending a pottery workshop.",
+          "B. I'm attending next Saturday a pottery workshop.",
+          "C. I'm next Saturday attending a pottery workshop.",
+          "D. A pottery workshop I'm attending next Saturday."
+        ],
+        "answer": "A. Next Saturday, I'm attending a pottery workshop.",
+        "explanation": "Có thể đưa trạng ngữ thời gian ('Next Saturday') lên đầu câu để nhấn mạnh; không chen vào giữa động từ và tân ngữ.",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "My aunt (A) visits (B) every weekend (C) her grandchildren (D) in Hue.",
+        "options": [
+          "A. visits",
+          "B. every weekend",
+          "C. her grandchildren",
+          "D. in Hue"
+        ],
+        "answer": "B. every weekend -> her grandchildren in Hue every weekend",
+        "explanation": "Không chen trạng ngữ thời gian 'every weekend' vào giữa động từ 'visits' và tân ngữ 'her grandchildren'.",
+        "out_of_scope": [
+          "grandchildren"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Please (A) hang (B) in the hallway (C) your wet raincoat (D) to dry.",
+        "options": [
+          "A. hang",
+          "B. in the hallway",
+          "C. your wet raincoat",
+          "D. to dry"
+        ],
+        "answer": "B. in the hallway -> your wet raincoat in the hallway",
+        "explanation": "Tân ngữ 'your wet raincoat' phải đứng ngay sau động từ 'hang', trước nơi chốn 'in the hallway'.",
+        "out_of_scope": [
+          "raincoat"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "She (A) plays (B) quite well (C) the acoustic guitar (D) at family gatherings.",
+        "options": [
+          "A. plays",
+          "B. quite well",
+          "C. the acoustic guitar",
+          "D. at family gatherings"
+        ],
+        "answer": "B. quite well -> the acoustic guitar quite well",
+        "explanation": "Không đặt 'quite well' giữa động từ 'plays' và tân ngữ 'the acoustic guitar'.",
+        "out_of_scope": [
+          "acoustic",
+          "gatherings"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 110,
+    "title": "Word order 2: adverbs with the verb",
+    "focus": "Unit 110 trình bày vị trí giữa câu của các trạng từ (always, also, probably, already, hardly ever...) và từ 'all', 'both' khi đi với động từ thường, động từ 'to be', cụm động từ nhiều từ, câu phủ định và câu rút gọn. | Các trạng từ đứng giữa câu (`always`, `also`, `probably`, `already`, `hardly ever`...) đứng trước động từ thường một từ (kể cả trước '`have to`'), nhưng đứng sau `am/is/are/was/were`. => S + Adverb + V (1 từ) | S + be + Adverb | Nếu cụm động từ gồm từ hai từ trở lên, trạng từ đứng ngay sau trợ động từ thứ nhất. => S + Aux1 + Adverb + (Aux2) + Main Verb | Trạng từ '`probably`' đứng trước dạng phủ định (`won't`, `didn't`, `isn't`...), không đặt sau trợ động từ phủ định. => S + probably + negative auxiliary + V | Từ '`all`' và '`both`' cũng tuân theo quy tắc vị trí giữa câu tương tự các trạng từ trên: trước động từ thường, sau '`to be`', và sau trợ động từ thứ nhất. => S + al",
+    "other_questions_in_unit": [
+      "Sắp xếp lại cụm từ trong ngoặc: My grandmother ___ (hardly ever / watches) television at night.",
+      "Sắp xếp lại cụm từ trong ngoặc: We ___ (probably / won't / attend) the ceremony tomorrow.",
+      "Sắp xếp lại cụm từ trong ngoặc: Both of my cousins ___ (are / both) studying architecture.",
+      "Chọn câu có vị trí trạng từ đúng:",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu đúng ngữ pháp:",
+      "My brother (A) won't (B) probably join (C) us for (D) dinner tonight.",
+      "I (A) can (B) remember never (C) the password (D) for that old account.",
+      "Sắp xếp lại cụm từ trong ngoặc: The manager ___ (probably / isn't) in his office right now.",
+      "Sắp xếp lại cụm từ trong ngoặc: Our team ___ (already / has / submitted) the quarterly report.",
+      "Sắp xếp lại cụm từ trong ngoặc: We ___ (all / were / invited) to the gallery opening.",
+      "Sắp xếp lại cụm từ trong ngoặc: Nurses ___ (often / have to) work night shifts at the hospital.",
+      "Sắp xếp lại cụm từ trong ngoặc: I ___ (also / can / play) the flute a little.",
+      "Sắp xếp lại cụm từ trong ngoặc: Both of my parents ___ (retired / have / recently).",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu trả lời rút gọn đúng ngữ pháp: 'Do you check your email before breakfast?' — 'Yes, _______.'",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu có vị trí trạng từ đúng:",
+      "My cousin (A) always is (B) cheerful even on (C) rainy Monday (D) mornings.",
+      "We (A) have (B) finished already (C) packing our suitcases (D) for the flight.",
+      "My grandparents (A) have (B) lived always (C) in that wooden house (D) by the river.",
+      "She (A) has to (B) always check (C) the laboratory temperature (D) before leaving.",
+      "Are you (A) going to (B) join the hiking club? (C) — Yes, I (D) am definitely."
+    ],
+    "items": [
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. Are you going to apologize? — No, I will never.",
+          "B. Are you going to apologize? — No, I never will.",
+          "C. Are you going to apologize? — No, never I will.",
+          "D. Are you going to apologize? — No, I won't never."
+        ],
+        "answer": "B. Are you going to apologize? — No, I never will.",
+        "explanation": "Trong câu rút gọn lặp lại trợ động từ, trạng từ ('never') đứng trước trợ động từ ('will').",
+        "out_of_scope": [
+          "apologize"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The hikers (A) were (B) exhausted, and (C) they (D) also were hungry.",
+        "options": [
+          "A. were",
+          "B. exhausted",
+          "C. they",
+          "D. also were"
+        ],
+        "answer": "D. also were -> were also",
+        "explanation": "Trạng từ 'also' phải đứng sau động từ 'to be' ('were also'), không đứng trước 'were'.",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Sắp xếp lại cụm từ trong ngoặc: My brother ___ (seldom / eats) fast food on weekdays.",
+        "answer": "seldom eats",
+        "explanation": "Trạng từ tần suất 'seldom' đứng trước động từ thường một từ ('eats').",
+        "out_of_scope": [
+          "weekdays"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Chọn câu có vị trí trạng từ đúng:",
+        "options": [
+          "A. My colleagues are always punctual for morning briefings.",
+          "B. My colleagues always are punctual for morning briefings.",
+          "C. Always my colleagues are punctual for morning briefings.",
+          "D. My colleagues are punctual always for morning briefings."
+        ],
+        "answer": "A. My colleagues are always punctual for morning briefings.",
+        "explanation": "Trạng từ 'always' đứng sau động từ 'to be' ('are').",
+        "out_of_scope": [
+          "punctual",
+          "briefings"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. The guests have been all given a welcome brochure.",
+          "B. The guests have all been given a welcome brochure.",
+          "C. The guests all have been given a welcome brochure.",
+          "D. All the guests have been given a welcome brochure."
+        ],
+        "answer": "B. The guests have all been given a welcome brochure.",
+        "explanation": "Khi nằm ở giữa câu với nhiều trợ động từ ('have been given'), 'all' đứng ngay sau trợ động từ đầu tiên ('have all been given'). (Lưu ý D có 'All the guests' nhưng câu hỏi kiểm tra vị trí 'all' với cụm động từ).",
+        "out_of_scope": [
+          "guests",
+          "welcome",
+          "brochure"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "They (A) won't (B) probably agree (C) to postpone the (D) outdoor concert.",
+        "options": [
+          "A. won't",
+          "B. probably agree",
+          "C. to postpone the",
+          "D. outdoor concert"
+        ],
+        "answer": "B. probably agree -> probably won't agree",
+        "explanation": "Trong câu phủ định, 'probably' phải đứng trước 'won't' ('probably won't agree').",
+        "out_of_scope": [
+          "outdoor"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "I (A) can (B) understand hardly (C) a word when he (D) mumbles like that.",
+        "options": [
+          "A. can",
+          "B. understand hardly",
+          "C. a word when he",
+          "D. mumbles like that"
+        ],
+        "answer": "B. understand hardly -> hardly understand",
+        "explanation": "Trạng từ 'hardly' đứng giữa động từ khuyết thiếu 'can' và động từ chính 'understand'.",
+        "out_of_scope": [
+          "understand"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 111,
+    "title": "still, any more, yet, already",
+    "focus": "Unit 111 phân biệt cách dùng và vị trí của 'still' (vẫn còn), 'not ... any more / any longer / no longer' (không còn nữa), 'already' (đã... rồi) và 'yet' (chưa / đến nay). | '`still`' diễn tả một tình huống hoặc hành động vẫn đang tiếp diễn hoặc mang nghĩa 'tuy vậy vẫn', thường đứng ở giữa câu cùng động từ. => S + (be/Aux) + still + ... | '`not ... any more`' hoặc '`not ... any longer`' đứng cuối câu để chỉ tình huống đã chấm dứt; có thể dùng '`no longer`' đứng giữa câu (không dùng '`no more`' theo cách này). => S + negative V + ... + any more/any longer | S + (be) + no longer + ... | '`already`' diễn tả việc đã xảy ra sớm hơn dự kiến, thường đứng giữa câu (sau trợ động từ/`to be`) hoặc cuối câu. => S + have/has + already + V3 | ... + already | '`yet`' ('cho đến nay / chưa') dùng chủ yếu ở cuối câu phủ định và câu hỏi (thường đi với thì hiện tại hoàn thành) khi người nói mong chờ điều gì",
+    "other_questions_in_unit": [
+      "Điền từ thích hợp (still / yet / any more): Are you ___ waiting for the plumber to arrive?",
+      "Điền từ thích hợp (no longer / any more / yet): She hasn't replied to my text message ___.",
+      "Chọn đáp án đúng: 'Is the library open today?' — 'No, it closed an hour ago. It isn't open ___.'",
+      "My uncle (A) doesn't (B) smoke (C) no more (D) because of his health.",
+      "It's 10 p.m., (A) and (B) the children (C) haven't still (D) gone to bed.",
+      "That old cinema (A) is (B) any longer (C) open to (D) the public.",
+      "Điền từ thích hợp (still / yet / already): Don't bother buying milk; I've _______ bought two cartons.",
+      "Điền từ thích hợp (any more / yet / already): Have the exam results been posted on the noticeboard _______?",
+      "Điền từ thích hợp (still / any longer / already): We used to play badminton every Friday, but we don't have time _______.",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án đúng: 'Are you ready to order?' — 'Not _______. Could we have another five minutes?'",
+      "Chọn câu thể hiện sự ngạc nhiên vì việc gì đó vẫn chưa xong:",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án đúng: 'Would you like a cup of herbal tea?' — 'No, thanks. I've _______ had two cups.'",
+      "We (A) called the airline (B) twice, but (C) they didn't confirm (D) our seats already.",
+      "Even though (A) it is May, (B) the mountain pass (C) is yet covered (D) in snow.",
+      "He (A) has moved (B) to another city, (C) so he doesn't live (D) here still."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (still / yet / already): Hurry up! The guests have ___ arrived, and we aren't ready.",
+        "answer": "already",
+        "explanation": "'already' dùng trong câu khẳng định để chỉ việc đã xảy ra sớm hơn dự kiến ('đã đến rồi').",
+        "out_of_scope": [
+          "guests"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. He doesn't live in this neighborhood no more.",
+          "B. He no more lives in this neighborhood.",
+          "C. He no longer lives in this neighborhood.",
+          "D. He lives in this neighborhood any longer."
+        ],
+        "answer": "C. He no longer lives in this neighborhood.",
+        "explanation": "'no longer' đứng giữa câu với động từ khẳng định; không dùng 'no more' ở vị trí này hoặc 'doesn't ... no more'.",
+        "out_of_scope": [
+          "neighborhood"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Chọn câu thể hiện sự sốt ruột/ngạc nhiên rõ nhất:",
+        "options": [
+          "A. The repairman hasn't fixed the air conditioner yet.",
+          "B. The repairman still hasn't fixed the air conditioner.",
+          "C. The repairman hasn't still fixed the air conditioner.",
+          "D. The repairman already hasn't fixed the air conditioner."
+        ],
+        "answer": "B. The repairman still hasn't fixed the air conditioner.",
+        "explanation": "'still' đứng trước trợ động từ phủ định ('still hasn't') nhấn mạnh sự sốt ruột hoặc ngạc nhiên.",
+        "out_of_scope": [
+          "repairman"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Chọn câu hỏi tự nhiên và đúng ngữ pháp nhất:",
+        "options": [
+          "A. Have you finished reading that novel still?",
+          "B. Have you finished reading that novel yet?",
+          "C. Have you yet finished reading that novel?",
+          "D. Did you finish reading that novel any more?"
+        ],
+        "answer": "B. Have you finished reading that novel yet?",
+        "explanation": "'yet' đặt ở cuối câu hỏi hiện tại hoàn thành để hỏi việc gì đã hoàn thành chưa.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (still / yet / already): Does your grandfather _______ grow orchids on the balcony?",
+        "answer": "still",
+        "explanation": "'still' đứng ở giữa câu để hỏi xem một tình huống/thói quen có còn tiếp diễn hay không.",
+        "out_of_scope": [
+          "orchids"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (still / yet / any more): The museum is undergoing renovations, so it isn't open to visitors _______.",
+        "answer": "yet / any more",
+        "explanation": "Nếu đang chờ mở lại dùng 'yet' (chưa), hoặc nếu trước đây mở mà nay không mở nữa dùng 'any more' (không còn nữa).",
+        "out_of_scope": [
+          "undergoing",
+          "renovations",
+          "visitors"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (no longer / any longer / still): After moving to Da Lat, they _______ commute by subway.",
+        "answer": "no longer",
+        "explanation": "'no longer' đứng trước động từ thường ('commute') trong câu khẳng định để mang nghĩa phủ định 'không còn ... nữa'.",
+        "out_of_scope": [
+          "commute"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (still / yet / already): It's nearly midnight, and the bakery _______ hasn't turned off its neon sign.",
+        "answer": "still",
+        "explanation": "'still' đứng trước 'hasn't' để nhấn mạnh sự ngạc nhiên/kéo dài (đến giờ vẫn chưa).",
+        "out_of_scope": [
+          "midnight",
+          "neon"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'I told him twice, _______ he insisted on taking the unpaved road.'",
+        "options": [
+          "A. yet",
+          "B. still",
+          "C. already",
+          "D. any more"
+        ],
+        "answer": "A. yet",
+        "explanation": "'yet' dùng như liên từ mang nghĩa 'tuy nhiên / thế mà' (nối hai vế tương phản).",
+        "out_of_scope": [
+          "unpaved"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The courier (A) hasn't (B) delivered still (C) the spare parts (D) we ordered.",
+        "options": [
+          "A. hasn't",
+          "B. delivered still",
+          "C. the spare parts",
+          "D. we ordered"
+        ],
+        "answer": "B. delivered still -> still hasn't delivered",
+        "explanation": "Trong câu phủ định, 'still' phải đứng trước trợ động từ phủ định ('still hasn't delivered').",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "After the renovation, (A) that bookstore (B) doesn't sell (C) vintage vinyl records (D) no longer.",
+        "options": [
+          "A. that bookstore",
+          "B. doesn't sell",
+          "C. vintage vinyl records",
+          "D. no longer"
+        ],
+        "answer": "D. no longer -> any longer",
+        "explanation": "Câu đã có phủ định 'doesn't', nên cuối câu phải dùng 'any longer' (hoặc 'any more'), không dùng 'no longer'.",
+        "out_of_scope": [
+          "renovation",
+          "bookstore",
+          "vintage",
+          "vinyl"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Have you (A) already (B) heard from (C) the scholarship committee (D) or are you waiting?",
+        "options": [
+          "A. already",
+          "B. heard from",
+          "C. the scholarship committee",
+          "D. or are you waiting?"
+        ],
+        "answer": "A. already -> heard from ... yet",
+        "explanation": "Trong câu hỏi trung tính hỏi xem việc gì đã xảy ra chưa (đối lập với 'still waiting'), dùng 'yet' ở cuối câu ('Have you heard from ... yet?').",
+        "out_of_scope": [
+          "committee"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "My aunt (A) is (B) any more (C) working at the (D) municipal library.",
+        "options": [
+          "A. is",
+          "B. any more",
+          "C. working at the",
+          "D. municipal library"
+        ],
+        "answer": "B. any more -> no longer",
+        "explanation": "Trong câu khẳng định (không có 'not'), phải dùng 'no longer' sau 'is' ('is no longer working').",
+        "out_of_scope": [
+          "municipal"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 112,
+    "title": "even",
+    "focus": "Unit 112 giải thích cách dùng 'even' (thậm chí, ngay cả) để nhấn mạnh điều bất thường hoặc gây ngạc nhiên, cách dùng 'even' với dạng so sánh hơn, và các liên từ 'even though / even when / even if'. | '`even`' dùng để nhấn mạnh điều gì đó bất thường hoặc gây ngạc nhiên, đứng ngay trước đối tượng được nhấn mạnh. => even + Noun/Pronoun | '`even`' có thể đứng giữa câu cùng động từ hoặc đi với phủ định ('`not even`', '`can't even`', '`didn't even`'). => S + (Aux) + even + V | S + negative Aux + even + V | Dùng '`even`' trước dạng so sánh hơn để tăng mức độ nhấn mạnh ('thậm chí còn ... hơn'). => even + comparative adjective/adverb | Kết hợp '`even though / even when / even if`' trước mệnh đề chủ ngữ + động từ (không dùng '`even`' đứng một mình trước mệnh đề); phân biệt '`even if`' (dù cho có... vẫn làm) với '`if`' (điều kiện). => even though / even when / even if + S + V",
+    "other_questions_in_unit": [
+      "Điền từ thích hợp (even / even though / even if): ___ she doesn't like coffee, she went to the café with her friends.",
+      "Điền từ thích hợp (even / if / even if): I will go for a run tomorrow ___ it is cold.",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án đúng: 'Nobody knew the answer, ___ the professor.'",
+      "(A) Even she (B) was tired, Mai (C) helped her brother (D) with his homework.",
+      "He (A) couldn't (B) spell (C) even his own (D) middle name correctly.",
+      "Hoàn thành câu với 'even' và dạng so sánh hơn của 'heavy': The second box was _______ than the first one. (heavy)",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án đúng: 'The hall was completely silent; _______ a whisper could be heard.'",
+      "(A) Even he had (B) a map on his phone, (C) he still got lost (D) in the old quarter."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Hoàn thành câu với 'even' và dạng so sánh hơn của 'cheap': This second-hand bike is ___ than the one we saw online. (cheap)",
+        "answer": "even cheaper",
+        "explanation": "'even' đứng trước tính từ so sánh hơn ('cheaper') để nhấn mạnh mức độ.",
+        "out_of_scope": [
+          "cheap",
+          "cheaper"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Chọn câu có nghĩa phù hợp: 'I'm going to buy that jacket ___ it's expensive.'",
+        "options": [
+          "A. even",
+          "B. even if",
+          "C. even when",
+          "D. not even"
+        ],
+        "answer": "B. even if",
+        "explanation": "'even if' diễn tả quyết định vẫn giữ nguyên dù điều kiện có xảy ra ('ngay cả nếu nó đắt').",
+        "out_of_scope": [
+          "expensive"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The new software (A) runs (B) even more faster (C) than the (D) previous version.",
+        "options": [
+          "A. runs",
+          "B. even more faster",
+          "C. than the",
+          "D. previous version"
+        ],
+        "answer": "B. even more faster -> even faster",
+        "explanation": "'fast' là tính từ/trạng từ ngắn nên so sánh hơn là 'faster', không thêm 'more'.",
+        "out_of_scope": [
+          "version"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (even / even though / even if): Everybody laughed at the joke, _______ the strict principal.",
+        "answer": "even",
+        "explanation": "Đứng trước danh từ ('the strict principal') để nhấn mạnh điều bất ngờ, dùng 'even'.",
+        "out_of_scope": [
+          "principal"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (even / even though / even if): _______ it pours tomorrow, we will still hold the charity run.",
+        "answer": "Even if",
+        "explanation": "Diễn tả điều kiện giả định cho tương lai ('cho dù trời có mưa to đi nữa'), dùng 'Even if'.",
+        "out_of_scope": [
+          "charity"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Hoàn thành câu với 'even' và dạng so sánh hơn của 'quiet': This electric bus is _______ than the hybrid model. (quiet)",
+        "answer": "even quieter",
+        "explanation": "Dùng 'even' trước dạng so sánh hơn 'quieter' để nhấn mạnh mức độ ('thậm chí còn yên tĩnh hơn').",
+        "out_of_scope": [
+          "electric",
+          "hybrid",
+          "model"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (even / even though / even when): _______ he is exhausted after a long shift, he always reads to his daughter.",
+        "answer": "Even when",
+        "explanation": "'Even when' mang nghĩa 'ngay cả khi' (chỉ tình huống lặp đi lặp lại hoặc có thật).",
+        "out_of_scope": [
+          "shift"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (even / not even / even though): She couldn't _______ remember where she had parked her scooter.",
+        "answer": "even",
+        "explanation": "'even' đứng giữa trợ động từ phủ định 'couldn't' và động từ chính 'remember'.",
+        "out_of_scope": [
+          "scooter"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền từ thích hợp (even / even though / even if): _______ the instructions were quite brief, everyone assembled the bookcase without trouble.",
+        "answer": "Even though",
+        "explanation": "'Even though' + mệnh đề chỉ sự thật tương phản ('Mặc dù hướng dẫn khá ngắn gọn...').",
+        "out_of_scope": [
+          "instructions",
+          "assembled",
+          "bookcase"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'He is so stubborn that he _______ admits when he makes an obvious mistake.'",
+        "options": [
+          "A. never even",
+          "B. even never",
+          "C. not even",
+          "D. even not"
+        ],
+        "answer": "A. never even",
+        "explanation": "Trạng từ 'never' đứng trước 'even' trước động từ thường ('never even admits').",
+        "out_of_scope": [
+          "obvious"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'We'll have to finish this prototype tonight, _______ we have to stay up past midnight.'",
+        "options": [
+          "A. even",
+          "B. even if",
+          "C. even though",
+          "D. not even"
+        ],
+        "answer": "B. even if",
+        "explanation": "'even if' mang nghĩa 'ngay cả nếu / cho dù' cho một tình huống giả định.",
+        "out_of_scope": [
+          "finish",
+          "prototype",
+          "midnight"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. She wears sunglasses even indoors.",
+          "B. She wears even sunglasses indoors.",
+          "C. Even she wears sunglasses indoors.",
+          "D. She even wears sunglasses indoors."
+        ],
+        "answer": "A. She wears sunglasses even indoors.",
+        "explanation": "Khi muốn nhấn mạnh địa điểm bất thường ('indoors' - ngay cả khi ở trong nhà), đặt 'even' ngay trước 'indoors'.",
+        "out_of_scope": [
+          "indoors"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "This waterproof tent (A) is (B) even more lighter (C) than the canvas one (D) we borrowed.",
+        "options": [
+          "A. is",
+          "B. even more lighter",
+          "C. than the canvas one",
+          "D. we borrowed"
+        ],
+        "answer": "B. even more lighter -> even lighter",
+        "explanation": "Không dùng 'more' trước tính từ so sánh hơn có đuôi '-er' ('even lighter').",
+        "out_of_scope": [
+          "waterproof",
+          "canvas"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I don't think (A) anyone in the class, (B) even not (C) the top scorer, solved (D) the bonus problem.",
+        "options": [
+          "A. anyone in the class",
+          "B. even not",
+          "C. the top scorer, solved",
+          "D. the bonus problem"
+        ],
+        "answer": "B. even not -> not even",
+        "explanation": "Trật tự đúng là 'not even + danh từ' ('not even the top scorer').",
+        "out_of_scope": [
+          "solved",
+          "bonus"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "He (A) promised to (B) attend the graduation ceremony (C) even though (D) his flight is delayed tomorrow.",
+        "options": [
+          "A. promised to",
+          "B. attend the graduation ceremony",
+          "C. even though",
+          "D. his flight is delayed tomorrow"
+        ],
+        "answer": "C. even though -> even if",
+        "explanation": "Chuyến bay ngày mai bị hoãn là giả định chưa chắc xảy ra, nên phải dùng 'even if' thay vì 'even though'.",
+        "out_of_scope": [
+          "graduation"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The soup (A) was so bland (B) that I (C) didn't finish (D) even half of my bowl.",
+        "options": [
+          "A. was so bland",
+          "B. that I",
+          "C. didn't finish",
+          "D. even half of my bowl"
+        ],
+        "answer": "C. didn't finish -> didn't even finish",
+        "explanation": "Đặt 'even' trước động từ 'finish' ('didn't even finish half of my bowl') hoặc dùng 'not even' đúng vị trí.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "She (A) can't swim, (B) and she (C) refuses even (D) to step into shallow water.",
+        "options": [
+          "A. can't swim",
+          "B. and she",
+          "C. refuses even",
+          "D. to step into shallow water"
+        ],
+        "answer": "C. refuses even -> even refuses",
+        "explanation": "'even' đứng trước động từ thường ('even refuses') để nhấn mạnh mức độ.",
+        "out_of_scope": [
+          "refuses",
+          "step"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "That solar lamp (A) shines (B) even bright (C) than the halogen bulb (D) on the porch.",
+        "options": [
+          "A. shines",
+          "B. even bright",
+          "C. than the halogen bulb",
+          "D. on the porch"
+        ],
+        "answer": "B. even bright -> even brighter",
+        "explanation": "Khi có 'than' và 'even' nhấn mạnh, tính từ/trạng từ phải ở dạng so sánh hơn ('even brighter').",
+        "out_of_scope": [
+          "solar",
+          "shines",
+          "halogen"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 113,
+    "title": "although, though, even though, in spite of, despite",
+    "focus": "Unit 113 hướng dẫn các cấu trúc chỉ sự tương phản: 'although / though / even though' đi với mệnh đề và 'in spite of / despite' đi với danh từ, đại từ hoặc V-ing. | '`although`' theo sau bởi một mệnh đề (chủ ngữ + động từ), diễn đạt sự tương phản (đối lập về nghĩa với '`because`'). => Although + S + V, S + V | '`in spite of`' và '`despite`' (lưu ý '`despite`' không có '`of`') theo sau bởi danh từ, đại từ (`this/that/what`) hoặc `V-ing`; nếu muốn nối với mệnh đề thì dùng '`in spite of / despite the fact (that) + S + V`'. => In spite of / Despite + Noun/Pronoun/V-ing | ... + the fact (that) + S + V | '`though`' đồng nghĩa với '`although`', nhưng trong văn nói thường đặt ở cuối câu với nghĩa 'tuy nhiên / nhưng mà'. => S + V, though. | '`even though`' mang sắc thái nhấn mạnh hơn '`although`', và luôn cần '`though`' khi đi trước mệnh đề. => Even though + S + V, S + V",
+    "other_questions_in_unit": [
+      "Điền 'in spite of' hoặc 'although': ___ she had never baked before, the chocolate cake turned out delicious.",
+      "Hoàn thành câu với 'though': I didn't get the promotion. I learned a lot from the experience, ___.",
+      "Chọn đáp án đúng để hoàn thành câu: 'She bought the dress ___ the fact that it was slightly too big.'",
+      "(A) Despite of (B) the high ticket prices, (C) the concert hall (D) was completely full.",
+      "In spite of (A) she (B) lived far away, (C) she never (D) arrived late for work.",
+      "Điền 'in spite of' hoặc 'although': _______ the ferry was delayed by fog, nobody complained.",
+      "Điền 'despite' hoặc 'though': The hotel room was rather small. The ocean view was breathtaking, _______.",
+      "Điền 'although' hoặc 'in spite of': _______ he felt nervous before the speech, his voice sounded steady and calm.",
+      "Chọn đáp án đúng: 'The café was packed with customers, _______ it had only opened two days earlier.'",
+      "Chọn câu tự nhiên và đúng ngữ pháp nhất:",
+      "Chọn đáp án đúng: '_______ wearing a thick wool coat, he still shivered in the winter breeze.'",
+      "In spite of (A) the warnings, (B) many swimmers (C) entered the rough sea (D) although the red flags."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Điền 'although' hoặc 'despite': ___ the cold wind, they decided to eat lunch outside.",
+        "answer": "Despite",
+        "explanation": "'the cold wind' là cụm danh từ nên dùng giới từ 'Despite' (hoặc 'In spite of').",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. Despite of the delay, everyone remained calm.",
+          "B. In spite of the delay, everyone remained calm.",
+          "C. Although the delay, everyone remained calm.",
+          "D. Despite the delay was long, everyone remained calm."
+        ],
+        "answer": "B. In spite of the delay, everyone remained calm.",
+        "explanation": "'in spite of' đi với danh từ 'the delay'. 'despite' không bao giờ đi với 'of', và 'although' phải đi với mệnh đề.",
+        "out_of_scope": [
+          "remained"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '___ having a busy schedule, David always calls his parents on Sundays.'",
+        "options": [
+          "A. Although",
+          "B. Even though",
+          "C. In spite of",
+          "D. Because of"
+        ],
+        "answer": "C. In spite of",
+        "explanation": "Theo sau chỗ trống là V-ing ('having a busy schedule') và mang nghĩa tương phản, nên dùng 'In spite of' (hoặc 'Despite').",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Chọn từ phù hợp nhất: '___ he apologized sincerely, she still felt upset.'",
+        "options": [
+          "A. Despite",
+          "B. In spite of",
+          "C. Even though",
+          "D. Because"
+        ],
+        "answer": "C. Even though",
+        "explanation": "Trước mệnh đề 'he apologized sincerely' chỉ sự tương phản mạnh, dùng 'Even though'.",
+        "out_of_scope": [
+          "apologized"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "(A) Although (B) his injured knee, (C) he managed (D) to finish the hike.",
+        "options": [
+          "A. Although",
+          "B. his injured knee",
+          "C. he managed",
+          "D. to finish the hike"
+        ],
+        "answer": "A. Although -> Despite / In spite of",
+        "explanation": "'his injured knee' là cụm danh từ, không phải mệnh đề, nên phải dùng 'Despite' hoặc 'In spite of' thay cho 'Although'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền 'although' hoặc 'despite': _______ having no formal training, he repairs antique clocks with remarkable skill.",
+        "answer": "Despite",
+        "explanation": "Theo sau là cụm V-ing ('having no formal training'), nên dùng 'Despite' (hoặc 'In spite of').",
+        "out_of_scope": [
+          "remarkable",
+          "skill"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền 'in spite of' hoặc 'even though': We enjoyed the picnic _______ the sudden gusty wind.",
+        "answer": "in spite of",
+        "explanation": "Theo sau là cụm danh từ ('the sudden gusty wind'), nên dùng 'in spite of'.",
+        "out_of_scope": [
+          "gusty"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền 'although' hoặc 'despite': She accepted the job offer _______ the fact that the commute took nearly an hour.",
+        "answer": "despite",
+        "explanation": "Cụm cố định 'despite the fact that + mệnh đề'.",
+        "out_of_scope": [
+          "commute"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Điền 'despite' hoặc 'though': _______ all our careful planning, the projector stopped working mid-presentation.",
+        "answer": "Despite",
+        "explanation": "Theo sau là cụm danh từ ('all our careful planning'), nên dùng 'Despite'.",
+        "out_of_scope": [
+          "presentation"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. Despite she was exhausted, Lan stayed up to finish the painting.",
+          "B. Although her exhaustion, Lan stayed up to finish the painting.",
+          "C. In spite of being exhausted, Lan stayed up to finish the painting.",
+          "D. Despite of being exhausted, Lan stayed up to finish the painting."
+        ],
+        "answer": "C. In spite of being exhausted, Lan stayed up to finish the painting.",
+        "explanation": "'In spite of + V-ing' là cấu trúc đúng; 'Despite' không đi với 'of' và không đi trực tiếp với mệnh đề.",
+        "out_of_scope": [
+          "finish",
+          "exhaustion"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '_______ the steep climb, the elderly hikers reached the summit before noon.'",
+        "options": [
+          "A. Although",
+          "B. Even though",
+          "C. Despite",
+          "D. Though"
+        ],
+        "answer": "C. Despite",
+        "explanation": "'the steep climb' là cụm danh từ nên dùng giới từ 'Despite'.",
+        "out_of_scope": [
+          "steep",
+          "hikers",
+          "noon"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'I recognized my former classmate immediately _______ the fact that we hadn't met for ten years.'",
+        "options": [
+          "A. although",
+          "B. in spite of",
+          "C. though",
+          "D. even though"
+        ],
+        "answer": "B. in spite of",
+        "explanation": "Cụm 'in spite of the fact that + mệnh đề'.",
+        "out_of_scope": [
+          "recognized"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "(A) In spite (B) the heavy snowfall, (C) the regional trains (D) ran on schedule.",
+        "options": [
+          "A. In spite",
+          "B. the heavy snowfall",
+          "C. the regional trains",
+          "D. ran on schedule"
+        ],
+        "answer": "A. In spite -> In spite of",
+        "explanation": "'In spite' bắt buộc phải có giới từ 'of' đi kèm ('In spite of').",
+        "out_of_scope": [
+          "snowfall",
+          "schedule"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "(A) Despite of (B) having a minor sprain, (C) she completed (D) the charity walk.",
+        "options": [
+          "A. Despite of",
+          "B. having a minor sprain",
+          "C. she completed",
+          "D. the charity walk"
+        ],
+        "answer": "A. Despite of -> Despite",
+        "explanation": "'Despite' không bao giờ đi với 'of'.",
+        "out_of_scope": [
+          "completed",
+          "charity"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "(A) Although (B) the noisy construction site (C) next door, the baby (D) slept peacefully.",
+        "options": [
+          "A. Although",
+          "B. the noisy construction site",
+          "C. next door, the baby",
+          "D. slept peacefully"
+        ],
+        "answer": "A. Although -> Despite / In spite of",
+        "explanation": "'the noisy construction site next door' là cụm danh từ (không có động từ chia thì), nên phải dùng 'Despite' hoặc 'In spite of'.",
+        "out_of_scope": [
+          "construction"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Even though (A) the recipe looked complicated, (B) but (C) the dish was surprisingly (D) easy to prepare.",
+        "options": [
+          "A. the recipe looked complicated",
+          "B. but",
+          "C. the dish was surprisingly",
+          "D. easy to prepare"
+        ],
+        "answer": "B. but -> (bỏ 'but')",
+        "explanation": "Khi đã dùng 'Although / Even though' ở đầu câu, không dùng thêm 'but' ở mệnh đề chính.",
+        "out_of_scope": [
+          "surprisingly",
+          "prepare"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Despite (A) he apologized (B) twice, his colleague (C) refused to (D) accept the explanation.",
+        "options": [
+          "A. he apologized",
+          "B. twice, his colleague",
+          "C. refused to",
+          "D. accept the explanation"
+        ],
+        "answer": "A. he apologized -> the fact that he apologized",
+        "explanation": "Sau 'Despite' không đặt trực tiếp mệnh đề 'he apologized'; phải dùng 'Although he apologized' hoặc 'Despite the fact that he apologized'.",
+        "out_of_scope": [
+          "apologized",
+          "refused"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The new tablet (A) is quite affordable. (B) Its screen (C) isn't very bright, (D) although.",
+        "options": [
+          "A. is quite affordable",
+          "B. Its screen",
+          "C. isn't very bright",
+          "D. although"
+        ],
+        "answer": "D. although -> though",
+        "explanation": "Không đặt 'although' ở cuối câu; chỉ dùng 'though' ở cuối câu.",
+        "out_of_scope": [
+          "affordable"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 114,
+    "title": "in case",
+    "focus": "Unit 114 giải thích cách dùng 'in case' (phòng khi, đề phòng) để diễn tả hành động chuẩn bị trước, quy tắc chia thì sau 'in case', phân biệt 'in case' với 'if', và cấu trúc 'in case of + danh từ'. | '`in case`' diễn tả hành động chuẩn bị/phòng ngừa ngay bây giờ vì có khả năng một việc sẽ xảy ra sau đó ('`just in case`' dùng khi khả năng thấp hơn). => Main clause + (just) in case + S + V (present) | Không dùng '`will`' sau '`in case`' khi nói về tương lai; hãy dùng thì hiện tại đơn. => in case + S + V (present simple), KHÔNG dùng will | Phân biệt '`in case`' (làm trước để phòng hờ dù chuyện đó có xảy ra hay không) với '`if`' (chỉ làm khi điều kiện đó thực sự xảy ra). => do A in case B happens (làm A trước) ≠ do A if B happens (B xảy ra mới làm A) | Dùng '`in case + thì quá khứ`' để giải thích lý do ai đó đã làm gì trong quá khứ. => Past simple + in case + S + V (past simple) | '`in case o",
+    "other_questions_in_unit": [
+      "Chia động từ trong ngoặc: Take an umbrella with you in case it ___ (rain) later.",
+      "Điền 'in case' hoặc 'in case of': ___ emergency, press the red button by the door.",
+      "Chia động từ trong ngoặc: He saved his document every five minutes in case his computer ___ (crash).",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án phân biệt đúng 'in case' và 'if': 'I'll draw a map for you ___ you can't find our new office.'",
+      "Chọn đáp án đúng: 'Call this number ___ you arrive and the front door is locked.'",
+      "Chọn câu đúng:",
+      "Please (A) charge your power bank (B) in case (C) your phone battery (D) will run out.",
+      "(A) In case of (B) the museum is closed, (C) we can visit (D) the botanical garden nearby.",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án phân biệt đúng 'in case' và 'if': 'We bought travel insurance _______ our luggage got lost.'",
+      "Chọn câu đúng ngữ pháp:",
+      "Bring (A) a printed copy (B) of your ticket (C) in case the scanner (D) won't work.",
+      "(A) In case of (B) you need to reach me, (C) my mobile phone (D) will be on all evening.",
+      "Press (A) the emergency brake (B) immediately (C) in case (D) the alarm sounds.",
+      "We (A) booked a hotel (B) near the station (C) in case of (D) our flight would be cancelled."
+    ],
+    "items": [
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "She (A) kept the receipt (B) in her wallet (C) in case she (D) needs to exchange the shoes.",
+        "options": [
+          "A. kept the receipt",
+          "B. in her wallet",
+          "C. in case she",
+          "D. needs"
+        ],
+        "answer": "D. needs -> needed",
+        "explanation": "Mệnh đề chính ở thì quá khứ ('kept'), nên sau 'in case' dùng quá khứ đơn ('needed').",
+        "out_of_scope": [
+          "wallet"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: Pack an extra pair of socks in case your feet _______ (get) wet during the hike.",
+        "answer": "get",
+        "explanation": "Sau 'in case' nói về khả năng ở tương lai, dùng thì hiện tại đơn ('get'), không dùng 'will'.",
+        "out_of_scope": [
+          "extra"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền 'in case' hoặc 'in case of': Keep a fire extinguisher in the kitchen _______ a grease fire.",
+        "answer": "in case of",
+        "explanation": "Trước danh từ ('a grease fire'), dùng 'in case of' (phòng trường hợp có...).",
+        "out_of_scope": [
+          "extinguisher",
+          "grease"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: She wrote down the address on a sticky note in case she _______ (forget) it.",
+        "answer": "forgot",
+        "explanation": "Mệnh đề chính ở quá khứ ('wrote down'), nên động từ sau 'in case' chia ở quá khứ đơn ('forgot').",
+        "out_of_scope": [
+          "sticky"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền 'if' hoặc 'in case': We'll buy some extra chairs _______ more relatives turn up than we expected.",
+        "answer": "in case",
+        "explanation": "Mua ghế trước để phòng khi có thêm họ hàng đến -> dùng 'in case'.",
+        "out_of_scope": [
+          "extra"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền 'if' hoặc 'in case': Let me know _______ you decide to join us for dinner tonight.",
+        "answer": "if",
+        "explanation": "Chỉ báo khi sự việc xảy ra ('nếu bạn quyết định... thì hãy báo tôi'), không phải làm trước để đề phòng -> dùng 'if'.",
+        "out_of_scope": [
+          "decide"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: I've brought a portable fan just in case the meeting room _______ (be) warm.",
+        "answer": "is",
+        "explanation": "Sau 'just in case' nói về hiện tại/tương lai, dùng thì hiện tại đơn ('is').",
+        "out_of_scope": [
+          "portable",
+          "fan"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Điền 'in case' hoặc 'in case of': _______ heavy rain, the outdoor concert will be moved to the town hall.",
+        "answer": "In case of",
+        "explanation": "Trước cụm danh từ ('heavy rain'), dùng 'In case of'.",
+        "out_of_scope": [
+          "outdoor"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Please dial extension 204 _______ any technical issues during the presentation.'",
+        "options": [
+          "A. in case",
+          "B. in case of",
+          "C. just in case",
+          "D. if"
+        ],
+        "answer": "B. in case of",
+        "explanation": "'any technical issues' là cụm danh từ nên dùng 'in case of'.",
+        "out_of_scope": [
+          "extension",
+          "technical",
+          "presentation"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '_______ you see David at the conference, please give him my regards.'",
+        "options": [
+          "A. In case of",
+          "B. In case",
+          "C. If",
+          "D. Just in case"
+        ],
+        "answer": "C. If",
+        "explanation": "Chỉ hành động sẽ làm nếu tình huống xảy ra ('Nếu bạn gặp David thì hãy gửi lời hỏi thăm'), không phải chuẩn bị trước -> dùng 'If'.",
+        "out_of_scope": [
+          "conference"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'I'll pack a small sewing kit _______ a button comes off.'",
+        "options": [
+          "A. just in case",
+          "B. in case of",
+          "C. if only",
+          "D. unless"
+        ],
+        "answer": "A. just in case",
+        "explanation": "'just in case' + mệnh đề diễn tả sự chuẩn bị phòng hờ cho khả năng thấp.",
+        "out_of_scope": [
+          "kit"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "She (A) carried a flashlight (B) in her handbag (C) in case the streetlights (D) go out that night.",
+        "options": [
+          "A. carried a flashlight",
+          "B. in her handbag",
+          "C. in case the streetlights",
+          "D. go out that night"
+        ],
+        "answer": "D. go out that night -> went out that night",
+        "explanation": "Mệnh đề chính ở quá khứ ('carried ... that night'), nên động từ sau 'in case' phải lùi về quá khứ đơn ('went out').",
+        "out_of_scope": [
+          "streetlights"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The clinic (A) keeps extra vaccines (B) in the fridge (C) in case (D) an outbreak.",
+        "options": [
+          "A. keeps extra vaccines",
+          "B. in the fridge",
+          "C. in case",
+          "D. an outbreak"
+        ],
+        "answer": "C. in case -> in case of",
+        "explanation": "Trước danh từ ('an outbreak'), phải dùng 'in case of'.",
+        "out_of_scope": [
+          "clinic",
+          "extra",
+          "vaccines"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "I'll (A) jot down (B) your email address (C) in case I will have (D) any follow-up questions.",
+        "options": [
+          "A. jot down",
+          "B. your email address",
+          "C. in case I will have",
+          "D. any follow-up questions"
+        ],
+        "answer": "C. in case I will have -> in case I have",
+        "explanation": "Sau 'in case' dùng thì hiện tại đơn ('I have'), không dùng 'will have'.",
+        "out_of_scope": [
+          "jot"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 115,
+    "title": "unless, as long as, provided",
+    "focus": "Unit 115 hướng dẫn cách sử dụng các liên từ điều kiện 'unless' (trừ khi), 'as long as / so long as' và 'provided / providing (that)' (miễn là, với điều kiện là), cùng quy tắc chia thì hiện tại khi nói về tương lai. | '`unless`' mang nghĩa 'trừ khi / nếu không' (tương đương '`except if`'), thường có thể viết lại bằng '`if ... not`'. => Unless + S + V (affirmative) = If + S + V (negative) | '`as long as`' / '`so long as`' và '`provided (that)`' / '`providing (that)`' đều mang nghĩa 'miễn là, với điều kiện là' ('`on condition that`'). => as long as / so long as / provided (that) / providing (that) + S + V | Khi nói về tương lai, không dùng '`will`' sau '`unless`', '`as long as`', '`so long as`', '`provided`', '`providing`' mà phải dùng thì hiện tại. => unless / as long as / provided + S + V (present), KHÔNG dùng will",
+    "other_questions_in_unit": [
+      "Điền 'unless' hoặc 'as long as': ___ we water the plants regularly, they will wither in this heat.",
+      "Chọn câu có nghĩa tương đương với: 'If you don't book in advance, you won't get a window seat.'",
+      "Chọn câu đúng ngữ pháp:",
+      "She (A) never drinks (B) herbal tea (C) unless she doesn't have (D) a sore throat.",
+      "Điền 'unless' hoặc 'as long as': You won't improve your pronunciation _______ you practice speaking aloud.",
+      "Điền 'unless' hoặc 'provided': You can borrow my camera _______ you promise to handle it carefully.",
+      "Hoàn thành câu với 'as long as': I don't care which restaurant we choose _______ they have vegetarian options.",
+      "Điền 'unless' hoặc 'so long as': _______ the traffic is unusually heavy, I should be at your house by 7 p.m.",
+      "Chọn câu có nghĩa tương đương với: 'If you don't wear a helmet, you aren't allowed to ride on the track.'",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án đúng: 'You may take photographs in the gallery _______ you turn off the flash.'",
+      "I'm happy (A) to lend you (B) my bicycle (C) unless you return (D) it before 6 p.m.",
+      "They (A) won't get (B) a refund (C) providing they cancel (D) at least 48 hours in advance."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: We'll cancel the boat tour unless the wind ___ (drop) by noon.",
+        "answer": "drops",
+        "explanation": "Sau 'unless' khi nói về tương lai phải dùng thì hiện tại đơn ('drops'), không dùng 'will drop'.",
+        "out_of_scope": [
+          "noon"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Hoàn thành câu với 'provided': You may enter the laboratory ___ you wear protective goggles.",
+        "answer": "provided",
+        "explanation": "'provided (that)' mang nghĩa 'với điều kiện là / miễn là'.",
+        "out_of_scope": [
+          "protective"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The landlord allows pets in the apartment ___ they don't disturb the neighbors.'",
+        "options": [
+          "A. unless",
+          "B. so long as",
+          "C. in case of",
+          "D. despite"
+        ],
+        "answer": "B. so long as",
+        "explanation": "'so long as' mang nghĩa 'miễn là' (tương đương 'as long as').",
+        "out_of_scope": [
+          "neighbors"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '___ it stops snowing soon, the mountain pass will remain closed.'",
+        "options": [
+          "A. Provided",
+          "B. As long as",
+          "C. Unless",
+          "D. Providing that"
+        ],
+        "answer": "C. Unless",
+        "explanation": "'Trừ khi tuyết ngừng rơi sớm, nếu không đèo núi sẽ vẫn đóng' -> dùng 'Unless'.",
+        "out_of_scope": [
+          "remain"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Unless (A) the technician (B) will arrive (C) within ten minutes, we'll have to (D) reschedule the demo.",
+        "options": [
+          "A. the technician",
+          "B. will arrive",
+          "C. within ten minutes",
+          "D. reschedule the demo"
+        ],
+        "answer": "B. will arrive -> arrives",
+        "explanation": "Không dùng 'will' sau 'Unless'; phải dùng thì hiện tại đơn ('arrives').",
+        "out_of_scope": [
+          "technician",
+          "reschedule",
+          "demo"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "You can (A) use the studio (B) until 9 p.m. (C) providing that you (D) will clean up afterward.",
+        "options": [
+          "A. use the studio",
+          "B. until 9 p.m.",
+          "C. providing that you",
+          "D. will clean up"
+        ],
+        "answer": "D. will clean up -> clean up",
+        "explanation": "Sau 'providing that' phải dùng thì hiện tại đơn ('clean up'), không dùng 'will'.",
+        "out_of_scope": [
+          "afterward"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: We can borrow my uncle's kayak tomorrow provided the river _______ (stay) calm.",
+        "answer": "stays",
+        "explanation": "Sau 'provided' nói về tương lai, dùng thì hiện tại đơn ('stays').",
+        "out_of_scope": [
+          "kayak"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: Unless the parcel _______ (arrive) by 5 p.m., we'll have to contact the courier.",
+        "answer": "arrives",
+        "explanation": "Sau 'Unless' nói về tương lai, dùng thì hiện tại đơn ('arrives').",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: Providing that everyone _______ (agree) to the schedule, we can start on Monday.",
+        "answer": "agrees",
+        "explanation": "Sau 'Providing that' dùng thì hiện tại đơn ('agrees') khi nói về tương lai; chủ ngữ 'everyone' chia số ít.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The warranty covers repairs _______ you keep the original receipt.'",
+        "options": [
+          "A. unless",
+          "B. as long as",
+          "C. in case of",
+          "D. despite"
+        ],
+        "answer": "B. as long as",
+        "explanation": "'as long as' diễn tả điều kiện 'miễn là bạn giữ hóa đơn gốc'.",
+        "out_of_scope": [
+          "warranty"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Nobody can enter the archives _______ they have a special pass.'",
+        "options": [
+          "A. provided",
+          "B. as long as",
+          "C. unless",
+          "D. so long as"
+        ],
+        "answer": "C. unless",
+        "explanation": "'unless' mang nghĩa 'trừ khi họ có thẻ đặc biệt'.",
+        "out_of_scope": [
+          "archives"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. I'll never forgive him unless he apologizes.",
+          "B. I'll never forgive him unless he won't apologize.",
+          "C. I'll never forgive him unless he doesn't apologize.",
+          "D. I'll never forgive him provided he apologizes."
+        ],
+        "answer": "A. I'll never forgive him unless he apologizes.",
+        "explanation": "Sau 'unless' không dùng dạng phủ định 'doesn't' hay thì tương lai 'won't' trong ngữ cảnh này.",
+        "out_of_scope": [
+          "forgive",
+          "apologizes",
+          "apologize"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Unless (A) the orchestra (B) won't rehearse (C) more often, the concert (D) will be postponed.",
+        "options": [
+          "A. the orchestra",
+          "B. won't rehearse",
+          "C. more often, the concert",
+          "D. will be postponed"
+        ],
+        "answer": "B. won't rehearse -> rehearses",
+        "explanation": "'Unless' bản thân đã mang nghĩa phủ định và đi với thì hiện tại đơn khi nói về tương lai ('rehearses').",
+        "out_of_scope": [
+          "rehearse"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "You can (A) host the book club (B) in our living room (C) as long as you (D) will tidy up afterward.",
+        "options": [
+          "A. host the book club",
+          "B. in our living room",
+          "C. as long as you",
+          "D. will tidy up afterward"
+        ],
+        "answer": "D. will tidy up afterward -> tidy up afterward",
+        "explanation": "Sau 'as long as' dùng thì hiện tại đơn ('tidy up'), không dùng 'will'.",
+        "out_of_scope": [
+          "afterward"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "He (A) refuses to (B) sign the contract (C) unless the terms (D) aren't revised.",
+        "options": [
+          "A. refuses to",
+          "B. sign the contract",
+          "C. unless the terms",
+          "D. aren't revised"
+        ],
+        "answer": "D. aren't revised -> are revised",
+        "explanation": "'unless' mang nghĩa 'trừ khi / nếu không', nên mệnh đề sau 'unless' dùng thể khẳng định ('are revised').",
+        "out_of_scope": [
+          "refuses"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Provided (A) that the weather (B) will remain sunny, (C) we'll set up (D) the stalls outdoors.",
+        "options": [
+          "A. that the weather",
+          "B. will remain sunny",
+          "C. we'll set up",
+          "D. the stalls outdoors"
+        ],
+        "answer": "B. will remain sunny -> remains sunny",
+        "explanation": "Sau 'Provided that' dùng thì hiện tại đơn ('remains'), không dùng 'will remain'.",
+        "out_of_scope": [
+          "remain",
+          "outdoors"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "So long (A) you follow (B) the safety guidelines, (C) the experiment is (D) completely harmless.",
+        "options": [
+          "A. So long",
+          "B. you follow",
+          "C. the safety guidelines",
+          "D. completely harmless"
+        ],
+        "answer": "A. So long -> So long as",
+        "explanation": "Liên từ điều kiện đầy đủ là 'So long as' (hoặc 'As long as'), không thiếu 'as'.",
+        "out_of_scope": [
+          "safety",
+          "guidelines",
+          "harmless"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 116,
+    "title": "as (as I walked ... / as I was ... etc.)",
+    "focus": "Unit 116 trình bày hai nghĩa chính của liên từ 'as' khi nối mệnh đề: chỉ hai hành động/biến đổi xảy ra đồng thời ('cùng lúc với / trong khi') và chỉ nguyên nhân ('bởi vì'), đồng thời phân biệt 'as' với 'when'. | '`as`' mang nghĩa 'cùng lúc với' khi hai hành động xảy ra đồng thời, một hành động đang diễn ra thì hành động khác xen vào, đúng ngay khoảnh khắc đó ('`just as`'), hoặc hai sự việc cùng biến đổi song song theo thời gian. => (Just) as + S + V, S + V | Phân biệt '`as`' (hai việc song song cùng lúc) với '`when`' (một việc xảy ra tiếp nối sau việc kia, hoặc chỉ một giai đoạn trong đời). => as (đồng thời) ≠ when (tiếp nối / giai đoạn trong đời) | '`as`' còn mang nghĩa 'bởi vì' (tương tự '`since`' và '`because`'), đứng đầu câu hoặc giữa câu để nêu lý do. => As + S + V (reason), S + V (result)",
+    "other_questions_in_unit": [
+      "Hoàn thành câu với 'just as': The phone rang ___ I was getting into the shower.",
+      "Hoàn thành câu với 'just as': The power went out _______ we were about to save the spreadsheet.",
+      "Chọn câu tự nhiên và đúng ngữ pháp nhất:",
+      "Chọn đáp án đúng: '_______ the sun set behind the hills, the temperature dropped rapidly.'",
+      "Chọn đáp án đúng: '_______ I already have a spare charger, you can borrow mine for the weekend.'",
+      "(A) As my sister (B) was six years old, (C) she started learning (D) how to play the violin.",
+      "They (A) waved goodbye (B) during (C) the ferry was pulling (D) away from the pier.",
+      "(A) As he (B) worked in Hanoi, (C) he made many close friends (D) at the cycling club.",
+      "(A) As (B) she finished (C) typing the email, she pressed (D) the send button.",
+      "I (A) slipped on the wet tiles (B) just when (C) I carrying (D) the tray of glasses."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Điền 'as' hoặc 'when': ___ I was a university student, I worked part-time at a bookstore.",
+        "answer": "When",
+        "explanation": "Khi nói về một giai đoạn trong đời ('lúc còn là sinh viên'), ta dùng 'When', không dùng 'As'.",
+        "out_of_scope": [
+          "bookstore"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Điền 'as' hoặc 'when': ___ we climbed higher up the trail, the air became noticeably cooler.",
+        "answer": "As",
+        "explanation": "Hai sự việc biến đổi song song cùng lúc ('càng leo lên cao thì không khí càng mát'), dùng 'As'.",
+        "out_of_scope": [
+          "trail",
+          "noticeably"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Trong câu nào 'as' mang nghĩa 'bởi vì' (reason)?",
+        "options": [
+          "A. As I opened the drawer, a small key fell out.",
+          "B. As it was getting dark, we decided to head back to camp.",
+          "C. He smiled as he handed me the certificate.",
+          "D. As the train pulled in, passengers stood up."
+        ],
+        "answer": "B. As it was getting dark, we decided to head back to camp.",
+        "explanation": "'Vì trời đang tối dần, chúng tôi quyết định quay về khu cắm trại' -> 'As' diễn tả nguyên nhân.",
+        "out_of_scope": [
+          "trong",
+          "mang",
+          "decided",
+          "camp"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng nhất: '___ she finished her homework, she turned on her favorite podcast.'",
+        "options": [
+          "A. As",
+          "B. Just as",
+          "C. When",
+          "D. While"
+        ],
+        "answer": "C. When",
+        "explanation": "Một hành động xảy ra tiếp nối sau khi hành động kia hoàn tất ('làm xong bài tập rồi mới bật podcast'), dùng 'When'.",
+        "out_of_scope": [
+          "favorite"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Chọn câu tự nhiên và đúng ngữ pháp nhất:",
+        "options": [
+          "A. As I was a child, I used to collect postage stamps.",
+          "B. When I was a child, I used to collect postage stamps.",
+          "C. Just as I was a child, I used to collect postage stamps.",
+          "D. As I grew up in the 1990s, I liked cartoons."
+        ],
+        "answer": "B. When I was a child, I used to collect postage stamps.",
+        "explanation": "Nói về một thời kỳ trong quá khứ ('khi còn nhỏ'), phải dùng 'When'.",
+        "out_of_scope": [
+          "postage"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '___ the band walked onto the stage, the crowd cheered loudly.'",
+        "options": [
+          "A. As",
+          "B. During",
+          "C. Because of",
+          "D. For"
+        ],
+        "answer": "A. As",
+        "explanation": "'As' nối hai hành động xảy ra đồng thời tại một thời điểm ('Khi ban nhạc bước ra sân khấu, đám đông reo hò').",
+        "out_of_scope": [
+          "cheered"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) As I was (B) twelve years old, (C) my family moved (D) to a coastal town.",
+        "options": [
+          "A. As",
+          "B. twelve years old",
+          "C. my family moved",
+          "D. to a coastal town"
+        ],
+        "answer": "A. As -> When",
+        "explanation": "Nói về độ tuổi hoặc giai đoạn trong đời, dùng 'When' ('When I was twelve years old'), không dùng 'As'.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "(A) As (B) the heavy traffic, (C) we arrived at the theater (D) ten minutes late.",
+        "options": [
+          "A. As",
+          "B. the heavy traffic",
+          "C. we arrived at the theater",
+          "D. ten minutes late"
+        ],
+        "answer": "A. As -> Because of",
+        "explanation": "'As' (nghĩa 'bởi vì') là liên từ nên phải đi với mệnh đề S + V, không đi với cụm danh từ 'the heavy traffic' (phải dùng 'Because of').",
+        "out_of_scope": [
+          "theater"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "He (A) dropped his wallet (B) during (C) he was running (D) to catch the bus.",
+        "options": [
+          "A. dropped his wallet",
+          "B. during",
+          "C. he was running",
+          "D. to catch the bus"
+        ],
+        "answer": "B. during -> as / while",
+        "explanation": "'during' chỉ đi với danh từ; trước mệnh đề 'he was running' phải dùng 'as' hoặc 'while'.",
+        "out_of_scope": [
+          "wallet"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền 'as' hoặc 'when': _______ I opened the curtains, a flock of sparrows flew off the windowsill.",
+        "answer": "As / When",
+        "explanation": "Hai hành động xảy ra ngay cùng lúc ('Ngay khi tôi mở rèm...'), có thể dùng 'As' hoặc 'When'.",
+        "out_of_scope": [
+          "sparrows",
+          "windowsill"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền 'as' hoặc 'when': _______ she lived in Kyoto, she learned the art of flower arrangement.",
+        "answer": "When",
+        "explanation": "Chỉ một giai đoạn/khoảng thời gian dài trong quá khứ ('Khi cô ấy sống ở Kyoto'), phải dùng 'When', không dùng 'As'.",
+        "out_of_scope": [
+          "arrangement"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền 'as' hoặc 'because of': _______ the ferry was delayed by fog, we took the coastal bus instead.",
+        "answer": "As",
+        "explanation": "Theo sau là một mệnh đề chỉ nguyên nhân ('the ferry was delayed by fog'), dùng 'As' (nghĩa là 'bởi vì').",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền 'as' hoặc 'when': _______ the semester progressed, the lab assignments became more demanding.",
+        "answer": "As",
+        "explanation": "Hai sự việc biến đổi song song theo thời gian ('Khi học kỳ trôi qua, bài tập ngày càng khó hơn'), dùng 'As'.",
+        "out_of_scope": [
+          "semester",
+          "assignments"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền 'as' hoặc 'when': _______ the alarm went off at 6 a.m., he got up immediately and brewed coffee.",
+        "answer": "When",
+        "explanation": "Một hành động xảy ra xong rồi mới đến hành động tiếp theo (nối tiếp nhau), dùng 'When', không dùng 'As'.",
+        "out_of_scope": [
+          "brewed"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Điền 'as' hoặc 'while': We listened to an audiobook _______ we drove across the countryside.",
+        "answer": "as / while",
+        "explanation": "Hai hành động diễn ra đồng thời trong một khoảng thời gian, dùng 'as' hoặc 'while'.",
+        "out_of_scope": [
+          "audiobook"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Trong câu nào 'as' mang nghĩa 'bởi vì' (reason)?",
+        "options": [
+          "A. As I was walking past the bakery, I smelled fresh bread.",
+          "B. As the library was closed for repairs, we studied at a café.",
+          "C. Just as the train pulled in, it started to drizzle.",
+          "D. As the days grew shorter, we turned the porch lights on earlier."
+        ],
+        "answer": "B. As the library was closed for repairs, we studied at a café.",
+        "explanation": "'As' ở đây nêu nguyên nhân ('Bởi vì thư viện đóng cửa để sửa chữa, chúng tôi học ở quán cà phê').",
+        "out_of_scope": [
+          "trong",
+          "mang",
+          "drizzle"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng nhất: '_______ he turned eighteen, he applied for his driver's license.'",
+        "options": [
+          "A. As",
+          "B. When",
+          "C. While",
+          "D. During"
+        ],
+        "answer": "B. When",
+        "explanation": "Chỉ cột mốc tuổi tác ('Khi anh ấy tròn 18 tuổi'), dùng 'When', không dùng 'As'.",
+        "out_of_scope": [
+          "license"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '_______ she stepped off the escalator, she realized she had left her umbrella upstairs.'",
+        "options": [
+          "A. Just as",
+          "B. During",
+          "C. Because",
+          "D. For"
+        ],
+        "answer": "A. Just as",
+        "explanation": "'Just as' diễn tả đúng ngay khoảnh khắc cô ấy bước ra khỏi thang cuốn.",
+        "out_of_scope": [
+          "stepped",
+          "escalator"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "(A) As (B) the power outage, (C) all the shops on the street (D) closed early.",
+        "options": [
+          "A. As",
+          "B. the power outage",
+          "C. all the shops on the street",
+          "D. closed early"
+        ],
+        "answer": "A. As -> Because of",
+        "explanation": "'the power outage' là cụm danh từ nên không dùng 'As' (liên từ); phải dùng 'Because of'.",
+        "out_of_scope": [
+          "outage"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "(A) While (B) nobody had a spare key, (C) we had to wait (D) for the locksmith.",
+        "options": [
+          "A. While",
+          "B. nobody had a spare key",
+          "C. we had to wait",
+          "D. for the locksmith"
+        ],
+        "answer": "A. While -> As",
+        "explanation": "Nêu nguyên nhân ('Bởi vì không ai có chìa khóa dự phòng'), dùng 'As' (hoặc 'Since / Because'), không dùng 'While'.",
+        "out_of_scope": [
+          "locksmith"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 117,
+    "title": "like and as",
+    "focus": "Unit 117 phân biệt 'like' và 'as' trong vai trò giới từ và liên từ: 'like' dùng để so sánh, ví von và liệt kê ví dụ; 'as' dùng trước mệnh đề hoặc chỉ vai trò, chức danh thực sự. | '`like`' là giới từ mang nghĩa 'giống như / tương tự', theo sau bởi danh từ, đại từ hoặc `V-ing`, và cũng dùng để liệt kê ví dụ tương đương '`such as`'. => like + Noun / Pronoun / V-ing | '`as`' là liên từ mang nghĩa 'theo cách mà / như là', đứng trước mệnh đề `S + V`; trong văn nói thân mật cũng có thể dùng '`like + S + V`', nhưng không dùng '`as`' trước đại từ đơn ('`like this`', không nói '`as this`'). => as + S + V | like + pronoun (this/that/me) | Các cụm cố định dùng '`as`': '`as usual`', '`as always`', '`the same as`', '`do as you like`', '`as you know`', '`as I said`' (với '`said`' có thể dùng '`like I said`'). => as usual / the same as / as you know | Khi làm giới từ ('`as + danh từ`'), '`as`' mang ngh",
+    "other_questions_in_unit": [
+      "Chọn đáp án đúng: '___ a doctor, he always advises his patients to get enough sleep.'",
+      "Chọn đáp án đúng: 'I'm not a professional chef, so I don't cook ___ a chef, though I try my best.'",
+      "My sister (A) has been working (B) like (C) a software engineer (D) since 2021.",
+      "Điền 'like' hoặc 'as': Before becoming a novelist, she worked _______ a journalist for ten years.",
+      "Điền 'like' hoặc 'as': My grandfather's garden looks _______ a small botanical park.",
+      "Điền 'like' hoặc 'as': Don't hold the tennis racket _______ that; grip it slightly lower.",
+      "Điền 'like' hoặc 'as': _______ expected, the tickets for the final match sold out within minutes.",
+      "Chọn câu đúng ngữ pháp:",
+      "Several European capitals, (A) as (B) Prague and Vienna, (C) are famous for (D) their architecture.",
+      "Why are you (A) whispering (B) as (C) that? Nobody else (D) is in the room."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Điền 'like' hoặc 'as': During the summer break, Linh worked ___ a tour guide at the museum.",
+        "answer": "as",
+        "explanation": "Chỉ nghề nghiệp/vai trò thực sự ('làm hướng dẫn viên du lịch'), ta dùng 'as'.",
+        "out_of_scope": [
+          "guide"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Điền 'like' hoặc 'as': Your jacket is exactly the same color ___ mine.",
+        "answer": "as",
+        "explanation": "Cấu trúc cố định là 'the same ... as ...'.",
+        "out_of_scope": [
+          "exactly"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Điền 'like' hoặc 'as': You shouldn't fold the paper ___ this; fold it lengthwise instead.",
+        "answer": "like",
+        "explanation": "Trước đại từ 'this', ta dùng 'like' ('like this'), không dùng 'as this'.",
+        "out_of_scope": [
+          "lengthwise"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '___ you know, the deadline for the project has been moved to Friday.'",
+        "options": [
+          "A. Like",
+          "B. As",
+          "C. Such as",
+          "D. So"
+        ],
+        "answer": "B. As",
+        "explanation": "Cụm cố định dùng 'as' trước mệnh đề: 'As you know' (như bạn đã biết).",
+        "out_of_scope": [
+          "deadline",
+          "project"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. Tropical fruits as mangoes and pineapples are sweet.",
+          "B. Tropical fruits like mangoes and pineapples are sweet.",
+          "C. Tropical fruits as mango and pineapple are sweet.",
+          "D. Tropical fruits same as mangoes and pineapples are sweet."
+        ],
+        "answer": "B. Tropical fruits like mangoes and pineapples are sweet.",
+        "explanation": "Dùng 'like' (hoặc 'such as') để liệt kê ví dụ, không dùng 'as' đứng một mình.",
+        "out_of_scope": [
+          "mangoes",
+          "mango"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Why are you (A) staring at me (B) as (C) that? Did I say (D) something strange?",
+        "options": [
+          "A. staring at me",
+          "B. as",
+          "C. that",
+          "D. something strange"
+        ],
+        "answer": "B. as -> like",
+        "explanation": "Không dùng 'as' trước đại từ 'that'; phải dùng 'like that'.",
+        "out_of_scope": [
+          "strange"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "(A) Like usual, (B) the morning train (C) arrived at platform three (D) right on schedule.",
+        "options": [
+          "A. Like usual",
+          "B. the morning train",
+          "C. arrived at platform three",
+          "D. right on schedule"
+        ],
+        "answer": "A. Like usual -> As usual",
+        "explanation": "Cụm từ cố định mang nghĩa 'như thường lệ' là 'As usual', không dùng 'Like usual'.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền 'like' hoặc 'as': _______ I mentioned in my email, the workshop has been moved to Room 302.",
+        "answer": "As",
+        "explanation": "Trước mệnh đề ('I mentioned in my email'), dùng 'As' (như tôi đã đề cập).",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền 'like' hoặc 'as': Outdoor activities _______ kayaking and rock climbing require proper safety gear.",
+        "answer": "like",
+        "explanation": "'like' dùng để liệt kê ví dụ (tương đương 'such as').",
+        "out_of_scope": [
+          "outdoor",
+          "safety",
+          "gear"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền 'like' hoặc 'as': We used an overturned crate _______ a makeshift table during the camping trip.",
+        "answer": "as",
+        "explanation": "'use something as ...' nghĩa là sử dụng một vật với chức năng/vai trò như một vật khác.",
+        "out_of_scope": [
+          "overturned",
+          "makeshift"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '_______ a parent, I understand how tiring sleepless nights can be.'",
+        "options": [
+          "A. Like",
+          "B. As",
+          "C. Such as",
+          "D. Alike"
+        ],
+        "answer": "B. As",
+        "explanation": "'As a parent' chỉ vai trò thực sự ('Với tư cách là một người cha/mẹ').",
+        "out_of_scope": [
+          "parent",
+          "understand",
+          "sleepless",
+          "alike"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'He isn't a professional singer, though he sings _______ one.'",
+        "options": [
+          "A. as",
+          "B. like",
+          "C. alike",
+          "D. such as"
+        ],
+        "answer": "B. like",
+        "explanation": "So sánh ví von ('hát giống như một ca sĩ chuyên nghiệp'), dùng 'like'.",
+        "out_of_scope": [
+          "sings",
+          "alike"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '_______ usual, the neighborhood bakery opens at 5:30 a.m.'",
+        "options": [
+          "A. Like",
+          "B. As",
+          "C. Similar",
+          "D. Such"
+        ],
+        "answer": "B. As",
+        "explanation": "Cụm cố định 'As usual' (Như thường lệ).",
+        "out_of_scope": [
+          "neighborhood"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Please leave the documents on my desk, _______ we agreed earlier.'",
+        "options": [
+          "A. like",
+          "B. as",
+          "C. alike",
+          "D. such as"
+        ],
+        "answer": "B. as",
+        "explanation": "Trước mệnh đề ('we agreed earlier'), dùng 'as' (như chúng ta đã thống nhất).",
+        "out_of_scope": [
+          "alike"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Citrus fruits _______ lemons and grapefruits are rich in vitamin C.'",
+        "options": [
+          "A. as",
+          "B. like",
+          "C. as if",
+          "D. alike"
+        ],
+        "answer": "B. like",
+        "explanation": "Dùng 'like' để liệt kê ví dụ (tương đương 'such as').",
+        "out_of_scope": [
+          "citrus",
+          "grapefruits",
+          "vitamin",
+          "alike"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "During college, (A) Minh worked (B) like (C) a part-time barista (D) at a local roastery.",
+        "options": [
+          "A. Minh worked",
+          "B. like",
+          "C. a part-time barista",
+          "D. at a local roastery"
+        ],
+        "answer": "B. like -> as",
+        "explanation": "Chỉ công việc/vai trò thực tế ('làm việc như một nhân viên pha chế'), phải dùng 'as'.",
+        "out_of_scope": [
+          "barista",
+          "roastery"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "(A) Like you can see (B) from the chart, (C) energy consumption peaked (D) in July.",
+        "options": [
+          "A. Like you can see",
+          "B. from the chart",
+          "C. energy consumption peaked",
+          "D. in July"
+        ],
+        "answer": "A. Like you can see -> As you can see",
+        "explanation": "Trước một mệnh đề ('you can see...'), dùng 'As', không dùng 'Like' trong văn phong chuẩn.",
+        "out_of_scope": [
+          "chart",
+          "consumption"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "This herbal tea (A) tastes (B) as (C) fresh mint and (D) wild honey.",
+        "options": [
+          "A. tastes",
+          "B. as",
+          "C. fresh mint and",
+          "D. wild honey"
+        ],
+        "answer": "B. as -> like",
+        "explanation": "Sau động từ chỉ giác quan + danh từ ('tastes like + danh từ'), phải dùng 'like'.",
+        "out_of_scope": [
+          "mint",
+          "honey"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Her new apartment (A) is almost (B) the exact same size (C) like (D) her parents' house.",
+        "options": [
+          "A. is almost",
+          "B. the exact same size",
+          "C. like",
+          "D. her parents' house"
+        ],
+        "answer": "C. like -> as",
+        "explanation": "Cụm cố định là 'the same ... as', không dùng 'the same ... like'.",
+        "out_of_scope": [
+          "exact"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "He (A) has been invited (B) to serve (C) like (D) a guest judge at the photography contest.",
+        "options": [
+          "A. has been invited",
+          "B. to serve",
+          "C. like",
+          "D. a guest judge"
+        ],
+        "answer": "C. like -> as",
+        "explanation": "Chỉ vai trò/chức danh thực tế ('serve as a guest judge'), phải dùng 'as'.",
+        "out_of_scope": [
+          "guest",
+          "photography"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 118,
+    "title": "like, as if",
+    "focus": "Unit 118 hướng dẫn cách dùng 'like', 'as if' và 'as though' sau các động từ chỉ cảm nhận (look, sound, feel, smell...) và cách dùng thì quá khứ giả định (were/V2) với 'as if / as though' khi nói về điều không có thật ở hiện tại. | Dùng '`like`', '`as if`' hoặc '`as though`' + mệnh đề sau '`look / sound / feel / smell`' (và các động từ khác) để diễn tả cảm nhận 'trông có vẻ như / nghe như thể là / hành xử như thể'. => look / sound / feel + like / as if / as though + S + V | Phân biệt cấu trúc: '`look + tính từ`' (mô tả trực tiếp) với '`look like / as if + S + V`' (nhận xét dựa trên vẻ ngoài). => look + Adjective ≠ look like / as if + S + V | Khi nói về điều không có thật ở hiện tại, dùng '`as if`' (hoặc '`as though`') + thì quá khứ giả định, và có thể dùng '`were`' thay cho '`was`'; thường không dùng '`like`' cho nghĩa giả định này. => as if / as though + S + V2/ed (hoặc were)",
+    "other_questions_in_unit": [
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án đúng nhất: 'They stared at me ___ I had said something completely absurd.'",
+      "Chọn câu đúng khi diễn tả điều không có thật ở hiện tại:",
+      "It (A) feels (B) as (C) the air conditioning (D) isn't working properly.",
+      "That wooden chair (A) looks (B) like (C) very uncomfortable (D) to sit on.",
+      "Chia động từ trong ngoặc (giả định không có thật ở hiện tại): He orders people around as if he _______ (own) the entire company.",
+      "Chia động từ 'be' trong ngoặc (giả định): She speaks to me as though I _______ (be) a complete stranger.",
+      "Điền 'like' hoặc 'as': Look at those dark clouds! It looks _______ it's going to pour any minute.",
+      "Chia động từ trong ngoặc (giả định): Why are you shivering as if you _______ (be) freezing? It's 28 degrees in here.",
+      "Hoàn thành câu với 'as if' hoặc 'as though': You sound _______ you've just run up five flights of stairs.",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu đúng khi diễn tả điều không có thật ở hiện tại:",
+      "Chọn đáp án đúng: 'My legs feel _______ after hiking up the stone steps all morning.'",
+      "Chọn đáp án đúng: 'Listen to that thunder. It sounds _______ a storm is heading this way.'",
+      "Chọn đáp án đúng: 'They greeted each other warmly, _______ they hadn't met in years.'",
+      "It (A) smells (B) as (C) someone is roasting (D) coffee beans downstairs."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc (giả định không có thật ở hiện tại): She talks to the puppy as if it ___ (understand) every word.",
+        "answer": "understood",
+        "explanation": "Điều không có thật ở hiện tại (chú chó không hiểu mọi từ) sau 'as if' dùng thì quá khứ giả định ('understood').",
+        "out_of_scope": [
+          "puppy",
+          "understand"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Điền 'as if' hoặc 'tính từ': That soup smells ___. Did you add fresh basil to it? (wonderful)",
+        "answer": "wonderful",
+        "explanation": "Sau động từ chỉ giác quan 'smells' là tính từ trực tiếp ('smells wonderful'), không cần 'as if'.",
+        "out_of_scope": [
+          "basil"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Chia động từ 'be' trong ngoặc (giả định): He spends money as though he ___ (be) a millionaire.",
+        "answer": "were",
+        "explanation": "Trong câu giả định không có thật ở hiện tại sau 'as though', dùng 'were' (hoặc 'was' trong văn nói, nhưng 'were' là chuẩn mực).",
+        "out_of_scope": [
+          "millionaire"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Look at the empty street. It looks ___ everyone has already left town.'",
+        "options": [
+          "A. as",
+          "B. like",
+          "C. as though",
+          "D. Cả B và C đều đúng"
+        ],
+        "answer": "D. Cả B và C đều đúng",
+        "explanation": "Với khả năng có thật dựa trên quan sát ('có vẻ như mọi người đã rời khỏi'), có thể dùng cả 'like' và 'as though / as if'.",
+        "out_of_scope": [
+          "empty"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Kevin (A) acts (B) as if he (C) knows everything about astronomy, (D) though he barely reads about it.",
+        "options": [
+          "A. acts",
+          "B. as if he",
+          "C. knows",
+          "D. though he barely reads"
+        ],
+        "answer": "C. knows -> knew",
+        "explanation": "Ngữ cảnh giả định không có thật ở hiện tại ('thực tế anh ta hầu như không đọc về nó'), nên sau 'as if' phải dùng quá khứ giả định 'knew'.",
+        "out_of_scope": [
+          "astronomy"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền 'as if' hoặc 'tính từ': That fresh sourdough bread smells _______. (delicious)",
+        "answer": "delicious",
+        "explanation": "Theo sau động từ cảm nhận 'smells' là tính từ trực tiếp ('smells delicious'), không cần 'as if'.",
+        "out_of_scope": [
+          "sourdough"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc (giả định): She smiled calmly as if nothing unusual _______ (happen) — though the alarm was ringing.",
+        "answer": "had happened / was happening",
+        "explanation": "Diễn tả điều trái với thực tế đang diễn ra/vừa xảy ra ở quá khứ, dùng quá khứ tiếp diễn hoặc quá khứ hoàn thành.",
+        "out_of_scope": [
+          "happen",
+          "happened",
+          "happening"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. She treats her neighbors as if she were their grandmother, even though she's only thirty.",
+          "B. She treats her neighbors as if she is their grandmother, even though she's only thirty.",
+          "C. She treats her neighbors as she were their grandmother, even though she's only thirty.",
+          "D. She treats her neighbors like she was their grandmother if she's only thirty."
+        ],
+        "answer": "A. She treats her neighbors as if she were their grandmother, even though she's only thirty.",
+        "explanation": "Điều không có thật ở hiện tại ('even though she's only thirty') dùng 'as if she were'.",
+        "out_of_scope": [
+          "neighbors"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The wool sweater (A) feels (B) like (C) remarkably soft (D) against the skin.",
+        "options": [
+          "A. feels",
+          "B. like",
+          "C. remarkably soft",
+          "D. against the skin"
+        ],
+        "answer": "B. like -> (bỏ 'like')",
+        "explanation": "Trước cụm tính từ ('remarkably soft') sau 'feels', không dùng 'like'.",
+        "out_of_scope": [
+          "remarkably"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "He (A) spends money (B) as if he (C) has a bottomless bank account, (D) though he is actually in debt.",
+        "options": [
+          "A. spends money",
+          "B. as if he",
+          "C. has a bottomless bank account",
+          "D. though he is actually in debt"
+        ],
+        "answer": "C. has a bottomless bank account -> had a bottomless bank account",
+        "explanation": "Diễn tả điều không có thật ở hiện tại ('though he is actually in debt'), phải lùi thì sang quá khứ giả định ('had').",
+        "out_of_scope": [
+          "bottomless"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Your plan (A) sounds (B) as if (C) a brilliant idea (D) for the summer camp.",
+        "options": [
+          "A. sounds",
+          "B. as if",
+          "C. a brilliant idea",
+          "D. for the summer camp"
+        ],
+        "answer": "B. as if -> like",
+        "explanation": "Trước danh từ ('a brilliant idea'), dùng 'like', không dùng 'as if' (vì 'as if' cần theo sau bởi mệnh đề).",
+        "out_of_scope": [
+          "camp"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "She (A) looked at me (B) like if (C) she had never seen (D) a telescope before.",
+        "options": [
+          "A. looked at me",
+          "B. like if",
+          "C. she had never seen",
+          "D. a telescope before"
+        ],
+        "answer": "B. like if -> as if / as though",
+        "explanation": "Không có cấu trúc 'like if'; phải dùng 'as if' hoặc 'as though'.",
+        "out_of_scope": [
+          "telescope"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The abandoned house (A) looks (B) as though (C) completely empty (D) from the outside.",
+        "options": [
+          "A. looks",
+          "B. as though",
+          "C. completely empty",
+          "D. from the outside"
+        ],
+        "answer": "B. as though -> (bỏ 'as though')",
+        "explanation": "Trước cụm tính từ ('completely empty') sau 'looks', dùng trực tiếp tính từ, không dùng 'as though'.",
+        "out_of_scope": [
+          "abandoned",
+          "empty"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Why does (A) he walk (B) as if he (C) is limping (D) when his ankle isn't hurt?",
+        "options": [
+          "A. he walk",
+          "B. as if he",
+          "C. is limping",
+          "D. when his ankle isn't hurt?"
+        ],
+        "answer": "C. is limping -> were limping",
+        "explanation": "Vì mắt cá chân anh ấy không hề bị đau (điều không có thật ở hiện tại), dùng quá khứ giả định 'were limping'.",
+        "out_of_scope": [
+          "limping"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 119,
+    "title": "during, for, while",
+    "focus": "Unit 119 phân biệt 'during', 'for' và 'while': 'during + danh từ' chỉ thời điểm trong một sự kiện, 'for + khoảng thời gian' chỉ độ dài thời gian, còn 'while + mệnh đề' chỉ hành động diễn ra song song. | '`during + danh từ`' chỉ thời điểm sự việc xảy ra trong suốt một sự kiện hoặc khoảng thời gian; với các từ như '`the night`', '`the summer`' có thể dùng '`in`' hoặc '`during`'. => during + Noun (sự kiện / khoảng thời gian cụ thể) | '`for + khoảng thời gian`' chỉ độ dài thời gian sự việc kéo dài (trả lời cho câu hỏi '`How long?`'); tuyệt đối không dùng '`during`' để chỉ độ dài. => for + duration (two hours, three weeks, a long time...) | Phân biệt '`during`' và '`while`': '`during`' là giới từ đi với danh từ, còn '`while`' là liên từ đi với mệnh đề (`S + V`). => during + Noun ≠ while + S + V | Khi nói về tương lai, dùng thì hiện tại sau '`while`', không dùng '`will`'. => while + S + V (pre",
+    "other_questions_in_unit": [
+      "Điền 'during', 'for' hoặc 'while': We stayed in a small mountain cabin ___ five days.",
+      "Điền 'during', 'for' hoặc 'while': Several people fell asleep ___ the long documentary.",
+      "Chia động từ trong ngoặc: I'll read this magazine while I ___ (wait) for my dentist appointment.",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu đúng ngữ pháp:",
+      "We (A) waited (B) at the airport gate (C) during (D) nearly two hours.",
+      "Điền 'during', 'for' hoặc 'while': We rented a cottage by the sea _______ two weeks in August.",
+      "Điền 'during' hoặc 'for': The power flickered twice _______ the thunderstorm last night.",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn câu đúng ngữ pháp:",
+      "She (A) stayed with her aunt (B) in Osaka (C) during (D) ten days last spring."
+    ],
+    "items": [
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Please turn off your phone ___ the examination.'",
+        "options": [
+          "A. while",
+          "B. for",
+          "C. during",
+          "D. since"
+        ],
+        "answer": "C. during",
+        "explanation": "'the examination' là danh từ chỉ sự kiện, nên dùng 'during'.",
+        "out_of_scope": [
+          "examination"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '___ we were hiking through the pine forest, we spotted a deer.'",
+        "options": [
+          "A. During",
+          "B. For",
+          "C. While",
+          "D. Until"
+        ],
+        "answer": "C. While",
+        "explanation": "Theo sau là một mệnh đề ('we were hiking...'), nên phải dùng liên từ 'While'.",
+        "out_of_scope": [
+          "pine"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Please (A) remain seated (B) while (C) the safety demonstration (D) at the beginning of the flight.",
+        "options": [
+          "A. remain seated",
+          "B. while",
+          "C. the safety demonstration",
+          "D. at the beginning of the flight"
+        ],
+        "answer": "B. while -> during",
+        "explanation": "'the safety demonstration' là cụm danh từ, không phải mệnh đề, nên phải dùng 'during'.",
+        "out_of_scope": [
+          "remain",
+          "safety",
+          "demonstration"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "During (A) I was (B) preparing dinner, (C) my son set (D) the dining table.",
+        "options": [
+          "A. During",
+          "B. preparing dinner",
+          "C. my son set",
+          "D. the dining table"
+        ],
+        "answer": "A. During -> While",
+        "explanation": "'During' không đi với mệnh đề 'I was preparing dinner'; phải dùng 'While'.",
+        "out_of_scope": [
+          "preparing"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền 'during', 'for' hoặc 'while': Nobody is allowed to take photos _______ the theatrical performance.",
+        "answer": "during",
+        "explanation": "'the theatrical performance' là danh từ chỉ sự kiện -> dùng 'during'.",
+        "out_of_scope": [
+          "theatrical"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền 'during', 'for' hoặc 'while': _______ I was chopping the onions, my brother heated the skillet.",
+        "answer": "While",
+        "explanation": "Theo sau là một mệnh đề ('I was chopping the onions') -> dùng 'While'.",
+        "out_of_scope": [
+          "skillet"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: Don't forget to water the ferns while I _______ (be) away next week.",
+        "answer": "am",
+        "explanation": "Sau 'while' nói về tương lai, dùng thì hiện tại đơn ('am'), không dùng 'will be'.",
+        "out_of_scope": [
+          "ferns"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền 'during' hoặc 'for': I haven't heard from my pen pal _______ more than six months.",
+        "answer": "for",
+        "explanation": "'more than six months' là khoảng thời gian -> dùng 'for'.",
+        "out_of_scope": [
+          "pal"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Điền 'during', 'for' hoặc 'while': Please keep an eye on my backpack _______ I buy the train tickets.",
+        "answer": "while",
+        "explanation": "Theo sau là mệnh đề ('I buy the train tickets') -> dùng 'while'.",
+        "out_of_scope": [
+          "backpack"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Several volunteers fainted _______ the midday parade.'",
+        "options": [
+          "A. while",
+          "B. for",
+          "C. during",
+          "D. since"
+        ],
+        "answer": "C. during",
+        "explanation": "'the midday parade' là cụm danh từ chỉ sự kiện -> dùng 'during'.",
+        "out_of_scope": [
+          "volunteers",
+          "fainted",
+          "midday"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '_______ she was waiting for the ferry, she sketched the harbor in her notebook.'",
+        "options": [
+          "A. During",
+          "B. For",
+          "C. While",
+          "D. Until"
+        ],
+        "answer": "C. While",
+        "explanation": "Trước mệnh đề ('she was waiting...'), dùng liên từ 'While'.",
+        "out_of_scope": [
+          "sketched",
+          "harbor"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Our neighbors have been renovating their kitchen _______ the past three weeks.'",
+        "options": [
+          "A. during",
+          "B. while",
+          "C. for",
+          "D. when"
+        ],
+        "answer": "C. for",
+        "explanation": "'the past three weeks' là khoảng thời gian kéo dài -> dùng 'for'.",
+        "out_of_scope": [
+          "neighbors",
+          "renovating"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'He accidentally spilled coffee on his notes _______ the chemistry lecture.'",
+        "options": [
+          "A. while",
+          "B. during",
+          "C. for",
+          "D. until"
+        ],
+        "answer": "B. during",
+        "explanation": "'the chemistry lecture' là cụm danh từ chỉ sự kiện -> dùng 'during'.",
+        "out_of_scope": [
+          "accidentally"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "They (A) discussed the new budget (B) during (C) almost an hour (D) before voting.",
+        "options": [
+          "A. discussed the new budget",
+          "B. during",
+          "C. almost an hour",
+          "D. before voting"
+        ],
+        "answer": "B. during -> for",
+        "explanation": "'almost an hour' là khoảng thời gian (độ dài), nên phải dùng 'for', không dùng 'during'.",
+        "out_of_scope": [
+          "budget"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Please (A) silence your mobile phones (B) while (C) the symphony concert (D) in the main hall.",
+        "options": [
+          "A. silence your mobile phones",
+          "B. while",
+          "C. the symphony concert",
+          "D. in the main hall"
+        ],
+        "answer": "B. while -> during",
+        "explanation": "'the symphony concert' là cụm danh từ (không phải mệnh đề), nên phải dùng 'during'.",
+        "out_of_scope": [
+          "silence",
+          "symphony"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "(A) During (B) we were cycling along the river, (C) we saw a kingfisher (D) dive for a fish.",
+        "options": [
+          "A. During",
+          "B. we were cycling along the river",
+          "C. we saw a kingfisher",
+          "D. dive for a fish"
+        ],
+        "answer": "A. During -> While",
+        "explanation": "'During' không đứng trước mệnh đề ('we were cycling...'); phải dùng 'While' (hoặc 'As').",
+        "out_of_scope": [
+          "kingfisher",
+          "dive"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "I'll (A) proofread your essay (B) while I (C) will wait (D) at the dentist's office.",
+        "options": [
+          "A. proofread your essay",
+          "B. while I",
+          "C. will wait",
+          "D. at the dentist's office"
+        ],
+        "answer": "C. will wait -> wait / am waiting",
+        "explanation": "Sau 'while' nói về tương lai, dùng thì hiện tại ('wait' hoặc 'am waiting'), không dùng 'will wait'.",
+        "out_of_scope": [
+          "proofread"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Nobody (A) left the conference room (B) for (C) the director's keynote (D) speech.",
+        "options": [
+          "A. left the conference room",
+          "B. for",
+          "C. the director's keynote",
+          "D. speech"
+        ],
+        "answer": "B. for -> during",
+        "explanation": "'the director's keynote speech' là sự kiện (trả lời câu hỏi 'khi nào'), nên dùng 'during'.",
+        "out_of_scope": [
+          "conference",
+          "keynote"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "(A) For (B) the power was out, (C) we lit three candles (D) and played card games.",
+        "options": [
+          "A. For",
+          "B. the power was out",
+          "C. we lit three candles",
+          "D. and played card games"
+        ],
+        "answer": "A. For -> While",
+        "explanation": "Trước mệnh đề chỉ khoảng thời gian hành động song song ('the power was out'), phải dùng 'While'.",
+        "out_of_scope": [
+          "candles"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 120,
+    "title": "by and until; by the time ...",
+    "focus": "Unit 120 phân biệt 'by' (trước hoặc muộn nhất là vào lúc) với 'until / till' (kéo dài liên tục cho tới lúc), đồng thời hướng dẫn cấu trúc 'by the time ...' với thì hiện tại và quá khứ. | '`by + mốc thời gian`' mang nghĩa 'trước hoặc muộn nhất là vào lúc...', diễn tả thời điểm hoàn tất hoặc xảy ra một việc. => by + point in time (by Friday, by 6 p.m., by now) | '`until`' (hoặc '`till`') diễn tả khoảng thời gian một trạng thái tiếp tục kéo dài cho tới khi dừng lại; đối chiếu '`until`' (liên tục đến lúc đó) với '`by`' (xảy ra không muộn hơn lúc đó). => until / till + point in time / S + V | '`by the time + mệnh đề (hiện tại)`' đi với vế chính ở tương lai hoặc tương lai hoàn thành. => By the time + S + V (present), S + will (have V3) ... | '`by the time + mệnh đề (quá khứ đơn)`' đi với vế chính ở quá khứ hoặc quá khứ hoàn thành; có thể dùng '`by then`' hoặc '`by that time`' thay thế. => By t",
+    "other_questions_in_unit": [
+      "Điền 'by' hoặc 'until': You need to return these library books ___ Friday afternoon to avoid a late fee.",
+      "Chia động từ trong ngoặc: By the time she gets back from her trip, her new furniture ___ (arrive).",
+      "Chọn đáp án đúng: 'We have to check out of the hotel ___ 11 a.m. tomorrow.'",
+      "Chọn đáp án đúng: 'Don't open the oven door ___ the timer rings.'",
+      "Chọn câu đúng ngữ pháp:",
+      "By the time (A) the train (B) will arrive, (C) we will have waited (D) for almost an hour.",
+      "Điền 'by' hoặc 'until': All applications must be submitted online _______ 5 p.m. this Thursday.",
+      "Chia động từ trong ngoặc: By the time I _______ (get) to the box office, only a few balcony seats were left.",
+      "Chọn câu đúng ngữ pháp:",
+      "The mechanic (A) kept working (B) on the engine (C) by (D) 9 o'clock at night.",
+      "I'll (A) stay at the café (B) until (C) you will text me (D) that you're ready."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Điền 'by' hoặc 'until': I'm going to stay at the office ___ 6:30 to finish this presentation.",
+        "answer": "until",
+        "explanation": "Hành động ở lại văn phòng kéo dài liên tục cho tới 6:30 -> dùng 'until'.",
+        "out_of_scope": [
+          "finish",
+          "presentation"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'They began renovating the bridge in March, and it won't be finished ___ October.'",
+        "options": [
+          "A. by",
+          "B. until",
+          "C. by the time",
+          "D. for"
+        ],
+        "answer": "B. until",
+        "explanation": "Trong câu phủ định ('won't be finished'), dùng 'until' để chỉ tình trạng chưa xong kéo dài tới tháng 10.",
+        "out_of_scope": [
+          "renovating"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Please (A) send me (B) the updated budget (C) until (D) tomorrow morning.",
+        "options": [
+          "A. send me",
+          "B. the updated budget",
+          "C. until",
+          "D. tomorrow morning"
+        ],
+        "answer": "C. until -> by",
+        "explanation": "Hành động gửi bản ngân sách xảy ra muộn nhất vào sáng mai (hạn chót), nên phải dùng 'by', không dùng 'until'.",
+        "out_of_scope": [
+          "budget"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "He (A) kept working (B) on the report (C) by (D) midnight.",
+        "options": [
+          "A. kept working",
+          "B. on the report",
+          "C. by",
+          "D. midnight"
+        ],
+        "answer": "C. by -> until",
+        "explanation": "'kept working' là hành động kéo dài liên tục đến nửa đêm, nên phải dùng 'until', không dùng 'by'.",
+        "out_of_scope": [
+          "midnight"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền 'by' hoặc 'until': The street market stays open _______ midnight on weekends.",
+        "answer": "until / till",
+        "explanation": "'stays open' là trạng thái kéo dài liên tục tới nửa đêm -> dùng 'until' (hoặc 'till').",
+        "out_of_scope": [
+          "midnight"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: By the time we reached the summit, the morning mist _______ (already / clear).",
+        "answer": "had already cleared",
+        "explanation": "'By the time + quá khứ đơn' đi với mệnh đề chính ở thì quá khứ hoàn thành ('had already cleared').",
+        "out_of_scope": [
+          "mist"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Chia động từ trong ngoặc: By the time the guests _______ (arrive), we will have decorated the whole patio.",
+        "answer": "arrive",
+        "explanation": "Sau 'By the time' nói về tương lai, dùng thì hiện tại đơn ('arrive'), không dùng 'will arrive'.",
+        "out_of_scope": [
+          "guests",
+          "decorated"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền 'by' hoặc 'until': Let's wait under the awning _______ the rain stops.",
+        "answer": "until / till",
+        "explanation": "Hành động 'wait' kéo dài liên tục cho tới lúc mưa tạnh -> dùng 'until'.",
+        "out_of_scope": [
+          "awning"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền 'by' hoặc 'until': Can you finish painting the fence _______ Saturday afternoon?",
+        "answer": "by",
+        "explanation": "Hành động hoàn tất trước một hạn chót ('Saturday afternoon') -> dùng 'by'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'We need to vacate the campsite _______ 10 a.m. tomorrow.'",
+        "options": [
+          "A. until",
+          "B. by",
+          "C. till",
+          "D. during"
+        ],
+        "answer": "B. by",
+        "explanation": "'vacate' là hành động hoàn tất tại/trước một mốc thời gian (hạn chót) -> dùng 'by'.",
+        "out_of_scope": [
+          "vacate"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Please stay in your seats _______ the seatbelt sign is turned off.'",
+        "options": [
+          "A. by",
+          "B. until",
+          "C. by the time",
+          "D. during"
+        ],
+        "answer": "B. until",
+        "explanation": "Hành động ngồi yên kéo dài liên tục cho tới khi đèn báo tắt -> dùng 'until'.",
+        "out_of_scope": [
+          "seatbelt"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn câu đúng ngữ pháp:",
+        "options": [
+          "A. By the time the ambulance arrived, the paramedics had already been called by a bystander.",
+          "B. By the time the ambulance arrived, the crowd already dispersed.",
+          "C. By the time the ambulance will arrive, the injured cyclist will recover.",
+          "D. Until the ambulance arrived, the paramedics had already arrived."
+        ],
+        "answer": "A. By the time the ambulance arrived, the paramedics had already been called by a bystander.",
+        "explanation": "'By the time + S + V2, S + had + V3' diễn tả một việc đã xảy ra trước một mốc thời gian trong quá khứ.",
+        "out_of_scope": [
+          "ambulance",
+          "paramedics",
+          "bystander",
+          "dispersed"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'I won't be able to answer calls _______ 4 p.m. because I'm in a workshop.'",
+        "options": [
+          "A. by",
+          "B. until",
+          "C. by the time",
+          "D. for"
+        ],
+        "answer": "B. until",
+        "explanation": "Trạng thái không thể nghe máy kéo dài cho đến tận 4 giờ chiều -> dùng 'until'.",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: '_______ I graduate next June, I will have completed three internships.'",
+        "options": [
+          "A. Until",
+          "B. By the time",
+          "C. During",
+          "D. Till"
+        ],
+        "answer": "B. By the time",
+        "explanation": "'By the time + hiện tại đơn, S + will have + V3' diễn tả việc sẽ hoàn tất trước một mốc trong tương lai.",
+        "out_of_scope": [
+          "completed",
+          "internships"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "You must (A) renew your library card (B) until (C) the end of this month (D) to avoid suspension.",
+        "options": [
+          "A. renew your library card",
+          "B. until",
+          "C. the end of this month",
+          "D. to avoid suspension"
+        ],
+        "answer": "B. until -> by",
+        "explanation": "Gia hạn thẻ là hành động hoàn tất trước hạn chót, phải dùng 'by', không dùng 'until'.",
+        "out_of_scope": [
+          "suspension"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "By the time (A) the ferry (B) will dock, (C) most passengers will have (D) gathered their luggage.",
+        "options": [
+          "A. the ferry",
+          "B. will dock",
+          "C. most passengers will have",
+          "D. gathered their luggage"
+        ],
+        "answer": "B. will dock -> docks",
+        "explanation": "Sau 'By the time' nói về tương lai, dùng thì hiện tại đơn ('docks'), không dùng 'will dock'.",
+        "out_of_scope": [
+          "dock"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "By the time (A) we got (B) to the theater, (C) the opening act (D) already started.",
+        "options": [
+          "A. we got",
+          "B. to the theater",
+          "C. the opening act",
+          "D. already started"
+        ],
+        "answer": "D. already started -> had already started",
+        "explanation": "Khi diễn tả hành động đã xảy ra trước một mốc trong quá khứ với 'By the time', dùng quá khứ hoàn thành ('had already started').",
+        "out_of_scope": [
+          "theater"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Please (A) don't leave (B) the laboratory (C) by (D) your lab partner finishes cleaning up.",
+        "options": [
+          "A. don't leave",
+          "B. the laboratory",
+          "C. by",
+          "D. your lab partner finishes cleaning up"
+        ],
+        "answer": "C. by -> until",
+        "explanation": "Không rời đi cho tới khi bạn cùng nhóm dọn xong -> dùng 'until', không dùng 'by'.",
+        "out_of_scope": [
+          "finishes"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "They (A) started building (B) the community center in May, (C) and it won't open (D) by November.",
+        "options": [
+          "A. started building",
+          "B. the community center in May",
+          "C. and it won't open",
+          "D. by November"
+        ],
+        "answer": "D. by November -> until November",
+        "explanation": "Với câu phủ định chỉ việc chưa xảy ra cho tới một mốc thời gian ('won't open ...'), dùng 'until November'.",
+        "out_of_scope": [
+          "community"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,180 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Only a ______ (few / little) people came early to put out the chairs.",
+  "answer": "few",
+  "explanation": "Few đi với danh từ đếm được số nhiều, mang nghĩa là rất ít."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "I'm going to the shop because we need ______ fresh milk and ______ oranges.",
+  "options": [
+   "A. a / some",
+   "B. some / some",
+   "C. many / much",
+   "D. a / an"
+  ],
+  "answer": "B. some / some",
+  "explanation": "Some dùng được với danh từ không đếm được và danh từ đếm được số nhiều trong câu khẳng định."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "How ______ bottles of water should we buy for tonight's meal?",
+  "options": [
+   "A. much",
+   "B. little",
+   "C. many",
+   "D. any"
+  ],
+  "answer": "C. many",
+  "explanation": "Many dùng với danh từ đếm được số nhiều như bottles."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Could we have two ______ of bread, please?",
+  "options": [
+   "A. slices",
+   "B. slice",
+   "C. breads",
+   "D. piece"
+  ],
+  "answer": "A. slices",
+  "explanation": "Sau số two cần danh từ đếm được số nhiều: two slices."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "She has ______ time for people who come late without a message.",
+  "options": [
+   "A. few",
+   "B. a few",
+   "C. little",
+   "D. many"
+  ],
+  "answer": "C. little",
+  "explanation": "Little dùng với danh từ không đếm được time."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Do you (A) have a butter (B) in the fridge (C) that I can use (D) for breakfast?",
+  "options": [
+   "A. Do you",
+   "B. a butter",
+   "C. in the fridge",
+   "D. for breakfast"
+  ],
+  "answer": "B. a butter -> any butter",
+  "explanation": "Butter là danh từ không đếm được nên không dùng a trước danh từ này."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Could you pick up a ______ (loaf / slice / bowl) of bread from the shop on your way home?",
+  "answer": "loaf",
+  "explanation": "Loaf là đơn vị dùng để đếm bánh mì: a loaf of bread."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "We don't have ______ (much / many) cooking oil left, so let's add it to the list.",
+  "answer": "much",
+  "explanation": "Much dùng với danh từ không đếm được oil."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Only a ______ (few / little) people knew about the small lake behind the trees.",
+  "answer": "few",
+  "explanation": "Few dùng với danh từ đếm được số nhiều people."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Are there ______ (any / a) clean towels in the bathroom?",
+  "answer": "any",
+  "explanation": "Any thường được dùng trong câu hỏi với danh từ đếm được số nhiều."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "How ______ small spoons of sugar should I put in the tea?",
+  "options": [
+   "A. much",
+   "B. many",
+   "C. little",
+   "D. a lot"
+  ],
+  "answer": "B. many",
+  "explanation": "Many dùng với danh từ đếm được số nhiều spoons."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "There is very ______ snow on the ground, so we cannot play outside.",
+  "options": [
+   "A. few",
+   "B. many",
+   "C. little",
+   "D. a few"
+  ],
+  "answer": "C. little",
+  "explanation": "Little dùng với danh từ không đếm được snow."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Could you bring me two ______ of water from the kitchen?",
+  "options": [
+   "A. loaves",
+   "B. glasses",
+   "C. bars",
+   "D. slices"
+  ],
+  "answer": "B. glasses",
+  "explanation": "Glass là đơn vị đếm đồ uống: two glasses of water."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "We didn't (A) buy many rice (B) today because (C) there is still a bag (D) at home.",
+  "options": [
+   "A. buy many rice",
+   "B. today because",
+   "C. there is still a bag",
+   "D. at home"
+  ],
+  "answer": "A. buy many rice -> buy much rice",
+  "explanation": "Rice là danh từ không đếm được nên dùng much, không dùng many."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "She doesn't (A) drink many (B) milk, even though (C) she likes eating (D) cheese.",
+  "options": [
+   "A. doesn't drink",
+   "B. many",
+   "C. she likes eating",
+   "D. cheese"
+  ],
+  "answer": "B. many -> much",
+  "explanation": "Milk là danh từ không đếm được nên dùng much."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "He never (A) goes to (B) work without (C) wallet and (D) his phone.",
+  "options": [
+   "A. goes to",
+   "B. work without",
+   "C. wallet and",
+   "D. his phone"
+  ],
+  "answer": "C. wallet and -> a wallet and",
+  "explanation": "Wallet là danh từ đếm được số ít nên cần có mạo từ a."
+ }
+]

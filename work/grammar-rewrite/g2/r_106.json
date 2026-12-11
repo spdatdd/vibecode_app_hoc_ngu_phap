@@ -1,0 +1,219 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "The more carefully you check your work, the _______ (few) mistakes you will make.",
+  "answer": "fewer",
+  "explanation": "Fewer là dạng so sánh hơn của few, dùng với danh từ đếm được số nhiều."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "This phone is _______ lighter than the one I used last year.",
+  "options": [
+   "A. very",
+   "B. far",
+   "C. too",
+   "D. so"
+  ],
+  "answer": "B. far",
+  "explanation": "Far có thể đứng trước tính từ so sánh hơn để nhấn mạnh mức độ."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "_______ we leave, the less traffic there will be on the road.",
+  "options": [
+   "A. Earlier",
+   "B. The earliest",
+   "C. The earlier",
+   "D. More early"
+  ],
+  "answer": "C. The earlier",
+  "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn diễn tả hai sự việc thay đổi cùng nhau."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "My cousin is four years _______ than I am.",
+  "options": [
+   "A. elder",
+   "B. older",
+   "C. oldest",
+   "D. more old"
+  ],
+  "answer": "B. older",
+  "explanation": "Older là dạng so sánh hơn của old khi nói về tuổi."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Small cars are becoming _______ popular with young people.",
+  "options": [
+   "A. more and more",
+   "B. much and much",
+   "C. most and most",
+   "D. many and many"
+  ],
+  "answer": "A. more and more",
+  "explanation": "More and more + tính từ diễn tả mức độ ngày càng tăng."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The harder (A) the game becomes, (B) the interesting (C) it gets for (D) young players.",
+  "options": [
+   "A. The harder",
+   "B. the game becomes",
+   "C. the interesting",
+   "D. young players"
+  ],
+  "answer": "C. the interesting -> the more interesting",
+  "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn cần more trước tính từ dài interesting."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "This road is _______ (much / beautiful) than the road by the sea.",
+  "answer": "much more beautiful",
+  "explanation": "Much đứng trước dạng so sánh hơn để nhấn mạnh; tính từ dài dùng more."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "The _______ (loud) the music was, the harder it was to talk.",
+  "answer": "louder",
+  "explanation": "Tính từ ngắn loud thêm -er để tạo dạng so sánh hơn."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "My _______ (old) sister works in a hospital in the city.",
+  "answer": "elder / older",
+  "explanation": "Elder và older đều có thể dùng trước danh từ để nói về người chị lớn tuổi hơn."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Could you speak _______ (a bit / slow)? I can't hear every word.",
+  "answer": "a bit more slowly",
+  "explanation": "A bit đứng trước dạng so sánh hơn để nhấn mạnh một mức độ nhỏ; slowly dùng more."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Do you think this answer is _______ clearer than the first one?",
+  "options": [
+   "A. any",
+   "B. very",
+   "C. so",
+   "D. quite"
+  ],
+  "answer": "A. any",
+  "explanation": "Any có thể đứng trước tính từ so sánh hơn trong câu hỏi."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Living in the city has become _______ costly over the past five years.",
+  "options": [
+   "A. more and more",
+   "B. much and much",
+   "C. most and most",
+   "D. more than more"
+  ],
+  "answer": "A. more and more",
+  "explanation": "More and more + tính từ diễn tả mức độ ngày càng tăng."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "_______ you study, the better your English will become.",
+  "options": [
+   "A. More regularly",
+   "B. The more regularly",
+   "C. The most regularly",
+   "D. As regularly"
+  ],
+  "answer": "B. The more regularly",
+  "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn diễn tả hai sự việc thay đổi cùng nhau."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "We want to leave a little _______ because it might rain.",
+  "options": [
+   "A. early",
+   "B. earliest",
+   "C. earlier",
+   "D. more early"
+  ],
+  "answer": "C. earlier",
+  "explanation": "Earlier là dạng so sánh hơn của early."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Although they are twins, Minh is ten minutes _______ than his brother.",
+  "options": [
+   "A. elder",
+   "B. older",
+   "C. oldest",
+   "D. more old"
+  ],
+  "answer": "B. older",
+  "explanation": "Older được dùng để so sánh tuổi giữa hai người."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "This kettle (A) heats water (B) very quicker (C) than the old (D) one.",
+  "options": [
+   "A. heats water",
+   "B. very quicker",
+   "C. than the old",
+   "D. one"
+  ],
+  "answer": "B. very quicker -> much quicker",
+  "explanation": "Much dùng để nhấn mạnh tính từ so sánh hơn; very không dùng theo cách này."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "The more (A) books she read, (B) the excited (C) she became about (D) the story.",
+  "options": [
+   "A. The more",
+   "B. books she read",
+   "C. the excited",
+   "D. she became about"
+  ],
+  "answer": "C. the excited -> the more excited",
+  "explanation": "Tính từ dài excited cần more để tạo dạng so sánh hơn trong cấu trúc này."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "After taking (A) the medicine, (B) he didn't feel (C) no better (D) at all.",
+  "options": [
+   "A. the medicine",
+   "B. he didn't feel",
+   "C. no better",
+   "D. at all"
+  ],
+  "answer": "C. no better -> any better",
+  "explanation": "Trong câu phủ định, dùng any better thay cho no better để tránh phủ định kép."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The new (A) computer game (B) is slightly (C) more easy to use (D) than the old one.",
+  "options": [
+   "A. computer game",
+   "B. is slightly",
+   "C. more easy to use",
+   "D. than the old one"
+  ],
+  "answer": "C. more easy to use -> easier to use",
+  "explanation": "Easy đổi y thành i rồi thêm -er để tạo dạng so sánh hơn."
+ }
+]

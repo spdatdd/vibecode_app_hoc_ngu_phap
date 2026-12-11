@@ -1,0 +1,167 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "It's very late; it's about time we ________ (head) home.",
+  "answer": "headed",
+  "explanation": "It's about time + chủ ngữ + động từ quá khứ đơn diễn tả đã đến lúc nên làm gì."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "It's 7:30 a.m.—it's time for us ________ (start) setting up the table for the school fair.",
+  "answer": "to start",
+  "explanation": "It's time for + tân ngữ + to V diễn tả đã đến lúc ai đó làm gì."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The soup is boiling over! You ________ turn down the heat at once.",
+  "options": [
+   "A. 'd better",
+   "B. 'd better to",
+   "C. had bettered",
+   "D. better to"
+  ],
+  "answer": "A. 'd better",
+  "explanation": "Had better + động từ nguyên mẫu dùng để đưa ra lời khuyên mạnh."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "I think young people ________ learn basic first aid at school; it can help save lives.",
+  "options": [
+   "A. had better",
+   "B. should",
+   "C. 'd better to",
+   "D. would better"
+  ],
+  "answer": "B. should",
+  "explanation": "Should + động từ nguyên mẫu dùng để đưa ra lời khuyên chung."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "It's time (A) our group (B) updates (C) the work plan (D) for the buyer.",
+  "options": [
+   "A. It's time",
+   "B. our group",
+   "C. updates",
+   "D. the work plan"
+  ],
+  "answer": "C. updates -> updated",
+  "explanation": "It's time + chủ ngữ + động từ quá khứ đơn diễn tả đã đến lúc nên làm gì."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "We'd better (A) don't leave (B) our bikes unlocked (C) outside the small shop (D) at night.",
+  "options": [
+   "A. We'd better",
+   "B. don't leave",
+   "C. our bikes unlocked",
+   "D. outside the small shop"
+  ],
+  "answer": "B. don't leave -> not leave",
+  "explanation": "Had better not + động từ nguyên mẫu dùng để khuyên ai không nên làm gì."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "It's nearly 12 o'clock—it's time for the children ________ (have) their lunch.",
+  "answer": "to have",
+  "explanation": "It's time for + tân ngữ + to V diễn tả đã đến lúc ai đó làm gì."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Our power bill has not been paid yet; we'd better ________ (pay) it this afternoon or they will cut the power.",
+  "answer": "pay",
+  "explanation": "Had better + động từ nguyên mẫu dùng để đưa ra lời khuyên mạnh."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "This kitchen has not had new colors in twelve years; it's about time we ________ (fix up) it.",
+  "answer": "fixed up",
+  "explanation": "It's about time + chủ ngữ + động từ quá khứ đơn diễn tả đã đến lúc nên làm gì."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "It's very late! It's time we ________ home.",
+  "options": [
+   "A. go",
+   "B. went",
+   "C. are going",
+   "D. have gone"
+  ],
+  "answer": "B. went",
+  "explanation": "It's time + chủ ngữ + động từ quá khứ đơn diễn tả đã đến lúc nên làm gì."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "We ________ leave our bags inside the open tent while we go swimming.",
+  "options": [
+   "A. hadn't better",
+   "B. 'd better not",
+   "C. 'd not better",
+   "D. didn't better"
+  ],
+  "answer": "B. 'd better not",
+  "explanation": "Had better not + động từ nguyên mẫu dùng để khuyên ai không nên làm gì."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "In general, I think all drivers ________ take a short course every ten years.",
+  "options": [
+   "A. had better",
+   "B. should",
+   "C. 'd better to",
+   "D. are time to"
+  ],
+  "answer": "B. should",
+  "explanation": "Should + động từ nguyên mẫu dùng để đưa ra lời khuyên chung."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "It's (A) about time (B) the town (C) fixes (D) the holes in this road.",
+  "options": [
+   "A. It's",
+   "B. about time",
+   "C. the town",
+   "D. fixes"
+  ],
+  "answer": "D. fixes -> fixed",
+  "explanation": "It's about time + chủ ngữ + động từ quá khứ đơn diễn tả đã đến lúc nên làm gì."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "You'd (A) better don't (B) tell Linh about the party (C) before Saturday (D).",
+  "options": [
+   "A. better",
+   "B. don't",
+   "C. tell Linh about the party",
+   "D. before Saturday"
+  ],
+  "answer": "B. don't -> not",
+  "explanation": "Had better not + động từ nguyên mẫu, không dùng don't sau had better."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "It's high time (A) you (B) start looking (C) for a summer job (D).",
+  "options": [
+   "A. high time",
+   "B. you",
+   "C. start looking",
+   "D. for a summer job"
+  ],
+  "answer": "C. start looking -> started looking",
+  "explanation": "It's high time + chủ ngữ + động từ quá khứ đơn diễn tả đã đến lúc nên làm gì."
+ }
+]

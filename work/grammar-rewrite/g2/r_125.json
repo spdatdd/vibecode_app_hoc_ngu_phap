@@ -1,0 +1,101 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': My grandfather has been ___ hospital for three days for a simple test.",
+  "answer": "in",
+  "explanation": "Dùng 'in hospital' theo cách nói Anh-Anh khi một người đang nằm viện."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'It's raining hard, so let's wait ___ the car until the rain stops.'",
+  "options": [
+   "A. on",
+   "B. at",
+   "C. in",
+   "D. to"
+  ],
+  "answer": "C. in",
+  "explanation": "Dùng 'in the car' khi nói ai đó ở bên trong ô tô."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Does this train stop ___ Hue before going to Hanoi?'",
+  "options": [
+   "A. in",
+   "B. at",
+   "C. on",
+   "D. to"
+  ],
+  "answer": "B. at",
+  "explanation": "Dùng 'stop at' trước tên một điểm dừng."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "He (A) left (B) his school bag (C) in (D) the plane by mistake.",
+  "options": [
+   "A. left",
+   "B. his school bag",
+   "C. in",
+   "D. the plane"
+  ],
+  "answer": "C. in -> on",
+  "explanation": "Dùng 'on the plane' khi nói về việc ở trên máy bay."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': Did you see Mr. Nam ___ the big meeting yesterday?",
+  "answer": "at",
+  "explanation": "Dùng 'at' trước tên một sự kiện hoặc buổi gặp mặt."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': Our plane from Seoul stopped ___ Taipei for two hours.",
+  "answer": "at",
+  "explanation": "Dùng 'stop at' để chỉ việc dừng lại ở một địa điểm."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'There were over three hundred people ___ the company's birthday party.'",
+  "options": [
+   "A. in",
+   "B. at",
+   "C. on",
+   "D. inside"
+  ],
+  "answer": "B. at",
+  "explanation": "Dùng 'at' trước một buổi tiệc hoặc sự kiện."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'My uncle is ___ sea for three months working on a big ship.'",
+  "options": [
+   "A. in",
+   "B. on",
+   "C. at",
+   "D. by"
+  ],
+  "answer": "C. at",
+  "explanation": "Cụm 'at sea' có nghĩa là đang ở ngoài biển."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "We met (A) some old friends (B) in (C) the big dinner (D) last Friday.",
+  "options": [
+   "A. some old friends",
+   "B. in",
+   "C. the big dinner",
+   "D. last Friday"
+  ],
+  "answer": "B. in -> at",
+  "explanation": "Dùng 'at' trước tên một bữa tiệc hoặc buổi gặp mặt."
+ }
+]

@@ -1,0 +1,514 @@
+```
+{
+  "128": [
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The distance was short, so we chose to go to the museum ___.",
+      "options": ["A. by foot", "B. on foot", "C. with foot", "D. in foot"],
+      "answer": "B. on foot",
+      "explanation": "Dùng on foot để diễn tả việc đi bộ."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "There is a quiet reading corner ___ the large window near the garden.",
+      "options": ["A. by", "B. on", "C. to", "D. in"],
+      "answer": "A. by",
+      "explanation": "Dùng by với nghĩa là ở bên cạnh."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "The box (A) was finally opened (B) by (C) a big tool (D) because the key was missing.",
+      "options": ["A. The box", "B. was finally opened", "C. a big tool", "D. because the key"],
+      "answer": "C. a big tool -> with a big tool",
+      "explanation": "Dùng with để chỉ công cụ được sử dụng để thực hiện hành động."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "They travelled (A) to the town (B) by the 7.15 morning train (C) so they could (D) take the boat.",
+      "options": ["A. to the town", "B. by the 7.15 morning train", "C. so they could", "D. take the boat"],
+      "answer": "B. by the 7.15 morning train -> on the 7.15 morning train",
+      "explanation": "Dùng on khi nói đi bằng một chuyến tàu cụ thể."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: The price of food is expected to rise ___ 5% next month.",
+      "answer": "by",
+      "explanation": "Dùng by trước một con số để chỉ mức độ tăng."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: The new bridge was made ___ a French man in 1902.",
+      "answer": "by",
+      "explanation": "Dùng by trong câu bị động để chỉ người thực hiện hành động."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: You can send these papers ___ post or put them online.",
+      "answer": "by",
+      "explanation": "Dùng by post để diễn tả việc gửi bằng đường bưu điện."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The man made this picture ___ a small brush and oil paint.'",
+      "options": ["A. by", "B. with", "C. on", "D. in"],
+      "answer": "B. with",
+      "explanation": "Dùng with để chỉ dụng cụ được sử dụng."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'People can pay ___ bank transfer or phone payment.'",
+      "options": ["A. in", "B. on", "C. by", "D. with"],
+      "answer": "C. by",
+      "explanation": "Dùng by để diễn tả phương thức thanh toán."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The temperature went down ___ six degrees during the night.'",
+      "options": ["A. by", "B. at", "C. in", "D. with"],
+      "answer": "A. by",
+      "explanation": "Dùng by trước số đo để chỉ mức độ giảm."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "Because the train (A) was late, (B) I chose to go (C) to the party (D) by my bike.",
+      "options": ["A. was late", "B. I chose to go", "C. to the party", "D. by my bike"],
+      "answer": "D. by my bike -> on my bike",
+      "explanation": "Dùng on my bike để diễn tả việc đi bằng xe đạp của mình."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "The box (A) was opened (B) by (C) a big tool (D) by the man who worked there.",
+      "options": ["A. was opened", "B. by", "C. a big tool", "D. by the man"],
+      "answer": "B. by -> with",
+      "explanation": "Dùng with để chỉ công cụ; by chỉ người thực hiện hành động."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Sorry, (A) I took your book (B) by a mistake (C) because our books look (D) almost the same.",
+      "options": ["A. I took", "B. by a mistake", "C. because our books look", "D. almost the same"],
+      "answer": "B. by a mistake -> by mistake",
+      "explanation": "By mistake là cụm cố định, không dùng mạo từ a."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "To save money (A) and stay healthy, (B) many students go (C) to school (D) by foot.",
+      "options": ["A. To save money", "B. stay healthy", "C. to school", "D. by foot"],
+      "answer": "D. by foot -> on foot",
+      "explanation": "Cụm đúng để diễn tả đi bộ là on foot."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "They flew (A) to Tokyo (B) by (C) the night flight (D) last Tuesday.",
+      "options": ["A. They flew", "B. to Tokyo", "C. by", "D. the night flight"],
+      "answer": "C. by -> on",
+      "explanation": "Dùng on với một chuyến bay cụ thể."
+    }
+  ],
+  "129": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Thank you very much for the invitation ___ your daughter's birthday party.",
+      "answer": "to",
+      "explanation": "Dùng invitation to để nói về lời mời tham dự một sự kiện."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "A study found a direct connection ___ not sleeping enough and feeling tired.",
+      "answer": "between",
+      "explanation": "Dùng between để nói về mối liên hệ giữa hai điều."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Being late because of traffic is not a good excuse ___ not coming on time.",
+      "answer": "for",
+      "explanation": "Dùng excuse for + danh từ hoặc V-ing."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "People are still trying hard to find a good answer ___ the water problem.",
+      "options": ["A. of", "B. for", "C. to", "D. with"],
+      "answer": "C. to",
+      "explanation": "Dùng answer to để nói về câu trả lời hoặc cách giải quyết cho một vấn đề."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "What was your father's reaction ___ the new school rules?",
+      "options": ["A. for", "B. at", "C. to", "D. with"],
+      "answer": "C. to",
+      "explanation": "Dùng reaction to để nói về phản ứng đối với điều gì."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "The teacher (A) asked him to say (B) the real reason (C) of leaving the (D) school party.",
+      "options": ["A. The teacher", "B. to say", "C. of leaving", "D. school party"],
+      "answer": "C. of leaving -> for leaving",
+      "explanation": "Dùng reason for + danh từ hoặc V-ing."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: Heavy rain caused serious damage ___ several houses in the town.",
+      "answer": "to",
+      "explanation": "Dùng damage to để nói về thiệt hại đối với người hoặc vật."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: People are still trying to find the cause ___ the big fire.",
+      "answer": "of",
+      "explanation": "Dùng cause of để nói về nguyên nhân của một sự việc."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: Do you have the extra key ___ the room?",
+      "answer": "to",
+      "explanation": "Dùng key to để nói về chìa khóa của một nơi hoặc vật."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'One good thing ___ living near a bus stop is that you can save time.'",
+      "options": ["A. of", "B. for", "C. with", "D. about"],
+      "answer": "A. of",
+      "explanation": "Dùng advantage of + danh từ hoặc V-ing."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The man showed us a picture ___ the new school.'",
+      "options": ["A. about", "B. for", "C. of", "D. to"],
+      "answer": "C. of",
+      "explanation": "Dùng a picture of để nói về hình ảnh của một người hoặc vật."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'His good attitude ___ hard work helped the whole group.'",
+      "options": ["A. for", "B. to", "C. with", "D. of"],
+      "answer": "B. to",
+      "explanation": "Dùng attitude to để nói về thái độ đối với điều gì."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The storm (A) caused a lot of (B) damage (C) for (D) the fishing boats.",
+      "options": ["A. caused", "B. a lot of", "C. damage", "D. for"],
+      "answer": "D. for -> to",
+      "explanation": "Cụm đúng là damage to something."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "I still (A) don't know (B) the answer (C) for (D) the last question on the test.",
+      "options": ["A. don't know", "B. the answer", "C. for", "D. the last question"],
+      "answer": "C. for -> to",
+      "explanation": "Dùng answer to để chỉ câu trả lời cho một câu hỏi."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Thank you (A) very much (B) for your kind words (C) at (D) the school party.",
+      "options": ["A. Thank you", "B. very much", "C. for your kind words", "D. at"],
+      "answer": "D. at -> to",
+      "explanation": "Dùng invitation to khi nói về lời mời tham dự một sự kiện."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "There is (A) a growing need (B) of (C) cheap houses (D) in big cities.",
+      "options": ["A. There is", "B. a growing need", "C. of", "D. cheap houses"],
+      "answer": "C. of -> for",
+      "explanation": "Dùng need for để nói về nhu cầu đối với điều gì."
+    }
+  ],
+  "130": [
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Many people are fed up ___ waiting for the bus every day.",
+      "options": ["A. of", "B. about", "C. with", "D. at"],
+      "answer": "C. with",
+      "explanation": "Dùng be fed up with để diễn tả sự chán ngán."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "The children were amazed ___ how quickly the shop became full of people in the morning.",
+      "options": ["A. at", "B. with", "C. for", "D. of"],
+      "answer": "A. at",
+      "explanation": "Dùng amazed at để diễn tả sự ngạc nhiên về điều gì."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "She is (A) getting very (B) tired with (C) walking two hours (D) every morning.",
+      "options": ["A. getting very", "B. tired with", "C. walking two hours", "D. every morning"],
+      "answer": "B. tired with -> tired of",
+      "explanation": "Dùng tired of + danh từ hoặc V-ing để diễn tả sự chán ngán."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "It was (A) very kind (B) to your friend (C) to help us (D) when we were away.",
+      "options": ["A. very kind", "B. to your friend", "C. to help us", "D. when we were away"],
+      "answer": "B. to your friend -> of your friend",
+      "explanation": "Dùng It is kind of someone to do something để khen hành động của ai."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: Are you nervous ___ speaking English in front of the class tomorrow?",
+      "answer": "about",
+      "explanation": "Dùng nervous about + danh từ hoặc V-ing."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: The new student is always polite ___ everyone in the class.",
+      "answer": "to",
+      "explanation": "Dùng polite to để nói về cách cư xử lịch sự với ai."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: Everyone in the room was surprised ___ how quickly the boy finished the game.",
+      "answer": "at",
+      "explanation": "Dùng surprised at để diễn tả sự ngạc nhiên về điều gì."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'I'm getting bored ___ eating the same food every day.'",
+      "options": ["A. of", "B. with", "C. about", "D. to"],
+      "answer": "B. with",
+      "explanation": "Dùng bored with để diễn tả cảm giác chán một việc hoặc điều gì."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The teachers were very impressed ___ the young boy's English.'",
+      "options": ["A. about", "B. for", "C. by", "D. to"],
+      "answer": "C. by",
+      "explanation": "Dùng impressed by để diễn tả sự ấn tượng trước ai hoặc điều gì."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Why was your father so angry ___ the broken window?'",
+      "options": ["A. with", "B. about", "C. to", "D. of"],
+      "answer": "B. about",
+      "explanation": "Dùng angry about để nói về điều khiến ai tức giận."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'She feels sorry ___ the small dogs left outside in the rain.'",
+      "options": ["A. about", "B. with", "C. for", "D. to"],
+      "answer": "C. for",
+      "explanation": "Dùng feel sorry for để diễn tả sự thương cảm với ai."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The people are very happy ___ the new park near their homes.'",
+      "options": ["A. with", "B. to", "C. of", "D. for"],
+      "answer": "A. with",
+      "explanation": "Dùng happy with để diễn tả sự hài lòng với điều gì."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "It was (A) rather rude (B) to your friend (C) to speak while she was talking (D) to the teacher.",
+      "options": ["A. rather rude", "B. to your friend", "C. to speak", "D. to the teacher"],
+      "answer": "B. to your friend -> of your friend",
+      "explanation": "Dùng It is rude of someone to do something để đánh giá hành động của ai."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "We were (A) shocked (B) with (C) the news (D) about the school.",
+      "options": ["A. We were", "B. shocked", "C. with", "D. the news"],
+      "answer": "C. with -> at",
+      "explanation": "Dùng shocked at để diễn tả sự bàng hoàng trước một sự việc."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "My brother (A) is always (B) very worried (C) with (D) his next English test.",
+      "options": ["A. is always", "B. very worried", "C. with", "D. his next English test"],
+      "answer": "C. with -> about",
+      "explanation": "Dùng worried about để diễn tả sự lo lắng về điều gì."
+    }
+  ],
+  "131": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Your bag is very similar ___ your father's.",
+      "answer": "to",
+      "explanation": "Dùng similar to để nói hai người hoặc vật giống nhau."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Are you interested ___ joining our weekend sports club?",
+      "options": ["A. on", "B. in", "C. at", "D. for"],
+      "answer": "B. in",
+      "explanation": "Dùng interested in + danh từ hoặc V-ing."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "That was so ___ him to forget his bag on the morning of the trip.",
+      "options": ["A. typical of", "B. typical for", "C. typical with", "D. typical to"],
+      "answer": "A. typical of",
+      "explanation": "Dùng typical of để nói một hành động đặc trưng của ai."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "She wants to live away ___ her parents after school.",
+      "options": ["A. on", "B. from", "C. of", "D. to"],
+      "answer": "C. of",
+      "explanation": "Dùng independent of để diễn tả sự không phụ thuộc vào ai. Câu này cần giữ cấu trúc independent of."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "My cousin (A) has always been (B) very good in (C) fixing old clocks (D) at home.",
+      "options": ["A. My cousin", "B. has always been", "C. very good in", "D. fixing old clocks"],
+      "answer": "C. very good in -> very good at",
+      "explanation": "Dùng good at + danh từ hoặc V-ing để nói về khả năng làm việc gì."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "He has been (A) married with (B) a doctor (C) for nearly (D) ten years.",
+      "options": ["A. He has been", "B. married with", "C. a doctor", "D. for nearly"],
+      "answer": "B. married with -> married to",
+      "explanation": "Dùng married to để nói một người đã kết hôn với ai."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: Switzerland is famous ___ its high mountains and good watches.",
+      "answer": "for",
+      "explanation": "Dùng famous for để nói một nơi nổi tiếng về điều gì."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: Are you aware ___ the new rules near the hospital?",
+      "answer": "of",
+      "explanation": "Dùng aware of để diễn tả việc biết hoặc nhận thức được điều gì."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: My younger sister has always been keen ___ learning new languages.",
+      "answer": "on",
+      "explanation": "Dùng keen on + danh từ hoặc V-ing để nói về sự yêu thích."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: The town's money is mainly dependent ___ shops and small businesses.",
+      "answer": "on",
+      "explanation": "Dùng dependent on để nói về sự phụ thuộc vào điều gì."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Điền giới từ thích hợp: He felt very bad ___ his words during the fight.",
+      "answer": "of",
+      "explanation": "Dùng ashamed of để diễn tả cảm giác xấu hổ về hành động của mình."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The school hall was full ___ people watching the show.'",
+      "options": ["A. with", "B. of", "C. by", "D. in"],
+      "answer": "B. of",
+      "explanation": "Dùng full of để nói một nơi có nhiều người hoặc vật."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Is this new phone very different ___ last year's phone?'",
+      "options": ["A. with", "B. of", "C. from", "D. than"],
+      "answer": "C. from",
+      "explanation": "Dùng different from để nói hai người hoặc vật khác nhau."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Do you think she is good enough ___ leading a large group?'",
+      "options": ["A. to", "B. for", "C. of", "D. with"],
+      "answer": "C. of",
+      "explanation": "Dùng capable of + danh từ hoặc V-ing để nói về khả năng làm việc gì."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Every person in the group is responsible ___ keeping the room clean.'",
+      "options": ["A. of", "B. to", "C. for", "D. with"],
+      "answer": "C. for",
+      "explanation": "Dùng responsible for + danh từ hoặc V-ing để nói về trách nhiệm."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "She is (A) very good (B) in (C) doing difficult math questions (D) before the test ends.",
+      "options": ["A. She is", "B. very good", "C. in", "D. doing difficult math questions"],
+      "answer": "C. in -> at",
+      "explanation": "Dùng good at + V-ing để nói về khả năng làm việc gì."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Some young children (A) are (B) very afraid (C) from (D) loud noise at night.",
+      "options": ["A. Some young children", "B. are", "C. very afraid", "D. from"],
+      "answer": "D. from -> of",
+      "explanation": "Dùng afraid of để diễn tả sự sợ hãi."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "The two ways of speaking (A) are very (B) similar (C) with (D) each other.",
+      "options": ["A. The two ways of speaking", "B. are very", "C. similar", "D. with"],
+      "answer": "D. with -> to",
+      "explanation": "Dùng similar to để diễn tả sự giống nhau."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "He is (A) very keen (B) in (C) music and spends weekends (D) listening to songs.",
+      "options": ["A. He is", "B. very keen", "C. in", "D. listening to songs"],
+      "answer": "C. in -> on",
+      "explanation": "Dùng keen on để nói về sở thích hoặc sự yêu thích."
+    }
+  ]
+}
+```

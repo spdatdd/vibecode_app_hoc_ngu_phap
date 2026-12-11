@@ -1,0 +1,134 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "My grandfather still fixes ______ (his own / an own) bikes at home.",
+  "answer": "his own",
+  "explanation": "Dùng “his own” trước danh từ để nhấn mạnh đó là đồ vật của chính ông ấy."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "That jacket belongs to ______.",
+  "options": [
+   "A. a friend of my brother",
+   "B. a friend of my brother's",
+   "C. a my brother's friend",
+   "D. friend of my brothers'"
+  ],
+  "answer": "B. a friend of my brother's",
+  "explanation": "Cấu trúc “a friend of + sở hữu cách” có nghĩa là một người bạn của ai đó."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "She felt afraid at first (A) because she had never (B) lived (C) by her own in (D) another country.",
+  "options": [
+   "A. because she had never",
+   "B. lived",
+   "C. by her own",
+   "D. another country"
+  ],
+  "answer": "C. by her own -> on her own",
+  "explanation": "Cụm đúng là “on her own”, có nghĩa là một mình."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Yesterday evening, (A) a friend of (B) us brought over (C) a bag of fresh fruit (D) from her garden.",
+  "options": [
+   "A. a friend of",
+   "B. us",
+   "C. a bag of",
+   "D. from her garden"
+  ],
+  "answer": "B. us -> ours",
+  "explanation": "Sau “a friend of” cần dùng đại từ sở hữu “ours”, không dùng đại từ tân ngữ “us”."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "She prefers going ______ (on / by) her own because she likes to do things alone.",
+  "answer": "on",
+  "explanation": "Cụm đúng là “on her own”, diễn tả việc tự mình làm điều gì đó."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Nobody helped me put this table together; I did it all by ______ (myself / my own).",
+  "answer": "myself",
+  "explanation": "Sau “by” để diễn tả tự mình làm việc gì, dùng đại từ phản thân “myself”."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "That blue car belongs to a friend of ______ (Minh / Minh's).",
+  "answer": "Minh's",
+  "explanation": "Sau “a friend of” dùng sở hữu cách để chỉ một người bạn của Minh."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "We grow ______ instead of buying them at the shop.",
+  "options": [
+   "A. our own vegetables",
+   "B. us own vegetables",
+   "C. own our vegetables",
+   "D. the own vegetables"
+  ],
+  "answer": "A. our own vegetables",
+  "explanation": "Cấu trúc “our own + danh từ” nhấn mạnh những thứ do chính chúng ta có hoặc làm ra."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "That's ______ standing outside the post office.",
+  "options": [
+   "A. a friend of Sara",
+   "B. a friend of Sara's",
+   "C. a Sara's friend",
+   "D. friend of hers Sara"
+  ],
+  "answer": "B. a friend of Sara's",
+  "explanation": "Cấu trúc “a friend of + sở hữu cách” có nghĩa là một người bạn của Sara."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "We are going to (A) stay at (B) a family member of (C) Anna house during (D) the summer holiday.",
+  "options": [
+   "A. stay at",
+   "B. a family member of",
+   "C. Anna",
+   "D. the summer holiday"
+  ],
+  "answer": "C. Anna -> Anna's",
+  "explanation": "Thêm 's vào tên riêng để tạo sở hữu cách: “Anna's house”."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "My brother didn't want any help; he (A) did all the work in the (B) living room (C) on himself in (D) two days.",
+  "options": [
+   "A. did all the work in the",
+   "B. living room",
+   "C. on himself",
+   "D. two days"
+  ],
+  "answer": "C. on himself -> by himself / on his own",
+  "explanation": "Dùng “by himself” hoặc “on his own” để diễn tả việc tự làm một mình."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "They want to (A) make (B) them own birthday cake using (C) a recipe from (D) their mother.",
+  "options": [
+   "A. make",
+   "B. them own birthday cake",
+   "C. a recipe from",
+   "D. their mother"
+  ],
+  "answer": "B. them own birthday cake -> their own birthday cake",
+  "explanation": "Dùng tính từ sở hữu their trước own, không dùng them."
+ }
+]

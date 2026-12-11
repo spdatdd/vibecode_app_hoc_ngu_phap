@@ -1,0 +1,3425 @@
+[
+ {
+  "book": "grammar_2",
+  "unit_number": 103,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "My writing isn't good _______ (enough) for the teacher to read.",
+    "answer": "enough",
+    "explanation": "Enough đứng sau tính từ good."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "Do we have _______ (sugar / enough) to make two cakes?",
+    "answer": "enough sugar",
+    "explanation": "Enough đứng trước danh từ không đếm được sugar."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "I couldn't do my work because I didn't have _______.",
+    "options": [
+     "A. time enough",
+     "B. enough time",
+     "C. too time",
+     "D. enough of time"
+    ],
+    "answer": "B. enough time",
+    "explanation": "Enough đứng trước danh từ time."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "These shoes (A) are comfortable enough (B) to wear them (C) on a long (D) walk.",
+    "options": [
+     "A. are comfortable enough",
+     "B. to wear them",
+     "C. on a long",
+     "D. walk"
+    ],
+    "answer": "B. to wear them -> to wear",
+    "explanation": "Không dùng tân ngữ them vì these shoes đã là tân ngữ của wear."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "The lesson (A) was too much difficult (B) for new students (C) to do without (D) help.",
+    "options": [
+     "A. was too much difficult",
+     "B. for new students",
+     "C. to do without",
+     "D. help"
+    ],
+    "answer": "A. was too much difficult -> was too difficult",
+    "explanation": "Dùng too + tính từ, không dùng much giữa too và tính từ."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "The table isn't strong _______ (enough) to hold all these books.",
+    "answer": "enough",
+    "explanation": "Enough đứng sau tính từ strong."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Do you have _______ (chairs / enough) for all the people?",
+    "answer": "enough chairs",
+    "explanation": "Enough đứng trước danh từ đếm được số nhiều chairs."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "The room is _______ small for two people to sit in at the same time.",
+    "answer": "too",
+    "explanation": "Dùng too + tính từ để diễn tả quá mức."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "They couldn't get a big dog because their house wasn't _______.",
+    "options": [
+     "A. enough large",
+     "B. large enough",
+     "C. too large",
+     "D. largely enough"
+    ],
+    "answer": "B. large enough",
+    "explanation": "Enough đứng sau tính từ large."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "We had to stop playing because there were _______ flies near the food.",
+    "options": [
+     "A. enough",
+     "B. too much",
+     "C. too many",
+     "D. very much"
+    ],
+    "answer": "C. too many",
+    "explanation": "Too many dùng trước danh từ đếm được số nhiều."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "The bag was _______ big to fit in the car.",
+    "options": [
+     "A. big enough",
+     "B. too big",
+     "C. big too",
+     "D. too much big"
+    ],
+    "answer": "B. too big",
+    "explanation": "Dùng too + tính từ để diễn tả quá mức."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The soup (A) wasn't enough hot (B) to give to (C) the children, so I heated (D) it again.",
+    "options": [
+     "A. wasn't enough hot",
+     "B. to give to",
+     "C. the children, so I heated",
+     "D. it again"
+    ],
+    "answer": "A. wasn't enough hot -> wasn't hot enough",
+    "explanation": "Enough đứng sau tính từ hot."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "This question (A) is too hard (B) to answer it (C) without a small (D) book.",
+    "options": [
+     "A. is too hard",
+     "B. to answer it",
+     "C. without a small",
+     "D. book"
+    ],
+    "answer": "B. to answer it -> to answer",
+    "explanation": "Không dùng tân ngữ it vì this question đã là tân ngữ của answer."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "We didn't bring (A) food enough (B) for the long (C) trip with our (D) friends.",
+    "options": [
+     "A. food enough",
+     "B. for the long",
+     "C. trip with our",
+     "D. friends"
+    ],
+    "answer": "A. food enough -> enough food",
+    "explanation": "Enough đứng trước danh từ: enough food."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "The music (A) was too much loud (B) for new people (C) to hear well (D) at home.",
+    "options": [
+     "A. was too much loud",
+     "B. for new people",
+     "C. to hear well",
+     "D. at home"
+    ],
+    "answer": "A. was too much loud -> was too loud",
+    "explanation": "Dùng too + tính từ loud, không dùng much ở giữa."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "She speaks (A) clear enough (B) for everyone in (C) the room (D) to hear.",
+    "options": [
+     "A. speaks",
+     "B. clear enough",
+     "C. for everyone in",
+     "D. the room"
+    ],
+    "answer": "B. clear enough -> clearly enough",
+    "explanation": "Cần trạng từ clearly để bổ nghĩa cho speaks."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "The table (A) is strong enough (B) for three people (C) to sit on it (D) together.",
+    "options": [
+     "A. is strong enough",
+     "B. for three people",
+     "C. to sit on it",
+     "D. together"
+    ],
+    "answer": "C. to sit on it -> to sit on",
+    "explanation": "Không dùng it vì the table đã là đối tượng của giới từ on."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 104,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "It's _______ an unusual plan, but the round roof works well in cold weather.",
+    "answer": "quite",
+    "explanation": "Quite đứng trước cụm danh từ để nhấn mạnh mức độ."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "We spent _______ time cleaning the room last weekend.",
+    "options": [
+     "A. pretty a lot",
+     "B. fairly a lot",
+     "C. quite a lot of",
+     "D. rather a lot"
+    ],
+    "answer": "C. quite a lot of",
+    "explanation": "Quite a lot of đứng trước danh từ không đếm được time."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "I _______ agree with your idea about making the form easier.",
+    "options": [
+     "A. pretty",
+     "B. fairly",
+     "C. quite",
+     "D. a little"
+    ],
+    "answer": "C. quite",
+    "explanation": "Quite có thể đứng trước động từ agree để nhấn mạnh sự đồng ý."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "The test was _______ hard—harder than we thought.",
+    "options": [
+     "A. rather",
+     "B. fairly",
+     "C. completely",
+     "D. quite a"
+    ],
+    "answer": "A. rather",
+    "explanation": "Rather đứng trước tính từ hard để nhấn mạnh mức độ."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "She lives (A) in pretty an old (B) house (C) near the town (D) park.",
+    "options": [
+     "A. in pretty an old",
+     "B. house",
+     "C. near the town",
+     "D. park"
+    ],
+    "answer": "A. in pretty an old -> in a pretty old",
+    "explanation": "Pretty đứng trước tính từ, còn a đứng trước cụm tính từ và danh từ."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "I pretty like (A) listening to (B) guitar music (C) while I study (D) at night.",
+    "options": [
+     "A. I pretty like",
+     "B. listening to",
+     "C. guitar music",
+     "D. at night"
+    ],
+    "answer": "A. I pretty like -> I quite like",
+    "explanation": "Quite có thể bổ nghĩa cho động từ like; pretty không dùng theo cách này."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "It's _______ a hard game, so take your time to put the pieces together.",
+    "answer": "quite",
+    "explanation": "Quite đứng trước cụm danh từ a hard game."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "The soup isn't _______ hot enough yet; leave it on the fire for two more minutes.",
+    "answer": "quite",
+    "explanation": "Quite đứng trước hot enough để diễn tả chưa hoàn toàn đủ nóng."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "I _______ enjoyed the film, though the story was a little too fast.",
+    "answer": "quite",
+    "explanation": "Quite đứng trước động từ enjoyed để nhấn mạnh mức độ yêu thích."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "You're _______ right—we did forget to bring the tent!",
+    "answer": "quite",
+    "explanation": "Quite đứng trước tính từ right để nhấn mạnh sự đúng đắn."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "The room upstairs was _______ dirty because nobody went in for five years.",
+    "answer": "rather",
+    "explanation": "Rather đứng trước tính từ dirty để nhấn mạnh mức độ."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "We had _______ at the music party last weekend.",
+    "options": [
+     "A. pretty a good time",
+     "B. quite a good time",
+     "C. fairly a good time",
+     "D. a quite good time"
+    ],
+    "answer": "B. quite a good time",
+    "explanation": "Cấu trúc đúng là have quite a good time."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "The words are _______ clear, though a few pictures would make them better.",
+    "options": [
+     "A. fairly",
+     "B. quite a",
+     "C. rather than",
+     "D. pretty of"
+    ],
+    "answer": "A. fairly",
+    "explanation": "Fairly đứng trước tính từ clear để chỉ mức độ khá."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "There's _______ work to do before Monday.",
+    "options": [
+     "A. pretty a lot",
+     "B. fairly a lot",
+     "C. quite a lot of",
+     "D. rather a many"
+    ],
+    "answer": "C. quite a lot of",
+    "explanation": "Quite a lot of dùng trước danh từ không đếm được work."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "They stayed (A) at pretty a nice (B) hotel (C) near the cold (D) lake.",
+    "options": [
+     "A. at pretty a nice",
+     "B. hotel",
+     "C. near the cold",
+     "D. lake"
+    ],
+    "answer": "A. at pretty a nice -> at a pretty nice",
+    "explanation": "Pretty đứng trước tính từ nice; mạo từ a đứng trước cụm tính từ và danh từ."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "I fairly agree (A) with your idea (B) to move the class (C) to Tuesday (D) morning.",
+    "options": [
+     "A. I fairly agree",
+     "B. with your idea",
+     "C. to move the class",
+     "D. morning"
+    ],
+    "answer": "A. I fairly agree -> I quite agree",
+    "explanation": "Quite có thể bổ nghĩa cho agree, còn fairly không dùng tự nhiên trong cấu trúc này."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "It is (A) pretty impossible (B) to read that old (C) sign without (D) a light.",
+    "options": [
+     "A. pretty impossible",
+     "B. to read that old",
+     "C. sign without",
+     "D. a light"
+    ],
+    "answer": "A. pretty impossible -> quite impossible",
+    "explanation": "Pretty không thường được dùng để bổ nghĩa cho tính từ mang nghĩa tuyệt đối impossible."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "She pretty (A) enjoyed the art (B) class even though (C) her cup broke (D) in the oven.",
+    "options": [
+     "A. She pretty",
+     "B. class even though",
+     "C. her cup broke",
+     "D. in the oven"
+    ],
+    "answer": "A. She pretty -> She quite",
+    "explanation": "Quite có thể đứng trước động từ enjoyed; pretty không dùng theo cách này."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "That's (A) fairly a high (B) price for one (C) music ticket in the (D) back row.",
+    "options": [
+     "A. fairly a high",
+     "B. price for one",
+     "C. music ticket in the",
+     "D. back row"
+    ],
+    "answer": "A. fairly a high -> a fairly high",
+    "explanation": "Fairly đứng trước tính từ high, còn a đứng trước cả cụm tính từ và danh từ."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 105,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "This cotton shirt feels much _______ (soft) than the other one.",
+    "answer": "softer",
+    "explanation": "Tính từ ngắn soft thêm -er để tạo dạng so sánh hơn."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "The road behind the school is _______ than the main road.",
+    "options": [
+     "A. narrowest",
+     "B. more narrower",
+     "C. narrower",
+     "D. most narrow"
+    ],
+    "answer": "C. narrower",
+    "explanation": "Tính từ ngắn narrow thêm -er để tạo dạng so sánh hơn."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "Do you have any _______ questions before we start the class?",
+    "options": [
+     "A. far",
+     "B. further",
+     "C. most far",
+     "D. more far"
+    ],
+    "answer": "B. further",
+    "explanation": "Further có nghĩa là thêm nữa, thường dùng trước questions."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "Her English has become much _______ since she started learning every day.",
+    "options": [
+     "A. gooder",
+     "B. more good",
+     "C. better",
+     "D. weller"
+    ],
+    "answer": "C. better",
+    "explanation": "Good có dạng so sánh hơn bất quy tắc là better."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "The second game was _______ than the first one.",
+    "options": [
+     "A. more happy",
+     "B. happier",
+     "C. happyer",
+     "D. more happier"
+    ],
+    "answer": "B. happier",
+    "explanation": "Tính từ kết thúc bằng phụ âm + y đổi y thành i rồi thêm -er."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "The new bike (A) goes up high hills (B) more easily and (C) quietlier than (D) the old one.",
+    "options": [
+     "A. goes up high hills",
+     "B. more easily and",
+     "C. quietlier than",
+     "D. the old one"
+    ],
+    "answer": "C. quietlier than -> more quietly than",
+    "explanation": "Quietly là trạng từ dài nên dùng more quietly trong so sánh hơn."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "Please let me know (A) if there are (B) any farther news (C) about the plane (D) time.",
+    "options": [
+     "A. let me know",
+     "B. any farther news",
+     "C. about the plane",
+     "D. time"
+    ],
+    "answer": "B. any farther news -> any further news",
+    "explanation": "Further dùng với nghĩa thêm thông tin; farther thường chỉ khoảng cách."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "The road by the sea is much _______ (beautiful) than the road in the town.",
+    "answer": "more beautiful",
+    "explanation": "Tính từ dài beautiful dùng more + tính từ trong so sánh hơn."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "This winter has been much _______ (cold) than last year.",
+    "answer": "colder",
+    "explanation": "Tính từ ngắn cold thêm -er để tạo dạng so sánh hơn."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "This room is _______ (bright) now that we have new lights.",
+    "answer": "brighter",
+    "explanation": "Tính từ ngắn bright thêm -er để tạo dạng so sánh hơn."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "You'll do the work _______ (easily) if you write the steps down first.",
+    "answer": "more easily",
+    "explanation": "Easily là trạng từ dài nên dùng more easily trong so sánh hơn."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "The small road is _______ than the main road at busy times.",
+    "options": [
+     "A. quiet",
+     "B. quieter",
+     "C. more quieter",
+     "D. quietlier"
+    ],
+    "answer": "B. quieter",
+    "explanation": "Tính từ ngắn quiet thêm -er để tạo dạng so sánh hơn."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Please ask our office if you need _______ help.",
+    "options": [
+     "A. far",
+     "B. further",
+     "C. more far",
+     "D. most far"
+    ],
+    "answer": "B. further",
+    "explanation": "Further có nghĩa là thêm nữa khi nói về sự giúp đỡ."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "The second road was _______ than we thought.",
+    "options": [
+     "A. wide",
+     "B. more wider",
+     "C. wider",
+     "D. widest"
+    ],
+    "answer": "C. wider",
+    "explanation": "Tính từ ngắn wide thêm -r để tạo dạng so sánh hơn."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "This coat is _______ than my old one.",
+    "options": [
+     "A. heavy",
+     "B. more heavy",
+     "C. heavier",
+     "D. more heavier"
+    ],
+    "answer": "C. heavier",
+    "explanation": "Tính từ kết thúc bằng phụ âm + y đổi y thành i rồi thêm -er."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The new kettle (A) heats water (B) more faster (C) than our old (D) one.",
+    "options": [
+     "A. heats water",
+     "B. more faster",
+     "C. than our old",
+     "D. one"
+    ],
+    "answer": "B. more faster -> faster",
+    "explanation": "Faster đã là dạng so sánh hơn nên không dùng thêm more."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "We chose (A) to go by bus (B) because it was (C) more safer than (D) going by car.",
+    "options": [
+     "A. to go by bus",
+     "B. because it was",
+     "C. more safer than",
+     "D. going by car"
+    ],
+    "answer": "C. more safer than -> safer than",
+    "explanation": "Safer đã là dạng so sánh hơn nên không dùng thêm more."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "She explained (A) the new class rules (B) clearlier than (C) the last (D) teacher did.",
+    "options": [
+     "A. the new class rules",
+     "B. clearlier than",
+     "C. the last",
+     "D. teacher did"
+    ],
+    "answer": "B. clearlier than -> more clearly than",
+    "explanation": "Clearly là trạng từ dài nên dùng more clearly trong so sánh hơn."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "If you need (A) any farther news (B) about the school trip, (C) please call (D) the office.",
+    "options": [
+     "A. any farther news",
+     "B. about the school trip",
+     "C. please call",
+     "D. the office"
+    ],
+    "answer": "A. any farther news -> any further news",
+    "explanation": "Further dùng với nghĩa thêm tin tức; farther thường chỉ khoảng cách."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "My younger brother (A) is much gooder (B) at maths (C) than I am (D) at English.",
+    "options": [
+     "A. is much gooder",
+     "B. at maths",
+     "C. than I am",
+     "D. at English"
+    ],
+    "answer": "A. is much gooder -> is much better",
+    "explanation": "Good có dạng so sánh hơn bất quy tắc là better."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 106,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "The more carefully you check your work, the _______ (few) mistakes you will make.",
+    "answer": "fewer",
+    "explanation": "Fewer là dạng so sánh hơn của few, dùng với danh từ đếm được số nhiều."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "This phone is _______ lighter than the one I used last year.",
+    "options": [
+     "A. very",
+     "B. far",
+     "C. too",
+     "D. so"
+    ],
+    "answer": "B. far",
+    "explanation": "Far có thể đứng trước tính từ so sánh hơn để nhấn mạnh mức độ."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "_______ we leave, the less traffic there will be on the road.",
+    "options": [
+     "A. Earlier",
+     "B. The earliest",
+     "C. The earlier",
+     "D. More early"
+    ],
+    "answer": "C. The earlier",
+    "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn diễn tả hai sự việc thay đổi cùng nhau."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "My cousin is four years _______ than I am.",
+    "options": [
+     "A. elder",
+     "B. older",
+     "C. oldest",
+     "D. more old"
+    ],
+    "answer": "B. older",
+    "explanation": "Older là dạng so sánh hơn của old khi nói về tuổi."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Small cars are becoming _______ popular with young people.",
+    "options": [
+     "A. more and more",
+     "B. much and much",
+     "C. most and most",
+     "D. many and many"
+    ],
+    "answer": "A. more and more",
+    "explanation": "More and more + tính từ diễn tả mức độ ngày càng tăng."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "The harder (A) the game becomes, (B) the interesting (C) it gets for (D) young players.",
+    "options": [
+     "A. The harder",
+     "B. the game becomes",
+     "C. the interesting",
+     "D. young players"
+    ],
+    "answer": "C. the interesting -> the more interesting",
+    "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn cần more trước tính từ dài interesting."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "This road is _______ (much / beautiful) than the road by the sea.",
+    "answer": "much more beautiful",
+    "explanation": "Much đứng trước dạng so sánh hơn để nhấn mạnh; tính từ dài dùng more."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "The _______ (loud) the music was, the harder it was to talk.",
+    "answer": "louder",
+    "explanation": "Tính từ ngắn loud thêm -er để tạo dạng so sánh hơn."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "My _______ (old) sister works in a hospital in the city.",
+    "answer": "elder / older",
+    "explanation": "Elder và older đều có thể dùng trước danh từ để nói về người chị lớn tuổi hơn."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Could you speak _______ (a bit / slow)? I can't hear every word.",
+    "answer": "a bit more slowly",
+    "explanation": "A bit đứng trước dạng so sánh hơn để nhấn mạnh một mức độ nhỏ; slowly dùng more."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Do you think this answer is _______ clearer than the first one?",
+    "options": [
+     "A. any",
+     "B. very",
+     "C. so",
+     "D. quite"
+    ],
+    "answer": "A. any",
+    "explanation": "Any có thể đứng trước tính từ so sánh hơn trong câu hỏi."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Living in the city has become _______ costly over the past five years.",
+    "options": [
+     "A. more and more",
+     "B. much and much",
+     "C. most and most",
+     "D. more than more"
+    ],
+    "answer": "A. more and more",
+    "explanation": "More and more + tính từ diễn tả mức độ ngày càng tăng."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "_______ you study, the better your English will become.",
+    "options": [
+     "A. More regularly",
+     "B. The more regularly",
+     "C. The most regularly",
+     "D. As regularly"
+    ],
+    "answer": "B. The more regularly",
+    "explanation": "Cấu trúc The + so sánh hơn, the + so sánh hơn diễn tả hai sự việc thay đổi cùng nhau."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "We want to leave a little _______ because it might rain.",
+    "options": [
+     "A. early",
+     "B. earliest",
+     "C. earlier",
+     "D. more early"
+    ],
+    "answer": "C. earlier",
+    "explanation": "Earlier là dạng so sánh hơn của early."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Although they are twins, Minh is ten minutes _______ than his brother.",
+    "options": [
+     "A. elder",
+     "B. older",
+     "C. oldest",
+     "D. more old"
+    ],
+    "answer": "B. older",
+    "explanation": "Older được dùng để so sánh tuổi giữa hai người."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "This kettle (A) heats water (B) very quicker (C) than the old (D) one.",
+    "options": [
+     "A. heats water",
+     "B. very quicker",
+     "C. than the old",
+     "D. one"
+    ],
+    "answer": "B. very quicker -> much quicker",
+    "explanation": "Much dùng để nhấn mạnh tính từ so sánh hơn; very không dùng theo cách này."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "The more (A) books she read, (B) the excited (C) she became about (D) the story.",
+    "options": [
+     "A. The more",
+     "B. books she read",
+     "C. the excited",
+     "D. she became about"
+    ],
+    "answer": "C. the excited -> the more excited",
+    "explanation": "Tính từ dài excited cần more để tạo dạng so sánh hơn trong cấu trúc này."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "After taking (A) the medicine, (B) he didn't feel (C) no better (D) at all.",
+    "options": [
+     "A. the medicine",
+     "B. he didn't feel",
+     "C. no better",
+     "D. at all"
+    ],
+    "answer": "C. no better -> any better",
+    "explanation": "Trong câu phủ định, dùng any better thay cho no better để tránh phủ định kép."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "The new (A) computer game (B) is slightly (C) more easy to use (D) than the old one.",
+    "options": [
+     "A. computer game",
+     "B. is slightly",
+     "C. more easy to use",
+     "D. than the old one"
+    ],
+    "answer": "C. more easy to use -> easier to use",
+    "explanation": "Easy đổi y thành i rồi thêm -er để tạo dạng so sánh hơn."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 107,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "Please send the form back _______ soon as you can.",
+    "answer": "as",
+    "explanation": "Cấu trúc as soon as có nghĩa là sớm nhất có thể."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Her bicycle is the same as _______ I saw in the shop.",
+    "answer": "the one",
+    "explanation": "The same as dùng để so sánh hai thứ giống nhau."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "The film wasn't _______ good as the first one.",
+    "options": [
+     "A. more",
+     "B. as",
+     "C. than",
+     "D. like"
+    ],
+    "answer": "B. as",
+    "explanation": "Cấu trúc so sánh bằng ở câu phủ định là not as + tính từ + as."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "We spent _______ money on food this month as we did last month.",
+    "options": [
+     "A. as much",
+     "B. so much",
+     "C. as many",
+     "D. more"
+    ],
+    "answer": "A. as much",
+    "explanation": "Money là danh từ không đếm được nên dùng as much as."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "The new printer works _______ than the old one.",
+    "options": [
+     "A. less noisy",
+     "B. not as noisy",
+     "C. less noisily",
+     "D. as noisily"
+    ],
+    "answer": "C. less noisily",
+    "explanation": "Less + trạng từ dùng để diễn tả mức độ ít hơn; noisily bổ nghĩa cho động từ works."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "My winter coat (A) is the (B) same colour like (C) the scarf (D) you made.",
+    "options": [
+     "A. is the",
+     "B. same colour like",
+     "C. the scarf",
+     "D. you made"
+    ],
+    "answer": "B. same colour like -> same colour as",
+    "explanation": "Cấu trúc đúng là the same ... as, không dùng the same ... like."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "This cup isn't _______ large as the one you bought yesterday.",
+    "answer": "as / so",
+    "explanation": "Trong câu phủ định, có thể dùng not as ... as hoặc not so ... as."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "The film was _______ (interesting) than the book.",
+    "answer": "less interesting",
+    "explanation": "Less + tính từ diễn tả mức độ ít hơn."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "The afternoon class wasn't _______ good as the morning class.",
+    "options": [
+     "A. more",
+     "B. so",
+     "C. than",
+     "D. like"
+    ],
+    "answer": "B. so",
+    "explanation": "Cấu trúc so sánh bằng ở câu phủ định là not so + tính từ + as."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Even though we're twins, my sister doesn't look the same _______.",
+    "options": [
+     "A. like me",
+     "B. as me",
+     "C. than me",
+     "D. to me"
+    ],
+    "answer": "B. as me",
+    "explanation": "Cấu trúc the same as dùng để nói hai người hoặc vật giống nhau."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "She speaks English _______ than anyone else in our class.",
+    "options": [
+     "A. as clearly",
+     "B. less careful",
+     "C. less carefully",
+     "D. not so clear"
+    ],
+    "answer": "C. less carefully",
+    "explanation": "Less + trạng từ carefully dùng để diễn tả cách nói kém cẩn thận hơn."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "We didn't invite _______ people to the party as we had planned.",
+    "options": [
+     "A. as much",
+     "B. as many",
+     "C. so much",
+     "D. the same"
+    ],
+    "answer": "B. as many",
+    "explanation": "People là danh từ đếm được số nhiều nên dùng as many as."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "Her bag (A) is the (B) same kind (C) than the one (D) I lost last week.",
+    "options": [
+     "A. is the",
+     "B. same kind",
+     "C. than the one",
+     "D. I lost last week"
+    ],
+    "answer": "C. than the one -> as the one",
+    "explanation": "Cấu trúc đúng là the same kind as."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "This bike (A) costs twice (B) as many as (C) a normal (D) car.",
+    "options": [
+     "A. This bike",
+     "B. costs twice",
+     "C. as many as",
+     "D. a normal"
+    ],
+    "answer": "C. as many as -> as much as",
+    "explanation": "Money hoặc giá tiền là lượng không đếm được nên dùng as much as."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "The train (A) is so comfortable (B) as the bus, (C) though it takes (D) a little longer.",
+    "options": [
+     "A. The train",
+     "B. is so comfortable",
+     "C. as the bus",
+     "D. though it takes"
+    ],
+    "answer": "B. is so comfortable -> is as comfortable",
+    "explanation": "So sánh bằng trong câu khẳng định dùng as + tính từ + as."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "Nobody in the class (A) can sing (B) songs as well (C) like Maria (D) can.",
+    "options": [
+     "A. Nobody in the class",
+     "B. can sing",
+     "C. songs as well",
+     "D. like Maria"
+    ],
+    "answer": "D. like Maria -> as Maria",
+    "explanation": "Cấu trúc so sánh bằng dùng as ... as, không dùng as ... like."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "You should take (A) as fewer (B) heavy bags (C) as you can (D) on the trip.",
+    "options": [
+     "A. You should take",
+     "B. as fewer",
+     "C. heavy bags",
+     "D. as you can"
+    ],
+    "answer": "B. as fewer -> as few",
+    "explanation": "Few dùng với danh từ đếm được số nhiều; cấu trúc as ... as giữ nguyên dạng few."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "My writing (A) isn't as clear (B) as my sister, (C) so I prefer (D) using a computer.",
+    "options": [
+     "A. My writing",
+     "B. isn't as clear",
+     "C. as my sister",
+     "D. so I prefer"
+    ],
+    "answer": "C. as my sister -> as my sister's",
+    "explanation": "Cần dùng sở hữu cách my sister's để thay cho my sister's writing."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 108,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "That bakery makes the _______ (good) cakes in the town.",
+    "answer": "best",
+    "explanation": "Good có dạng so sánh nhất bất quy tắc là best."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "What is the _______ (long) time you have ever walked in one day?",
+    "answer": "longest",
+    "explanation": "Dạng so sánh nhất của long là longest."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "The oak is among the tallest trees _______ the world.",
+    "options": [
+     "A. of",
+     "B. in",
+     "C. at",
+     "D. on"
+    ],
+    "answer": "B. in",
+    "explanation": "Dùng in the world khi nói về một thứ trong toàn thế giới."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Their _______ son is studying art in the city.",
+    "options": [
+     "A. oldest",
+     "B. older than",
+     "C. most old",
+     "D. more old"
+    ],
+    "answer": "A. oldest",
+    "explanation": "Oldest là dạng so sánh nhất của old, dùng trước danh từ."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "This library (A) has the most old (B) group of (C) old sea maps (D) in the country.",
+    "options": [
+     "A. has the most old",
+     "B. group of",
+     "C. old sea maps",
+     "D. in the country"
+    ],
+    "answer": "A. has the most old -> has the oldest",
+    "explanation": "Old là tính từ ngắn nên dạng so sánh nhất là the oldest, không dùng most old."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "He is (A) the most fastest (B) writer in our (C) small office (D) by far.",
+    "options": [
+     "A. He is",
+     "B. the most fastest",
+     "C. writer in our",
+     "D. small office"
+    ],
+    "answer": "B. the most fastest -> the fastest",
+    "explanation": "Fastest đã là dạng so sánh nhất nên không dùng thêm most."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "That food shop makes the _______ (spicy) soup in the whole market.",
+    "answer": "spiciest",
+    "explanation": "Spicy đổi y thành i rồi thêm -est để tạo dạng so sánh nhất."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Of all the people, Linh gave the _______ (convincing) talk.",
+    "answer": "most convincing",
+    "explanation": "Tính từ dài convincing dùng most để tạo dạng so sánh nhất."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "This lake is the deepest lake _______ the world.",
+    "options": [
+     "A. of",
+     "B. in",
+     "C. at",
+     "D. from"
+    ],
+    "answer": "B. in",
+    "explanation": "Dùng in the world khi nói về một thứ trong toàn thế giới."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "That was _______ film we've watched together this year.",
+    "options": [
+     "A. the most exciting",
+     "B. the more exciting",
+     "C. more exciting",
+     "D. most exciting"
+    ],
+    "answer": "A. the most exciting",
+    "explanation": "Tính từ dài exciting dùng the most để tạo dạng so sánh nhất."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Their _______ daughter has just left school.",
+    "options": [
+     "A. elder",
+     "B. oldest",
+     "C. most old",
+     "D. older"
+    ],
+    "answer": "B. oldest",
+    "explanation": "Oldest là dạng so sánh nhất của old, dùng trước danh từ."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "It's the most money our group _______ received.",
+    "options": [
+     "A. ever",
+     "B. has ever",
+     "C. had ever",
+     "D. was ever"
+    ],
+    "answer": "B. has ever",
+    "explanation": "Dùng hiện tại hoàn thành has ever received để nói về trải nghiệm tính đến hiện tại."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "This house is (A) one of (B) the oldest (C) stone building (D) in the whole town.",
+    "options": [
+     "A. one of",
+     "B. the oldest",
+     "C. stone building",
+     "D. in the whole town"
+    ],
+    "answer": "C. stone building -> stone buildings",
+    "explanation": "Sau one of the + so sánh nhất dùng danh từ số nhiều: buildings."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "He bought (A) the most cheapest (B) camera (C) at the (D) shop.",
+    "options": [
+     "A. He bought",
+     "B. the most cheapest",
+     "C. camera",
+     "D. at the"
+    ],
+    "answer": "B. the most cheapest -> the cheapest",
+    "explanation": "Cheapest đã là dạng so sánh nhất nên không dùng thêm most."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "This mountain (A) is the highest (B) mountain of (C) Vietnam by (D) height.",
+    "options": [
+     "A. This mountain",
+     "B. is the highest",
+     "C. mountain of",
+     "D. Vietnam by"
+    ],
+    "answer": "C. mountain of -> mountain in",
+    "explanation": "Dùng in Vietnam khi nói một ngọn núi nằm trong lãnh thổ Việt Nam."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "What is (A) the more (B) useful way (C) to save (D) large video files?",
+    "options": [
+     "A. What is",
+     "B. the more",
+     "C. useful way",
+     "D. to save"
+    ],
+    "answer": "B. the more -> the most",
+    "explanation": "The most + tính từ được dùng để tạo dạng so sánh nhất."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 109,
+  "items": [
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "Anna (A) likes (B) very much (C) hot food (D) from Thailand.",
+    "options": [
+     "A. Anna",
+     "B. likes",
+     "C. very much",
+     "D. hot food"
+    ],
+    "answer": "C. very much -> hot food from Thailand very much",
+    "explanation": "Khi bổ nghĩa cho động từ like, very much thường đứng sau phần nội dung được yêu thích."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "The man (A) brought (B) at noon (C) the big box (D) to my home.",
+    "options": [
+     "A. The man",
+     "B. brought",
+     "C. at noon",
+     "D. the big box"
+    ],
+    "answer": "C. at noon -> the big box to my home at noon",
+    "explanation": "Trật tự tự nhiên là động từ + tân ngữ + nơi chốn + thời gian."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "My friends (A) go (B) every summer (C) to a quiet place (D) by the sea.",
+    "options": [
+     "A. My friends",
+     "B. go",
+     "C. every summer",
+     "D. to a quiet place"
+    ],
+    "answer": "C. every summer -> to a quiet place by the sea every summer",
+    "explanation": "Trạng ngữ chỉ thời gian thường đứng cuối câu sau cụm chỉ nơi chốn."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "Sắp xếp lại cụm từ trong ngoặc: Please leave ___ (by the front door / your shoes).",
+    "answer": "your shoes by the front door",
+    "explanation": "Trật tự đúng là động từ + tân ngữ + cụm chỉ nơi chốn."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Sắp xếp lại cụm từ trong ngoặc: She ___ (to the airport / her cousin / drove) in the morning.",
+    "answer": "drove her cousin to the airport",
+    "explanation": "Trật tự đúng là động từ + người + nơi đến."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Chọn câu có trật tự từ tự nhiên nhất:",
+    "options": [
+     "A. Next Saturday, I'm going to a music class.",
+     "B. I'm going next Saturday to a music class.",
+     "C. I'm next Saturday going to a music class.",
+     "D. A music class I'm going to next Saturday."
+    ],
+    "answer": "A. Next Saturday, I'm going to a music class.",
+    "explanation": "Trạng ngữ thời gian có thể đứng đầu câu, trước chủ ngữ và động từ."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "My aunt (A) visits (B) every weekend (C) her family (D) in Hue.",
+    "options": [
+     "A. My aunt",
+     "B. visits",
+     "C. every weekend",
+     "D. her family"
+    ],
+    "answer": "C. every weekend -> her family in Hue every weekend",
+    "explanation": "Trạng ngữ chỉ thời gian thường đứng cuối câu sau cụm chỉ nơi chốn."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "Please (A) hang (B) in the hall (C) your wet clothes (D) to dry.",
+    "options": [
+     "A. Please",
+     "B. hang",
+     "C. in the hall",
+     "D. your wet clothes"
+    ],
+    "answer": "C. in the hall -> your wet clothes in the hall",
+    "explanation": "Trật tự tự nhiên là động từ + tân ngữ + cụm chỉ nơi chốn."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "She (A) plays (B) quite well (C) the guitar (D) at home.",
+    "options": [
+     "A. She",
+     "B. plays",
+     "C. quite well",
+     "D. the guitar"
+    ],
+    "answer": "C. quite well -> the guitar quite well",
+    "explanation": "Tân ngữ the guitar đứng sau động từ và trước trạng từ chỉ cách thức quite well."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 110,
+  "items": [
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. Are you going to say sorry? — No, I will never.",
+     "B. Are you going to say sorry? — No, I never will.",
+     "C. Are you going to say sorry? — No, never I will.",
+     "D. Are you going to say sorry? — No, I won't never."
+    ],
+    "answer": "B. Are you going to say sorry? — No, I never will.",
+    "explanation": "Never đứng trước động từ khuyết thiếu will."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "The children (A) were (B) tired, and (C) they (D) also were hungry.",
+    "options": [
+     "A. were",
+     "B. tired, and",
+     "C. they",
+     "D. also were hungry"
+    ],
+    "answer": "D. also were hungry -> were also hungry",
+    "explanation": "Also thường đứng sau động từ be."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "Sắp xếp lại cụm từ trong ngoặc: My brother ___ (seldom / eats) fast food at home.",
+    "answer": "seldom eats",
+    "explanation": "Trạng từ chỉ tần suất thường đứng trước động từ thường."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "Chọn câu có vị trí trạng từ đúng:",
+    "options": [
+     "A. My friends are always ready for class in the morning.",
+     "B. My friends always are ready for class in the morning.",
+     "C. Always my friends are ready for class in the morning.",
+     "D. My friends are ready always for class in the morning."
+    ],
+    "answer": "A. My friends are always ready for class in the morning.",
+    "explanation": "Always đứng sau động từ be và trước tính từ ready."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. The children have been all given a new book.",
+     "B. The children have all been given a new book.",
+     "C. The children all have been given a new book.",
+     "D. All the children have been given a new book."
+    ],
+    "answer": "B. The children have all been given a new book.",
+    "explanation": "All thường đứng sau trợ động từ have trong thì hiện tại hoàn thành."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "They (A) won't (B) probably agree (C) to move the (D) class.",
+    "options": [
+     "A. They",
+     "B. won't",
+     "C. probably agree",
+     "D. to move the"
+    ],
+    "answer": "C. probably agree -> probably won't agree",
+    "explanation": "Probably thường đứng trước động từ chính; với won't, probably đứng giữa chủ ngữ và won't."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "I (A) can (B) hear hardly (C) a word when he (D) speaks like that.",
+    "options": [
+     "A. I",
+     "B. can",
+     "C. hear hardly",
+     "D. a word when he"
+    ],
+    "answer": "C. hear hardly -> hardly hear",
+    "explanation": "Hardly đứng trước động từ thường nhưng sau động từ khuyết thiếu can."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 111,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (still / yet / already): Hurry up! The people have ___ arrived, and we aren't ready.",
+    "answer": "already",
+    "explanation": "Already dùng trong câu khẳng định để nói một việc đã xảy ra."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. He doesn't live in this town no more.",
+     "B. He no more lives in this town.",
+     "C. He no longer lives in this town.",
+     "D. He lives in this town any longer."
+    ],
+    "answer": "C. He no longer lives in this town.",
+    "explanation": "No longer đứng trước động từ chính để diễn tả việc không còn xảy ra."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "Chọn câu thể hiện sự sốt ruột/ngạc nhiên rõ nhất:",
+    "options": [
+     "A. The man hasn't fixed the air conditioner yet.",
+     "B. The man still hasn't fixed the air conditioner.",
+     "C. The man hasn't still fixed the air conditioner.",
+     "D. The man already hasn't fixed the air conditioner."
+    ],
+    "answer": "B. The man still hasn't fixed the air conditioner.",
+    "explanation": "Still đứng trước haven't/hasn't để nhấn mạnh việc vẫn chưa xảy ra."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Chọn câu hỏi tự nhiên và đúng ngữ pháp nhất:",
+    "options": [
+     "A. Have you read that book still?",
+     "B. Have you read that book yet?",
+     "C. Have you yet read that book?",
+     "D. Did you read that book any more?"
+    ],
+    "answer": "B. Have you read that book yet?",
+    "explanation": "Yet thường đứng cuối câu hỏi ở thì hiện tại hoàn thành."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (still / yet / already): Does your grandfather _______ grow flowers in the garden?",
+    "answer": "still",
+    "explanation": "Still dùng trong câu hỏi để hỏi một việc có còn tiếp tục hay không."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (still / yet / any more): The place is closed, so it isn't open to people _______.",
+    "answer": "yet / any more",
+    "explanation": "Yet diễn tả việc chưa xảy ra đến hiện tại; any more diễn tả việc không còn xảy ra."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (no longer / any longer / still): After moving to Da Lat, they _______ travel by bus.",
+    "answer": "no longer",
+    "explanation": "No longer đứng trước động từ chính để diễn tả việc không còn xảy ra."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (still / yet / already): It's late, and the shop _______ hasn't turned off its light.",
+    "answer": "still",
+    "explanation": "Still đứng trước hasn't để nhấn mạnh việc vẫn chưa xảy ra."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'I told him twice, _______ he insisted on going by car.'",
+    "options": [
+     "A. yet",
+     "B. still",
+     "C. already",
+     "D. any more"
+    ],
+    "answer": "A. yet",
+    "explanation": "Yet nối hai ý tương phản, mang nghĩa nhưng vẫn."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The man (A) hasn't (B) brought still (C) the things (D) we asked for.",
+    "options": [
+     "A. The man",
+     "B. hasn't",
+     "C. brought still",
+     "D. the things"
+    ],
+    "answer": "C. brought still -> still hasn't brought",
+    "explanation": "Still đứng trước trợ động từ hasn't để diễn tả việc vẫn chưa xảy ra."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "After the change, (A) that shop (B) doesn't sell (C) old music CDs (D) no longer.",
+    "options": [
+     "A. After the change",
+     "B. that shop",
+     "C. doesn't sell",
+     "D. no longer"
+    ],
+    "answer": "D. no longer -> any longer",
+    "explanation": "Any longer thường đứng cuối câu phủ định; không dùng thêm no longer khi đã có doesn't."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "Have you (A) finished (B) your work still (C) or are you busy (D)?",
+    "options": [
+     "A. Have you",
+     "B. finished",
+     "C. your work still",
+     "D. or are you busy"
+    ],
+    "answer": "C. your work still -> your work yet",
+    "explanation": "Yet thường đứng cuối câu hỏi để hỏi một việc đã hoàn thành hay chưa."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "My aunt (A) is (B) any more (C) working at the (D) town library.",
+    "options": [
+     "A. My aunt",
+     "B. is",
+     "C. any more",
+     "D. working at the"
+    ],
+    "answer": "C. any more -> no longer",
+    "explanation": "No longer đứng sau động từ be để diễn tả việc không còn xảy ra."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 112,
+  "items": [
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "Hoàn thành câu với 'even' và dạng so sánh hơn của 'small': This second-hand bike is ___ than the one we saw in the shop. (small)",
+    "answer": "even smaller",
+    "explanation": "'Even' đứng trước tính từ so sánh hơn để nhấn mạnh mức độ so sánh."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Chọn câu có nghĩa phù hợp: 'I'm going to buy that shirt ___ it costs a lot of money.'",
+    "options": [
+     "A. even",
+     "B. even if",
+     "C. even when",
+     "D. not even"
+    ],
+    "answer": "B. even if",
+    "explanation": "'Even if' có nghĩa là ngay cả khi, dùng để diễn tả một điều kiện không làm thay đổi quyết định."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "The new computer (A) works (B) even more faster (C) than the (D) old one.",
+    "options": [
+     "A. works",
+     "B. even more faster",
+     "C. than the",
+     "D. old one"
+    ],
+    "answer": "B. even more faster -> even faster",
+    "explanation": "Không dùng 'more' với tính từ so sánh hơn đã có đuôi '-er'."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (even / even though / even if): Everybody laughed at the story, _______ the old teacher.",
+    "answer": "even",
+    "explanation": "'Even' đứng trước danh từ để nhấn mạnh rằng cả người ít có khả năng nhất cũng tham gia."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (even / even though / even if): _______ it rains tomorrow, we will still go for a walk.",
+    "answer": "Even if",
+    "explanation": "'Even if' diễn tả một điều kiện giả định nhưng kết quả vẫn không thay đổi."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Hoàn thành câu với 'even' và dạng so sánh hơn của 'quiet': This new bus is _______ than the old one. (quiet)",
+    "answer": "even quieter",
+    "explanation": "'Even' đứng trước tính từ so sánh hơn 'quieter' để nhấn mạnh sự khác biệt."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (even / even though / even when): _______ he is very tired after work, he always reads to his daughter.",
+    "answer": "Even when",
+    "explanation": "'Even when' có nghĩa là ngay cả khi, diễn tả một tình huống lặp lại."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (even / not even / even though): She couldn't _______ remember where she had left her bag.",
+    "answer": "even",
+    "explanation": "'Even' đứng trước động từ chính để nhấn mạnh rằng cô ấy thậm chí không thể nhớ."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Điền từ thích hợp (even / even though / even if): _______ the steps were very short, everyone made the table without problems.",
+    "answer": "Even though",
+    "explanation": "'Even though' đứng trước một mệnh đề có chủ ngữ và động từ để diễn tả sự tương phản."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'He is so stubborn that he _______ says sorry when he makes a clear mistake.'",
+    "options": [
+     "A. never even",
+     "B. even never",
+     "C. not even",
+     "D. even not"
+    ],
+    "answer": "A. never even",
+    "explanation": "'Never even' có nghĩa là không bao giờ thậm chí làm một việc gì đó. Trật tự đúng là trạng từ tần suất đứng trước 'even'."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'We'll have to do this work tonight, _______ we have to stay awake until very late.'",
+    "options": [
+     "A. even",
+     "B. even if",
+     "C. even though",
+     "D. not even"
+    ],
+    "answer": "B. even if",
+    "explanation": "'Even if' diễn tả một điều kiện giả định: dù phải thức khuya, chúng tôi vẫn phải làm việc."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. She wears sunglasses even at home.",
+     "B. She wears even sunglasses at home.",
+     "C. Even she wears sunglasses at home.",
+     "D. She even wears sunglasses at home."
+    ],
+    "answer": "A. She wears sunglasses even at home.",
+    "explanation": "'Even' đứng trước cụm từ muốn nhấn mạnh. Câu A nhấn mạnh nơi cô ấy đeo kính."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "This light bag (A) is (B) even more lighter (C) than the big one (D) we bought.",
+    "options": [
+     "A. is",
+     "B. even more lighter",
+     "C. than the big one",
+     "D. we bought"
+    ],
+    "answer": "B. even more lighter -> even lighter",
+    "explanation": "Không dùng đồng thời 'more' và đuôi '-er' trong cấu trúc so sánh hơn."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "I don't think (A) anyone in the group, (B) even not (C) the best student, knows (D) the right answer.",
+    "options": [
+     "A. anyone in the group",
+     "B. even not",
+     "C. the best student, knows",
+     "D. the right answer"
+    ],
+    "answer": "B. even not -> not even",
+    "explanation": "'Not even' là trật tự đúng, mang nghĩa thậm chí không."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "He (A) promised to (B) go to the school party (C) even though (D) it rains tomorrow.",
+    "options": [
+     "A. promised to",
+     "B. go to the school party",
+     "C. even though",
+     "D. it rains tomorrow"
+    ],
+    "answer": "C. even though -> even if",
+    "explanation": "'Even if' dùng cho điều kiện giả định trong tương lai. 'Even though' dùng cho sự thật."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "The food (A) was not very good (B) that I (C) didn't even eat (D) half of my meal.",
+    "options": [
+     "A. was not very good",
+     "B. that I",
+     "C. didn't even eat",
+     "D. half of my meal"
+    ],
+    "answer": "B. that I -> so I",
+    "explanation": "Không dùng 'that' sau mệnh đề này. Dùng 'so' để nối nguyên nhân và kết quả."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "She (A) can't read, (B) and she (C) even refuses (D) to go to school.",
+    "options": [
+     "A. can't read",
+     "B. and she",
+     "C. even refuses",
+     "D. to go to school"
+    ],
+    "answer": "C. even refuses -> refuses even",
+    "explanation": "Trong cấu trúc này, 'even' đứng trước động từ chính để nhấn mạnh hành động."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "That new lamp (A) gives (B) even bright (C) light than the old one (D) in my room.",
+    "options": [
+     "A. gives",
+     "B. even bright",
+     "C. light than the old one",
+     "D. in my room"
+    ],
+    "answer": "B. even bright -> even brighter",
+    "explanation": "Trước 'than' cần dùng tính từ so sánh hơn 'brighter'."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 113,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "Điền 'although' hoặc 'despite': ___ the cold weather, they ate lunch outside.",
+    "answer": "Despite",
+    "explanation": "'Despite' đứng trước cụm danh từ 'the cold weather', không đứng trực tiếp trước một mệnh đề."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. Despite of the rain, everyone stayed at home.",
+     "B. In spite of the rain, everyone stayed at home.",
+     "C. Although the rain, everyone stayed at home.",
+     "D. Despite the rain was heavy, everyone stayed at home."
+    ],
+    "answer": "B. In spite of the rain, everyone stayed at home.",
+    "explanation": "'In spite of' đi với danh từ hoặc cụm danh từ. Không dùng 'of' sau 'despite'."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '___ having a lot of work, Tom always calls his parents on Sundays.'",
+    "options": [
+     "A. Although",
+     "B. Even though",
+     "C. In spite of",
+     "D. Because of"
+    ],
+    "answer": "C. In spite of",
+    "explanation": "'In spite of' đứng trước V-ing để diễn tả sự tương phản."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Chọn từ phù hợp nhất: '___ he said sorry, she still felt sad.'",
+    "options": [
+     "A. Despite",
+     "B. In spite of",
+     "C. Even though",
+     "D. Because"
+    ],
+    "answer": "C. Even though",
+    "explanation": "'Even though' đứng trước một mệnh đề có chủ ngữ và động từ."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "(A) Although (B) his bad leg, (C) he walked (D) to the park.",
+    "options": [
+     "A. Although",
+     "B. his bad leg",
+     "C. he walked",
+     "D. to the park"
+    ],
+    "answer": "A. Although -> Despite / In spite of",
+    "explanation": "'Although' phải đi với một mệnh đề. Trước cụm danh từ 'his bad leg', dùng 'despite' hoặc 'in spite of'."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "Điền 'although' hoặc 'despite': _______ having no training, he can fix old clocks very well.",
+    "answer": "Despite",
+    "explanation": "'Despite' đi với V-ing 'having', không đi trực tiếp với một mệnh đề."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "Điền 'in spite of' hoặc 'even though': We enjoyed the picnic _______ the strong wind.",
+    "answer": "in spite of",
+    "explanation": "'In spite of' đứng trước cụm danh từ 'the strong wind'."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Điền 'although' hoặc 'despite': She took the new job _______ the fact that it took nearly an hour to get there.",
+    "answer": "despite",
+    "explanation": "'Despite the fact that' là cấu trúc đúng, có nghĩa là mặc dù."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Điền 'despite' hoặc 'though': _______ all our plans, the TV stopped working during the show.",
+    "answer": "Despite",
+    "explanation": "'Despite' đứng trước cụm danh từ 'all our plans'."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. Despite she was tired, Lan stayed up to read.",
+     "B. Although the long day, Lan stayed up to read.",
+     "C. In spite of being tired, Lan stayed up to read.",
+     "D. Despite of being tired, Lan stayed up to read."
+    ],
+    "answer": "C. In spite of being tired, Lan stayed up to read.",
+    "explanation": "'In spite of' đi với V-ing. Không dùng 'despite of' hoặc 'although' trực tiếp trước cụm danh từ."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '_______ the long walk, the old people reached the top of the hill before lunch.'",
+    "options": [
+     "A. Although",
+     "B. Even though",
+     "C. Despite",
+     "D. Though"
+    ],
+    "answer": "C. Despite",
+    "explanation": "'Despite' đứng trước cụm danh từ 'the long walk'."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'I knew my old friend at once _______ the fact that we hadn't met for ten years.'",
+    "options": [
+     "A. although",
+     "B. in spite of",
+     "C. though",
+     "D. even though"
+    ],
+    "answer": "B. in spite of",
+    "explanation": "'In spite of the fact that' là cấu trúc đúng trước một mệnh đề."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "(A) In spite (B) the heavy rain, (C) the buses (D) arrived on time.",
+    "options": [
+     "A. In spite",
+     "B. the heavy rain",
+     "C. the buses",
+     "D. arrived on time"
+    ],
+    "answer": "A. In spite -> In spite of",
+    "explanation": "'In spite' phải có 'of' khi đứng trước danh từ hoặc cụm danh từ."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "(A) Despite of (B) having a small problem, (C) she finished (D) the long walk.",
+    "options": [
+     "A. Despite of",
+     "B. having a small problem",
+     "C. she finished",
+     "D. the long walk"
+    ],
+    "answer": "A. Despite of -> Despite",
+    "explanation": "'Despite' không đi với 'of'. Dùng 'despite + V-ing'."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "(A) Although (B) the loud music (C) next door, the baby (D) slept well.",
+    "options": [
+     "A. Although",
+     "B. the loud music",
+     "C. next door, the baby",
+     "D. slept well"
+    ],
+    "answer": "A. Although -> Despite / In spite of",
+    "explanation": "'Although' cần một mệnh đề theo sau. Trước cụm danh từ dùng 'despite' hoặc 'in spite of'."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "Even though (A) the food looked bad, (B) but (C) it was very (D) good to eat.",
+    "options": [
+     "A. the food looked bad",
+     "B. but",
+     "C. it was very",
+     "D. good to eat"
+    ],
+    "answer": "B. but -> (bỏ 'but')",
+    "explanation": "Không dùng đồng thời 'even though' và 'but' để nối hai mệnh đề tương phản."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "Despite (A) he said sorry (B) two times, his friend (C) did not want to (D) listen to him.",
+    "options": [
+     "A. he said sorry",
+     "B. two times, his friend",
+     "C. did not want to",
+     "D. listen to him"
+    ],
+    "answer": "A. he said sorry -> the fact that he said sorry",
+    "explanation": "'Despite' không đứng trực tiếp trước một mệnh đề. Dùng 'despite the fact that + mệnh đề'."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "The new phone (A) is not very costly. (B) Its screen (C) is not very clear, (D) although.",
+    "options": [
+     "A. is not very costly",
+     "B. Its screen",
+     "C. is not very clear",
+     "D. although"
+    ],
+    "answer": "D. although -> though",
+    "explanation": "'Though' có thể đứng ở cuối câu để diễn tả sự tương phản. 'Although' thường đứng đầu mệnh đề."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 114,
+  "items": [
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "She (A) kept the paper (B) in her bag (C) in case she (D) needs to change the shoes.",
+    "options": [
+     "A. kept the paper",
+     "B. in her bag",
+     "C. in case she",
+     "D. needs"
+    ],
+    "answer": "D. needs -> needed",
+    "explanation": "Khi mệnh đề chính ở quá khứ, động từ sau 'in case' cũng thường được lùi về quá khứ."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: Take another pair of socks in case your feet _______ (get) wet when you walk.",
+    "answer": "get",
+    "explanation": "Sau 'in case' khi nói về khả năng trong tương lai, dùng thì hiện tại đơn."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "Điền 'in case' hoặc 'in case of': Keep a fire tool in the kitchen _______ a fire.",
+    "answer": "in case of",
+    "explanation": "'In case of' đứng trước danh từ hoặc cụm danh từ."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: She wrote the phone number on paper in case she _______ (forget) it.",
+    "answer": "forgot",
+    "explanation": "Mệnh đề chính ở quá khứ nên dùng quá khứ đơn 'forgot' sau 'in case'."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "Điền 'if' hoặc 'in case': We'll buy some more chairs _______ more people come than we thought.",
+    "answer": "in case",
+    "explanation": "'In case' diễn tả việc chuẩn bị trước cho một khả năng có thể xảy ra."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Điền 'if' hoặc 'in case': Tell me _______ you want to have dinner with us tonight.",
+    "answer": "if",
+    "explanation": "'If' dùng để diễn tả điều kiện: hãy nói với tôi nếu bạn muốn ăn tối cùng chúng tôi."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: I've brought a small machine just in case the room _______ (be) too warm.",
+    "answer": "is",
+    "explanation": "Sau 'in case' nói về khả năng trong tương lai, dùng hiện tại đơn 'is'."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Điền 'in case' hoặc 'in case of': _______ heavy rain, the school party will move to the town hall.",
+    "answer": "In case of",
+    "explanation": "'In case of' đứng trước cụm danh từ 'heavy rain'."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'Please call this number _______ any problems during the meeting.'",
+    "options": [
+     "A. in case",
+     "B. in case of",
+     "C. just in case",
+     "D. if"
+    ],
+    "answer": "B. in case of",
+    "explanation": "'In case of' đứng trước danh từ 'any problems', mang nghĩa trong trường hợp có vấn đề."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '_______ you see Tom at the party, please say hello to him.'",
+    "options": [
+     "A. In case of",
+     "B. In case",
+     "C. If",
+     "D. Just in case"
+    ],
+    "answer": "C. If",
+    "explanation": "'If' dùng để diễn tả điều kiện có thể xảy ra: nếu bạn gặp Tom."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'I'll take a small bag _______ it rains.'",
+    "options": [
+     "A. just in case",
+     "B. in case of",
+     "C. if only",
+     "D. unless"
+    ],
+    "answer": "A. just in case",
+    "explanation": "'Just in case' diễn tả việc chuẩn bị trước cho một tình huống có thể xảy ra."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "She (A) carried a small light (B) in her bag (C) in case the lights (D) go out that night.",
+    "options": [
+     "A. carried a small light",
+     "B. in her bag",
+     "C. in case the lights",
+     "D. go out that night"
+    ],
+    "answer": "D. go out that night -> went out that night",
+    "explanation": "Mệnh đề chính ở quá khứ nên động từ sau 'in case' được lùi về quá khứ đơn."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "The school (A) keeps more food (B) in the kitchen (C) in case (D) a storm.",
+    "options": [
+     "A. keeps more food",
+     "B. in the kitchen",
+     "C. in case",
+     "D. a storm"
+    ],
+    "answer": "C. in case -> in case of",
+    "explanation": "'In case of' đứng trước danh từ 'a storm'."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "I'll (A) write down (B) your phone number (C) in case I will have (D) more questions.",
+    "options": [
+     "A. write down",
+     "B. your phone number",
+     "C. in case I will have",
+     "D. more questions"
+    ],
+    "answer": "C. in case I will have -> in case I have",
+    "explanation": "Sau 'in case' khi nói về tương lai, dùng hiện tại đơn, không dùng 'will'."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 115,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: We'll cancel the boat trip unless the wind ___ (stop) by tomorrow.",
+    "answer": "stops",
+    "explanation": "'Unless' có nghĩa là trừ khi. Trong mệnh đề điều kiện nói về tương lai, dùng hiện tại đơn."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "Hoàn thành câu với 'provided': You may enter the room ___ you wear eye glasses.",
+    "answer": "provided",
+    "explanation": "'Provided' có nghĩa là với điều kiện là, dùng để đưa ra điều kiện."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'The owner lets people keep pets in the flat ___ they do not make too much noise.'",
+    "options": [
+     "A. unless",
+     "B. so long as",
+     "C. in case of",
+     "D. despite"
+    ],
+    "answer": "B. so long as",
+    "explanation": "'So long as' có nghĩa là miễn là, với điều kiện là."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '___ it stops raining soon, the road to the hill will stay closed.'",
+    "options": [
+     "A. Provided",
+     "B. As long as",
+     "C. Unless",
+     "D. Providing that"
+    ],
+    "answer": "C. Unless",
+    "explanation": "'Unless' có nghĩa là trừ khi. Câu có nghĩa: trừ khi trời ngừng mưa, con đường vẫn đóng."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "Unless (A) the man (B) will come (C) in ten minutes, we'll have to (D) do it another day.",
+    "options": [
+     "A. the man",
+     "B. will come",
+     "C. in ten minutes",
+     "D. do it another day"
+    ],
+    "answer": "B. will come -> comes",
+    "explanation": "Sau 'unless' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn, không dùng 'will'."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "You can (A) use the room (B) until 9 p.m. (C) providing that you (D) will clean it.",
+    "options": [
+     "A. use the room",
+     "B. until 9 p.m.",
+     "C. providing that you",
+     "D. will clean it"
+    ],
+    "answer": "D. will clean it -> clean it",
+    "explanation": "Sau 'providing that' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: We can use my uncle's boat tomorrow provided the river _______ (stay) calm.",
+    "answer": "stays",
+    "explanation": "Sau 'provided' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn. Chủ ngữ số ít nên thêm '-s'."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: Unless the box _______ (come) by 5 p.m., we'll have to call the shop.",
+    "answer": "comes",
+    "explanation": "Sau 'unless' dùng hiện tại đơn khi nói về điều kiện tương lai. Chủ ngữ số ít nên thêm '-s'."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: Providing that everyone _______ (agree) to the plan, we can start on Monday.",
+    "answer": "agrees",
+    "explanation": "'Providing that' dùng để nêu điều kiện. Chủ ngữ 'everyone' là số ít nên động từ thêm '-s'."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'The shop will pay for repairs _______ you keep the paper that shows you bought it.'",
+    "options": [
+     "A. unless",
+     "B. as long as",
+     "C. in case of",
+     "D. despite"
+    ],
+    "answer": "B. as long as",
+    "explanation": "'As long as' có nghĩa là miễn là, diễn tả một điều kiện cần đáp ứng."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'Nobody can go into the room _______ they have a special card.'",
+    "options": [
+     "A. provided",
+     "B. as long as",
+     "C. unless",
+     "D. so long as"
+    ],
+    "answer": "C. unless",
+    "explanation": "'Unless' có nghĩa là trừ khi. Câu có nghĩa: không ai được vào phòng trừ khi có thẻ đặc biệt."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. I'll not speak to him unless he says sorry.",
+     "B. I'll not speak to him unless he won't say sorry.",
+     "C. I'll not speak to him unless he doesn't say sorry.",
+     "D. I'll not speak to him provided he says sorry."
+    ],
+    "answer": "A. I'll not speak to him unless he says sorry.",
+    "explanation": "Sau 'unless' dùng hiện tại đơn. Không dùng 'will' hoặc dạng phủ định không cần thiết trong mệnh đề này."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "Unless (A) the players (B) won't play (C) more often, the game (D) will be moved to another day.",
+    "options": [
+     "A. the players",
+     "B. won't play",
+     "C. more often",
+     "D. will be moved to another day"
+    ],
+    "answer": "B. won't play -> play",
+    "explanation": "Sau 'unless' không dùng 'won't'. Dùng hiện tại đơn để diễn tả điều kiện tương lai."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "You can (A) have the party (B) in our home (C) as long as you (D) will clean up later.",
+    "options": [
+     "A. have the party",
+     "B. in our home",
+     "C. as long as you",
+     "D. will clean up"
+    ],
+    "answer": "D. will clean up -> clean up",
+    "explanation": "Sau 'as long as' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "He (A) does not want to (B) sign the paper (C) unless the words (D) aren't changed.",
+    "options": [
+     "A. does not want to",
+     "B. sign the paper",
+     "C. unless the words",
+     "D. aren't changed"
+    ],
+    "answer": "D. aren't changed -> are changed",
+    "explanation": "'Unless' đã mang nghĩa phủ định. Vì vậy, dùng 'are changed' để diễn tả điều kiện cần thiết."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "Provided (A) that the weather (B) will stay sunny, (C) we'll have (D) the party outside.",
+    "options": [
+     "A. that the weather",
+     "B. will stay sunny",
+     "C. we'll have",
+     "D. the party outside"
+    ],
+    "answer": "B. will stay sunny -> stays sunny",
+    "explanation": "Sau 'provided that' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "So long (A) you follow (B) the simple rules, (C) the game is (D) very safe.",
+    "options": [
+     "A. So long",
+     "B. you follow",
+     "C. the simple rules",
+     "D. very safe"
+    ],
+    "answer": "A. So long -> So long as",
+    "explanation": "Cụm từ đúng là 'so long as', có nghĩa là miễn là."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 116,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "Điền 'as' hoặc 'when': ___ I was a student, I worked part-time at a bookshop.",
+    "answer": "When",
+    "explanation": "'When' dùng để nói về một khoảng thời gian trong quá khứ."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Điền 'as' hoặc 'when': ___ we went higher up the hill, the air became cooler.",
+    "answer": "As",
+    "explanation": "'As' diễn tả hai sự việc thay đổi cùng lúc: càng lên cao, không khí càng mát."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "Câu nào 'as' có nghĩa 'bởi vì' (reason)?",
+    "options": [
+     "A. As I opened the door, a small key fell out.",
+     "B. As it was getting dark, we went back home.",
+     "C. He smiled as he gave me the paper.",
+     "D. As the bus came, people stood up."
+    ],
+    "answer": "B. As it was getting dark, we went back home.",
+    "explanation": "'As' trong câu B có nghĩa là bởi vì, dùng để nêu lý do."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng nhất: '___ she finished her homework, she turned on the TV.'",
+    "options": [
+     "A. As",
+     "B. Just as",
+     "C. When",
+     "D. While"
+    ],
+    "answer": "C. When",
+    "explanation": "'When' diễn tả một hành động xảy ra sau khi hành động khác kết thúc."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "Chọn câu tự nhiên và đúng ngữ pháp nhất:",
+    "options": [
+     "A. As I was a child, I used to play with toys.",
+     "B. When I was a child, I used to play with toys.",
+     "C. Just as I was a child, I used to play with toys.",
+     "D. As I grew up in the 1990s, I liked cartoons."
+    ],
+    "answer": "B. When I was a child, I used to play with toys.",
+    "explanation": "'When I was a child' là cấu trúc tự nhiên để nói về thời thơ ấu."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '___ the singers walked onto the stage, the people shouted happily.'",
+    "options": [
+     "A. As",
+     "B. During",
+     "C. Because of",
+     "D. For"
+    ],
+    "answer": "A. As",
+    "explanation": "'As' diễn tả hai hành động xảy ra cùng lúc."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "(A) As I was (B) twelve years old, (C) my family moved (D) to a small town.",
+    "options": [
+     "A. As",
+     "B. twelve years old",
+     "C. my family moved",
+     "D. to a small town"
+    ],
+    "answer": "A. As -> When",
+    "explanation": "'When' được dùng để nói về thời điểm một người ở độ tuổi nào đó."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "(A) As (B) the busy road, (C) we arrived at the cinema (D) ten minutes late.",
+    "options": [
+     "A. As",
+     "B. the busy road",
+     "C. we arrived at the cinema",
+     "D. ten minutes late"
+    ],
+    "answer": "A. As -> Because of",
+    "explanation": "'Because of' đứng trước cụm danh từ để chỉ nguyên nhân."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "He (A) dropped his bag (B) during (C) he was running (D) to catch the bus.",
+    "options": [
+     "A. dropped his bag",
+     "B. during",
+     "C. he was running",
+     "D. to catch the bus"
+    ],
+    "answer": "B. during -> as / while",
+    "explanation": "'During' đứng trước danh từ, còn 'while' hoặc 'as' đứng trước mệnh đề."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "Điền 'as' hoặc 'when': _______ I opened the door, some birds flew away.",
+    "answer": "As / When",
+    "explanation": "Cả 'as' và 'when' đều có thể diễn tả hai hành động xảy ra gần như cùng lúc."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "Điền 'as' hoặc 'when': _______ she lived in Japan, she learned how to make flower pictures.",
+    "answer": "When",
+    "explanation": "'When' dùng để nói về một khoảng thời gian trong quá khứ."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Điền 'as' hoặc 'because of': _______ the boat was late because of bad weather, we took the bus instead.",
+    "answer": "As",
+    "explanation": "'As' đứng trước mệnh đề để nêu lý do."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Điền 'as' hoặc 'when': _______ the school year went on, the homework became harder.",
+    "answer": "As",
+    "explanation": "'As' diễn tả sự thay đổi diễn ra dần dần theo thời gian."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Điền 'as' hoặc 'when': _______ the alarm rang at 6 a.m., he got up and made coffee.",
+    "answer": "When",
+    "explanation": "'When' chỉ thời điểm một hành động xảy ra."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Điền 'as' hoặc 'while': We listened to music _______ we drove through the country.",
+    "answer": "as / while",
+    "explanation": "Cả 'as' và 'while' đều có thể diễn tả hai hành động xảy ra đồng thời."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "Câu nào 'as' có nghĩa 'bởi vì' (reason)?",
+    "options": [
+     "A. As I was walking past the shop, I smelled fresh bread.",
+     "B. As the school was closed, we studied at home.",
+     "C. Just as the bus came, it started to rain.",
+     "D. As the days became shorter, we turned on the lights earlier."
+    ],
+    "answer": "B. As the school was closed, we studied at home.",
+    "explanation": "'As' trong câu B có nghĩa là bởi vì, dùng để giải thích lý do."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng nhất: '_______ he turned eighteen, he got his driving card.'",
+    "options": [
+     "A. As",
+     "B. When",
+     "C. While",
+     "D. During"
+    ],
+    "answer": "B. When",
+    "explanation": "'When' diễn tả thời điểm một sự việc xảy ra."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '_______ she got off the bus, she saw that she had left her bag upstairs.'",
+    "options": [
+     "A. Just as",
+     "B. During",
+     "C. Because",
+     "D. For"
+    ],
+    "answer": "A. Just as",
+    "explanation": "'Just as' có nghĩa là đúng lúc, diễn tả hai sự việc xảy ra gần như đồng thời."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "(A) As (B) the power cut, (C) all the shops on the street (D) closed early.",
+    "options": [
+     "A. As",
+     "B. the power cut",
+     "C. all the shops on the street",
+     "D. closed early"
+    ],
+    "answer": "A. As -> Because of",
+    "explanation": "'Because of' đứng trước cụm danh từ để chỉ nguyên nhân."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "(A) While (B) nobody had a spare key, (C) we had to wait (D) for the man who could open the door.",
+    "options": [
+     "A. While",
+     "B. nobody had a spare key",
+     "C. we had to wait",
+     "D. for the man who could open the door"
+    ],
+    "answer": "A. While -> As",
+    "explanation": "'As' có thể mang nghĩa bởi vì khi đứng trước một mệnh đề nêu lý do."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 117,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "Điền 'like' hoặc 'as': During the summer break, Linh worked ___ a teacher at the school.",
+    "answer": "as",
+    "explanation": "'As' dùng để nói về vai trò hoặc công việc của một người."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Điền 'like' hoặc 'as': Your shirt is the same color ___ mine.",
+    "answer": "as",
+    "explanation": "Cấu trúc 'the same ... as' dùng để so sánh hai sự vật giống nhau."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "Điền 'like' hoặc 'as': You shouldn't fold the paper ___ this; fold it the other way.",
+    "answer": "like",
+    "explanation": "'Like' dùng để so sánh cách làm với một cách làm khác."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '___ you know, the last day for the work has been moved to Friday.'",
+    "options": [
+     "A. Like",
+     "B. As",
+     "C. Such as",
+     "D. So"
+    ],
+    "answer": "B. As",
+    "explanation": "'As you know' có nghĩa là như bạn đã biết."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. Sweet fruits as apples and bananas are good to eat.",
+     "B. Sweet fruits like apples and bananas are good to eat.",
+     "C. Sweet fruits as apple and banana are good to eat.",
+     "D. Sweet fruits same as apples and bananas are good to eat."
+    ],
+    "answer": "B. Sweet fruits like apples and bananas are good to eat.",
+    "explanation": "'Like' dùng để đưa ra ví dụ về các loại trái cây."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "Why are you (A) looking at me (B) as (C) that? Did I say (D) something wrong?",
+    "options": [
+     "A. looking at me",
+     "B. as",
+     "C. that",
+     "D. something wrong"
+    ],
+    "answer": "B. as -> like",
+    "explanation": "'Like that' có nghĩa là như thế. Không dùng 'as that' trong cách diễn đạt này."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "(A) Like usual, (B) the morning bus (C) came at eight (D) on time.",
+    "options": [
+     "A. Like usual",
+     "B. the morning bus",
+     "C. came at eight",
+     "D. on time"
+    ],
+    "answer": "A. Like usual -> As usual",
+    "explanation": "Cụm từ đúng là 'as usual', có nghĩa là như thường lệ."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Điền 'like' hoặc 'as': _______ I said in my message, the class has been moved to Room 302.",
+    "answer": "As",
+    "explanation": "'As I said' có nghĩa là như tôi đã nói."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "Điền 'like' hoặc 'as': Sports _______ football and swimming are good for your health.",
+    "answer": "like",
+    "explanation": "'Like' dùng để đưa ra ví dụ về các môn thể thao."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Điền 'like' hoặc 'as': We used a large box _______ a table during the trip.",
+    "answer": "as",
+    "explanation": "'As' dùng để diễn tả một vật được sử dụng với vai trò hoặc chức năng nào đó."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '_______ a teacher, I know how hard it can be to work all day.'",
+    "options": [
+     "A. Like",
+     "B. As",
+     "C. Such as",
+     "D. So"
+    ],
+    "answer": "B. As",
+    "explanation": "'As' đứng trước danh từ chỉ nghề nghiệp để nói về vai trò của người nói."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'He isn't a good singer, though he sounds _______ one.'",
+    "options": [
+     "A. as",
+     "B. like",
+     "C. so",
+     "D. such as"
+    ],
+    "answer": "B. like",
+    "explanation": "'Like' có nghĩa là giống như, dùng để so sánh với một ca sĩ giỏi."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '_______ usual, the small shop opens at 5:30 a.m.'",
+    "options": [
+     "A. Like",
+     "B. As",
+     "C. Similar",
+     "D. Such"
+    ],
+    "answer": "B. As",
+    "explanation": "Cụm từ cố định là 'as usual', có nghĩa là như thường lệ."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'Please put the papers on my desk, _______ we said earlier.'",
+    "options": [
+     "A. like",
+     "B. as",
+     "C. so",
+     "D. such as"
+    ],
+    "answer": "B. as",
+    "explanation": "'As we said' có nghĩa là như chúng ta đã nói."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'Fruits _______ apples and oranges are good for you.'",
+    "options": [
+     "A. as",
+     "B. like",
+     "C. as if",
+     "D. so"
+    ],
+    "answer": "B. like",
+    "explanation": "'Like' dùng để đưa ra ví dụ về các loại trái cây."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "During college, (A) Minh worked (B) like (C) a part-time cook (D) at a small restaurant.",
+    "options": [
+     "A. Minh worked",
+     "B. like",
+     "C. a part-time cook",
+     "D. at a small restaurant"
+    ],
+    "answer": "B. like -> as",
+    "explanation": "'As' dùng để nói về công việc hoặc vai trò thực tế của một người."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "(A) Like you can see (B) from the picture, (C) the number of people was highest (D) in July.",
+    "options": [
+     "A. Like you can see",
+     "B. from the picture",
+     "C. the number of people was highest",
+     "D. in July"
+    ],
+    "answer": "A. Like you can see -> As you can see",
+    "explanation": "'As you can see' là cụm từ cố định, có nghĩa là như bạn có thể thấy."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "This tea (A) tastes (B) as (C) fresh fruit and (D) sweet milk.",
+    "options": [
+     "A. tastes",
+     "B. as",
+     "C. fresh fruit and",
+     "D. sweet milk"
+    ],
+    "answer": "B. as -> like",
+    "explanation": "'Like' dùng sau động từ chỉ cảm giác để so sánh mùi vị với một thứ khác."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "Her new home (A) is almost (B) the same size (C) like (D) her parents' house.",
+    "options": [
+     "A. is almost",
+     "B. the same size",
+     "C. like",
+     "D. her parents' house"
+    ],
+    "answer": "C. like -> as",
+    "explanation": "Cấu trúc đúng là 'the same ... as', không dùng 'the same ... like'."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "He (A) has been asked (B) to work (C) like (D) a judge at the school game.",
+    "options": [
+     "A. has been asked",
+     "B. to work",
+     "C. like",
+     "D. a judge"
+    ],
+    "answer": "C. like -> as",
+    "explanation": "'As' dùng để chỉ vai trò thực tế mà một người đảm nhận."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 118,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc (giả định không có thật ở hiện tại): She talks to the little dog as if it ___ (know) every word.",
+    "answer": "knew",
+    "explanation": "'As if' diễn tả điều không có thật ở hiện tại, nên dùng quá khứ đơn 'knew'."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Điền 'as if' hoặc 'tính từ': That soup smells ___. Did you add some fresh fruit to it? (good)",
+    "answer": "good",
+    "explanation": "Sau động từ chỉ giác quan 'smells', dùng tính từ để miêu tả mùi."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "Chia động từ 'be' trong ngoặc (giả định): He spends money as though he ___ (be) a very rich man.",
+    "answer": "were",
+    "explanation": "'As though' diễn tả điều không có thật, nên dùng 'were' với chủ ngữ 'he'."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'Look at the street. It looks ___ everyone has already gone home.'",
+    "options": [
+     "A. as",
+     "B. like",
+     "C. as though",
+     "D. Cả B và C đều đúng"
+    ],
+    "answer": "D. Cả B và C đều đúng",
+    "explanation": "Cả 'looks like' và 'looks as though' đều có thể đứng trước một mệnh đề."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "Kevin (A) acts (B) as if he (C) knows everything about music, (D) though he hardly listens to it.",
+    "options": [
+     "A. acts",
+     "B. as if he",
+     "C. knows",
+     "D. though he hardly listens"
+    ],
+    "answer": "C. knows -> knew",
+    "explanation": "'As if' diễn tả một điều không có thật ở hiện tại nên dùng quá khứ đơn 'knew'."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "Điền 'as if' hoặc 'tính từ': That fresh bread smells _______. (good)",
+    "answer": "good",
+    "explanation": "Sau 'smells' dùng tính từ để miêu tả mùi của bánh mì."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc (giả định): She smiled calmly as if nothing _______ (go) wrong — though the phone was ringing.",
+    "answer": "had gone / was going",
+    "explanation": "Dùng quá khứ hoàn thành nếu sự việc xảy ra trước đó; dùng quá khứ tiếp diễn nếu sự việc đang diễn ra."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. She treats the children as if she were their grandmother, even though she's only thirty.",
+     "B. She treats the children as if she is their grandmother, even though she's only thirty.",
+     "C. She treats the children as she were their grandmother, even though she's only thirty.",
+     "D. She treats the children like she was their grandmother if she's only thirty."
+    ],
+    "answer": "A. She treats the children as if she were their grandmother, even though she's only thirty.",
+    "explanation": "'As if + were' diễn tả một tình huống giả định không có thật ở hiện tại."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "The soft shirt (A) feels (B) like (C) very nice (D) on my skin.",
+    "options": [
+     "A. feels",
+     "B. like",
+     "C. very nice",
+     "D. on my skin"
+    ],
+    "answer": "B. like -> (bỏ 'like')",
+    "explanation": "Sau động từ 'feel' có thể dùng trực tiếp tính từ để miêu tả cảm giác."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "He (A) spends money (B) as if he (C) has a lot of money, (D) though he is actually poor.",
+    "options": [
+     "A. spends money",
+     "B. as if he",
+     "C. has a lot of money",
+     "D. though he is actually poor"
+    ],
+    "answer": "C. has a lot of money -> had a lot of money",
+    "explanation": "'As if' diễn tả điều trái với thực tế hiện tại nên dùng quá khứ đơn 'had'."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "Your plan (A) sounds (B) as if (C) a good idea (D) for the holiday.",
+    "options": [
+     "A. sounds",
+     "B. as if",
+     "C. a good idea",
+     "D. for the holiday"
+    ],
+    "answer": "B. as if -> like",
+    "explanation": "'Like' có thể đứng trước cụm danh từ 'a good idea'."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "She (A) looked at me (B) like if (C) she had never seen (D) a camera before.",
+    "options": [
+     "A. looked at me",
+     "B. like if",
+     "C. she had never seen",
+     "D. a camera before"
+    ],
+    "answer": "B. like if -> as if / as though",
+    "explanation": "Cấu trúc đúng là 'as if' hoặc 'as though', không dùng 'like if'."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "The old house (A) looks (B) as though (C) very quiet (D) from the outside.",
+    "options": [
+     "A. looks",
+     "B. as though",
+     "C. very quiet",
+     "D. from the outside"
+    ],
+    "answer": "B. as though -> (bỏ 'as though')",
+    "explanation": "Khi theo sau 'looks' là tính từ, không cần dùng 'as though'."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "Why does (A) he walk (B) as if he (C) is walking slowly (D) when his leg isn't hurt?",
+    "options": [
+     "A. he walk",
+     "B. as if he",
+     "C. is walking slowly",
+     "D. when his leg isn't hurt?"
+    ],
+    "answer": "C. is walking slowly -> were walking slowly",
+    "explanation": "'As if' diễn tả tình huống giả định trái với thực tế, dùng 'were' trong cấu trúc này."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 119,
+  "items": [
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'Please turn off your phone ___ the test.'",
+    "options": [
+     "A. while",
+     "B. for",
+     "C. during",
+     "D. since"
+    ],
+    "answer": "C. during",
+    "explanation": "'During' đứng trước danh từ để nói một việc xảy ra trong suốt một sự kiện."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '___ we were walking through the woods, we saw a deer.'",
+    "options": [
+     "A. During",
+     "B. For",
+     "C. While",
+     "D. Until"
+    ],
+    "answer": "C. While",
+    "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "Please (A) sit down (B) while (C) the short film (D) at the start of the trip.",
+    "options": [
+     "A. sit down",
+     "B. while",
+     "C. the short film",
+     "D. at the start of the trip"
+    ],
+    "answer": "B. while -> during",
+    "explanation": "'During' đứng trước cụm danh từ 'the short film', còn 'while' đứng trước mệnh đề."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "During (A) I was (B) making dinner, (C) my son set (D) the table.",
+    "options": [
+     "A. During",
+     "B. making dinner",
+     "C. my son set",
+     "D. the table"
+    ],
+    "answer": "A. During -> While",
+    "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "Điền 'during', 'for' hoặc 'while': Nobody is allowed to take photos _______ the school play.",
+    "answer": "during",
+    "explanation": "'During' đứng trước danh từ chỉ một sự kiện."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Điền 'during', 'for' hoặc 'while': _______ I was cutting the food, my brother made the soup.",
+    "answer": "While",
+    "explanation": "'While' đứng trước một mệnh đề diễn tả hành động đang xảy ra."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: Don't forget to water the plants while I _______ (be) away next week.",
+    "answer": "am",
+    "explanation": "Sau 'while' khi nói về tương lai, dùng hiện tại đơn 'am'."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Điền 'during' hoặc 'for': I haven't heard from my friend _______ more than six months.",
+    "answer": "for",
+    "explanation": "'For' đứng trước khoảng thời gian để diễn tả một việc kéo dài bao lâu."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Điền 'during', 'for' hoặc 'while': Please watch my bag _______ I buy the bus tickets.",
+    "answer": "while",
+    "explanation": "'While' diễn tả hai hành động xảy ra cùng lúc."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'Some people felt sick _______ the school party.'",
+    "options": [
+     "A. while",
+     "B. for",
+     "C. during",
+     "D. since"
+    ],
+    "answer": "C. during",
+    "explanation": "'During' đứng trước danh từ chỉ sự kiện."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '_______ she was waiting for the bus, she drew a picture in her book.'",
+    "options": [
+     "A. During",
+     "B. For",
+     "C. While",
+     "D. Until"
+    ],
+    "answer": "C. While",
+    "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'The people next door have been working on their kitchen _______ the past three weeks.'",
+    "options": [
+     "A. during",
+     "B. while",
+     "C. for",
+     "D. when"
+    ],
+    "answer": "C. for",
+    "explanation": "'For' đứng trước khoảng thời gian để nói một hành động kéo dài bao lâu."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'He dropped coffee on his paper _______ the English lesson.'",
+    "options": [
+     "A. while",
+     "B. during",
+     "C. for",
+     "D. until"
+    ],
+    "answer": "B. during",
+    "explanation": "'During' đứng trước danh từ chỉ một sự kiện hoặc hoạt động."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "They (A) talked about the new plan (B) during (C) almost an hour (D) before leaving.",
+    "options": [
+     "A. talked about the new plan",
+     "B. during",
+     "C. almost an hour",
+     "D. before leaving"
+    ],
+    "answer": "B. during -> for",
+    "explanation": "'For' đứng trước khoảng thời gian như 'almost an hour'."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "Please (A) turn off your phones (B) while (C) the school show (D) in the main room.",
+    "options": [
+     "A. turn off your phones",
+     "B. while",
+     "C. the school show",
+     "D. in the main room"
+    ],
+    "answer": "B. while -> during",
+    "explanation": "'During' đứng trước cụm danh từ 'the school show'."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "(A) During (B) we were walking by the river, (C) we saw a bird (D) looking for food.",
+    "options": [
+     "A. During",
+     "B. we were walking by the river",
+     "C. we saw a bird",
+     "D. looking for food"
+    ],
+    "answer": "A. During -> While",
+    "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "I'll (A) read your story (B) while I (C) will wait (D) at the doctor's office.",
+    "options": [
+     "A. read your story",
+     "B. while I",
+     "C. will wait",
+     "D. at the doctor's office"
+    ],
+    "answer": "C. will wait -> wait / am waiting",
+    "explanation": "Trong mệnh đề thời gian với 'while', không dùng 'will' để nói về tương lai."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "Nobody (A) left the room (B) for (C) the teacher's long (D) talk.",
+    "options": [
+     "A. left the room",
+     "B. for",
+     "C. the teacher's long",
+     "D. talk"
+    ],
+    "answer": "B. for -> during",
+    "explanation": "'During' đứng trước danh từ chỉ sự kiện hoặc hoạt động."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "(A) For (B) the lights were off, (C) we used three small lights (D) and played card games.",
+    "options": [
+     "A. For",
+     "B. the lights were off",
+     "C. we used three small lights",
+     "D. and played card games"
+    ],
+    "answer": "A. For -> As",
+    "explanation": "'As' đứng trước mệnh đề để nêu lý do. 'For' không phù hợp với cách nối câu này."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 120,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Điền 'by' hoặc 'until': I'm going to stay at the office ___ 6:30 to work.",
+    "answer": "until",
+    "explanation": "'Until' diễn tả hành động tiếp tục đến một thời điểm trong tương lai."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'They began fixing the road in March, and it won't be ready ___ October.'",
+    "options": [
+     "A. by",
+     "B. until",
+     "C. by the time",
+     "D. for"
+    ],
+    "answer": "B. until",
+    "explanation": "'Until' diễn tả hành động kéo dài đến tháng 10."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "Please (A) send me (B) the new price list (C) until (D) tomorrow morning.",
+    "options": [
+     "A. send me",
+     "B. the new price list",
+     "C. until",
+     "D. tomorrow morning"
+    ],
+    "answer": "C. until -> by",
+    "explanation": "'By' chỉ hạn chót cần hoàn thành trước hoặc vào một thời điểm."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "He (A) kept working (B) on his homework (C) by (D) 12 o'clock at night.",
+    "options": [
+     "A. kept working",
+     "B. on his homework",
+     "C. by",
+     "D. 12 o'clock at night"
+    ],
+    "answer": "C. by -> until",
+    "explanation": "'Until' diễn tả hành động tiếp tục kéo dài đến một thời điểm."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "Điền 'by' hoặc 'until': The street market stays open _______ 12 o'clock at night on weekends.",
+    "answer": "until / till",
+    "explanation": "'Until' hoặc 'till' diễn tả thời gian hoạt động kéo dài đến một thời điểm."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: By the time we reached the top of the hill, the sky _______ (already / become) clear.",
+    "answer": "had already become",
+    "explanation": "Dùng quá khứ hoàn thành cho hành động xảy ra trước một hành động khác trong quá khứ."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "Chia động từ trong ngoặc: By the time our friends _______ (arrive), we will have cleaned the whole garden.",
+    "answer": "arrive",
+    "explanation": "Sau 'By the time' nói về tương lai, dùng hiện tại đơn trong mệnh đề thời gian."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Điền 'by' hoặc 'until': Let's wait near the door _______ the rain stops.",
+    "answer": "until / till",
+    "explanation": "'Until' diễn tả việc chờ đợi tiếp tục cho đến khi trời tạnh mưa."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Điền 'by' hoặc 'until': Can you clean the room _______ Saturday afternoon?",
+    "answer": "by",
+    "explanation": "'By' chỉ thời hạn cuối cùng để hoàn thành một việc."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'We need to leave the place _______ 10 a.m. tomorrow.'",
+    "options": [
+     "A. until",
+     "B. by",
+     "C. till",
+     "D. during"
+    ],
+    "answer": "B. by",
+    "explanation": "'By' chỉ thời hạn phải rời đi trước hoặc đúng 10 giờ."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'Please stay in your seats _______ the light is turned off.'",
+    "options": [
+     "A. by",
+     "B. until",
+     "C. by the time",
+     "D. during"
+    ],
+    "answer": "B. until",
+    "explanation": "'Until' diễn tả việc ở yên tại chỗ cho đến khi đèn tắt."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Chọn câu đúng ngữ pháp:",
+    "options": [
+     "A. By the time the doctor arrived, the sick man had already been helped by a person nearby.",
+     "B. By the time the doctor arrived, the people already went home.",
+     "C. By the time the doctor will arrive, the sick man will feel better.",
+     "D. Until the doctor arrived, the sick man had already arrived."
+    ],
+    "answer": "A. By the time the doctor arrived, the sick man had already been helped by a person nearby.",
+    "explanation": "Câu A đúng vì dùng quá khứ hoàn thành bị động cho hành động xảy ra trước khi bác sĩ đến."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: 'I won't be able to answer calls _______ 4 p.m. because I'm in a class.'",
+    "options": [
+     "A. by",
+     "B. until",
+     "C. by the time",
+     "D. for"
+    ],
+    "answer": "B. until",
+    "explanation": "'Until' diễn tả việc không thể trả lời điện thoại kéo dài đến 4 giờ."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "Chọn đáp án đúng: '_______ I leave school next June, I will have worked here for two years.'",
+    "options": [
+     "A. Until",
+     "B. By the time",
+     "C. During",
+     "D. Till"
+    ],
+    "answer": "B. By the time",
+    "explanation": "'By the time' có nghĩa là vào lúc một sự việc xảy ra."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "You must (A) get a new school card (B) until (C) the last day of this month (D) to keep using it.",
+    "options": [
+     "A. get a new school card",
+     "B. until",
+     "C. the last day of this month",
+     "D. to keep using it"
+    ],
+    "answer": "B. until -> by",
+    "explanation": "'By' được dùng để chỉ hạn chót cần làm xong một việc."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "By the time (A) the bus (B) will arrive, (C) most people will have (D) got their bags.",
+    "options": [
+     "A. the bus",
+     "B. will arrive",
+     "C. most people will have",
+     "D. got their bags"
+    ],
+    "answer": "B. will arrive -> arrives",
+    "explanation": "Sau 'By the time' trong mệnh đề thời gian nói về tương lai, dùng hiện tại đơn."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "By the time (A) we got (B) to the cinema, (C) the first show (D) already started.",
+    "options": [
+     "A. we got",
+     "B. to the cinema",
+     "C. the first show",
+     "D. already started"
+    ],
+    "answer": "D. already started -> had already started",
+    "explanation": "Dùng quá khứ hoàn thành vì buổi chiếu bắt đầu trước khi chúng tôi đến."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "Please (A) don't leave (B) the room (C) by (D) your friend comes back.",
+    "options": [
+     "A. don't leave",
+     "B. the room",
+     "C. by",
+     "D. your friend comes back"
+    ],
+    "answer": "C. by -> until",
+    "explanation": "'Until' diễn tả việc không rời đi cho đến khi bạn quay lại."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "They (A) started building (B) the new school in May, (C) and it won't open (D) by November.",
+    "options": [
+     "A. started building",
+     "B. the new school in May",
+     "C. and it won't open",
+     "D. by November"
+    ],
+    "answer": "D. by November -> until November",
+    "explanation": "'Until' diễn tả việc trường chưa mở cửa và kéo dài đến tháng 11."
+   }
+  ]
+ }
+]

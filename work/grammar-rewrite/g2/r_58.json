@@ -1,0 +1,161 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I'd love ______ (join) your walking group this weekend if there is still room.",
+  "answer": "to join",
+  "explanation": "Would love to do something: rất muốn làm một việc."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Would you mind ______ (wait) in the hall for five minutes while I print the paper?",
+  "answer": "waiting",
+  "explanation": "Would you mind dùng với động từ thêm -ing."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I'm sorry I missed your school party; I would like ______ there to celebrate with you.",
+  "options": [
+   "A. to be",
+   "B. to have been",
+   "C. being",
+   "D. having been"
+  ],
+  "answer": "B. to have been",
+  "explanation": "Would like to have done something diễn tả mong muốn đã không thực hiện được trong quá khứ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I don't really enjoy washing pots, so I like ______ the dishes right after dinner so they don't get dry.",
+  "options": [
+   "A. to wash",
+   "B. wash",
+   "C. washed",
+   "D. to washing"
+  ],
+  "answer": "A. to wash",
+  "explanation": "Like to do something diễn tả thói quen hoặc lựa chọn mà mình thích làm."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "David enjoys (A) to draw pictures (B) in his book (C) whenever he travels (D) by train.",
+  "options": [
+   "A. David enjoys",
+   "B. to draw pictures",
+   "C. in his book",
+   "D. whenever he travels"
+  ],
+  "answer": "B. to draw pictures -> drawing pictures",
+  "explanation": "Sau enjoy dùng động từ thêm -ing."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "I would prefer (A) staying inside (B) tonight because (C) the wind outside (D) is very cold.",
+  "options": [
+   "A. I would prefer",
+   "B. staying inside",
+   "C. tonight because",
+   "D. the wind outside"
+  ],
+  "answer": "B. staying inside -> to stay inside",
+  "explanation": "Would prefer thường dùng với to + động từ nguyên mẫu."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "I wouldn't mind _____ (live) on a quiet island for a few months to write my book.",
+  "answer": "living",
+  "explanation": "Wouldn't mind dùng với động từ thêm -ing."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "I hate _____ (wake) up by loud noise on Sunday mornings.",
+  "answer": "being woken",
+  "explanation": "Being + V3 diễn tả việc chủ ngữ bị đánh thức."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Would you like _____ (try) a piece of cake?",
+  "answer": "to try",
+  "explanation": "Would like dùng với to + động từ nguyên mẫu."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "I'd hate _____ (let down) my friends by missing the last practice.",
+  "answer": "to let down",
+  "explanation": "Would hate dùng với to + động từ nguyên mẫu."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "We wanted to see the moon, and we would like _____ a better view, but it was too cloudy.",
+  "options": [
+   "A. having",
+   "B. to have",
+   "C. to have had",
+   "D. had"
+  ],
+  "answer": "C. to have had",
+  "explanation": "Would like to have done something diễn tả mong muốn đã không thực hiện được trong quá khứ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Lan loves _____ in the mountains; she goes for long walks there almost every month.",
+  "options": [
+   "A. walk",
+   "B. walking",
+   "C. walked",
+   "D. to walking"
+  ],
+  "answer": "B. walking",
+  "explanation": "Sau love có thể dùng động từ thêm -ing để nói về sở thích."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "I'd love (A) visiting the old buildings (B) in Bagan when I travel (C) to Myanmar next year (D).",
+  "options": [
+   "A. I'd love",
+   "B. visiting the old buildings",
+   "C. in Bagan when I travel",
+   "D. to Myanmar next year"
+  ],
+  "answer": "B. visiting the old buildings -> to visit the old buildings",
+  "explanation": "Would love dùng với to + động từ nguyên mẫu."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I'm sorry I missed (A) your music show; I would like (B) to be there (C) to support you (D).",
+  "options": [
+   "A. I'm sorry I missed",
+   "B. your music show; I would like",
+   "C. to be there",
+   "D. to support you"
+  ],
+  "answer": "C. to be there -> to have been there",
+  "explanation": "Would like to have been diễn tả mong muốn đã không thể thực hiện trong quá khứ."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Do you mind (A) to wait outside (B) for a few minutes (C) while we clean the floor (D)?",
+  "options": [
+   "A. Do you mind",
+   "B. to wait outside",
+   "C. for a few minutes",
+   "D. while we clean the floor"
+  ],
+  "answer": "B. to wait outside -> waiting outside",
+  "explanation": "Sau mind dùng động từ thêm -ing."
+ }
+]

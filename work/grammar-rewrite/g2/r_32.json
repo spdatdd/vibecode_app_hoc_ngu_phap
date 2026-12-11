@@ -1,0 +1,193 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "You ________ (not / bring) a tent; the hotel has small rooms for people to stay in.",
+  "answer": "needn't bring / don't need to bring",
+  "explanation": "Needn't hoặc don't need to + động từ nguyên mẫu diễn tả việc không cần làm."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "You ________ to lock the garden gate during the day; someone is always there.",
+  "options": [
+   "A. needn't",
+   "B. don't need",
+   "C. mustn't",
+   "D. needn't have"
+  ],
+  "answer": "B. don't need",
+  "explanation": "Don't need to diễn tả việc không cần thiết phải làm."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Because the meeting was online, I ________ go to the city centre yesterday.",
+  "options": [
+   "A. needn't have",
+   "B. didn't need to",
+   "C. mustn't",
+   "D. don't need"
+  ],
+  "answer": "B. didn't need to",
+  "explanation": "Didn't need to diễn tả việc không cần làm trong quá khứ."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Passengers ________ leave their bags alone in the station.",
+  "options": [
+   "A. needn't",
+   "B. don't need to",
+   "C. mustn't",
+   "D. didn't need to"
+  ],
+  "answer": "C. mustn't",
+  "explanation": "Mustn't diễn tả sự cấm đoán."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "People (A) needn't (B) take photos of old books; (C) bright light can harm (D) the old pages.",
+  "options": [
+   "A. needn't",
+   "B. take photos",
+   "C. bright light can harm",
+   "D. the old pages"
+  ],
+  "answer": "A. needn't -> mustn't",
+  "explanation": "Mustn't diễn tả điều bị cấm; needn't chỉ việc không cần thiết."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "We've got plenty of rice at home, so you ________ (needn't / buy) another bag today.",
+  "answer": "needn't buy",
+  "explanation": "Needn't + động từ nguyên mẫu diễn tả việc không cần làm."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Lan ________ (needn't / cook) such a big pot of soup; only three people came for dinner.",
+  "answer": "needn't have cooked",
+  "explanation": "Needn't have + quá khứ phân từ diễn tả việc đã làm nhưng thực ra không cần."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "People who work at the museum ________ (must / not) touch the old bowls without wearing gloves.",
+  "answer": "mustn't",
+  "explanation": "Mustn't + động từ nguyên mẫu diễn tả điều không được phép làm."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "He ________ (needn't / print) all fifty pages—the person who asked for them only wanted to read them on a computer.",
+  "answer": "needn't have printed",
+  "explanation": "Needn't have + quá khứ phân từ diễn tả việc đã làm nhưng không cần thiết."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "People ________ climb over the rail on the high floor.",
+  "options": [
+   "A. needn't",
+   "B. don't need to",
+   "C. mustn't",
+   "D. didn't need to"
+  ],
+  "answer": "C. mustn't",
+  "explanation": "Mustn't diễn tả hành động bị cấm vì có thể gây nguy hiểm."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "You ________ to say sorry; I know the road was very busy.",
+  "options": [
+   "A. needn't",
+   "B. don't need",
+   "C. mustn't",
+   "D. shouldn't"
+  ],
+  "answer": "B. don't need",
+  "explanation": "Don't need to diễn tả việc không cần thiết phải làm."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Thankfully, the storm passed over the island, so the boat owners ________ leave their boats.",
+  "options": [
+   "A. needn't have",
+   "B. didn't need to",
+   "C. mustn't",
+   "D. don't need to"
+  ],
+  "answer": "B. didn't need to",
+  "explanation": "Didn't need to diễn tả việc không cần làm trong quá khứ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "We (A) needn't have (B) wake up (C) at 5 a.m. yesterday (D) because the flight time changed.",
+  "options": [
+   "A. needn't have",
+   "B. wake up",
+   "C. at 5 a.m. yesterday",
+   "D. because the flight time changed"
+  ],
+  "answer": "B. wake up -> woken up",
+  "explanation": "Needn't have phải đi với quá khứ phân từ; wake có dạng quá khứ phân từ là woken."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Students (A) don't need to (B) share their exam passwords (C) with anyone; it is against (D) the school rules.",
+  "options": [
+   "A. don't need to",
+   "B. share their exam passwords",
+   "C. with anyone",
+   "D. the school rules"
+  ],
+  "answer": "A. don't need to -> mustn't",
+  "explanation": "Mustn't diễn tả điều bị cấm, còn don't need to chỉ việc không cần làm."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I (A) didn't needed (B) to buy new batteries (C) because the remote (D) came with two.",
+  "options": [
+   "A. didn't needed",
+   "B. to buy new batteries",
+   "C. because the remote",
+   "D. came with two"
+  ],
+  "answer": "A. didn't needed -> didn't need",
+  "explanation": "Sau didn't phải dùng động từ nguyên mẫu need."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "You (A) mustn't (B) wear smart shoes (C) for the picnic—sports shoes are (D) fine.",
+  "options": [
+   "A. mustn't",
+   "B. wear smart shoes",
+   "C. for the picnic",
+   "D. fine"
+  ],
+  "answer": "A. mustn't -> needn't",
+  "explanation": "Needn't diễn tả việc không cần mặc giày đẹp trong buổi đi chơi."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "They (A) didn't need (B) wait outside (C) in the cold because (D) the man at the gate opened it.",
+  "options": [
+   "A. didn't need",
+   "B. wait outside",
+   "C. in the cold",
+   "D. the man at the gate opened it"
+  ],
+  "answer": "B. wait outside -> to wait outside",
+  "explanation": "Cấu trúc đúng là didn't need to + động từ nguyên mẫu."
+ }
+]

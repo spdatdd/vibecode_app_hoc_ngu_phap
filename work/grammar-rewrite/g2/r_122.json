@@ -1,0 +1,167 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Điền 'at the end' hoặc 'in the end': Workers usually get more money ___ of December.",
+  "answer": "at the end",
+  "explanation": "'At the end of' chỉ thời điểm cuối của một khoảng thời gian."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'We talked about where to eat, and ___ we had some food at home.'",
+  "options": [
+   "A. at the end",
+   "B. in the end",
+   "C. on time",
+   "D. at the end of"
+  ],
+  "answer": "B. in the end",
+  "explanation": "'In the end' có nghĩa là cuối cùng, sau khi đã suy nghĩ hoặc thử nhiều cách."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "(A) In the end of (B) the school year, (C) teachers gave students (D) many books.",
+  "options": [
+   "A. In the end of",
+   "B. the school year",
+   "C. teachers gave students",
+   "D. many books"
+  ],
+  "answer": "A. In the end of -> At the end of",
+  "explanation": "Dùng 'at the end of' trước danh từ chỉ một khoảng thời gian."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Our bus (A) was ready (B) at 8 a.m., and (C) it left (D) in time.",
+  "options": [
+   "A. was ready",
+   "B. at 8 a.m.",
+   "C. it left",
+   "D. in time"
+  ],
+  "answer": "D. in time -> on time",
+  "explanation": "'On time' có nghĩa là đúng giờ theo lịch đã định."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền 'at the end' hoặc 'in the end': There is a short list of books ___ of the school book.",
+  "answer": "at the end",
+  "explanation": "'At the end of' chỉ vị trí ở phần cuối của một cuốn sách."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền 'at the end' hoặc 'in the end': I tried to fix the computer myself for an hour, but ___ I asked a man for help.",
+  "answer": "in the end",
+  "explanation": "'In the end' diễn tả kết quả cuối cùng sau một quá trình."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền 'on time' hoặc 'in time': If you give your homework ___, you won't lose any points.",
+  "answer": "on time",
+  "explanation": "'On time' nghĩa là đúng hạn hoặc đúng giờ đã quy định."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền 'on time' hoặc 'in time': The fire team came ___ to stop the fire from reaching the next house.",
+  "answer": "in time",
+  "explanation": "'In time' nghĩa là kịp lúc để làm được việc gì đó."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'We waited for the rain to stop for forty minutes, and ___ we went home on foot.'",
+  "options": [
+   "A. at the end",
+   "B. in the end",
+   "C. on time",
+   "D. at last of"
+  ],
+  "answer": "B. in the end",
+  "explanation": "'In the end' diễn tả kết quả cuối cùng sau khi chờ đợi."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The school day has a clear plan, so every student must be ready ___.'",
+  "options": [
+   "A. in the end",
+   "B. at the end",
+   "C. on time",
+   "D. in time"
+  ],
+  "answer": "C. on time",
+  "explanation": "'On time' nghĩa là đúng giờ theo kế hoạch."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+  "options": [
+   "A. In the end of the road, there is a small shop.",
+   "B. At the end of the road, there is a small shop.",
+   "C. On the end of the road, there is a small shop.",
+   "D. By the end of the road, there is a small shop."
+  ],
+  "answer": "B. At the end of the road, there is a small shop.",
+  "explanation": "'At the end of' dùng để chỉ vị trí ở cuối con đường."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The doctor got to the place ___ to save the man's life.'",
+  "options": [
+   "A. on time",
+   "B. in time",
+   "C. at the end",
+   "D. in the end"
+  ],
+  "answer": "B. in time",
+  "explanation": "'In time' có nghĩa là đến kịp lúc để cứu người."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The teacher (A) always starts (B) his first class (C) at 8 a.m. (D) in time.",
+  "options": [
+   "A. always starts",
+   "B. his first class",
+   "C. at 8 a.m.",
+   "D. in time"
+  ],
+  "answer": "D. in time -> on time",
+  "explanation": "'On time' được dùng khi một việc diễn ra đúng giờ đã định."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "(A) In the end of (B) the story, (C) the man goes (D) to live in a small town.",
+  "options": [
+   "A. In the end of",
+   "B. the story,",
+   "C. the man goes",
+   "D. to live in a small town"
+  ],
+  "answer": "A. In the end of -> At the end of",
+  "explanation": "Dùng 'at the end of' để nói về phần cuối của một câu chuyện."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "We had (A) many problems (B) during the work, (C) but (D) at the end everything was fine.",
+  "options": [
+   "A. many problems",
+   "B. during the work",
+   "C. but",
+   "D. at the end"
+  ],
+  "answer": "D. at the end -> in the end",
+  "explanation": "'In the end' diễn tả kết quả cuối cùng; 'at the end' chỉ thời điểm hoặc vị trí cuối."
+ }
+]

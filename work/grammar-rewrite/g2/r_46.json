@@ -1,0 +1,153 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "I don't know how to sew, so I'll _____ by someone who can sew.",
+  "options": [
+   "A. have shortened these trousers",
+   "B. have these trousers shortened",
+   "C. shorten these trousers",
+   "D. had these trousers shortened"
+  ],
+  "answer": "B. have these trousers shortened",
+  "explanation": "Have + vật + quá khứ phân từ diễn tả việc nhờ người khác làm gì."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Sarah _____ every six months.",
+  "options": [
+   "A. has her teeth checked",
+   "B. checks her teeth",
+   "C. has checked her teeth",
+   "D. gets checking her teeth"
+  ],
+  "answer": "A. has her teeth checked",
+  "explanation": "Have + vật + quá khứ phân từ diễn tả việc nhờ người khác kiểm tra răng."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "They are going to (A) have painted their house (B) blue (C) before summer comes (D).",
+  "options": [
+   "A. They are going to",
+   "B. have painted their house",
+   "C. blue",
+   "D. before summer comes"
+  ],
+  "answer": "B. have painted their house -> have their house painted",
+  "explanation": "Cấu trúc nhờ người khác làm việc gì là have + vật + quá khứ phân từ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "She had (A) her bag losing (B) at the airport (C) while waiting for her plane (D).",
+  "options": [
+   "A. She had",
+   "B. her bag losing",
+   "C. at the airport",
+   "D. while waiting for her plane"
+  ],
+  "answer": "B. her bag losing -> her bag lost",
+  "explanation": "Have + vật + quá khứ phân từ diễn tả việc gặp phải sự việc không mong muốn."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The people next door are _____ (have / their fence / replace) with a brick wall next month.",
+  "answer": "having their fence replaced",
+  "explanation": "Hiện tại tiếp diễn của cấu trúc nhờ người khác làm là am/is/are having + vật + quá khứ phân từ."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "How often does the office _____ (have / the air machines / clean)?",
+  "answer": "have the air machines cleaned",
+  "explanation": "Sau does dùng have + vật + quá khứ phân từ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "We've just _____ (have / a water heater / install) on the roof.",
+  "answer": "had a water heater installed",
+  "explanation": "Hiện tại hoàn thành dùng have/has had + vật + quá khứ phân từ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Wait here for a moment—we're _____ right now.",
+  "options": [
+   "A. having printed our travel papers",
+   "B. having our travel papers print",
+   "C. having our travel papers printed",
+   "D. getting printed our travel papers"
+  ],
+  "answer": "C. having our travel papers printed",
+  "explanation": "Have + vật + quá khứ phân từ diễn tả việc nhờ người khác in giấy tờ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Did the school _____ after the storm damaged the main room?",
+  "options": [
+   "A. have the roof fixed",
+   "B. have fixed the roof",
+   "C. get the roof fix",
+   "D. had the roof fixed"
+  ],
+  "answer": "A. have the roof fixed",
+  "explanation": "Sau did dùng have + vật + quá khứ phân từ."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "During the busy party, two people _____ from their bags.",
+  "options": [
+   "A. had stolen their cameras",
+   "B. got their cameras stealing",
+   "C. had their cameras stolen",
+   "D. were having stolen their cameras"
+  ],
+  "answer": "C. had their cameras stolen",
+  "explanation": "Have + vật + quá khứ phân từ có thể diễn tả việc bị mất hoặc bị lấy trộm đồ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "If the door is stuck, why don't you _____ by someone who can fix it?",
+  "options": [
+   "A. have fixed it",
+   "B. have it fixed",
+   "C. get it fix",
+   "D. having it fixed"
+  ],
+  "answer": "B. have it fixed",
+  "explanation": "Have + vật + quá khứ phân từ diễn tả việc nhờ người khác sửa đồ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "I need to (A) have checked my eyes (B) before I get (C) my new driving card (D).",
+  "options": [
+   "A. I need to",
+   "B. have checked my eyes",
+   "C. before I get",
+   "D. my new driving card"
+  ],
+  "answer": "B. have checked my eyes -> have my eyes checked",
+  "explanation": "Cấu trúc have + vật + quá khứ phân từ diễn tả việc nhờ người khác kiểm tra."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Did you (A) had your photo (B) taken at the shop (C) near the school (D)?",
+  "options": [
+   "A. Did you",
+   "B. had your photo",
+   "C. taken at the shop",
+   "D. near the school"
+  ],
+  "answer": "B. had your photo -> have your photo",
+  "explanation": "Sau did dùng động từ nguyên mẫu have, không dùng had."
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "She _____ some money for getting to work early.",
+  "options": [
+   "A. was paid",
+   "B. paid",
+   "C. was paying",
+   "D. has paid"
+  ],
+  "answer": "A. was paid",
+  "explanation": "Câu bị động quá khứ đơn có dạng was/were + quá khứ phân từ."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "He managed to cross the river without _____ by anyone.",
+  "options": [
+   "A. seeing",
+   "B. being seen",
+   "C. to be seen",
+   "D. been seen"
+  ],
+  "answer": "B. being seen",
+  "explanation": "Sau without dùng V-ing; dạng bị động là being + quá khứ phân từ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Which sentence is NOT correct?",
+  "options": [
+   "A. My glasses got broken during the move.",
+   "B. They got married in a small garden.",
+   "C. Our new friend gets liked by everyone on the street.",
+   "D. I got stuck in heavy traffic on the bridge."
+  ],
+  "answer": "C. Our new friend gets liked by everyone on the street.",
+  "explanation": "Get + quá khứ phân từ không dùng tự nhiên với động từ like trong câu này."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Because the road signs (A) were hard to read, we got losing (B) twice on our way (C) to the park (D).",
+  "options": [
+   "A. the road signs",
+   "B. got losing",
+   "C. twice on our way",
+   "D. to the park"
+  ],
+  "answer": "B. got losing -> got lost",
+  "explanation": "Cấu trúc get lost có nghĩa là bị lạc; sau get dùng quá khứ phân từ lost."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "My cousin ________ (offer) a full-time job at the company right after school.",
+  "answer": "was offered",
+  "explanation": "Chủ ngữ nhận hành động trong quá khứ nên dùng was + quá khứ phân từ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "I really dislike ________ (tell) what to do while I am explaining an idea.",
+  "answer": "being told",
+  "explanation": "Sau dislike dùng V-ing; dạng bị động là being + quá khứ phân từ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "During the heavy rain, two people on bikes ________ (get / catch) in the rain without coats.",
+  "answer": "got caught",
+  "explanation": "Get caught diễn tả bị mắc kẹt hoặc gặp phải điều gì."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The man went out of the back door without ________ (see) by anyone at night.",
+  "answer": "being seen",
+  "explanation": "Sau without dùng V-ing; dạng bị động là being + quá khứ phân từ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Fortunately, nobody ________ (get / hurt) when the old building fell down.",
+  "answer": "got hurt",
+  "explanation": "Get hurt có nghĩa là bị thương; dùng got hurt để nói về quá khứ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "We ________ twenty minutes to do the online test before the page closed.",
+  "options": [
+   "A. gave",
+   "B. were given",
+   "C. are giving",
+   "D. had given"
+  ],
+  "answer": "B. were given",
+  "explanation": "Câu bị động quá khứ đơn dùng were + quá khứ phân từ với chủ ngữ số nhiều."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "She walked right past the front desk without ________ to show her card.",
+  "options": [
+   "A. asking",
+   "B. being asked",
+   "C. asked",
+   "D. to be asked"
+  ],
+  "answer": "B. being asked",
+  "explanation": "Sau without dùng V-ing; being asked là dạng bị động."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "My younger sister ________ in a small town in 2004.",
+  "options": [
+   "A. is born",
+   "B. was born",
+   "C. born",
+   "D. has born"
+  ],
+  "answer": "B. was born",
+  "explanation": "Cấu trúc be born dùng was/were theo chủ ngữ và thời gian."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The man ________ some money for fixing the broken heater on Sunday night.",
+  "options": [
+   "A. paid",
+   "B. was paid",
+   "C. was paying",
+   "D. is paying"
+  ],
+  "answer": "B. was paid",
+  "explanation": "Người đàn ông nhận tiền nên dùng câu bị động quá khứ: was paid."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Which of the following sentences is grammatically INCORRECT?",
+  "options": [
+   "A. I was sent a letter by email.",
+   "B. A letter was sent to me by email.",
+   "C. I was got a letter by email.",
+   "D. They sent me a letter by email."
+  ],
+  "answer": "C. I was got a letter by email.",
+  "explanation": "Không dùng was got trong cấu trúc bị động này; câu đúng là I was given a letter."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Our group (A) got losing (B) in the small streets near the town center (C) last night (D).",
+  "options": [
+   "A. Our group",
+   "B. got losing",
+   "C. in the small streets near the town center",
+   "D. last night"
+  ],
+  "answer": "B. got losing -> got lost",
+  "explanation": "Get lost là cụm từ cố định, có nghĩa là bị lạc."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The dog (A) ran across the road (B) and nearly (C) get hit (D) by a big car.",
+  "options": [
+   "A. The dog",
+   "B. ran across the road",
+   "C. and nearly",
+   "D. get hit"
+  ],
+  "answer": "D. get hit -> got hit",
+  "explanation": "Sự việc xảy ra trong quá khứ nên dùng got hit."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "I don't remember (A) being give (B) any advice about (C) closing the back door (D).",
+  "options": [
+   "A. I don't remember",
+   "B. being give",
+   "C. any advice about",
+   "D. closing the back door"
+  ],
+  "answer": "B. being give -> being given",
+  "explanation": "Sau being trong câu bị động cần dùng quá khứ phân từ given."
+ }
+]

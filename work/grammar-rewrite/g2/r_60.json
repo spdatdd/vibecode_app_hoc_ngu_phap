@@ -1,0 +1,206 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I'm really looking forward to ______ (see) the new science show this Saturday.",
+  "answer": "seeing",
+  "explanation": "Cấu trúc look forward to + V-ing: mong chờ làm việc gì."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Always turn off the toaster before ______ (clean) the tray.",
+  "answer": "cleaning",
+  "explanation": "Sau giới từ before, động từ dùng dạng V-ing."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "She managed to do the math homework ______ using a calculator.",
+  "options": [
+   "A. without",
+   "B. instead",
+   "C. despite of",
+   "D. for"
+  ],
+  "answer": "A. without",
+  "explanation": "Without là giới từ, theo sau là danh từ hoặc V-ing."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "In spite of ______ a slight cold, Liam still gave a great talk.",
+  "options": [
+   "A. have",
+   "B. to have",
+   "C. having",
+   "D. had"
+  ],
+  "answer": "C. having",
+  "explanation": "In spite of + danh từ hoặc V-ing."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "You can save a lot of money ______ turning off lights when leaving a room.",
+  "options": [
+   "A. with",
+   "B. by",
+   "C. for",
+   "D. to"
+  ],
+  "answer": "B. by",
+  "explanation": "By + V-ing diễn tả cách thức thực hiện một việc."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Some people who own local stores objected to ______ the street into a car-free area.",
+  "options": [
+   "A. turn",
+   "B. turning",
+   "C. turned",
+   "D. be turned"
+  ],
+  "answer": "B. turning",
+  "explanation": "Object to + V-ing: phản đối việc gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Instead of (A) drive through the (B) busy city center, we (C) took the road (D) around town.",
+  "options": [
+   "A. drive",
+   "B. busy",
+   "C. took the road",
+   "D. around town"
+  ],
+  "answer": "A. drive -> driving",
+  "explanation": "Instead of là giới từ, theo sau là V-ing."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "We are (A) all looking forward (B) to hear your (C) ideas about the (D) new plan.",
+  "options": [
+   "A. all looking forward",
+   "B. to hear",
+   "C. ideas about the",
+   "D. new plan"
+  ],
+  "answer": "B. to hear -> to hearing",
+  "explanation": "Look forward to + V-ing; to ở đây là giới từ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The people (A) walked for four hours (B) without stop (C) to take a break (D) at all.",
+  "options": [
+   "A. walked for four hours",
+   "B. without stop",
+   "C. to take a break",
+   "D. at all"
+  ],
+  "answer": "B. without stop -> without stopping",
+  "explanation": "Without là giới từ nên theo sau là V-ing."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "After _____ (leave) the hospital, Mai went straight home to rest.",
+  "answer": "leaving",
+  "explanation": "After là giới từ trong cấu trúc này, theo sau là V-ing."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Instead of _____ (complain) about the slow internet, why don't we turn the device off and on again?",
+  "answer": "complaining",
+  "explanation": "Instead of + V-ing: thay vì làm việc gì."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "What are the good things about _____ (live) near a train station?",
+  "answer": "living",
+  "explanation": "Sau giới từ about, động từ dùng dạng V-ing."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "_____ turning off the main water tap, the man started changing the broken part.",
+  "options": [
+   "A. After",
+   "B. Without",
+   "C. Instead",
+   "D. In spite"
+  ],
+  "answer": "A. After",
+  "explanation": "After + V-ing diễn tả hành động xảy ra trước một hành động khác."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Several people who live nearby objected to _____ a noisy club next to the primary school.",
+  "options": [
+   "A. build",
+   "B. building",
+   "C. built",
+   "D. be built"
+  ],
+  "answer": "B. building",
+  "explanation": "Object to + V-ing: phản đối việc gì."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Before _____ the room, please make sure all the tools are turned off.",
+  "options": [
+   "A. leave",
+   "B. to leave",
+   "C. leaving",
+   "D. left"
+  ],
+  "answer": "C. leaving",
+  "explanation": "Before là giới từ trong cấu trúc này, theo sau là V-ing."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "She said sorry (A) for arrive late (B) to the morning meeting (C) because her car had a flat tyre (D).",
+  "options": [
+   "A. She said sorry",
+   "B. for arrive late",
+   "C. to the morning meeting",
+   "D. because her car had a flat tyre"
+  ],
+  "answer": "B. for arrive late -> for arriving late",
+  "explanation": "For là giới từ nên động từ theo sau phải ở dạng V-ing."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "You can open (A) the front door (B) by press (C) the buttons (D) on the lock.",
+  "options": [
+   "A. the front door",
+   "B. by press",
+   "C. the buttons",
+   "D. on the lock"
+  ],
+  "answer": "B. by press -> by pressing",
+  "explanation": "By + V-ing diễn tả cách thức thực hiện hành động."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Many people (A) objected to (B) raise the bridge price (C) without making bus and train services better (D).",
+  "options": [
+   "A. Many people",
+   "B. objected to",
+   "C. raise the bridge price",
+   "D. without making bus and train services better"
+  ],
+  "answer": "C. raise the bridge price -> raising the bridge price",
+  "explanation": "Object to + V-ing: phản đối việc gì."
+ }
+]

@@ -1,0 +1,752 @@
+```
+{
+  "24": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "By next July, Linh ________ (finish) all six parts of her course.",
+      "answer": "will have finished / 'll have finished",
+      "explanation": "Dùng tương lai hoàn thành để diễn tả việc sẽ hoàn tất trước một thời điểm trong tương lai."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Next term, Mr. Le ________ (teach) two basic classes about language.",
+      "answer": "will be teaching / 'll be teaching",
+      "explanation": "Dùng tương lai tiếp diễn cho hoạt động sẽ đang diễn ra vào một thời điểm trong tương lai."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "By the time everyone arrives at 7 p.m., we ________ everything for the party.",
+      "options": [
+        "A. will be putting up",
+        "B. will have put up",
+        "C. are putting up",
+        "D. put up"
+      ],
+      "answer": "B. will have put up",
+      "explanation": "Tương lai hoàn thành diễn tả việc sẽ hoàn tất trước khi mọi người đến."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "At 3 p.m. tomorrow, the workers (A) will be (B) test the new lights (C) on the roof (D) of the building.",
+      "options": [
+        "A. will be",
+        "B. test",
+        "C. on the roof",
+        "D. of the building"
+      ],
+      "answer": "B. test -> testing",
+      "explanation": "Sau will be cần dùng động từ thêm -ing để tạo thì tương lai tiếp diễn."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "By the end of (A) this year, our group (B) will be planted (C) more than five thousand trees (D) near the sea.",
+      "options": [
+        "A. this year",
+        "B. will be planted",
+        "C. more than",
+        "D. near the sea"
+      ],
+      "answer": "B. will be planted -> will have planted",
+      "explanation": "Cần dùng tương lai hoàn thành để nói về số cây sẽ được trồng xong trước cuối năm."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "At 10 a.m. tomorrow, our class ______ (visit) the new museum.",
+      "answer": "will be visiting / 'll be visiting",
+      "explanation": "Dùng tương lai tiếp diễn cho hoạt động sẽ đang diễn ra lúc 10 giờ ngày mai."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "By the time you return from Tokyo, the flowers in the park ______ (go) away.",
+      "answer": "will have gone / 'll have gone",
+      "explanation": "Dùng tương lai hoàn thành để diễn tả việc sẽ xảy ra xong trước khi bạn trở về."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Don't come by at 1:30 p.m.—the baby ______ (sleep) and the house has to stay quiet.",
+      "answer": "will be sleeping / 'll be sleeping",
+      "explanation": "Dùng tương lai tiếp diễn để nói về hoạt động sẽ đang diễn ra tại một thời điểm trong tương lai."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "The workers promise they ______ (put) new tiles in the bathroom before Friday evening.",
+      "answer": "will have put / 'll have put",
+      "explanation": "Dùng tương lai hoàn thành vì việc lắp gạch sẽ hoàn tất trước tối thứ Sáu."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "If you need anything from the shop, tell me—I ______ (go) right past it on my way to the gym.",
+      "answer": "will be going / 'll be going",
+      "explanation": "Dùng tương lai tiếp diễn để nói về hoạt động sẽ diễn ra trên đường đến phòng tập."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "This time next week, we ______ through the caves in Phong Nha.",
+      "options": [
+        "A. will walk",
+        "B. will be walking",
+        "C. will have walked",
+        "D. are walk"
+      ],
+      "answer": "B. will be walking",
+      "explanation": "This time next week chỉ một thời điểm cụ thể trong tương lai, nên dùng tương lai tiếp diễn."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "By 5 p.m. today, the people ______ more than two hundred lunch boxes to the hospital.",
+      "options": [
+        "A. will be taking",
+        "B. are taking",
+        "C. will have taken",
+        "D. take"
+      ],
+      "answer": "C. will have taken",
+      "explanation": "By 5 p.m. today là dấu hiệu của thì tương lai hoàn thành."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "______ you ______ to the town market later? Could you buy some fruit?",
+      "options": [
+        "A. Will / be going",
+        "B. Will / have gone",
+        "C. Are / go",
+        "D. Do / be going"
+      ],
+      "answer": "A. Will / be going",
+      "explanation": "Will you be going...? dùng để hỏi lịch trình hoặc dự định của ai đó trong tương lai."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "I'm afraid the bakery ______ all its bread by the time we get there at 4 p.m.",
+      "options": [
+        "A. will be selling",
+        "B. sells",
+        "C. is selling",
+        "D. will have sold"
+      ],
+      "answer": "D. will have sold",
+      "explanation": "By the time we get there diễn tả một việc sẽ hoàn tất trước khi chúng ta đến."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Tomorrow afternoon at three, Dr. Hoa ______ a talk in the main hall.",
+      "options": [
+        "A. will have given",
+        "B. will be giving",
+        "C. gives",
+        "D. has given"
+      ],
+      "answer": "B. will be giving",
+      "explanation": "At three tomorrow afternoon chỉ thời điểm một hoạt động sẽ đang diễn ra."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Hopefully, the rain ______ by the time the music show begins at 7:30.",
+      "options": [
+        "A. will have stopped",
+        "B. will be stopping",
+        "C. stops",
+        "D. is stopping"
+      ],
+      "answer": "A. will have stopped",
+      "explanation": "By the time chỉ việc cơn mưa sẽ kết thúc trước khi buổi biểu diễn bắt đầu."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "At 9 a.m. next Monday, the new workers (A) will be (B) attend a short meeting (C) on the third floor (D) of the building.",
+      "options": [
+        "A. will be",
+        "B. attend a short meeting",
+        "C. on the third floor",
+        "D. of the building"
+      ],
+      "answer": "B. attend a short meeting -> attending a short meeting",
+      "explanation": "Sau will be cần dùng động từ thêm -ing để tạo thì tương lai tiếp diễn."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "By the end of this month, I (A) will have (B) wrote every single page (C) of my final paper (D) in English.",
+      "options": [
+        "A. will have",
+        "B. wrote every single page",
+        "C. of my final paper",
+        "D. in English"
+      ],
+      "answer": "B. wrote every single page -> written every single page",
+      "explanation": "Sau will have phải dùng quá khứ phân từ của write là written."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Don't call me at 12 o'clock; I (A) will have (B) having lunch with (C) the teacher (D) at the school.",
+      "options": [
+        "A. will have",
+        "B. having lunch with",
+        "C. the teacher",
+        "D. at the school"
+      ],
+      "answer": "A. will have -> will be",
+      "explanation": "Cấu trúc tương lai tiếp diễn là will be + V-ing."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "By the time the team (A) reaches the house, the people (B) will have (C) wait in the cold (D) for six hours.",
+      "options": [
+        "A. reaches the house",
+        "B. will have",
+        "C. wait in the cold",
+        "D. for six hours"
+      ],
+      "answer": "C. wait in the cold -> been waiting in the cold",
+      "explanation": "Dùng tương lai hoàn thành tiếp diễn will have been + V-ing để nhấn mạnh khoảng thời gian của hoạt động."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "This time tomorrow, my parents (A) will be (B) sat on the chairs (C) drinking hot tea (D) in Da Lat.",
+      "options": [
+        "A. will be",
+        "B. sat on the chairs",
+        "C. drinking hot tea",
+        "D. in Da Lat"
+      ],
+      "answer": "B. sat on the chairs -> sitting on the chairs",
+      "explanation": "Sau will be cần dùng V-ing; sit chuyển thành sitting."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "The man (A) will be (B) delivered all the boxes (C) before the office closes (D) at 5 p.m.",
+      "options": [
+        "A. will be",
+        "B. delivered all the boxes",
+        "C. before the office closes",
+        "D. at 5 p.m."
+      ],
+      "answer": "A. will be -> will have",
+      "explanation": "Dùng will have + quá khứ phân từ để diễn tả việc giao hàng sẽ hoàn tất trước 5 giờ."
+    }
+  ],
+  "25": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "We'll start packing the boxes as soon as the people who move them ________ (arrive).",
+      "answer": "arrive / have arrived",
+      "explanation": "Trong mệnh đề thời gian với as soon as, dùng hiện tại đơn hoặc hiện tại hoàn thành để nói về tương lai."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "If the printer ________ (run) out of paper again, call the IT desk immediately.",
+      "answer": "runs",
+      "explanation": "Trong mệnh đề điều kiện loại 1, dùng hiện tại đơn sau if."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "________ it rains heavily tomorrow morning, the market will not open.",
+      "options": [
+        "A. When",
+        "B. If",
+        "C. Until",
+        "D. While"
+      ],
+      "answer": "B. If",
+      "explanation": "If diễn tả điều kiện có thể xảy ra trong tương lai."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "I'll send you the new money plan as soon as the manager ______ (check) it.",
+      "answer": "checks / has checked",
+      "explanation": "Sau as soon as, dùng hiện tại đơn hoặc hiện tại hoàn thành để nói về hành động trong tương lai."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Let's wait under the roof until the heavy rain ______ (stop).",
+      "answer": "stops / has stopped",
+      "explanation": "Sau until, dùng hiện tại đơn hoặc hiện tại hoàn thành để diễn tả hành động trong tương lai."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "______ (When / If) you see Mai at the meeting later, please remind her about Friday's practice. (you might see her, or might not)",
+      "answer": "If",
+      "explanation": "Dùng if vì việc gặp Mai chưa chắc chắn xảy ra."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Once you ______ (peel) the potatoes, put them into a bowl of salted water.",
+      "answer": "have peeled / peel",
+      "explanation": "Sau once, có thể dùng hiện tại hoàn thành hoặc hiện tại đơn để nói về hành động xảy ra trước."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "If the boat ______ (be) late because of fog tomorrow, we'll take the bus instead.",
+      "answer": "is",
+      "explanation": "Trong mệnh đề if của câu điều kiện loại 1, dùng hiện tại đơn."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Please turn off all the lights before you ______ the room.",
+      "options": [
+        "A. will leave",
+        "B. leave",
+        "C. left",
+        "D. are going to leave"
+      ],
+      "answer": "B. leave",
+      "explanation": "Sau before trong mệnh đề thời gian chỉ tương lai, dùng hiện tại đơn."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "______ we don't water the young plants this afternoon, they will die in the heat.",
+      "options": [
+        "A. When",
+        "B. If",
+        "C. After",
+        "D. While"
+      ],
+      "answer": "B. If",
+      "explanation": "If diễn tả điều kiện có thể xảy ra và kết quả trong tương lai."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "While Nam ______ the vegetables, I'll heat the oil in the pan.",
+      "options": [
+        "A. will cut",
+        "B. cut",
+        "C. cuts",
+        "D. is cutting"
+      ],
+      "answer": "D. is cutting",
+      "explanation": "Dùng hiện tại tiếp diễn sau while để diễn tả hai hoạt động đang diễn ra cùng lúc."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "If the printer (A) will stop (B) again, press the red button (C) on the right side (D) of the machine.",
+      "options": [
+        "A. will stop",
+        "B. again",
+        "C. on the right side",
+        "D. of the machine"
+      ],
+      "answer": "A. will stop -> stops",
+      "explanation": "Trong mệnh đề if của câu điều kiện loại 1, không dùng will; dùng hiện tại đơn."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "After I (A) will have finished (B) this chapter, I'll (C) make a cup (D) of tea.",
+      "options": [
+        "A. will have finished",
+        "B. this chapter",
+        "C. make a cup",
+        "D. of tea"
+      ],
+      "answer": "A. will have finished -> have finished",
+      "explanation": "Sau after trong mệnh đề thời gian chỉ tương lai, dùng hiện tại hoàn thành hoặc hiện tại đơn, không dùng will."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "If it (A) will rain (B) tomorrow, the school will move (C) the sports day into (D) the big hall.",
+      "options": [
+        "A. will rain",
+        "B. tomorrow",
+        "C. the sports day into",
+        "D. the big hall"
+      ],
+      "answer": "A. will rain -> rains",
+      "explanation": "Trong mệnh đề if của câu điều kiện loại 1, dùng hiện tại đơn thay vì will."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Before the people (A) will reach (B) the restaurant, make sure (C) all the lights (D) are on.",
+      "options": [
+        "A. will reach",
+        "B. the restaurant",
+        "C. all the lights",
+        "D. are on"
+      ],
+      "answer": "A. will reach -> reach",
+      "explanation": "Sau before trong mệnh đề thời gian chỉ tương lai, dùng hiện tại đơn."
+    }
+  ],
+  "26": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "After weeks of practice, my grandfather ________ (be) able to walk without help since yesterday.",
+      "answer": "has been",
+      "explanation": "Dùng hiện tại hoàn thành với since để diễn tả trạng thái bắt đầu trong quá khứ và còn tiếp tục."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "We (A) might can (B) make the page tonight (C) if the artist sends (D) the photos on time.",
+      "options": [
+        "A. might can",
+        "B. make the page",
+        "C. if",
+        "D. on time"
+      ],
+      "answer": "A. might can -> might be able to",
+      "explanation": "Không dùng hai động từ khuyết thiếu liền nhau; sau might dùng be able to."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Even though the fog was thick on the mountain road, the bus driver ______ (able to) see the road signs.",
+      "answer": "could",
+      "explanation": "Could diễn tả khả năng hoặc năng lực trong quá khứ."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "The old door was hard to open, but after ten minutes with some oil, Tuan ______ (able to) open it.",
+      "answer": "was able to",
+      "explanation": "Was able to diễn tả việc đã làm được một việc cụ thể trong quá khứ."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "My grandmother ______ (can) play the piano very well when she was a teenager.",
+      "answer": "could",
+      "explanation": "Could diễn tả khả năng chung trong quá khứ."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "The people looked for two hours, but they ______ (not / find) the way in the dark.",
+      "answer": "couldn't find / weren't able to find",
+      "explanation": "Could not hoặc was/were not able to diễn tả việc không thể làm được điều gì trong quá khứ."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "The road was full of cars, yet our taxi driver ______ get us to the station on time.",
+      "options": [
+        "A. could",
+        "B. was able to",
+        "C. can",
+        "D. has been able to"
+      ],
+      "answer": "B. was able to",
+      "explanation": "Was able to nhấn mạnh việc đã thành công trong một tình huống cụ thể ở quá khứ."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Lan ______ sleep last night because the people next door were playing loud music until 2 a.m.",
+      "options": [
+        "A. couldn't",
+        "B. can't",
+        "C. wasn't able",
+        "D. hasn't been able to"
+      ],
+      "answer": "A. couldn't",
+      "explanation": "Couldn't diễn tả việc không thể làm gì trong quá khứ."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Since the new health center opened, people ______ make appointments online easily.",
+      "options": [
+        "A. could",
+        "B. can",
+        "C. have been able to",
+        "D. were able to"
+      ],
+      "answer": "C. have been able to",
+      "explanation": "Since kết hợp với hiện tại hoàn thành để diễn tả khả năng có từ quá khứ đến hiện tại."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "When we went outside, we ______ hear the sound of the sea below.",
+      "options": [
+        "A. can",
+        "B. could",
+        "C. have been able to",
+        "D. are able to"
+      ],
+      "answer": "B. could",
+      "explanation": "Could diễn tả khả năng nghe tại một thời điểm trong quá khứ."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "You ______ borrow my umbrella if it rains on your way out.",
+      "options": [
+        "A. are able",
+        "B. could to",
+        "C. can",
+        "D. managed to"
+      ],
+      "answer": "C. can",
+      "explanation": "Can dùng để cho phép hoặc đề nghị ai đó làm việc gì."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "After three months of practice, he might ______ pass the English test.",
+      "options": [
+        "A. can",
+        "B. could",
+        "C. able to",
+        "D. be able to"
+      ],
+      "answer": "D. be able to",
+      "explanation": "Sau might dùng động từ nguyên mẫu; cấu trúc đúng là might be able to."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "I haven't (A) can study (B) for my test all afternoon (C) because of the loud work (D) outside.",
+      "options": [
+        "A. can study",
+        "B. for my test",
+        "C. because of the loud work",
+        "D. outside"
+      ],
+      "answer": "A. can study -> been able to study",
+      "explanation": "Sau haven't cần dùng quá khứ phân từ; cấu trúc đúng là haven't been able to."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "She used to (A) can run for an hour (B) without stopping, (C) but her bad knee (D) slowed her down.",
+      "options": [
+        "A. can run for an hour",
+        "B. without stopping",
+        "C. but her bad knee",
+        "D. slowed her down"
+      ],
+      "answer": "A. can run for an hour -> be able to run for an hour",
+      "explanation": "Sau used to cần động từ nguyên mẫu; cấu trúc đúng là used to be able to."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Thankfully, the doctors (A) arrived within minutes and (B) could save (C) the hurt man (D) at the place.",
+      "options": [
+        "A. arrived within minutes",
+        "B. could save",
+        "C. the hurt man",
+        "D. at the place"
+      ],
+      "answer": "B. could save -> were able to save",
+      "explanation": "Were able to nhấn mạnh việc đã cứu được một người trong tình huống cụ thể ở quá khứ."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "We are (A) very pleased (B) to can offer (C) you a summer job (D) in our office.",
+      "options": [
+        "A. very pleased",
+        "B. to can offer",
+        "C. you a summer job",
+        "D. in our office"
+      ],
+      "answer": "B. to can offer -> to be able to offer",
+      "explanation": "Sau to không dùng can; dùng to be able to để diễn tả khả năng."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "(A) Did you were able to (B) find the old music record (C) you were looking for (D) at the market?",
+      "options": [
+        "A. Did you were able to",
+        "B. find the old music record",
+        "C. you were looking for",
+        "D. at the market"
+      ],
+      "answer": "A. Did you were able to -> Were you able to",
+      "explanation": "Câu hỏi với was/were able to đảo was/were lên trước chủ ngữ, không dùng did."
+    }
+  ],
+  "27": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "It was good that nobody got hurt—that falling branch ________ (hit) someone.",
+      "answer": "could have hit",
+      "explanation": "Could have + quá khứ phân từ diễn tả một việc có thể đã xảy ra trong quá khứ nhưng không xảy ra."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Why did you pay the full price for the museum ticket? You ________ your student card to pay less!",
+      "options": [
+        "A. could use",
+        "B. could have used",
+        "C. can use",
+        "D. couldn't have used"
+      ],
+      "answer": "B. could have used",
+      "explanation": "Could have used diễn tả một cơ hội trong quá khứ mà người đó đã không tận dụng."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Minh ________ won the game if he hadn't made that bad move at the end.",
+      "options": [
+        "A. could",
+        "B. could have",
+        "C. can have",
+        "D. couldn't"
+      ],
+      "answer": "B. could have",
+      "explanation": "Could have + quá khứ phân từ diễn tả khả năng có thể xảy ra trong quá khứ nhưng đã không xảy ra."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "You (A) could stay (B) at my house last night (C) instead of booking (D) a hotel room that cost a lot.",
+      "options": [
+        "A. could stay",
+        "B. at my house",
+        "C. instead of",
+        "D. a hotel room that cost a lot"
+      ],
+      "answer": "A. could stay -> could have stayed",
+      "explanation": "Could have + quá khứ phân từ diễn tả một lựa chọn có thể thực hiện trong quá khứ nhưng đã không làm."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "A: \"Where should we meet for dinner?\" B: \"We ______ (try) that new place to eat near the river.\"",
+      "answer": "could try",
+      "explanation": "Could try dùng để đưa ra một gợi ý nhẹ nhàng."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Why didn't you tell me you were coming to Hanoi? You ______ (stay) in our spare room.",
+      "answer": "could have stayed",
+      "explanation": "Could have stayed diễn tả một lựa chọn tốt trong quá khứ nhưng đã không được thực hiện."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Don't throw away those boxes—we ______ (need) them when we pack the books next week.",
+      "answer": "could need",
+      "explanation": "Could need diễn tả một khả năng có thể xảy ra trong tương lai."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Where is my umbrella? I suppose I ______ (leave) it on the bus this morning.",
+      "answer": "could have left",
+      "explanation": "Could have left diễn tả một khả năng phỏng đoán về việc đã xảy ra trong quá khứ."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "She ______ written that long report in ten minutes; it has fifteen pages of numbers.",
+      "options": [
+        "A. could have",
+        "B. can't",
+        "C. couldn't have",
+        "D. couldn't"
+      ],
+      "answer": "C. couldn't have",
+      "explanation": "Couldn't have + quá khứ phân từ diễn tả điều gì đó không thể đã xảy ra trong quá khứ."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "A: \"I'm bored staying at home all Sunday.\" B: \"We ______ go to the big garden if you like.\"",
+      "options": [
+        "A. could",
+        "B. could have",
+        "C. couldn't",
+        "D. were able"
+      ],
+      "answer": "A. could",
+      "explanation": "Could dùng để đưa ra lời gợi ý hoặc đề nghị."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Look how close that motorbike came to the road—the rider ______ fallen into the hole!",
+      "options": [
+        "A. could",
+        "B. could have",
+        "C. can have",
+        "D. couldn't"
+      ],
+      "answer": "B. could have",
+      "explanation": "Could have fallen diễn tả một việc nguy hiểm suýt xảy ra trong quá khứ."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Where is my notebook? It (A) can be (B) in the meeting room, (C) or perhaps I left it (D) in the car.",
+      "options": [
+        "A. can be",
+        "B. in the meeting room",
+        "C. or perhaps I left it",
+        "D. in the car"
+      ],
+      "answer": "A. can be -> could be",
+      "explanation": "Could be diễn tả một khả năng phỏng đoán ở hiện tại."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "That loose piece from the roof (A) could hit (B) someone on the head (C) when it blew off (D) during the storm.",
+      "options": [
+        "A. could hit",
+        "B. someone on the head",
+        "C. when it blew off",
+        "D. during the storm"
+      ],
+      "answer": "A. could hit -> could have hit",
+      "explanation": "Could have hit diễn tả một việc có thể đã xảy ra trong quá khứ nhưng không xảy ra."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "She (A) could have win (B) the photo contest (C) if she had sent (D) her picture of the sea.",
+      "options": [
+        "A. could have win",
+        "B. the photo contest",
+        "C. if she had sent",
+        "D. her picture of the sea"
+      ],
+      "answer": "A. could have win -> could have won",
+      "explanation": "Sau could have phải dùng quá khứ phân từ; quá khứ phân từ của win là won."
+    }
+  ]
+}
+```

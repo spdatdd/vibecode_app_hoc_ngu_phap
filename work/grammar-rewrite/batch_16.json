@@ -1,0 +1,4658 @@
+[
+  {
+    "book": "grammar_3",
+    "unit_number": 51,
+    "title": "All (of), whole, every, each",
+    "focus": "Vị trí của 'all' trong câu, cách dùng phủ định 'not all (of)', sự khác biệt giữa 'all (of)' và 'whole', và cách phân biệt 'every' với 'each'. | '`All`' có thể đứng sau danh từ/đại từ mà nó bổ nghĩa, và thường đứng sau động từ '`be`' hoặc sau trợ động từ đầu tiên. => S + be / aux + all + ... | We / They + all + V | Câu phủ định thường dùng '`not all (of)`' thay vì '`all ... not`'; phân biệt '`not all (of)`' (= một số, không phải tất cả) với '`none of`' (= không có cái nào/ai). => Not all (of) + NP (không phải tất cả) vs. None of + NP (không một ai/cái nào) | Trước danh từ đếm được số ít thường dùng '`the whole`' (hoặc `entire`) thay cho '`all the`', nhưng vẫn dùng '`all + day/week/night/month/winter`' và '`all the`' với sự vật có nhiều phần (`all the world/city`). Với danh từ số nhiều: '`all the towns`' (mọi thị trấn) khác '`whole towns`' (những thị trấn bị ảnh hưởng hoàn toàn). => the wh",
+    "other_questions_in_unit": [
+      "The cyclists stopped to rest after riding for ________ (all / the whole) morning.",
+      "The coach spoke to the two captains, and ________ (every / each) agreed to play fairly.",
+      "The dentist recommends replacing your toothbrush ________ three months.",
+      "________ the guests enjoyed the spicy curry, though most of them loved it.",
+      "The pianist wore a silver bracelet on ________ wrist.",
+      "________ was flooded after the river burst its banks overnight.",
+      "She has (A) each reason (B) to feel proud (C) of her daughter's (D) violin performance.",
+      "The ferry sails between the two islands ________ (every / each) two hours during the summer.",
+      "The referee spoke to both goalkeepers, and ________ (every / each) received a final warning."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Almost ________ (every / each) seat in the lecture hall was occupied.",
+        "answer": "every",
+        "explanation": "Sau trạng từ 'almost', 'virtually', 'nearly', bắt buộc dùng 'every' (không dùng 'each').",
+        "out_of_scope": [
+          "occupied"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The twins (A) received (B) a matching backpack (C) and each (D) of them were delighted.",
+        "options": [
+          "A. The twins",
+          "B. a matching backpack",
+          "C. each",
+          "D. were delighted"
+        ],
+        "answer": "D. were delighted -> was delighted",
+        "explanation": "Chủ ngữ là 'each of them' nên trong văn chuẩn chia động từ số ít 'was delighted'.",
+        "out_of_scope": [
+          "backpack"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "They (A) should all to attend (B) the safety briefing (C) before entering (D) the quarry.",
+        "options": [
+          "A. They",
+          "B. should all to attend",
+          "C. the safety briefing",
+          "D. the quarry"
+        ],
+        "answer": "B. should all to attend -> should all attend",
+        "explanation": "'All' đứng sau trợ động từ 'should', theo sau vẫn là động từ nguyên mẫu không 'to'.",
+        "out_of_scope": [
+          "quarry"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Nearly ________ (every / each) participant in the workshop completed the prototype ahead of schedule.",
+        "answer": "every",
+        "explanation": "Các trạng từ chỉ mức độ như 'nearly', 'almost', 'practically' chỉ đi với 'every', không đi với 'each'.",
+        "out_of_scope": [
+          "workshop",
+          "prototype",
+          "schedule"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "________ (All / The whole) town gathered in the square to watch the lantern parade.",
+        "answer": "The whole",
+        "explanation": "Trước danh từ đếm được số ít ('town'), dùng 'the whole' (hoặc 'all the'), không dùng 'all' đứng trực tiếp trước danh từ đếm được số ít không có 'the'.",
+        "out_of_scope": [
+          "lantern"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The archaeologists have ________ (all / whole) signed the preservation petition.",
+        "answer": "all",
+        "explanation": "'All' đứng ngay sau trợ động từ đầu tiên ('have all signed') để bổ nghĩa cho chủ ngữ số nhiều.",
+        "out_of_scope": [
+          "preservation"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "________ (Not all / All not) of the manuscripts in the archive have been catalogued yet.",
+        "answer": "Not all",
+        "explanation": "Để diễn đạt nghĩa phủ định một phần ('không phải tất cả'), phải đặt 'Not' trước 'all' (Not all of...).",
+        "out_of_scope": [
+          "catalogued"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The hikers trekked through the misty valley ________ (all / the whole) afternoon without seeing another soul.",
+        "answer": "all",
+        "explanation": "Dùng 'all afternoon' (không có 'the') để chỉ suốt buổi chiều.",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The botanist examined ________ leaf under a magnifying glass to check for frost damage.",
+        "options": [
+          "A. all",
+          "B. each",
+          "C. whole",
+          "D. every of"
+        ],
+        "answer": "B. each",
+        "explanation": "Dùng 'each' khi muốn nhấn mạnh việc xem xét từng cá thể một cách riêng lẻ ('each leaf').",
+        "out_of_scope": [
+          "botanist",
+          "examined",
+          "magnifying"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "You have ________ right to request a second medical opinion before scheduling surgery.",
+        "options": [
+          "A. each",
+          "B. every",
+          "C. all",
+          "D. whole"
+        ],
+        "answer": "B. every",
+        "explanation": "Cụm cố định 'have every right / every reason to do sth' luôn dùng 'every', không dùng 'each'.",
+        "out_of_scope": [
+          "scheduling"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "________ of the four finalists is required to perform one classical piece and one modern piece.",
+        "options": [
+          "A. Every",
+          "B. Each",
+          "C. All",
+          "D. Whole"
+        ],
+        "answer": "B. Each",
+        "explanation": "'Each' có thể đứng trước 'of' (Each of the four finalists), còn 'every' không thể đứng trực tiếp trước 'of'.",
+        "out_of_scope": [
+          "finalists"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "________ the committee members agreed with the proposed timeline; two expressed serious doubts.",
+        "options": [
+          "A. Not all of",
+          "B. All not of",
+          "C. Every of",
+          "D. Whole of"
+        ],
+        "answer": "A. Not all of",
+        "explanation": "Dùng 'Not all of + cụm danh từ xác định' để diễn đạt 'không phải tất cả... đều...'.",
+        "out_of_scope": [
+          "proposed"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which sentence places 'all' in the correct grammatical position?",
+        "options": [
+          "A. The trainees are all ready to begin the simulation.",
+          "B. The trainees all are ready to begin the simulation.",
+          "C. All the trainees are ready to begin all the simulation.",
+          "D. The trainees ready are all to begin the simulation."
+        ],
+        "answer": "A. The trainees are all ready to begin the simulation.",
+        "explanation": "'All' đứng sau động từ 'be' ('are all ready') là vị trí chuẩn khi bổ nghĩa cho chủ ngữ.",
+        "out_of_scope": [
+          "simulation"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Small stone lanterns were placed on ________ side of the temple entrance.",
+        "options": [
+          "A. every",
+          "B. each",
+          "C. all",
+          "D. whole"
+        ],
+        "answer": "B. each",
+        "explanation": "Lối vào chỉ có 2 bên (trái và phải), nên dùng 'each side' (không dùng 'every' cho 2 đối tượng).",
+        "out_of_scope": [
+          "lanterns"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Each (A) of the three research teams (B) were given (C) an identical grant (D) by the foundation.",
+        "options": [
+          "A. Each",
+          "B. were given",
+          "C. an identical grant",
+          "D. by the foundation"
+        ],
+        "answer": "B. were given -> was given",
+        "explanation": "Trong văn phong chuẩn/trang trọng, 'Each of + danh từ số nhiều' đi với động từ chia ở số ít ('was given').",
+        "out_of_scope": [
+          "identical"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "All (A) the morning, (B) the coastal fog lingered (C) over the fishing boats (D) in the harbour.",
+        "options": [
+          "A. All the morning",
+          "B. the coastal fog lingered",
+          "C. over the fishing boats",
+          "D. in the harbour"
+        ],
+        "answer": "A. All the morning -> All morning / The whole morning",
+        "explanation": "Với các buổi trong ngày, dùng 'All morning' (không có 'the') hoặc 'The whole morning'.",
+        "out_of_scope": [
+          "coastal",
+          "lingered"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Almost (A) each seat (B) in the planetarium (C) was booked weeks (D) before the eclipse.",
+        "options": [
+          "A. Almost",
+          "B. each seat",
+          "C. was booked weeks",
+          "D. before the eclipse"
+        ],
+        "answer": "B. each seat -> every seat",
+        "explanation": "Sau 'Almost' phải dùng 'every', không dùng 'each' ('Almost every seat').",
+        "out_of_scope": [
+          "planetarium",
+          "eclipse"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The delegates (A) will all to receive (B) a printed copy (C) of the summit schedule (D) upon arrival.",
+        "options": [
+          "A. The delegates",
+          "B. will all to receive",
+          "C. a printed copy",
+          "D. upon arrival"
+        ],
+        "answer": "B. will all to receive -> will all receive",
+        "explanation": "Sau động từ khuyết thiếu 'will', động từ chính giữ nguyên mẫu không 'to' ('will all receive').",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Every (A) of the essays (B) submitted to the journal (C) undergoes a blind peer review (D) first.",
+        "options": [
+          "A. Every",
+          "B. of the essays",
+          "C. undergoes a blind peer review",
+          "D. first"
+        ],
+        "answer": "A. Every -> Each / Every one",
+        "explanation": "'Every' không thể đứng trực tiếp trước 'of'; phải dùng 'Each of...' hoặc 'Every one of...'.",
+        "out_of_scope": [
+          "undergoes"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Whole (A) city celebrated (B) when the local rowing club (C) won the national regatta (D) on Sunday.",
+        "options": [
+          "A. Whole city",
+          "B. celebrated",
+          "C. won the national regatta",
+          "D. on Sunday"
+        ],
+        "answer": "A. Whole city -> The whole city",
+        "explanation": "Trước 'whole + danh từ đếm được số ít' phải có từ hạn định như 'The' ('The whole city').",
+        "out_of_scope": [
+          "regatta"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "All (A) the violinists (B) didn't play (C) the final cadence (D) in unison.",
+        "options": [
+          "A. All the violinists",
+          "B. didn't play",
+          "C. the final cadence",
+          "D. in unison"
+        ],
+        "answer": "A. All the violinists -> Not all the violinists",
+        "explanation": "Để tránh mơ hồ và diễn đạt chuẩn nghĩa 'không phải tất cả', đặt 'Not' ở đầu ('Not all the violinists played...').",
+        "out_of_scope": [
+          "cadence",
+          "unison"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 52,
+    "title": "Few, little, less, fewer",
+    "focus": "Cách dùng '(a) few', '(a) little' làm đại từ, cấu trúc 'the few / the little' và 'what few / little', sắc thái trang trọng so với văn nói, và phân biệt 'less (than)' với 'fewer (than)', 'no less than / no fewer than'. | '`(A) few`' và '`(a) little`' có thể dùng làm đại từ thay cho danh từ; lưu ý cụm '`quite a few`' mang nghĩa 'khá nhiều'. => few / little / quite a few (đại từ hoặc từ hạn định) | '`The few`' và '`the little`' + danh từ mang nghĩa 'số ít ỏi / không đủ'; có thể thay bằng '`what few / little`' hoặc rút gọn khi ngữ cảnh đã rõ. '`Few`' (ít khi '`little`') cũng đứng sau từ hạn định sở hữu và `these/those`. => the few / what few + N(nhiều) | the little / what little + N(không đếm được) | my few + N | Trong văn nói và viết thân mật, thường thay '`few` / `little`' bằng '`not many / much`', '`only / just ... a few / little`', hoặc '`a bit (of)`' thay cho '`a little`'; còn '`few`' v",
+    "other_questions_in_unit": [
+      "There were ________ (less / fewer) mistakes in your second draft than in your first.",
+      "The antique watch cost ________ (fewer / less) than three hundred dollars at the auction.",
+      "She (A) gave away (B) the few (C) furniture she couldn't fit (D) into her new flat.",
+      "We still have quite a ________ (few / little) boxes to unpack before the living room is tidy.",
+      "He spent ________ (the few / the little) savings he had left on repairing his fishing boat.",
+      "Fortunately, we made ________ progress on the translation before the library closed.",
+      "She tried (A) to save (B) what few (C) money she earned from tutoring (D) during the semester."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The hikers shared ________ (what / which) little water remained in their flasks.",
+        "answer": "what",
+        "explanation": "Dùng 'what little + danh từ không đếm được' mang nghĩa 'chút ít ỏi còn lại'.",
+        "out_of_scope": [
+          "hikers",
+          "remained",
+          "flasks"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "________ people attended the outdoor screening because of the sudden chill.",
+        "options": [
+          "A. Few",
+          "B. Little",
+          "C. A little",
+          "D. Less"
+        ],
+        "answer": "A. Few",
+        "explanation": "'People' là danh từ đếm được số nhiều và ngữ cảnh mang nghĩa tiêu cực (rất ít) nên dùng 'Few'.",
+        "out_of_scope": [
+          "outdoor",
+          "chill"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "During ________ off, he likes to restore vintage bicycles in his garage.",
+        "options": [
+          "A. his little days",
+          "B. his few days",
+          "C. the little days",
+          "D. few his days"
+        ],
+        "answer": "B. his few days",
+        "explanation": "'Few' đứng được sau từ hạn định sở hữu ('his few days off').",
+        "out_of_scope": [
+          "restore",
+          "vintage",
+          "garage"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "________ 92% of the surveyed residents supported expanding the public library.",
+        "options": [
+          "A. No fewer than",
+          "B. No less than",
+          "C. Not fewer than",
+          "D. Not less than"
+        ],
+        "answer": "B. No less than",
+        "explanation": "Với phần trăm, khoảng thời gian và đại lượng, ưu tiên dùng 'No less than'.",
+        "out_of_scope": [
+          "surveyed",
+          "residents"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I still have ________ errands to run before the post office closes.",
+        "options": [
+          "A. quite a few",
+          "B. quite a little",
+          "C. a bit of",
+          "D. little"
+        ],
+        "answer": "A. quite a few",
+        "explanation": "'Errands' là danh từ đếm được số nhiều; 'quite a few' mang nghĩa 'khá nhiều'.",
+        "out_of_scope": [
+          "errands"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "This new (A) electric kettle uses (B) fewer (C) energy than the older model (D) we had.",
+        "options": [
+          "A. electric kettle",
+          "B. fewer",
+          "C. energy than",
+          "D. we had"
+        ],
+        "answer": "B. fewer -> less",
+        "explanation": "'Energy' là danh từ không đếm được nên phải dùng 'less', không dùng 'fewer'.",
+        "out_of_scope": [
+          "model"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "In formal reports, (A) it is noted that (B) less than twenty students (C) enrolled in (D) the advanced seminar.",
+        "options": [
+          "A. it is noted that",
+          "B. less than",
+          "C. enrolled in",
+          "D. the advanced seminar"
+        ],
+        "answer": "B. less than -> fewer than",
+        "explanation": "Trong văn viết chuẩn với danh từ đếm được số nhiều ('twenty students'), phải dùng 'fewer than'.",
+        "out_of_scope": [
+          "enrolled"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "There were ________ (less / fewer) delays on the commuter line after the new signalling system went live.",
+        "answer": "fewer",
+        "explanation": "'Delays' là danh từ đếm được số nhiều, nên dùng 'fewer' (không dùng 'less' trong văn phong chuẩn).",
+        "out_of_scope": [
+          "signalling"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The stranded sailors rationed ________ (what / which) little fresh water remained in the tank.",
+        "answer": "what",
+        "explanation": "Cấu trúc 'what little + danh từ không đếm được' mang nghĩa 'chút ít... còn lại'.",
+        "out_of_scope": [
+          "stranded",
+          "rationed",
+          "remained",
+          "tank"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The cabin is located ________ (fewer / less) than five kilometres from the nearest mountain refuge.",
+        "answer": "less",
+        "explanation": "Trước các cụm chỉ khoảng cách, thời gian, tiền bạc hay số đo ('five kilometres'), ta luôn dùng 'less than'.",
+        "out_of_scope": [
+          "located",
+          "kilometres",
+          "refuge"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "________ (Little / Few) is known about how deep-sea squid navigate in total darkness.",
+        "answer": "Little",
+        "explanation": "'Little' dùng làm đại từ với động từ số ít ('is known') để chỉ lượng thông tin/kiến thức rất ít (không đếm được).",
+        "out_of_scope": [
+          "squid",
+          "darkness"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "In formal reports, ________ (less / fewer) than thirty percent of respondents opted for paper statements.",
+        "answer": "less",
+        "explanation": "Trước tỷ lệ phần trăm ('thirty percent'), ta dùng 'less than'.",
+        "out_of_scope": [
+          "percent",
+          "respondents",
+          "opted"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "________ residents opposed the pedestrian-only zone once they saw how quiet the street became.",
+        "options": [
+          "A. Few",
+          "B. Little",
+          "C. A little",
+          "D. Less"
+        ],
+        "answer": "A. Few",
+        "explanation": "'Residents' là danh từ đếm được số nhiều, dùng 'Few' mang nghĩa 'rất ít, hầu như không có ai phản đối'.",
+        "out_of_scope": [
+          "residents"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "During ________ free time she gets between shifts, she sketches botanical illustrations.",
+        "options": [
+          "A. her few",
+          "B. the little",
+          "C. a few",
+          "D. few her"
+        ],
+        "answer": "B. the little",
+        "explanation": "'Free time' là danh từ không đếm được, nên dùng 'the little' ('chút thời gian rảnh ít ỏi').",
+        "out_of_scope": [
+          "sketches",
+          "illustrations"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "________ 450 rare bird species have been recorded in this coastal wetland reserve.",
+        "options": [
+          "A. No fewer than",
+          "B. No less than",
+          "C. Not fewer than",
+          "D. Few than"
+        ],
+        "answer": "A. No fewer than",
+        "explanation": "Với danh từ đếm được số nhiều ('450 rare bird species'), dùng 'No fewer than' để nhấn mạnh con số lớn ('không dưới 450 loài').",
+        "out_of_scope": [
+          "coastal",
+          "wetland"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "In everyday spoken English, which sentence sounds most natural?",
+        "options": [
+          "A. There aren't many seats left on the evening ferry.",
+          "B. Few seats are left on the evening ferry.",
+          "C. There are little seats left on the evening ferry.",
+          "D. There are fewer of seats left on the evening ferry."
+        ],
+        "answer": "A. There aren't many seats left on the evening ferry.",
+        "explanation": "Trong văn nói hàng ngày, 'not many' tự nhiên và phổ biến hơn 'few' đứng đầu câu (vốn mang sắc thái trang trọng).",
+        "out_of_scope": [
+          "everyday"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "________ remained of the wooden pier after the winter storm swept through the bay.",
+        "options": [
+          "A. Few",
+          "B. Little",
+          "C. A few",
+          "D. Fewer"
+        ],
+        "answer": "B. Little",
+        "explanation": "'Little' làm đại từ chỉ những gì còn sót lại (không đếm được, mang nghĩa 'hầu như chẳng còn gì').",
+        "out_of_scope": [
+          "remained"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The hybrid engine (A) consumes (B) fewer (C) fuel than the previous model (D) on highway routes.",
+        "options": [
+          "A. consumes",
+          "B. fewer",
+          "C. fuel than",
+          "D. on highway routes"
+        ],
+        "answer": "B. fewer -> less",
+        "explanation": "'Fuel' là danh từ không đếm được, nên phải dùng 'less' thay vì 'fewer'.",
+        "out_of_scope": [
+          "hybrid",
+          "model",
+          "highway",
+          "routes"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "According to the registrar, (A) less than fifteen candidates (B) applied for (C) the astrophysics fellowship (D) this autumn.",
+        "options": [
+          "A. According to the registrar",
+          "B. less than fifteen candidates",
+          "C. applied for",
+          "D. this autumn"
+        ],
+        "answer": "B. less than fifteen candidates -> fewer than fifteen candidates",
+        "explanation": "Trong văn phong chuẩn với danh từ đếm được số nhiều ('candidates'), phải dùng 'fewer than' thay vì 'less than'.",
+        "out_of_scope": [
+          "registrar",
+          "astrophysics",
+          "fellowship"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "They donated (A) the few (B) equipment they no longer needed (C) to a community radio station (D) downtown.",
+        "options": [
+          "A. donated",
+          "B. the few",
+          "C. equipment",
+          "D. downtown"
+        ],
+        "answer": "B. the few -> the little",
+        "explanation": "'Equipment' là danh từ không đếm được, nên phải dùng 'the little' thay vì 'the few'.",
+        "out_of_scope": [
+          "downtown"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "We encountered (A) quite a little (B) unexpected obstacles (C) while drilling through (D) the granite layer.",
+        "options": [
+          "A. encountered",
+          "B. quite a little",
+          "C. unexpected obstacles",
+          "D. the granite layer"
+        ],
+        "answer": "B. quite a little -> quite a few",
+        "explanation": "'Obstacles' là danh từ đếm được số nhiều, nên phải dùng 'quite a few' (khá nhiều) thay vì 'quite a little'.",
+        "out_of_scope": [
+          "encountered",
+          "granite"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Few (A) his colleagues (B) knew that he had been (C) a competitive chess player (D) in his youth.",
+        "options": [
+          "A. Few his colleagues",
+          "B. knew that",
+          "C. a competitive chess player",
+          "D. in his youth"
+        ],
+        "answer": "A. Few his colleagues -> Few of his colleagues",
+        "explanation": "Trước tính từ sở hữu ('his colleagues'), phải có giới từ 'of' ('Few of his colleagues').",
+        "out_of_scope": [
+          "chess"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The trip took (A) fewer than (B) forty minutes (C) because the expressway (D) was completely clear.",
+        "options": [
+          "A. took",
+          "B. fewer than",
+          "C. forty minutes",
+          "D. was completely clear"
+        ],
+        "answer": "B. fewer than -> less than",
+        "explanation": "Khi chỉ một khoảng thời gian, tiền bạc hay khoảng cách ('forty minutes' như một tổng thời lượng), ta dùng 'less than'.",
+        "out_of_scope": [
+          "expressway"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 53,
+    "title": "Relative pronouns",
+    "focus": "Cách dùng và lược bỏ đại từ quan hệ (who, whom, which, that) trong mệnh đề quan hệ xác định (defining) và không xác định (non-defining), cùng các trường hợp bắt buộc dùng 'that'. | Trong mệnh đề quan hệ xác định (`defining`), có thể lược bỏ đại từ quan hệ khi nó đóng vai trò tân ngữ, nhưng không thể bỏ khi nó là chủ ngữ. => N + (that/which/who) + S + V (tân ngữ: có thể bỏ) | N + that/which/who + V (chủ ngữ: không bỏ) | Khi bổ nghĩa cho vật trong mệnh đề xác định, '`that`' (hoặc lược bỏ khi là tân ngữ) phổ biến trong ngữ cảnh thân mật, còn '`which`' trang trọng hơn; với người, '`that`' (hoặc lược bỏ) dùng thân mật, '`who/whom`' trang trọng hơn (`whom` rất trang trọng). => Vật: that / which | Người: that / who / whom | Bắt buộc dùng '`that`' làm chủ ngữ (và '`that`' hoặc lược bỏ khi làm tân ngữ) sau `something`, `anything`, `all`, `little`, `much`, `none`, và cụm danh từ có so sánh nhất. =",
+    "other_questions_in_unit": [
+      "My uncle, (A) I haven't seen (B) for five years, (C) is flying in from (D) Toronto tomorrow.",
+      "Her older brother, ________ she hasn't spoken to since moving abroad, sent a postcard from Lisbon.",
+      "All ________ matters right now is getting the injured hiker down to the valley safely.",
+      "She was the first woman ________ crossed the strait without a support boat.",
+      "My aunt, (A) I visited (B) in Edinburgh last spring, (C) has just published (D) a collection of short stories.",
+      "The journalist (A) whom broke (B) the financial scandal (C) has been nominated (D) for a Pulitzer Prize."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Is there anything ________ (which / that) needs to be signed before the courier leaves?",
+        "answer": "that",
+        "explanation": "Sau đại từ bất định 'anything', bắt buộc dùng 'that' khi làm chủ ngữ.",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Professor Lin, ________ (that / who) supervises our thesis group, is attending a symposium in Kyoto.",
+        "answer": "who",
+        "explanation": "Trong mệnh đề quan hệ không xác định (có dấu phẩy) chỉ người làm chủ ngữ, bắt buộc dùng 'who' (không dùng 'that').",
+        "out_of_scope": [
+          "supervises",
+          "symposium"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "All ________ (which / that) remains of the medieval fortress is a single stone watchtower.",
+        "answer": "that",
+        "explanation": "Sau đại từ 'All', bắt buộc dùng 'that' làm chủ ngữ.",
+        "out_of_scope": [
+          "remains",
+          "fortress",
+          "watchtower"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The wooden bridge ________ connects the two villages was rebuilt after the flood.",
+        "options": [
+          "A. whom",
+          "B. that",
+          "C. what",
+          "D. - (lược bỏ)"
+        ],
+        "answer": "B. that",
+        "explanation": "Đại từ quan hệ đóng vai trò chủ ngữ trong mệnh đề xác định nên không thể lược bỏ; dùng 'that' (hoặc 'which') cho vật.",
+        "out_of_scope": [
+          "rebuilt"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "This is one of the finest acoustic guitars ________ I have ever played.",
+        "options": [
+          "A. which",
+          "B. what",
+          "C. that",
+          "D. whom"
+        ],
+        "answer": "C. that",
+        "explanation": "Sau cụm danh từ có so sánh nhất ('the finest acoustic guitars'), dùng 'that' (hoặc lược bỏ khi làm tân ngữ).",
+        "out_of_scope": [
+          "acoustic"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The old lighthouse, ________ stands on the northern cliff, has been converted into a museum.",
+        "options": [
+          "A. that",
+          "B. which",
+          "C. what",
+          "D. - (lược bỏ)"
+        ],
+        "answer": "B. which",
+        "explanation": "Mệnh đề quan hệ không xác định chỉ vật bắt buộc dùng 'which', không dùng 'that' và không lược bỏ.",
+        "out_of_scope": [
+          "lighthouse"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "In which sentence can the relative pronoun be omitted?",
+        "options": [
+          "A. The engineer who designed the turbine won an award.",
+          "B. The laptop that I bought yesterday has a matte screen.",
+          "C. My sister, who lives in Oslo, is visiting next week.",
+          "D. The train which arrives at platform four is an express."
+        ],
+        "answer": "B. The laptop that I bought yesterday has a matte screen.",
+        "explanation": "Ở câu B, 'that' là tân ngữ trong mệnh đề quan hệ xác định ('I bought it') nên có thể lược bỏ.",
+        "out_of_scope": [
+          "turbine",
+          "matte"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The city (A) library, (B) that was renovated (C) last summer, now stays open (D) until nine.",
+        "options": [
+          "A. library",
+          "B. that was renovated",
+          "C. last summer",
+          "D. until nine"
+        ],
+        "answer": "B. that was renovated -> which was renovated",
+        "explanation": "Không dùng 'that' trong mệnh đề quan hệ không xác định (có dấu phẩy); phải dùng 'which'.",
+        "out_of_scope": [
+          "renovated"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The photographer (A) took these portraits (B) specializes in (C) black-and-white (D) street scenes.",
+        "options": [
+          "A. The photographer",
+          "B. took these portraits",
+          "C. specializes in",
+          "D. street scenes"
+        ],
+        "answer": "B. took these portraits -> who / that took these portraits",
+        "explanation": "Không thể lược bỏ đại từ quan hệ khi nó đóng vai trò chủ ngữ của mệnh đề quan hệ ('who/that took').",
+        "out_of_scope": [
+          "specializes"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Is there anything else ________ (which / that) needs to be packed before the removal van arrives?",
+        "answer": "that",
+        "explanation": "Sau đại từ bất định 'anything', ta bắt buộc dùng 'that' (không dùng 'which').",
+        "out_of_scope": [
+          "removal"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The clocktower, ________ (that / which) dates back to 1742, chimes every quarter of an hour.",
+        "answer": "which",
+        "explanation": "Trong mệnh đề quan hệ không xác định (có dấu phẩy), không được dùng 'that'; phải dùng 'which' cho vật.",
+        "out_of_scope": [
+          "clocktower"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Everything ________ (which / that) the marine biologist predicted about the coral reef came true.",
+        "answer": "that",
+        "explanation": "Sau 'everything', dùng đại từ quan hệ 'that' thay vì 'which'.",
+        "out_of_scope": [
+          "marine",
+          "biologist",
+          "reef"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Dr. Morales, ________ (that / who) led the vaccination campaign, received an honorary fellowship.",
+        "answer": "who",
+        "explanation": "Trong mệnh đề quan hệ không xác định chỉ người (sau dấu phẩy), phải dùng 'who', không dùng 'that'.",
+        "out_of_scope": [
+          "honorary",
+          "fellowship"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "This is the only ceramic kiln in the region ________ (which / that) reaches temperatures above 1,300 degrees.",
+        "answer": "that",
+        "explanation": "Sau cụm có 'the only', ta ưu tiên/bắt buộc dùng 'that' thay vì 'which'.",
+        "out_of_scope": [
+          "ceramic",
+          "kiln"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Little ________ (which / that) was written in that diary could be verified by historians.",
+        "answer": "that",
+        "explanation": "Sau đại từ bất định 'little', dùng 'that' thay vì 'which'.",
+        "out_of_scope": [
+          "verified",
+          "historians"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The technician ________ (whom / who) repaired the X-ray scanner left a detailed checklist.",
+        "answer": "who",
+        "explanation": "Đại từ quan hệ làm chủ ngữ cho động từ 'repaired' chỉ người phải dùng 'who' (hoặc 'that'), không dùng 'whom'.",
+        "out_of_scope": [
+          "ray",
+          "checklist"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The stone viaduct ________ spans the gorge was engineered in the late nineteenth century.",
+        "options": [
+          "A. whom",
+          "B. that",
+          "C. what",
+          "D. - (lược bỏ)"
+        ],
+        "answer": "B. that",
+        "explanation": "Đại từ quan hệ làm chủ ngữ cho 'spans' nên không thể lược bỏ; dùng 'that' (hoặc 'which').",
+        "out_of_scope": [
+          "spans",
+          "nineteenth"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "That was the most challenging concerto ________ the young cellist had ever performed.",
+        "options": [
+          "A. what",
+          "B. that",
+          "C. whom",
+          "D. who"
+        ],
+        "answer": "B. that",
+        "explanation": "Sau tính từ so sánh nhất ('the most challenging concerto'), dùng 'that'.",
+        "out_of_scope": [
+          "concerto"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Choose the sentence in which the relative pronoun can be omitted without making it ungrammatical.",
+        "options": [
+          "A. The botanist who catalogued these ferns works in Kew.",
+          "B. The camera that I borrowed from Maya has a prime lens.",
+          "C. Lake Baikal, which lies in Siberia, is the deepest lake on Earth.",
+          "D. The bus which goes to the ferry terminal leaves in five minutes."
+        ],
+        "answer": "B. The camera that I borrowed from Maya has a prime lens.",
+        "explanation": "Trong câu B, 'that' là tân ngữ của động từ 'borrowed' trong mệnh đề quan hệ xác định, nên có thể lược bỏ.",
+        "out_of_scope": [
+          "ungrammatical",
+          "botanist",
+          "catalogued",
+          "ferns"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The botanical garden, (A) that was founded (B) in 1895, (C) houses over four thousand (D) tropical species.",
+        "options": [
+          "A. that was founded",
+          "B. in 1895",
+          "C. houses over four thousand",
+          "D. tropical species"
+        ],
+        "answer": "A. that was founded -> which was founded",
+        "explanation": "Không dùng 'that' trong mệnh đề quan hệ không xác định (sau dấu phẩy); phải dùng 'which'.",
+        "out_of_scope": [
+          "founded"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The architect (A) designed this solar pavilion (B) received an international award (C) for sustainable design (D) last month.",
+        "options": [
+          "A. The architect",
+          "B. designed this solar pavilion",
+          "C. received an international award",
+          "D. last month"
+        ],
+        "answer": "B. designed this solar pavilion -> who / that designed this solar pavilion",
+        "explanation": "Không được lược bỏ đại từ quan hệ khi nó đóng vai trò làm chủ ngữ của mệnh đề quan hệ ('who/that designed').",
+        "out_of_scope": [
+          "pavilion",
+          "design"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "There is (A) nothing (B) which can justify (C) falsifying data (D) in a clinical trial.",
+        "options": [
+          "A. nothing",
+          "B. which can justify",
+          "C. falsifying data",
+          "D. in a clinical trial"
+        ],
+        "answer": "B. which can justify -> that can justify",
+        "explanation": "Sau đại từ bất định 'nothing', phải dùng 'that' thay vì 'which'.",
+        "out_of_scope": [
+          "justify",
+          "falsifying",
+          "clinical"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "This is (A) the same backpack (B) what I saw (C) in the outdoor gear shop (D) yesterday afternoon.",
+        "options": [
+          "A. the same backpack",
+          "B. what I saw",
+          "C. in the outdoor gear shop",
+          "D. yesterday afternoon"
+        ],
+        "answer": "B. what I saw -> that I saw",
+        "explanation": "Sau danh từ có 'the same' ('the same backpack'), dùng 'that' (hoặc lược bỏ), không dùng 'what'.",
+        "out_of_scope": [
+          "backpack",
+          "outdoor"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The courier (A) delivered the parcel (B) he forgot (C) to ask for (D) a signature.",
+        "options": [
+          "A. delivered the parcel",
+          "B. he forgot",
+          "C. to ask for",
+          "D. a signature"
+        ],
+        "answer": "A. delivered the parcel -> who / that delivered the parcel",
+        "explanation": "Cần có đại từ quan hệ 'who' hoặc 'that' làm chủ ngữ cho 'delivered the parcel' để tránh lỗi nối hai mệnh đề độc lập.",
+        "out_of_scope": [
+          "courier"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 54,
+    "title": "Other relative words: whose, when, whereby, etc.",
+    "focus": "Cách dùng các từ quan hệ khác: 'whose', 'when', 'where', 'whereby', 'preposition + which', mệnh đề quan hệ danh từ với 'who/what', và 'whatever, whoever, whichever'. | Dùng '`whose + noun`' trong cả mệnh đề xác định và không xác định để chỉ sự sở hữu/liên hệ của người, động vật, thực vật, địa danh, tổ chức hoặc trong văn viết học thuật; với đồ vật thông thường nên tránh '`whose`' mà tách câu hoặc dùng cấu trúc khác. => NP + whose + N + ... (người, tổ chức, địa danh, học thuật) | Có thể mở đầu mệnh đề quan hệ bằng '`when`' (thời gian), '`whereby`' (phương thức/cách thức, văn trang trọng) và '`where`' (nơi chốn), hoặc thay bằng '`preposition + which`' trong văn phong trang trọng. => when / where / whereby | preposition + which | Trong tiếng Anh học thuật, '`where`' còn dùng sau các từ không chỉ địa điểm như `case`, `condition`, `example`, `situation`, `system`; với '`reason`', có thể dùng ",
+    "other_questions_in_unit": [
+      "You can choose between the aisle seat and the window seat—take ________ (whatever / whichever) you prefer.",
+      "________ arrives at the studio first should turn on the heating.",
+      "I still haven't received all the documents ________ I requested last Tuesday.",
+      "Everything (A) what the instructor (B) demonstrated during the lab (C) will be tested (D) next Friday.",
+      "There are rare cases ________ a patient's symptoms disappear without any medical intervention.",
+      "The sanctuary shelters snow leopards, ________ natural habitat is threatened by warming temperatures.",
+      "I'll never forget (A) the day (B) which (C) our research vessel finally spotted (D) the blue whale.",
+      "Everything (A) what you need (B) for the pottery class (C) is stored in the wooden cabinet (D) by the window."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The university adopted a mentoring system ________ (whereby / when) senior students guide freshmen.",
+        "answer": "whereby",
+        "explanation": "'Whereby' dùng trong văn phong trang trọng để chỉ phương thức, cách thức ('mà qua đó').",
+        "out_of_scope": [
+          "adopted",
+          "mentoring",
+          "senior",
+          "guide"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The botanist ________ (whose / who's) research on desert moss went viral will speak tonight.",
+        "answer": "whose",
+        "explanation": "Dùng đại từ quan hệ sở hữu 'whose' trước danh từ 'research' ('nghiên cứu của nhà thực vật học').",
+        "out_of_scope": [
+          "botanist",
+          "moss",
+          "viral"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "In legal contracts, there are specific situations ________ a deposit cannot be refunded.",
+        "options": [
+          "A. which",
+          "B. where",
+          "C. what",
+          "D. whom"
+        ],
+        "answer": "B. where",
+        "explanation": "Trong văn viết trang trọng/học thuật, 'where' được dùng sau các danh từ trừu tượng như 'situations', 'cases', 'conditions'.",
+        "out_of_scope": [
+          "legal",
+          "specific"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The committee discussed the exact process ________ the grants are distributed.",
+        "options": [
+          "A. by which",
+          "B. on which",
+          "C. to which",
+          "D. at which"
+        ],
+        "answer": "A. by which",
+        "explanation": "Dùng 'preposition + which' ('by which' = whereby) trong văn phong trang trọng để chỉ cách thức/quy trình.",
+        "out_of_scope": [
+          "exact",
+          "distributed"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The valley, (A) who's (B) vineyards produce (C) award-winning cider, (D) attracts many cyclists.",
+        "options": [
+          "A. The valley",
+          "B. who's",
+          "C. award-winning cider",
+          "D. attracts many cyclists"
+        ],
+        "answer": "B. who's -> whose",
+        "explanation": "'Who's' là viết tắt của 'who is / who has'; để chỉ sở hữu trước danh từ 'vineyards', phải dùng 'whose'.",
+        "out_of_scope": [
+          "vineyards",
+          "cider"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "I'm not sure (A) the reason (B) for why the ferry (C) was rerouted (D) to the eastern harbour.",
+        "options": [
+          "A. I'm not sure",
+          "B. the reason",
+          "C. for why",
+          "D. to the eastern harbour"
+        ],
+        "answer": "C. for why -> why / that",
+        "explanation": "Sau 'the reason', dùng 'why', 'that' hoặc lược bỏ, không dùng 'for why'.",
+        "out_of_scope": [
+          "rerouted",
+          "eastern"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The guild introduced a peer-review system ________ (whereby / when) apprentices evaluate each other's woodwork.",
+        "answer": "whereby",
+        "explanation": "Dùng 'whereby' (= by which / through which) sau các danh từ chỉ hệ thống, quy trình, thỏa thuận ('system').",
+        "out_of_scope": [
+          "guild",
+          "apprentices",
+          "evaluate",
+          "woodwork"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "We have two spare kayaks—a single and a tandem—so take ________ (whatever / whichever) suits your plans.",
+        "answer": "whichever",
+        "explanation": "Khi lựa chọn giữa một số lượng giới hạn các phương án đã biết trước (2 chiếc kayak), dùng 'whichever'.",
+        "out_of_scope": [
+          "kayaks",
+          "tandem"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The violinist ________ (whose / who's) bow snapped mid-performance calmly borrowed one from the concertmaster.",
+        "answer": "whose",
+        "explanation": "Dùng đại từ quan hệ sở hữu 'whose' trước danh từ 'bow' ('who's' là viết tắt của 'who is/has').",
+        "out_of_scope": [
+          "snapped",
+          "concertmaster"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "________ (Whoever / Whomever) left the greenhouse door unlatched needs to check the temperature gauge.",
+        "answer": "Whoever",
+        "explanation": "Đại từ làm chủ ngữ cho động từ 'left' nên phải dùng 'Whoever'.",
+        "out_of_scope": [
+          "unlatched",
+          "gauge"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I cannot recall the exact year ________ (when / which) the suspension bridge was repainted.",
+        "answer": "when",
+        "explanation": "Sau danh từ chỉ thời gian ('the exact year'), dùng trạng từ quan hệ 'when'.",
+        "out_of_scope": [
+          "exact",
+          "suspension",
+          "repainted"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "________ (What / That) surprised the geologists most was the purity of the quartz crystals.",
+        "answer": "What",
+        "explanation": "Dùng 'What' (= the thing that) để mở đầu mệnh đề danh từ làm chủ ngữ.",
+        "out_of_scope": [
+          "geologists",
+          "purity",
+          "quartz",
+          "crystals"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The bakery ________ (where / which) my grandfather bought sourdough every Sunday is now a bookshop.",
+        "answer": "where",
+        "explanation": "Sau danh từ chỉ địa điểm ('The bakery') khi mệnh đề sau đã đủ chủ-vị-tân ngữ, dùng 'where' (= in/at which).",
+        "out_of_scope": [
+          "sourdough"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "________ happens at tomorrow's board meeting, we must remain committed to our sustainability targets.",
+        "options": [
+          "A. Whichever",
+          "B. Whatever",
+          "C. Whoever",
+          "D. Whose"
+        ],
+        "answer": "B. Whatever",
+        "explanation": "'Whatever' (= bất cứ điều gì) dùng khi không giới hạn các khả năng có thể xảy ra.",
+        "out_of_scope": [
+          "remain",
+          "sustainability"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The committee outlined the mechanism ________ emergency funds are released to coastal municipalities.",
+        "options": [
+          "A. by which",
+          "B. on which",
+          "C. to which",
+          "D. at which"
+        ],
+        "answer": "A. by which",
+        "explanation": "Sau 'the mechanism' (cơ chế/cách thức), dùng 'by which' (hoặc 'whereby') mang nghĩa 'nhờ đó/qua đó'.",
+        "out_of_scope": [
+          "mechanism",
+          "funds",
+          "coastal",
+          "municipalities"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "He refused to explain the reason ________ he withdrew his nomination at the last minute.",
+        "options": [
+          "A. for why",
+          "B. why",
+          "C. what",
+          "D. whereby"
+        ],
+        "answer": "B. why",
+        "explanation": "Sau 'the reason', dùng 'why' (hoặc 'that' / 'for which'), tuyệt đối không dùng 'for why'.",
+        "out_of_scope": [
+          "refused",
+          "nomination"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "She always achieves ________ she sets her mind to, no matter how steep the learning curve.",
+        "options": [
+          "A. that",
+          "B. which",
+          "C. whatever",
+          "D. whichever"
+        ],
+        "answer": "C. whatever",
+        "explanation": "'Whatever' (= anything that) làm tân ngữ cho 'achieves' và 'sets her mind to'.",
+        "out_of_scope": [
+          "steep",
+          "curve"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "All (A) what the director (B) asked for was an honest assessment (C) of the prototype's (D) battery life.",
+        "options": [
+          "A. All",
+          "B. what the director",
+          "C. of the prototype's",
+          "D. battery life"
+        ],
+        "answer": "B. what the director -> that the director",
+        "explanation": "Không dùng 'what' sau 'All' hoặc 'Everything'; phải dùng 'that' ('All that the director asked for').",
+        "out_of_scope": [
+          "prototype"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The town, (A) who's (B) cobblestone streets attract (C) thousands of photographers, (D) bans cars in the centre.",
+        "options": [
+          "A. The town",
+          "B. who's",
+          "C. thousands of photographers",
+          "D. bans cars in the centre"
+        ],
+        "answer": "B. who's -> whose",
+        "explanation": "Để chỉ sự sở hữu ('cobblestone streets' của thị trấn), phải dùng 'whose', không dùng 'who's' (= who is/has).",
+        "out_of_scope": [
+          "cobblestone"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Nobody (A) understood the reason (B) for why (C) the lighthouse beacon (D) was turned off.",
+        "options": [
+          "A. Nobody",
+          "B. the reason",
+          "C. for why",
+          "D. was turned off"
+        ],
+        "answer": "C. for why -> why / that",
+        "explanation": "Không dùng 'for why' sau 'the reason'; chỉ dùng 'why' hoặc 'that' (hoặc 'for which').",
+        "out_of_scope": [
+          "lighthouse",
+          "beacon"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Whichever (A) enters the cleanroom (B) must put on (C) a sterile gown and shoe covers (D) first.",
+        "options": [
+          "A. Whichever",
+          "B. enters the cleanroom",
+          "C. a sterile gown and shoe covers",
+          "D. first"
+        ],
+        "answer": "A. Whichever -> Whoever",
+        "explanation": "Khi nói về bất kỳ người nào nói chung (không phải chọn từ một nhóm nhỏ cụ thể), dùng 'Whoever'.",
+        "out_of_scope": [
+          "cleanroom",
+          "sterile",
+          "gown",
+          "shoe"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "This is (A) the observatory (B) where (C) was built on top of (D) an extinct volcano.",
+        "options": [
+          "A. the observatory",
+          "B. where",
+          "C. was built on top of",
+          "D. an extinct volcano"
+        ],
+        "answer": "B. where -> which / that",
+        "explanation": "Vì đại từ quan hệ đóng vai trò làm chủ ngữ cho động từ 'was built', phải dùng 'which' hoặc 'that', không dùng 'where'.",
+        "out_of_scope": [
+          "observatory"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 55,
+    "title": "Prepositions in relative clauses",
+    "focus": "Cách đặt giới từ trong mệnh đề quan hệ theo văn phong trang trọng và thân mật, cách dùng of which/of whose sau từ chỉ lượng, và vị trí giới từ với cụm động từ hai hoặc ba từ. | Trong văn phong trang trọng, dùng `noun + of which` thay cho `whose + noun` khi nói về vật, hoặc thay cho `that / which ... of`. Sau các từ chỉ lượng (`both`, `all`, `each`, `many`, `most`, `neither`, `none`, `some`), số đếm và so sánh nhất, bắt buộc dùng `of which / of whose`. => noun + of which | quantifier / number / superlative + of which / of whose | Trong văn trang trọng, giới từ có thể đứng ngay trước `whose`; còn trong văn thân mật, giới từ được đặt ở cuối mệnh đề quan hệ. => preposition + whose + noun (trang trọng) | whose + noun ... preposition (thân mật) | Khi dùng giới từ với `which` hoặc `whom`, văn trang trọng đặt giới từ trước đại từ quan hệ (bắt buộc dùng `whom`, không dùng `who`, `that` hay lược b",
+    "other_questions_in_unit": [
+      "He is the kind of supervisor ________ employees rarely put up with for long.",
+      "The (A) journalist (B) about who the editorial (C) was written issued a (D) formal apology.",
+      "Is that the colleague ________ (whom / with whom) you shared an office during the Berlin conference?",
+      "The criteria ________ the judges based their final decision were published on the website.",
+      "She interviewed (A) ten witnesses, (B) several of them (C) provided crucial details (D) about the timeline."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The museum acquired four Renaissance paintings, two of ________ had never been exhibited publicly.",
+        "answer": "which",
+        "explanation": "Sau từ chỉ số lượng `two of`, dùng `which` để thay thế cho vật (`paintings`) trong mệnh đề quan hệ không xác định.",
+        "out_of_scope": [
+          "exhibited"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Dr. Patel is the senior researcher in ________ laboratory our team conducted the clinical trials.",
+        "answer": "whose",
+        "explanation": "Trong văn phong trang trọng, giới từ `in` đứng trước `whose + noun` (`in whose laboratory`) để chỉ sự sở hữu.",
+        "out_of_scope": [
+          "senior",
+          "clinical"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The diplomatic envoy with ________ the minister negotiated has returned to Geneva.",
+        "answer": "whom",
+        "explanation": "Khi giới từ (`with`) đứng ngay trước đại từ quan hệ chỉ người, bắt buộc dùng `whom` (không dùng `who` hay `that`).",
+        "out_of_scope": [
+          "diplomatic",
+          "envoy",
+          "negotiated"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The company launched three software updates, ________ caused unexpected compatibility issues.",
+        "options": [
+          "A. all which",
+          "B. all of which",
+          "C. all of that",
+          "D. all of whom"
+        ],
+        "answer": "B. all of which",
+        "explanation": "Sau từ chỉ lượng `all`, phải dùng `of which` để thay thế cho danh từ chỉ vật (`software updates`); không dùng `all which` hay `of that`.",
+        "out_of_scope": [
+          "compatibility"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically correct in formal written English?",
+        "options": [
+          "A. The treaty to which both nations agreed was signed at dawn.",
+          "B. The treaty to that both nations agreed was signed at dawn.",
+          "C. The elderly neighbour after whom we looked has recovered.",
+          "D. The colleague with who I collaborated won a grant."
+        ],
+        "answer": "A. The treaty to which both nations agreed was signed at dawn.",
+        "explanation": "Giới từ đặt trước đại từ quan hệ chỉ dùng được với `which` hoặc `whom` (loại B và D). Cụm động từ hai từ `look after` không được tách giới từ `after` lên trước `whom` (loại C).",
+        "out_of_scope": [
+          "neighbour",
+          "collaborated"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The expedition discovered an underground river, ________ remains uncertain.",
+        "options": [
+          "A. the source of whose",
+          "B. whose the source",
+          "C. the source of which",
+          "D. which source of"
+        ],
+        "answer": "C. the source of which",
+        "explanation": "Trong văn trang trọng, cấu trúc `noun + of which` (`the source of which`) thay thế cho `whose source` khi nói về vật.",
+        "out_of_scope": [
+          "expedition",
+          "discovered",
+          "remains",
+          "uncertain"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "She submitted (A) five proposals, (B) none which (C) received funding (D) from the board.",
+        "options": [
+          "A. five proposals",
+          "B. none which",
+          "C. received funding",
+          "D. from the board"
+        ],
+        "answer": "B. none which -> none of which",
+        "explanation": "Sau từ chỉ lượng `none`, bắt buộc phải có `of` trước đại từ quan hệ (`none of which`).",
+        "out_of_scope": [
+          "proposals"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The (A) antique vase (B) across which the diver (C) came in the shipwreck (D) is priceless.",
+        "options": [
+          "A. antique vase",
+          "B. across which",
+          "C. came in the shipwreck",
+          "D. is priceless"
+        ],
+        "answer": "B. across which -> which ... came across",
+        "explanation": "`Come across` là cụm động từ hai từ không thể tách rời, nên không được đưa `across` lên trước `which`; phải viết là `which the diver came across`.",
+        "out_of_scope": [
+          "diver",
+          "shipwreck"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The library inherited thirty rare atlases, six of ________ (which / that) were printed before 1700.",
+        "answer": "which",
+        "explanation": "Sau cụm chỉ lượng + giới từ ('six of...'), bắt buộc dùng 'which' (cho vật) hoặc 'whom' (cho người), không dùng 'that'.",
+        "out_of_scope": [
+          "atlases"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Professor Saito is the mentor with ________ (who / whom) I co-wrote three journal articles.",
+        "answer": "whom",
+        "explanation": "Trong văn phong trang trọng, sau giới từ ('with'), đại từ quan hệ chỉ người phải ở dạng tân ngữ 'whom'.",
+        "out_of_scope": [
+          "mentor",
+          "co"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The mediator with ________ (who / whom) both unions met yesterday proposed a compromise.",
+        "answer": "whom",
+        "explanation": "Sau giới từ 'with', bắt buộc dùng 'whom' khi chỉ người trong mệnh đề quan hệ trang trọng.",
+        "out_of_scope": [
+          "mediator",
+          "proposed"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The expedition interviewed twelve local elders, most of ________ (who / whom) remembered the 1964 flood.",
+        "answer": "whom",
+        "explanation": "Sau từ chỉ lượng + 'of' ('most of...') khi nói về người, phải dùng 'whom'.",
+        "out_of_scope": [
+          "expedition"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "They inspected an abandoned observatory, the dome of ________ (which / whose) had rusted shut decades ago.",
+        "answer": "which",
+        "explanation": "Trong văn phong trang trọng khi nói về vật, dùng 'the + noun + of which' ('the dome of which') thay cho 'whose dome'.",
+        "out_of_scope": [
+          "abandoned",
+          "observatory",
+          "dome",
+          "rusted"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The charity received four major grants, the largest of ________ (which / them) funded the mobile clinic.",
+        "answer": "which",
+        "explanation": "Vì hai mệnh đề nối bằng dấu phẩy (không có liên từ 'and'), cần đại từ quan hệ 'which' sau 'the largest of'.",
+        "out_of_scope": [
+          "charity",
+          "funded"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The committee reviewed eight architectural bids, ________ met the strict seismic standards.",
+        "options": [
+          "A. none which",
+          "B. none of which",
+          "C. none of that",
+          "D. none of whom"
+        ],
+        "answer": "B. none of which",
+        "explanation": "Sau từ chỉ lượng 'none' nối mệnh đề quan hệ không xác định chỉ vật ('bids'), dùng 'none of which'.",
+        "out_of_scope": [
+          "architectural",
+          "seismic",
+          "standards"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Select the sentence that uses a preposition in a formal relative clause correctly.",
+        "options": [
+          "A. The clause to which the lawyers objected was removed from the contract.",
+          "B. The clause to that the lawyers objected was removed from the contract.",
+          "C. The elderly aunt after whom we looked is recovering well.",
+          "D. The physicist with who I co-authored the paper won an award."
+        ],
+        "answer": "A. The clause to which the lawyers objected was removed from the contract.",
+        "explanation": "Không dùng 'prep + that' (B), không tách giới từ của cụm động từ 'look after' lên trước 'whom' (C), và không dùng 'prep + who' (D). Chỉ A đúng.",
+        "out_of_scope": [
+          "physicist",
+          "co"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "We visited a medieval abbey, ________ remain remarkably intact.",
+        "options": [
+          "A. the cloisters of whose",
+          "B. whose the cloisters",
+          "C. the cloisters of which",
+          "D. which cloisters of"
+        ],
+        "answer": "C. the cloisters of which",
+        "explanation": "Cấu trúc trang trọng chỉ bộ phận của vật là 'the + noun + of which' ('the cloisters of which').",
+        "out_of_scope": [
+          "abbey",
+          "remain",
+          "remarkably",
+          "intact",
+          "cloisters"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "She is a mentor ________ younger engineers always look up to for guidance.",
+        "options": [
+          "A. up to whom",
+          "B. whom",
+          "C. to whom",
+          "D. of whom"
+        ],
+        "answer": "B. whom",
+        "explanation": "Với cụm động từ 3 từ 'look up to', giới từ 'up to' phải đứng nguyên sau động từ; không đưa 'up to' hay 'to' lên trước 'whom'.",
+        "out_of_scope": [
+          "mentor",
+          "guidance"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The documentary features five marine scientists, two of ________ research focuses on kelp forests.",
+        "options": [
+          "A. whom",
+          "B. whose",
+          "C. which",
+          "D. who"
+        ],
+        "answer": "B. whose",
+        "explanation": "Vì có danh từ 'research' ngay sau chỗ trống mang nghĩa sở hữu ('nghiên cứu của hai người trong số họ'), dùng 'two of whose'.",
+        "out_of_scope": [
+          "marine",
+          "focuses",
+          "kelp"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The (A) diplomat (B) to who the letter (C) was addressed had already departed (D) for Vienna.",
+        "options": [
+          "A. diplomat",
+          "B. to who",
+          "C. was addressed",
+          "D. for Vienna"
+        ],
+        "answer": "B. to who -> to whom",
+        "explanation": "Sau giới từ ('to'), phải dùng 'whom' thay vì 'who'.",
+        "out_of_scope": [
+          "diplomat"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "He tested (A) six prototypes, (B) all which (C) failed under extreme (D) sub-zero temperatures.",
+        "options": [
+          "A. six prototypes",
+          "B. all which",
+          "C. failed under extreme",
+          "D. sub-zero temperatures"
+        ],
+        "answer": "B. all which -> all of which",
+        "explanation": "Sau từ chỉ lượng 'all' trong mệnh đề quan hệ không xác định, phải có giới từ 'of' ('all of which').",
+        "out_of_scope": [
+          "prototypes"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The (A) foster puppy (B) after which we looked (C) during the winter (D) found a permanent home.",
+        "options": [
+          "A. foster puppy",
+          "B. after which we looked",
+          "C. during the winter",
+          "D. found a permanent home"
+        ],
+        "answer": "B. after which we looked -> which we looked after",
+        "explanation": "'Look after' là cụm động từ không tách rời tiểu từ/giới từ; không được đưa 'after' lên trước 'which'.",
+        "out_of_scope": [
+          "foster",
+          "puppy",
+          "permanent"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The (A) regulation (B) against that the pilots (C) protested was suspended (D) pending further review.",
+        "options": [
+          "A. regulation",
+          "B. against that",
+          "C. protested",
+          "D. pending further review"
+        ],
+        "answer": "B. against that -> against which",
+        "explanation": "Không bao giờ dùng 'that' ngay sau giới từ; phải dùng 'against which'.",
+        "out_of_scope": [
+          "regulation",
+          "suspended",
+          "pending"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The (A) noise (B) up with which the residents (C) had to put (D) lasted until midnight.",
+        "options": [
+          "A. noise",
+          "B. up with which",
+          "C. had to put",
+          "D. lasted until midnight"
+        ],
+        "answer": "B. up with which -> which ... put up with",
+        "explanation": "Với cụm động từ 3 từ 'put up with', không đưa 'up with' lên trước 'which'; giữ 'up with' ở sau động từ 'put'.",
+        "out_of_scope": [
+          "residents",
+          "midnight"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "They stayed (A) at a mountain lodge, (B) the roof of whose (C) was covered in (D) thick cedar shingles.",
+        "options": [
+          "A. at a mountain lodge",
+          "B. the roof of whose",
+          "C. was covered in",
+          "D. thick cedar shingles"
+        ],
+        "answer": "B. the roof of whose -> the roof of which",
+        "explanation": "Cấu trúc chuẩn là 'the roof of which' (không dùng 'the roof of whose').",
+        "out_of_scope": [
+          "cedar",
+          "shingles"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 56,
+    "title": "Other ways of adding information to noun phrases: additional noun phrases, etc.",
+    "focus": "Các cách bổ sung thông tin cho cụm danh từ không dùng mệnh đề quan hệ đầy đủ: cụm danh từ đồng vị, liên từ and/or/namely, mệnh đề phân từ (-ing, -ed, being + -ed) và mệnh đề to-infinitive. | Dùng cụm danh từ đồng vị (`appositive noun phrase`) ngay sau một cụm danh từ để bổ sung thông tin, thường ngăn cách bằng dấu phẩy. Nếu cụm sau đóng vai trò xác định (như tên riêng) thì không dùng dấu phẩy. => Noun phrase, additional noun phrase, ... | Noun phrase + identifying name | Có thể nối thêm thông tin giải thích cho cụm danh từ bằng `and`, `or`, hoặc dùng `namely` / `that is` để nêu chi tiết cụ thể. => NP + and/or + NP | NP, namely / that is + detail | Rút gọn mệnh đề quan hệ xác định bằng mệnh đề phân từ: dùng `-ing` cho nghĩa chủ động, `-ed` hoặc `being + -ed` (khi nhấn mạnh hành động đang diễn ra) cho nghĩa bị động. => Noun + V-ing (chủ động) | Noun + V-ed / being V-ed (bị động) | Dùng mện",
+    "other_questions_in_unit": [
+      "We still need someone ________ (translate) the safety manual into Vietnamese before Monday.",
+      "Passengers (A) wished to change (B) their seat assignments (C) should speak to the gate agent (D) before boarding."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The volunteers ________ (distribute) emergency supplies in the flooded valley arrived before sunrise.",
+        "answer": "distributing",
+        "explanation": "Dùng phân từ hiện tại `distributing` để rút gọn mệnh đề quan hệ xác định mang nghĩa chủ động (`who were distributing`).",
+        "out_of_scope": [
+          "distribute",
+          "distributing"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Only one factor prevented the merger from proceeding, ________ a dispute over patent ownership.",
+        "answer": "namely",
+        "explanation": "`namely` (cụ thể là) dùng để giới thiệu thông tin giải thích chi tiết cho cụm danh từ `one factor` đứng trước.",
+        "out_of_scope": [
+          "prevented",
+          "dispute",
+          "patent"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The stadium ________ (renovate) ahead of next year's athletics championship will seat sixty thousand spectators.",
+        "answer": "being renovated",
+        "explanation": "Dùng `being renovated` (bị động tiếp diễn) để rút gọn mệnh đề quan hệ mang nghĩa đang được tu sửa ở thời điểm hiện tại.",
+        "out_of_scope": [
+          "renovate",
+          "renovated"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "________, the newly discovered exoplanet orbits a red dwarf star.",
+        "options": [
+          "A. Naming Kepler-452b",
+          "B. Named Kepler-452b",
+          "C. That named Kepler-452b",
+          "D. To name Kepler-452b"
+        ],
+        "answer": "B. Named Kepler-452b",
+        "explanation": "Mệnh đề phân từ quá khứ `Named Kepler-452b` bổ sung thông tin bị động cho cụm danh từ `the newly discovered exoplanet`.",
+        "out_of_scope": [
+          "discovered",
+          "exoplanet",
+          "orbits",
+          "dwarf"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which sentence punctuates the additional noun phrase correctly?",
+        "options": [
+          "A. My colleague, Elena, is leading the archaeological dig.",
+          "B. Dr. Sato, a pioneer in robotic surgery, retired yesterday.",
+          "C. Hydrology or the study of water movement is vital to agriculture.",
+          "D. The novelist, whose wrote three bestsellers, attended the gala."
+        ],
+        "answer": "B. Dr. Sato, a pioneer in robotic surgery, retired yesterday.",
+        "explanation": "Cụm danh từ đồng vị không xác định (`a pioneer in robotic surgery`) cần được ngăn cách bằng hai dấu phẩy. Câu A dùng tên riêng xác định `My colleague Elena` thường không cần dấu phẩy; câu C thiếu dấu phẩy quanh `or the study of water movement`; câu D sai ngữ pháp `whose wrote`.",
+        "out_of_scope": [
+          "punctuates",
+          "archaeological",
+          "sato",
+          "pioneer",
+          "hydrology",
+          "agriculture",
+          "gala"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The committee's refusal ________ the deadline frustrated several applicants.",
+        "options": [
+          "A. extending",
+          "B. extended",
+          "C. to extend",
+          "D. that extend"
+        ],
+        "answer": "C. to extend",
+        "explanation": "Danh từ `refusal` kết hợp với mệnh đề `to-infinitive` (`refusal to extend`) để bổ sung thông tin về hành động bị từ chối.",
+        "out_of_scope": [
+          "refusal"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The medieval manuscripts ________ in the monastery library have now been digitised.",
+        "options": [
+          "A. preserving",
+          "B. preserved",
+          "C. being preserve",
+          "D. to preserving"
+        ],
+        "answer": "B. preserved",
+        "explanation": "Dùng phân từ quá khứ `preserved` để rút gọn mệnh đề quan hệ bị động (`which were preserved`).",
+        "out_of_scope": [
+          "monastery",
+          "digitised",
+          "preserving",
+          "preserved",
+          "preserve"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The (A) sculptures (B) displaying in the central atrium (C) were carved by (D) local artisans.",
+        "options": [
+          "A. sculptures",
+          "B. displaying",
+          "C. were carved",
+          "D. local artisans"
+        ],
+        "answer": "B. displaying -> displayed",
+        "explanation": "Các tác phẩm điêu khắc được trưng bày (nghĩa bị động), nên phải dùng phân từ quá khứ `displayed` thay vì `displaying`.",
+        "out_of_scope": [
+          "atrium",
+          "carved",
+          "artisans"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "His (A) ambition (B) becoming a symphony conductor (C) required years of (D) disciplined practice.",
+        "options": [
+          "A. ambition",
+          "B. becoming",
+          "C. required",
+          "D. disciplined practice"
+        ],
+        "answer": "B. becoming -> to become",
+        "explanation": "Sau danh từ `ambition`, phải dùng `to-infinitive` (`ambition to become`) để bổ sung thông tin, không dùng `V-ing`.",
+        "out_of_scope": [
+          "symphony",
+          "disciplined"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The (A) expedition team, (B) comprised of six geologists, (C) they set off (D) for the glacier.",
+        "options": [
+          "A. expedition team",
+          "B. comprised of",
+          "C. they set off",
+          "D. for the glacier"
+        ],
+        "answer": "C. they set off -> set off",
+        "explanation": "Chủ ngữ `The expedition team` đã có sẵn nên không lặp lại đại từ `they` trước động từ chính `set off`.",
+        "out_of_scope": [
+          "expedition",
+          "geologists"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The engineers ________ (inspect) the suspension cables noticed hairline cracks near the northern tower.",
+        "answer": "inspecting",
+        "explanation": "Mệnh đề phân từ hiện tại ('inspecting') rút gọn cho mệnh đề quan hệ chủ động ('who were inspecting').",
+        "out_of_scope": [
+          "suspension",
+          "cables",
+          "hairline"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Only two regions reported a budget surplus, ________ (namely / such) the coastal province and the capital district.",
+        "answer": "namely",
+        "explanation": "Dùng 'namely' (= cụ thể là) để giới thiệu cụm danh từ bổ sung liệt kê chính xác những đối tượng vừa nêu.",
+        "out_of_scope": [
+          "surplus",
+          "coastal",
+          "province"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The historic theatre ________ (restore) at the moment will reopen for the autumn opera season.",
+        "answer": "being restored",
+        "explanation": "Dùng 'being + V-ed' ('being restored') để diễn đạt hành động bị động đang diễn ra ở hiện tại ('at the moment').",
+        "out_of_scope": [
+          "restore",
+          "reopen",
+          "restored"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Her determination ________ (complete) the solo Pacific crossing inspired thousands of young sailors.",
+        "answer": "to complete",
+        "explanation": "Sau các danh từ như 'determination', 'decision', 'refusal', 'ambition', dùng mệnh đề 'to-infinitive' ('to complete') để bổ nghĩa.",
+        "out_of_scope": [
+          "determination"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The ceramic bowls ________ (excavate) from the sunken merchant ship date back to the twelfth century.",
+        "answer": "excavated",
+        "explanation": "Mệnh đề phân từ quá khứ ('excavated') rút gọn cho mệnh đề quan hệ bị động ('which were excavated').",
+        "out_of_scope": [
+          "ceramic",
+          "excavate",
+          "sunken",
+          "excavated"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The summit attracted delegates from every continent, ________ (including / included) several island nations.",
+        "answer": "including",
+        "explanation": "Dùng phân từ hiện tại mang tính giới từ 'including' để bổ sung thành phần thuộc nhóm vừa nêu.",
+        "out_of_scope": [
+          "including"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "________, the newly catalogued comet orbits the sun once every four hundred years.",
+        "options": [
+          "A. Naming C/2024 Atlas",
+          "B. Named C/2024 Atlas",
+          "C. That named C/2024 Atlas",
+          "D. To name C/2024 Atlas"
+        ],
+        "answer": "B. Named C/2024 Atlas",
+        "explanation": "Dùng cụm phân từ quá khứ bị động 'Named C/2024 Atlas' ở đầu câu để bổ sung thông tin cho chủ ngữ 'the newly catalogued comet'.",
+        "out_of_scope": [
+          "catalogued",
+          "comet",
+          "orbits"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Which sentence punctuates the appositive noun phrase correctly?",
+        "options": [
+          "A. Dr. Alvarez, a specialist in alpine glaciers, led the drilling expedition.",
+          "B. Dr. Alvarez a specialist in alpine glaciers led the drilling expedition.",
+          "C. Cartography or the art of mapmaking has evolved rapidly with satellites.",
+          "D. My cousin, who a structural engineer, designed the footbridge."
+        ],
+        "answer": "A. Dr. Alvarez, a specialist in alpine glaciers, led the drilling expedition.",
+        "explanation": "Cụm danh từ đồng vị bổ sung thông tin không xác định ('a specialist in alpine glaciers') cần được ngăn cách bằng cặp dấu phẩy.",
+        "out_of_scope": [
+          "punctuates",
+          "appositive",
+          "alvarez",
+          "specialist",
+          "expedition",
+          "cartography",
+          "mapmaking",
+          "evolved",
+          "structural",
+          "footbridge"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The board's reluctance ________ the audit findings publicly drew sharp criticism from shareholders.",
+        "options": [
+          "A. releasing",
+          "B. released",
+          "C. to release",
+          "D. that release"
+        ],
+        "answer": "C. to release",
+        "explanation": "Danh từ 'reluctance' (sự miễn cưỡng) đi với mệnh đề 'to-infinitive' ('to release').",
+        "out_of_scope": [
+          "reluctance",
+          "criticism",
+          "shareholders"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The solar panels ________ on the hospital roof now generate nearly half of its daytime electricity.",
+        "options": [
+          "A. installing",
+          "B. installed",
+          "C. being install",
+          "D. to installing"
+        ],
+        "answer": "B. installed",
+        "explanation": "'Installed' (được lắp đặt) là phân từ quá khứ mang nghĩa bị động bổ nghĩa cho 'The solar panels'.",
+        "out_of_scope": [
+          "electricity"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Professor Chen was the only linguist ________ the ancient script within a decade.",
+        "options": [
+          "A. deciphering",
+          "B. deciphered",
+          "C. to decipher",
+          "D. who deciphering"
+        ],
+        "answer": "C. to decipher",
+        "explanation": "Sau cụm có 'the only / the first / the last + danh từ', ta dùng 'to-infinitive' ('to decipher').",
+        "out_of_scope": [
+          "linguist",
+          "ancient",
+          "deciphering",
+          "deciphered",
+          "decipher"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The museum's latest acquisition—a brass astrolabe ________ from the sixteenth century—is on display in Hall B.",
+        "options": [
+          "A. dated",
+          "B. dating",
+          "C. being dated",
+          "D. to date"
+        ],
+        "answer": "B. dating",
+        "explanation": "Cụm động từ 'date from' (có niên đại từ) luôn dùng ở dạng chủ động, nên rút gọn thành 'dating from'.",
+        "out_of_scope": [
+          "acquisition",
+          "astrolabe",
+          "sixteenth"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The (A) botanical specimens (B) collecting in the rainforest (C) were pressed and dried (D) for the university herbarium.",
+        "options": [
+          "A. botanical specimens",
+          "B. collecting",
+          "C. were pressed and dried",
+          "D. for the university herbarium"
+        ],
+        "answer": "B. collecting -> collected",
+        "explanation": "'Specimens' (mẫu vật) được thu thập (bị động), nên phải dùng phân từ quá khứ 'collected' thay vì 'collecting'.",
+        "out_of_scope": [
+          "specimens",
+          "herbarium"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "His (A) failure (B) submitting the grant application (C) before the midnight deadline (D) cost the lab its funding.",
+        "options": [
+          "A. failure",
+          "B. submitting",
+          "C. before the midnight deadline",
+          "D. cost the lab its funding"
+        ],
+        "answer": "B. submitting -> to submit",
+        "explanation": "Danh từ 'failure' cần được bổ nghĩa bằng mệnh đề 'to-infinitive' ('failure to submit').",
+        "out_of_scope": [
+          "failure",
+          "midnight"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The (A) symphony orchestra, (B) composed of eighty musicians, (C) it performed (D) to a sold-out hall in Vienna.",
+        "options": [
+          "A. symphony orchestra",
+          "B. composed of",
+          "C. it performed",
+          "D. to a sold-out hall in Vienna"
+        ],
+        "answer": "C. it performed -> performed",
+        "explanation": "Đã có chủ ngữ 'The symphony orchestra' ở đầu câu nên không được lặp lại đại từ 'it' trước động từ chính 'performed'.",
+        "out_of_scope": [
+          "symphony"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The (A) bridge (B) is currently being built (C) across the estuary (D) will shorten the commute by twenty minutes.",
+        "options": [
+          "A. bridge",
+          "B. is currently being built",
+          "C. across the estuary",
+          "D. will shorten"
+        ],
+        "answer": "B. is currently being built -> currently being built",
+        "explanation": "Vì câu đã có động từ chính 'will shorten', phần bổ nghĩa cho 'The bridge' phải là mệnh đề phân từ 'currently being built' (bỏ 'is').",
+        "out_of_scope": [
+          "estuary",
+          "commute"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "There is (A) no need (B) for worrying (C) about the weather forecast; the venue has (D) a retractable roof.",
+        "options": [
+          "A. no need",
+          "B. for worrying",
+          "C. about the weather forecast",
+          "D. a retractable roof"
+        ],
+        "answer": "B. for worrying -> to worry",
+        "explanation": "Cụm danh từ 'no need' đi với 'to-infinitive' ('no need to worry').",
+        "out_of_scope": [
+          "retractable"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The (A) documentary, (B) directing by an independent filmmaker, (C) won the top prize (D) at the environmental festival.",
+        "options": [
+          "A. documentary",
+          "B. directing",
+          "C. won the top prize",
+          "D. at the environmental festival"
+        ],
+        "answer": "B. directing -> directed",
+        "explanation": "Bộ phim tài liệu được đạo diễn (nghĩa bị động), nên dùng phân từ quá khứ 'directed' thay vì 'directing'.",
+        "out_of_scope": [
+          "filmmaker"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 57,
+    "title": "Other ways of adding information to noun phrases: prepositional phrases, etc.",
+    "focus": "Cách dùng cụm giới từ sau danh từ để bổ nghĩa, khi nào ưu tiên mệnh đề quan hệ đầy đủ thay cho cụm giới từ, và cách xếp chuỗi nhiều thành phần bổ nghĩa trong văn viết học thuật mà vẫn tránh mơ hồ. | Cụm giới từ đứng sau danh từ thường dùng để bổ nghĩa với ý nghĩa tương đương mệnh đề quan hệ xác định, dù một số danh từ đi với cụm giới từ không có dạng mệnh đề quan hệ tương ứng (như `record of`, `increase in`). => Noun + prepositional phrase (with / in / on / by / of ...) | Với mệnh đề quan hệ không xác định chứa `be + preposition` hoặc động từ chính `have`, người bản ngữ ưu tiên dùng mệnh đề quan hệ đầy đủ thay vì rút gọn thành cụm giới từ. => Noun, who/which + be + prep phrase / have + NP, ... | Trong văn viết học thuật, có thể xếp chuỗi nhiều cụm giới từ, mệnh đề quan hệ, mệnh đề phân từ hoặc cụm danh từ liên tiếp để bổ nghĩa cho cùng một danh từ đứng trước. => Head Noun + [prep phrase]",
+    "other_questions_in_unit": [],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The economist warned of a steady decline ________ consumer confidence over the coming quarter.",
+        "answer": "in",
+        "explanation": "Danh từ `decline` đi với giới từ `in` (`decline in something`) để chỉ sự sụt giảm về một lĩnh vực cụ thể.",
+        "out_of_scope": [
+          "decline"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Ms. Takahashi, ________ has twenty years of experience in maritime law, will chair the panel.",
+        "answer": "who",
+        "explanation": "Với mệnh đề quan hệ không xác định mang nghĩa sở hữu (`has twenty years of experience`), cần dùng đầy đủ `who has ...` thay vì cụm giới từ `with`.",
+        "out_of_scope": [
+          "takahashi",
+          "maritime"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "To avoid ambiguity in 'the theft of bicycles on campus', we can write 'the theft of bicycles ________ (leave) on campus'.",
+        "answer": "left",
+        "explanation": "Thay cụm giới từ `on campus` bằng mệnh đề phân từ quá khứ `left on campus` giúp làm rõ ý rằng những chiếc xe đạp bị bỏ lại ở khuôn viên trường.",
+        "out_of_scope": [
+          "ambiguity"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence uses a non-defining relative clause most naturally?",
+        "options": [
+          "A. Dr. Gomez, in the laboratory, noticed a sudden colour change.",
+          "B. Dr. Gomez, who was in the laboratory, noticed a sudden colour change.",
+          "C. Dr. Gomez, with a microscope, noticed a sudden colour change.",
+          "D. Dr. Gomez, at the bench, noticed a sudden colour change."
+        ],
+        "answer": "B. Dr. Gomez, who was in the laboratory, noticed a sudden colour change.",
+        "explanation": "Trong mệnh đề quan hệ không xác định chứa `be + preposition`, tiếng Anh ưu tiên dùng mệnh đề quan hệ đầy đủ (`who was in the laboratory`) thay cho cụm giới từ đứng giữa hai dấu phẩy.",
+        "out_of_scope": [
+          "microscope",
+          "bench"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The clinic treats patients ________ who have not responded to conventional antibiotics.",
+        "options": [
+          "A. who",
+          "B. with severe allergies",
+          "C. have severe allergies",
+          "D. which severe allergies"
+        ],
+        "answer": "B. with severe allergies",
+        "explanation": "Cụm giới từ `with severe allergies` bổ nghĩa cho `patients`, kết hợp cùng mệnh đề quan hệ `who have not responded...` tạo thành chuỗi bổ nghĩa học thuật.",
+        "out_of_scope": [
+          "responded"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Why is the phrase 'the observation of birds in urban parks' potentially ambiguous?",
+        "options": [
+          "A. 'Observation' cannot be followed by 'of'.",
+          "B. It is unclear whether the birds or the observers are in urban parks.",
+          "C. 'In urban parks' cannot follow a plural noun.",
+          "D. Plural nouns cannot take prepositional phrases."
+        ],
+        "answer": "B. It is unclear whether the birds or the observers are in urban parks.",
+        "explanation": "Chuỗi hai cụm giới từ liên tiếp khiến người đọc không rõ `in urban parks` bổ nghĩa cho `birds` (chim sống ở công viên) hay cho hành động `observation` (việc quan sát diễn ra ở công viên).",
+        "out_of_scope": [
+          "unclear",
+          "plural",
+          "prepositional"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "That is the only species ________ with bioluminescent scales.",
+        "options": [
+          "A. discovering in deep trenches",
+          "B. discovered in deep trenches",
+          "C. which discovered in deep trenches",
+          "D. that discovering in deep trenches"
+        ],
+        "answer": "B. discovered in deep trenches",
+        "explanation": "Mệnh đề phân từ quá khứ `discovered in deep trenches` kết hợp với cụm giới từ `with bioluminescent scales` bổ nghĩa cho `the only species`.",
+        "out_of_scope": [
+          "bioluminescent",
+          "discovering",
+          "trenches",
+          "discovered"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "My uncle, (A) with a small orchard (B) in Kent, (C) sends us fresh apples (D) every autumn.",
+        "options": [
+          "A. with a small orchard",
+          "B. in Kent",
+          "C. sends us",
+          "D. every autumn"
+        ],
+        "answer": "A. with a small orchard -> who has a small orchard",
+        "explanation": "Với mệnh đề bổ nghĩa không xác định mang nghĩa sở hữu (`have`), nên dùng mệnh đề quan hệ đầy đủ `who has a small orchard` thay cho cụm giới từ `with`.",
+        "out_of_scope": [
+          "orchard"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The (A) manual (B) which on the top shelf (C) contains all the safety (D) regulations.",
+        "options": [
+          "A. manual",
+          "B. which on the top shelf",
+          "C. contains",
+          "D. regulations"
+        ],
+        "answer": "B. which on the top shelf -> on the top shelf",
+        "explanation": "Nếu rút gọn mệnh đề quan hệ thành cụm giới từ thì phải bỏ cả `which` lẫn `is` (`The manual on the top shelf`), không giữ lại `which`.",
+        "out_of_scope": [
+          "contains"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "There has been (A) a significant increase (B) on the number of (C) cyclists commuting (D) to work.",
+        "options": [
+          "A. a significant increase",
+          "B. on the number",
+          "C. cyclists commuting",
+          "D. to work"
+        ],
+        "answer": "B. on the number -> in the number",
+        "explanation": "Danh từ `increase` đi với giới từ `in` (`increase in the number of...`), không dùng `on`.",
+        "out_of_scope": [
+          "commuting"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The report highlighted a sharp rise ________ (in / on) freshwater consumption during the summer drought.",
+        "answer": "in",
+        "explanation": "Danh từ 'rise' (cũng như 'increase', 'decline', 'drop') đi với giới từ 'in' để chỉ sự thay đổi về một đại lượng.",
+        "out_of_scope": [
+          "freshwater"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Professor Vance, ________ (who / with) has forty years of experience in seismology, advised the ministry.",
+        "answer": "who",
+        "explanation": "Để bổ sung thông tin không xác định về người ('có 40 năm kinh nghiệm'), dùng mệnh đề quan hệ đầy đủ 'who has...' thay vì cụm giới từ.",
+        "out_of_scope": [
+          "seismology",
+          "ministry"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "To avoid ambiguity in 'the feeding of seabirds on the pier', we can write 'the feeding of seabirds ________ (nest) on the pier'.",
+        "answer": "nesting",
+        "explanation": "Dùng phân từ 'nesting' để làm rõ là chim biển đang làm tổ trên cầu tàu (chứ không phải người cho ăn đứng trên cầu tàu).",
+        "out_of_scope": [
+          "ambiguity",
+          "seabirds"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The clinic keeps a detailed record ________ (of / for) every vaccination administered on site.",
+        "answer": "of",
+        "explanation": "Danh từ 'record' đi với cụm giới từ 'of' ('a record of...': hồ sơ/ghi chép về cái gì).",
+        "out_of_scope": [
+          "administered"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Passengers ________ (with / who) oversized luggage must check their bags at Counter 12.",
+        "answer": "with",
+        "explanation": "Dùng cụm giới từ 'with + danh từ' ('Passengers with oversized luggage') để bổ nghĩa ngắn gọn cho danh từ.",
+        "out_of_scope": [
+          "oversized"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The observatory published photographs ________ (of / in) the comet taken from the southern hemisphere.",
+        "answer": "of",
+        "explanation": "Dùng giới từ 'of' sau 'photographs' để chỉ đối tượng được chụp trong bức ảnh.",
+        "out_of_scope": [
+          "observatory",
+          "comet"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "In academic prose, 'the testing of turbines in coastal winds' is clearer if written as 'the testing of turbines ________ (operate) in coastal winds'.",
+        "answer": "operating",
+        "explanation": "Dùng phân từ 'operating' để gắn cụm giới từ 'in coastal winds' trực tiếp với 'turbines', tránh hiểu nhầm nơi tiến hành thử nghiệm.",
+        "out_of_scope": [
+          "prose",
+          "turbines",
+          "coastal"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Identify the sentence that expresses non-defining information about a person most naturally.",
+        "options": [
+          "A. Dr. Nakamura, in the archive room, spotted the missing signature.",
+          "B. Dr. Nakamura, who was in the archive room, spotted the missing signature.",
+          "C. Dr. Nakamura, at the wooden desk, spotted the missing signature.",
+          "D. Dr. Nakamura, with a magnifying lens, spotted the missing signature."
+        ],
+        "answer": "B. Dr. Nakamura, who was in the archive room, spotted the missing signature.",
+        "explanation": "Khi bổ sung thông tin vị trí hoặc đặc điểm không xác định cho tên riêng, ta ưu tiên dùng mệnh đề quan hệ đầy đủ ('who was in...') thay cho cụm giới từ.",
+        "out_of_scope": [
+          "identify",
+          "nakamura",
+          "magnifying"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The shelter provides temporary housing for families ________.",
+        "options": [
+          "A. who affected by coastal flooding",
+          "B. affected by coastal flooding",
+          "C. with affect coastal flooding",
+          "D. which affected by coastal flooding"
+        ],
+        "answer": "B. affected by coastal flooding",
+        "explanation": "Dùng cụm phân từ quá khứ 'affected by coastal flooding' để bổ nghĩa cho 'families' một cách súc tích.",
+        "out_of_scope": [
+          "temporary",
+          "coastal"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Why is the phrase 'the interviews with witnesses in the courtroom' potentially ambiguous?",
+        "options": [
+          "A. 'Interviews' cannot be followed by 'with'.",
+          "B. It is unclear whether the interviews took place in the courtroom or the witnesses were in the courtroom.",
+          "C. 'In the courtroom' cannot follow a plural noun.",
+          "D. Plural nouns cannot be modified by prepositional phrases."
+        ],
+        "answer": "B. It is unclear whether the interviews took place in the courtroom or the witnesses were in the courtroom.",
+        "explanation": "Cụm giới từ 'in the courtroom' có thể bổ nghĩa cho 'witnesses' (nhân chứng ở phòng xử án) hoặc cho 'the interviews' (cuộc phỏng vấn diễn ra ở phòng xử án), gây mơ hồ.",
+        "out_of_scope": [
+          "courtroom",
+          "unclear",
+          "plural",
+          "prepositional"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "This is the only coastal town ________.",
+        "options": [
+          "A. with a working nineteenth-century lighthouse",
+          "B. which a working nineteenth-century lighthouse",
+          "C. has a working nineteenth-century lighthouse",
+          "D. having with a working nineteenth-century lighthouse"
+        ],
+        "answer": "A. with a working nineteenth-century lighthouse",
+        "explanation": "Cụm giới từ 'with a working nineteenth-century lighthouse' bổ nghĩa tự nhiên cho 'the only coastal town'.",
+        "out_of_scope": [
+          "coastal",
+          "nineteenth",
+          "lighthouse"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "There has been growing concern ________ the impact of microplastics on freshwater ecosystems.",
+        "options": [
+          "A. over",
+          "B. to",
+          "C. at",
+          "D. by"
+        ],
+        "answer": "A. over",
+        "explanation": "Danh từ 'concern' (mối lo ngại) thường đi với giới từ 'over' hoặc 'about'.",
+        "out_of_scope": [
+          "concern",
+          "microplastics",
+          "freshwater",
+          "ecosystems"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Which sentence avoids ambiguity when chaining modifiers after a noun?",
+        "options": [
+          "A. The repair of bicycles in the basement took all morning.",
+          "B. The repair of bicycles stored in the basement took all morning.",
+          "C. The repair of bicycles in the basement which took all morning.",
+          "D. The repair of bicycles on the basement took all morning."
+        ],
+        "answer": "B. The repair of bicycles stored in the basement took all morning.",
+        "explanation": "Thêm phân từ 'stored' giúp làm rõ rằng những chiếc xe đạp được cất dưới tầng hầm, tránh mơ hồ.",
+        "out_of_scope": [
+          "ambiguity",
+          "modifiers"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "My neighbour, (A) with a vintage greenhouse (B) behind his cottage, (C) grows heirloom tomatoes (D) every summer.",
+        "options": [
+          "A. with a vintage greenhouse",
+          "B. behind his cottage",
+          "C. grows heirloom tomatoes",
+          "D. every summer"
+        ],
+        "answer": "A. with a vintage greenhouse -> who has a vintage greenhouse",
+        "explanation": "Trong mệnh đề không xác định sau dấu phẩy, dùng mệnh đề quan hệ đầy đủ ('who has a vintage greenhouse') thay cho cụm giới từ 'with...'.",
+        "out_of_scope": [
+          "neighbour",
+          "vintage",
+          "heirloom"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The (A) blueprint (B) which on the drafting table (C) shows the new ventilation layout (D) for the lab.",
+        "options": [
+          "A. blueprint",
+          "B. which on the drafting table",
+          "C. shows the new ventilation layout",
+          "D. for the lab"
+        ],
+        "answer": "B. which on the drafting table -> on the drafting table",
+        "explanation": "Không đặt 'which' trước cụm giới từ mà không có động từ 'be'; dùng trực tiếp cụm giới từ 'on the drafting table' (hoặc 'which is on...').",
+        "out_of_scope": [
+          "blueprint",
+          "ventilation",
+          "layout"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Last quarter saw (A) a dramatic drop (B) on the volume of (C) single-use plastics (D) sorted at the plant.",
+        "options": [
+          "A. a dramatic drop",
+          "B. on the volume",
+          "C. single-use plastics",
+          "D. sorted at the plant"
+        ],
+        "answer": "B. on the volume -> in the volume",
+        "explanation": "Danh từ 'drop' (cũng như 'fall', 'increase', 'decrease') đi với giới từ 'in', không dùng 'on'.",
+        "out_of_scope": [
+          "dramatic",
+          "volume"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Students (A) who without a valid (B) laboratory pass (C) will not be permitted (D) inside the facility.",
+        "options": [
+          "A. who without a valid",
+          "B. laboratory pass",
+          "C. will not be permitted",
+          "D. inside the facility"
+        ],
+        "answer": "A. who without a valid -> without a valid",
+        "explanation": "Không dùng đại từ quan hệ 'who' trực tiếp trước cụm giới từ 'without...' khi không có động từ; bỏ 'who'.",
+        "out_of_scope": [
+          "valid"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The (A) journal article (B) about that we spoke (C) yesterday evening (D) has just been retracted.",
+        "options": [
+          "A. journal article",
+          "B. about that we spoke",
+          "C. yesterday evening",
+          "D. has just been retracted"
+        ],
+        "answer": "B. about that we spoke -> about which we spoke / that we spoke about",
+        "explanation": "Không dùng 'that' ngay sau giới từ 'about'; phải dùng 'about which' hoặc đưa giới từ ra cuối.",
+        "out_of_scope": [
+          "retracted"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "There is (A) a growing demand (B) of renewable energy (C) specialists across (D) the Nordic countries.",
+        "options": [
+          "A. a growing demand",
+          "B. of renewable energy",
+          "C. specialists across",
+          "D. the Nordic countries"
+        ],
+        "answer": "B. of renewable energy -> for renewable energy",
+        "explanation": "Danh từ 'demand' (nhu cầu về cái gì) đi với giới từ 'for', không dùng 'of'.",
+        "out_of_scope": [
+          "specialists"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The (A) painting (B) who hangs in the foyer (C) was donated by (D) the founder's granddaughter.",
+        "options": [
+          "A. painting",
+          "B. who hangs in the foyer",
+          "C. was donated by",
+          "D. the founder's granddaughter"
+        ],
+        "answer": "B. who hangs in the foyer -> hanging in the foyer / which hangs in the foyer",
+        "explanation": "Không dùng 'who' cho đồ vật ('The painting'); phải dùng 'which hangs...' hoặc rút gọn thành 'hanging...'.",
+        "out_of_scope": [
+          "foyer",
+          "founder"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 58,
+    "title": "Participle clauses with adverbial meaning 1",
+    "focus": "Cách dùng mệnh đề phân từ (-ing, -ed, having + -ed, being + -ed, having been + -ed) mang nghĩa trạng ngữ chỉ thời gian, nguyên nhân, điều kiện hoặc kết quả; quy tắc đồng chủ ngữ và vị trí từ phủ định not. | Mệnh đề phân từ hiện tại (`-ing`), phân từ quá khứ (`-ed`), hoàn thành (`having + -ed`), bị động đơn (`being + -ed`) và bị động hoàn thành (`having been + -ed`) có thể diễn đạt ý nghĩa trạng ngữ về thời gian, nguyên nhân, điều kiện hoặc kết quả. => V-ing / V-ed / Having V-ed / Being V-ed / Having been V-ed, S + V | Chủ ngữ ngầm của mệnh đề phân từ phải trùng với chủ ngữ của mệnh đề chính. Trong văn trang trọng, mệnh đề phân từ có thể có chủ ngữ riêng đặt ngay trước phân từ. => Participle clause, S1 + V1 (S ngầm = S1) | S_riêng + Participle, S1 + V1 (trang trọng) | Từ phủ định `not` thường đứng trước phân từ để phủ định mệnh đề phân từ, nhưng có thể đứng sau phân từ nếu muốn phủ định đ",
+    "other_questions_in_unit": [
+      "________ (not / realise) that the gallery closed early on Sundays, we arrived at five o'clock."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "________ (complete) the restoration ahead of schedule, the engineers opened the tunnel to traffic.",
+        "answer": "Having completed",
+        "explanation": "Hành động hoàn thành việc tu sửa xảy ra trước và là nguyên nhân dẫn đến việc mở đường hầm, nên dùng `Having completed`.",
+        "out_of_scope": [
+          "restoration",
+          "schedule"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "________ (surround) by steep limestone cliffs, the cove is accessible only by boat.",
+        "answer": "Surrounded",
+        "explanation": "Vịnh nhỏ được bao quanh bởi vách đá (nghĩa bị động), nên dùng phân từ quá khứ `Surrounded`.",
+        "out_of_scope": [
+          "surround",
+          "steep",
+          "limestone",
+          "cove",
+          "accessible"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "________, the orchestra waited silently for the soloist to enter.",
+        "options": [
+          "A. Tuning their instruments",
+          "B. Their instruments having been tuned",
+          "C. Having tuned",
+          "D. Being tuning their instruments"
+        ],
+        "answer": "B. Their instruments having been tuned",
+        "explanation": "Trong văn trang trọng, mệnh đề phân từ có thể có chủ ngữ riêng (`Their instruments`) đứng trước cụm phân từ bị động hoàn thành `having been tuned`.",
+        "out_of_scope": [
+          "soloist"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Which sentence avoids a dangling participle (lỗi lệch chủ ngữ)?",
+        "options": [
+          "A. Driving through the fog, a deer suddenly appeared in front of the car.",
+          "B. Opening the envelope, the acceptance letter fell onto the floor.",
+          "C. Stepping onto the balcony, we saw the harbour lights shimmering.",
+          "D. Exhausted from the climb, the summit was finally reached at noon."
+        ],
+        "answer": "C. Stepping onto the balcony, we saw the harbour lights shimmering.",
+        "explanation": "Chủ ngữ của mệnh đề chính (`we`) trùng với chủ ngữ thực hiện hành động `Stepping onto the balcony`. Các câu A, B, D đều mắc lỗi lệch chủ ngữ.",
+        "out_of_scope": [
+          "dangling",
+          "participle",
+          "acceptance",
+          "stepping",
+          "shimmering",
+          "noon"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "________ to attract undue attention, the celebrity wore a plain cap and sunglasses.",
+        "options": [
+          "A. Wishing not",
+          "B. Not wishing",
+          "C. Wishing didn't",
+          "D. Having not wish"
+        ],
+        "answer": "B. Not wishing",
+        "explanation": "Từ phủ định `Not` đứng trước phân từ `wishing` để phủ định chính động từ mong muốn (`Not wishing to attract...`).",
+        "out_of_scope": [
+          "undue"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "________ for three years in Vienna, she spoke German with remarkable fluency.",
+        "options": [
+          "A. Studying",
+          "B. Having studied",
+          "C. Being studied",
+          "D. Studied"
+        ],
+        "answer": "B. Having studied",
+        "explanation": "Việc nói tiếng Đức lưu loát là hệ quả của việc đã học tập trước đó ở Vienna trong ba năm, nên bắt buộc dùng `Having studied`.",
+        "out_of_scope": [
+          "remarkable",
+          "fluency"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) Climbing the steep trail, (B) the ancient ruins (C) came into view (D) behind the pine trees.",
+        "options": [
+          "A. Climbing the steep trail",
+          "B. the ancient ruins",
+          "C. came into view",
+          "D. behind the pine trees"
+        ],
+        "answer": "B. the ancient ruins -> we saw the ancient ruins",
+        "explanation": "Lỗi lệch chủ ngữ: `the ancient ruins` không thể thực hiện hành động `Climbing`. Cần đổi chủ ngữ mệnh đề chính thành người leo núi (ví dụ `we saw the ancient ruins`).",
+        "out_of_scope": [
+          "steep",
+          "ancient",
+          "pine"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "(A) Having been (B) rejecting twice by publishers, the author (C) decided to release the novel (D) independently.",
+        "options": [
+          "A. Having been",
+          "B. rejecting",
+          "C. decided",
+          "D. independently"
+        ],
+        "answer": "B. rejecting -> rejected",
+        "explanation": "Cấu trúc bị động hoàn thành của mệnh đề phân từ là `Having been + past participle` (`Having been rejected`), không dùng `rejecting`.",
+        "out_of_scope": [
+          "publishers",
+          "decided"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "(A) Breaking his ankle during training, the midfielder (B) had to watch (C) the championship final (D) from the sidelines.",
+        "options": [
+          "A. Breaking",
+          "B. had to watch",
+          "C. the championship final",
+          "D. from the sidelines"
+        ],
+        "answer": "A. Breaking -> Having broken",
+        "explanation": "Việc phải ngồi ngoài xem trận chung kết là hệ quả của chấn thương đã xảy ra trước đó, nên phải dùng `Having broken` thay vì `Breaking`.",
+        "out_of_scope": [
+          "midfielder",
+          "sidelines"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "________ (finish) all the calibration tests, the technicians powered down the telescope for the night.",
+        "answer": "Having finished",
+        "explanation": "Dùng mệnh đề phân từ hoàn thành 'Having finished' để nhấn mạnh hành động kiểm tra đã hoàn tất trước khi tắt kính thiên văn.",
+        "out_of_scope": [
+          "finish",
+          "calibration",
+          "telescope"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "________ (not / know) the local dialect, the travellers relied on hand gestures and a paper map.",
+        "answer": "Not knowing",
+        "explanation": "Từ phủ định 'Not' luôn đứng trước phân từ ('Not knowing') để diễn đạt nguyên nhân.",
+        "out_of_scope": [
+          "travellers"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "________ (locate) high above the timberline, the weather station endures fierce winter gales.",
+        "answer": "Located",
+        "explanation": "Dùng phân từ quá khứ 'Located' mang nghĩa bị động ('được đặt ở vị trí...') làm trạng ngữ cho chủ ngữ 'the weather station'.",
+        "out_of_scope": [
+          "locate",
+          "timberline",
+          "endures",
+          "located"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "________ (give) the right soil and afternoon shade, these ferns will thrive on a balcony.",
+        "answer": "Given",
+        "explanation": "Phân từ quá khứ 'Given' (= Nếu được cung cấp...) diễn đạt ý nghĩa điều kiện.",
+        "out_of_scope": [
+          "ferns"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "________ (interview) by three separate panels, the finalist felt relieved to hear the final offer.",
+        "answer": "Having been interviewed",
+        "explanation": "Dùng phân từ bị động hoàn thành 'Having been interviewed' để diễn đạt hành động bị động đã xảy ra trước hành động chính.",
+        "out_of_scope": [
+          "separate",
+          "finalist",
+          "relieved"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "________ (open) the cedar chest, Maya discovered a bundle of handwritten letters tied with ribbon.",
+        "answer": "Opening",
+        "explanation": "Dùng phân từ hiện tại 'Opening' khi hai hành động xảy ra nối tiếp ngay lập tức bởi cùng một chủ ngữ.",
+        "out_of_scope": [
+          "cedar",
+          "discovered",
+          "bundle",
+          "handwritten",
+          "ribbon"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "________ (be) short of funds, the community theatre had to reuse sets from previous productions.",
+        "answer": "Being",
+        "explanation": "Dùng 'Being + tính từ' ('Being short of funds') ở đầu câu để diễn đạt nguyên nhân ('Vì thiếu kinh phí...').",
+        "out_of_scope": [
+          "funds",
+          "reuse"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "________, the hikers set off along the ridge trail at daybreak.",
+        "options": [
+          "A. Checking their compasses",
+          "B. Their backpacks having been packed",
+          "C. Having packed",
+          "D. Being packing their backpacks"
+        ],
+        "answer": "B. Their backpacks having been packed",
+        "explanation": "Khi mệnh đề phân từ có chủ ngữ riêng khác với mệnh đề chính ('Their backpacks' vs 'the hikers'), ta dùng cấu trúc độc lập 'Their backpacks having been packed'.",
+        "out_of_scope": [
+          "hikers",
+          "daybreak",
+          "compasses",
+          "backpacks"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Select the sentence where the participle clause and the main clause share the same logical subject.",
+        "options": [
+          "A. Walking into the greenhouse, the scent of jasmine immediately greeted us.",
+          "B. Having read the safety notice, the lab coat was put on.",
+          "C. Glancing out the train window, we spotted a herd of red deer.",
+          "D. Exhausted after the long crossing, the harbour was a welcome sight."
+        ],
+        "answer": "C. Glancing out the train window, we spotted a herd of red deer.",
+        "explanation": "Trong câu C, chủ ngữ 'we' chính là người thực hiện hành động 'Glancing out the train window', đảm bảo quy tắc đồng chủ ngữ.",
+        "out_of_scope": [
+          "participle",
+          "logical",
+          "scent",
+          "jasmine"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "________ to miss the last ferry back to the mainland, they hurried down to the pier.",
+        "options": [
+          "A. Wishing not",
+          "B. Not wishing",
+          "C. Didn't wish",
+          "D. Having not wish"
+        ],
+        "answer": "B. Not wishing",
+        "explanation": "Phủ định của mệnh đề phân từ đặt 'Not' ngay trước phân từ ('Not wishing').",
+        "out_of_scope": [
+          "mainland"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "________ as a paramedic for ten years, he knew exactly how to keep the injured cyclist calm.",
+        "options": [
+          "A. Working",
+          "B. Having worked",
+          "C. Being worked",
+          "D. Worked"
+        ],
+        "answer": "B. Having worked",
+        "explanation": "Dùng 'Having worked' để nhấn mạnh kinh nghiệm làm việc trong suốt 10 năm trước thời điểm xảy ra sự việc.",
+        "out_of_scope": [
+          "paramedic",
+          "exactly"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The cargo ship drifted off course during the storm, ________ on a submerged sandbar.",
+        "options": [
+          "A. running aground",
+          "B. ran aground",
+          "C. to run aground",
+          "D. having run agrounding"
+        ],
+        "answer": "A. running aground",
+        "explanation": "Mệnh đề phân từ hiện tại đứng cuối câu sau dấu phẩy ('running aground') để diễn đạt kết quả trực tiếp của hành động trước.",
+        "out_of_scope": [
+          "cargo",
+          "submerged",
+          "sandbar",
+          "aground",
+          "agrounding"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "________ by dense cedar forests, the wooden monastery remains cool even in July.",
+        "options": [
+          "A. Surrounding",
+          "B. Surrounded",
+          "C. Having surrounded",
+          "D. Being surrounding"
+        ],
+        "answer": "B. Surrounded",
+        "explanation": "Tu viện được bao quanh bởi rừng tuyết tùng (nghĩa bị động), nên dùng phân từ quá khứ 'Surrounded'.",
+        "out_of_scope": [
+          "cedar",
+          "monastery",
+          "remains"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "(A) Turning the corner, (B) the medieval clocktower (C) suddenly appeared (D) above the tiled rooftops.",
+        "options": [
+          "A. Turning the corner",
+          "B. the medieval clocktower",
+          "C. suddenly appeared",
+          "D. above the tiled rooftops"
+        ],
+        "answer": "B. the medieval clocktower -> we suddenly saw the medieval clocktower",
+        "explanation": "Lỗi lệch chủ ngữ (dangling participle): tháp đồng hồ không thể tự 'rẽ qua góc phố'; chủ ngữ mệnh đề chính phải là người ('we').",
+        "out_of_scope": [
+          "clocktower",
+          "tiled",
+          "rooftops"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "(A) Having been (B) rejecting from three conservatories, the young pianist (C) continued practising (D) six hours a day.",
+        "options": [
+          "A. Having been",
+          "B. rejecting",
+          "C. continued practising",
+          "D. six hours a day"
+        ],
+        "answer": "B. rejecting -> rejected",
+        "explanation": "Cấu trúc phân từ bị động hoàn thành là 'Having been + V-ed' ('Having been rejected').",
+        "out_of_scope": [
+          "conservatories",
+          "continued"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "(A) Losing her passport (B) at the transit lounge, the passenger (C) had to wait (D) for an emergency travel document.",
+        "options": [
+          "A. Losing",
+          "B. at the transit lounge",
+          "C. had to wait",
+          "D. for an emergency travel document"
+        ],
+        "answer": "A. Losing -> Having lost",
+        "explanation": "Việc làm mất hộ chiếu xảy ra và hoàn tất trước khi phải chờ giấy thông hành, nên dùng 'Having lost'.",
+        "out_of_scope": [
+          "transit"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "(A) Knowing not (B) how to operate (C) the vintage projector, (D) he called the archivist for help.",
+        "options": [
+          "A. Knowing not",
+          "B. how to operate",
+          "C. the vintage projector",
+          "D. he called the archivist"
+        ],
+        "answer": "A. Knowing not -> Not knowing",
+        "explanation": "Từ phủ định 'Not' phải đứng trước phân từ ('Not knowing'), không đứng sau.",
+        "out_of_scope": [
+          "vintage",
+          "archivist"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "(A) Written in haste, (B) the student (C) forgot to proofread (D) the bibliography.",
+        "options": [
+          "A. Written in haste",
+          "B. the student",
+          "C. forgot to proofread",
+          "D. the bibliography"
+        ],
+        "answer": "B. the student -> the essay / the student's essay",
+        "explanation": "Lỗi lệch chủ ngữ: 'Written in haste' bổ nghĩa cho bài luận (cái được viết vội), không phải 'the student'.",
+        "out_of_scope": [
+          "haste",
+          "proofread",
+          "bibliography"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "(A) Being finished (B) their fieldwork early, (C) the geologists drove back (D) to the coastal town.",
+        "options": [
+          "A. Being finished",
+          "B. their fieldwork early",
+          "C. the geologists drove back",
+          "D. to the coastal town"
+        ],
+        "answer": "A. Being finished -> Having finished",
+        "explanation": "Các nhà địa chất chủ động hoàn thành công việc thực địa trước khi lái xe về, nên dùng 'Having finished' (không dùng bị động 'Being finished').",
+        "out_of_scope": [
+          "fieldwork",
+          "geologists",
+          "coastal"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "(A) Built in 1889, (B) visitors still admire (C) the ironwork of (D) the railway station's arched roof.",
+        "options": [
+          "A. Built in 1889",
+          "B. visitors still admire",
+          "C. the ironwork of",
+          "D. the railway station's arched roof"
+        ],
+        "answer": "B. visitors still admire -> the railway station's arched roof is still admired by visitors",
+        "explanation": "Lỗi lệch chủ ngữ: 'Built in 1889' chỉ mái vòm nhà ga, không phải 'visitors'.",
+        "out_of_scope": [
+          "visitors",
+          "ironwork"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 59,
+    "title": "Participle clauses with adverbial meaning 2",
+    "focus": "Cách dùng giới từ (by, on, in, with, without, after, before, since...) trước mệnh đề -ing, phân biệt sắc thái nghĩa giữa by/on/in + -ing, và cách rút gọn subject + be trong mệnh đề trạng ngữ trang trọng. | Có thể dùng các giới từ như `after`, `before`, `besides`, `by`, `in`, `on`, `since`, `through`, `while`, `with`, `without` trước mệnh đề `-ing` (kể cả dạng bị động `being + -ed`), mang sắc thái trang trọng hơn mệnh đề chia thì đầy đủ. => Preposition + (being) V-ing / V-ed, S + V | Phân biệt: `by + -ing` chỉ phương thức/cách thức; `on + -ing` chỉ thời điểm ngay khi sự việc xảy ra; `in + -ing` chỉ nguyên nhân hoặc hệ quả (một hành động đồng thời dẫn tới kết quả khác). => by + V-ing (cách thức) | on + V-ing (ngay khi) | in + V-ing (nguyên nhân/hệ quả) | `With + (subject) + -ing` (hoặc `with / what with + noun phrase`) dùng khá thân mật để nêu lý do. `Without + -ing` diễn tả hành động thứ ",
+    "other_questions_in_unit": [
+      "He signed the contract ________ the fine print at the bottom of the page.",
+      "(A) With prices (B) rose sharply every month, many young families (C) are delaying (D) home purchases.",
+      "He left the laboratory without ________ (log) the final temperature readings in the notebook.",
+      "(A) With fuel costs (B) rose steadily each quarter, several regional airlines (C) are retiring (D) older aircraft.",
+      "(A) Despite of arriving (B) an hour early, we found (C) a long queue already forming (D) outside the concert hall."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "________ (arrive) at the harbour, the crew immediately noticed that the lighthouse lamp was out.",
+        "answer": "On arriving",
+        "explanation": "Dùng `On arriving` để diễn tả hành động nhận ra sự việc xảy ra ngay tại thời điểm vừa cập cảng.",
+        "out_of_scope": [
+          "lighthouse"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "________ (install) solar panels on the roof, the school cut its annual electricity bill in half.",
+        "answer": "By installing",
+        "explanation": "Dùng `By installing` để chỉ phương thức, cách thức giúp trường học giảm hóa đơn tiền điện.",
+        "out_of_scope": [
+          "electricity"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "________ (be) dissatisfied with the initial draft, the editor requested a complete rewrite.",
+        "answer": "Dissatisfied",
+        "explanation": "Trong văn trang trọng, có thể mở đầu câu trực tiếp bằng tính từ `Dissatisfied` (lược bỏ `Being`).",
+        "out_of_scope": [
+          "dissatisfied",
+          "initial",
+          "editor"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "________ the new tax regulation, the minister inadvertently triggered a sharp drop in retail sales.",
+        "options": [
+          "A. On introducing",
+          "B. In introducing",
+          "C. By introducing",
+          "D. Without introducing"
+        ],
+        "answer": "B. In introducing",
+        "explanation": "`In + -ing` diễn tả nguyên nhân/hệ quả (chính việc ban hành quy định thuế mới đã vô tình gây ra hệ quả sụt giảm doanh số).",
+        "out_of_scope": [
+          "regulation",
+          "inadvertently",
+          "retail"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "________ our budget steadily shrinking, we will have to postpone the overseas conference.",
+        "options": [
+          "A. With",
+          "B. By",
+          "C. On",
+          "D. In"
+        ],
+        "answer": "A. With",
+        "explanation": "Cấu trúc `With + subject + -ing` (`With our budget steadily shrinking`) dùng để nêu lý do dẫn đến kết quả ở mệnh đề chính.",
+        "out_of_scope": [
+          "overseas"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "________, the rare orchids should be kept away from direct midday sunlight.",
+        "options": [
+          "A. While in bloom",
+          "B. While blooming them",
+          "C. During in bloom",
+          "D. Despite in bloom"
+        ],
+        "answer": "A. While in bloom",
+        "explanation": "Có thể lược bỏ `subject + be` sau liên từ `While` (`While they are in bloom` -> `While in bloom`).",
+        "out_of_scope": [
+          "orchids",
+          "midday",
+          "sunlight",
+          "bloom",
+          "blooming"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) Before to be published, the (B) biographical memoir was (C) fact-checked by (D) three independent historians.",
+        "options": [
+          "A. Before to be published",
+          "B. biographical memoir",
+          "C. fact-checked",
+          "D. three independent historians"
+        ],
+        "answer": "A. Before to be published -> Before being published",
+        "explanation": "Sau giới từ `Before`, phải dùng danh động từ bị động `being published`, không dùng `to-infinitive`.",
+        "out_of_scope": [
+          "biographical",
+          "memoir",
+          "historians"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "(A) Although was exhausted after the marathon, the runner (B) stopped to greet (C) cheering spectators (D) near the finish line.",
+        "options": [
+          "A. Although was exhausted",
+          "B. stopped to greet",
+          "C. cheering spectators",
+          "D. near the finish line"
+        ],
+        "answer": "A. Although was exhausted -> Although exhausted",
+        "explanation": "Khi rút gọn mệnh đề sau liên từ `Although`, phải bỏ cả chủ ngữ lẫn động từ `be` (`Although exhausted`), không giữ lại `was`.",
+        "out_of_scope": [
+          "cheering",
+          "finish"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "________ (arrive) at the summit, the mountaineers immediately unfurled their expedition banner.",
+        "answer": "On arriving",
+        "explanation": "Dùng 'On + V-ing' ('On arriving') để diễn đạt hành động xảy ra ngay lập tức sau khi vừa tới nơi.",
+        "out_of_scope": [
+          "unfurled",
+          "expedition"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "________ (replace) incandescent bulbs with LEDs, the library reduced its lighting energy use by 60%.",
+        "answer": "By replacing",
+        "explanation": "Dùng 'By + V-ing' ('By replacing') để chỉ phương thức, cách thức giúp đạt được kết quả.",
+        "out_of_scope": [
+          "incandescent"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "________ (be) dissatisfied with the acoustic balance, the sound engineer adjusted the stage monitors.",
+        "answer": "Dissatisfied",
+        "explanation": "Có thể rút gọn 'Being dissatisfied' thành 'Dissatisfied' ở đầu câu trong văn phong trang trọng.",
+        "out_of_scope": [
+          "dissatisfied",
+          "acoustic",
+          "adjusted"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "________ (With / By) winter approaching rapidly, the park rangers closed the high-altitude campsites.",
+        "answer": "With",
+        "explanation": "Cấu trúc 'With + danh từ + V-ing' ('With winter approaching') diễn đạt hoàn cảnh/nguyên nhân đi kèm.",
+        "out_of_scope": [
+          "rangers",
+          "altitude"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Before ________ (interview) for the diplomatic post, candidates must pass a language proficiency exam.",
+        "answer": "being interviewed",
+        "explanation": "Sau giới từ 'Before', dùng dạng danh động từ bị động 'being interviewed' vì thí sinh được/bị phỏng vấn.",
+        "out_of_scope": [
+          "diplomatic",
+          "proficiency"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Once ________ (dry) in the sun, the clay bricks are stacked inside the wood-fired kiln.",
+        "answer": "dried",
+        "explanation": "Sau liên từ 'Once', có thể rút gọn 'subject + be' chỉ giữ lại phân từ quá khứ ('Once dried').",
+        "out_of_scope": [
+          "clay",
+          "kiln"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "________ the new congestion charge, city officials accidentally shifted heavy traffic onto residential streets.",
+        "options": [
+          "A. On introducing",
+          "B. In introducing",
+          "C. By introducing",
+          "D. Without introducing"
+        ],
+        "answer": "B. In introducing",
+        "explanation": "'In + V-ing' mang nghĩa 'trong quá trình / khi làm việc gì đó (thường dẫn đến một hệ quả không lường trước)'.",
+        "out_of_scope": [
+          "accidentally"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "________ our water reserves steadily declining, the council introduced strict irrigation limits.",
+        "options": [
+          "A. With",
+          "B. By",
+          "C. On",
+          "D. In"
+        ],
+        "answer": "A. With",
+        "explanation": "Cấu trúc 'With + chủ ngữ phụ + V-ing' ('With our water reserves steadily declining') diễn đạt bối cảnh/nguyên nhân.",
+        "out_of_scope": [
+          "declining",
+          "irrigation"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "________, the delicate porcelain figurines should be wrapped individually in acid-free tissue paper.",
+        "options": [
+          "A. While in transit",
+          "B. While transiting them",
+          "C. During in transit",
+          "D. Despite in transit"
+        ],
+        "answer": "A. While in transit",
+        "explanation": "Sau 'While', có thể rút gọn 'subject + be' khi theo sau là cụm giới từ ('While [they are] in transit').",
+        "out_of_scope": [
+          "porcelain",
+          "figurines",
+          "individually",
+          "transit",
+          "transiting"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "She managed to repair the vintage sewing machine ________ a single page of the instruction manual.",
+        "options": [
+          "A. without consulting",
+          "B. without to consult",
+          "C. by not consulting",
+          "D. on not consulting"
+        ],
+        "answer": "A. without consulting",
+        "explanation": "Sau giới từ 'without', luôn dùng động từ dạng '-ing' ('without consulting').",
+        "out_of_scope": [
+          "vintage",
+          "instruction",
+          "consulting",
+          "consult"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "________, the manuscript was stored in a climate-controlled vault beneath the museum.",
+        "options": [
+          "A. After restoring",
+          "B. After being restored",
+          "C. After to be restored",
+          "D. After restored it"
+        ],
+        "answer": "B. After being restored",
+        "explanation": "Bản thảo được phục chế (nghĩa bị động), nên sau giới từ 'After' dùng 'being restored'.",
+        "out_of_scope": [
+          "restoring",
+          "restored"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "________ from a distance, the chalk cliffs appear almost luminous against the dark sea.",
+        "options": [
+          "A. When viewing",
+          "B. When viewed",
+          "C. While viewing",
+          "D. Before viewing"
+        ],
+        "answer": "B. When viewed",
+        "explanation": "Vách đá được nhìn từ xa (bị động), nên rút gọn sau 'When' thành 'When viewed'.",
+        "out_of_scope": [
+          "luminous"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "(A) Before to be launched, the (B) weather satellite underwent (C) six weeks of (D) thermal vacuum testing.",
+        "options": [
+          "A. Before to be launched",
+          "B. weather satellite",
+          "C. six weeks of",
+          "D. thermal vacuum testing"
+        ],
+        "answer": "A. Before to be launched -> Before being launched",
+        "explanation": "Sau giới từ 'Before', không dùng 'to-infinitive'; phải dùng 'being launched'.",
+        "out_of_scope": [
+          "underwent",
+          "vacuum"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "(A) Although was drenched by the sudden downpour, the (B) botanists continued (C) collecting moss samples (D) along the riverbank.",
+        "options": [
+          "A. Although was drenched",
+          "B. botanists continued",
+          "C. collecting moss samples",
+          "D. along the riverbank"
+        ],
+        "answer": "A. Although was drenched -> Although drenched",
+        "explanation": "Khi rút gọn mệnh đề trạng ngữ sau 'Although', phải bỏ cả chủ ngữ và động từ 'be' ('Although drenched'), không giữ lại 'was'.",
+        "out_of_scope": [
+          "drenched",
+          "botanists",
+          "continued",
+          "moss",
+          "samples",
+          "riverbank"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "(A) Through worked closely (B) with local fishermen, the marine biologists (C) mapped every breeding ground (D) in the bay.",
+        "options": [
+          "A. Through worked closely",
+          "B. the marine biologists",
+          "C. mapped every breeding ground",
+          "D. in the bay"
+        ],
+        "answer": "A. Through worked closely -> Through working closely",
+        "explanation": "Sau giới từ 'Through', phải dùng danh động từ 'working', không dùng 'worked'.",
+        "out_of_scope": [
+          "fishermen",
+          "marine",
+          "biologists"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "(A) Unless treating promptly, (B) a minor sprain can develop (C) into chronic ankle instability (D) over time.",
+        "options": [
+          "A. Unless treating promptly",
+          "B. a minor sprain can develop",
+          "C. into chronic ankle instability",
+          "D. over time"
+        ],
+        "answer": "A. Unless treating promptly -> Unless treated promptly",
+        "explanation": "Chủ ngữ 'a minor sprain' được điều trị (bị động), nên sau 'Unless' phải dùng phân từ quá khứ 'treated'.",
+        "out_of_scope": [
+          "instability"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "(A) Since moving (B) to the coastal observatory, she (C) hasn't had (D) a single day off without to check the tide charts.",
+        "options": [
+          "A. Since moving",
+          "B. she",
+          "C. hasn't had",
+          "D. without to check"
+        ],
+        "answer": "D. without to check -> without checking",
+        "explanation": "Sau giới từ 'without', phải dùng động từ dạng '-ing' ('without checking').",
+        "out_of_scope": [
+          "coastal",
+          "observatory",
+          "charts"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 60,
+    "title": "Reflexive pronouns: herself, himself, themselves, etc.",
+    "focus": "Cách dùng đại từ phản thân để thay cho người không xác định giới tính, để nhấn mạnh, đi với ngoại động từ bắt buộc/tùy chọn, sau giới từ và cách dùng lịch sự của myself. | Dùng `themselves` thay cho `himself / herself` khi chủ ngữ là người nói chung không xác định giới tính. Dùng `oneself` (trang trọng) hoặc `yourself` (thân mật) để chỉ con người nói chung. => singular indefinite subject ... themselves | oneself (trang trọng) / yourself (thân mật) | Đại từ phản thân dùng để nhấn mạnh chủ ngữ tự mình làm hoặc đạt được điều gì, hoặc nhấn mạnh chính người đó chứ không phải ai khác. => S + V + reflexive pronoun + ... | S + V + ... + reflexive pronoun | Một số động từ bắt buộc có tân ngữ phản thân (`absent ... from`, `avail ... of`, `busy ... with`, `pride ... on`); trong khi nhiều động từ khác (`adapt`, `behave`, `prepare`, `shave`, `wash`) có thể lược bỏ đại từ phản thân mà ít đổi nghĩa. =>",
+    "other_questions_in_unit": [
+      "Any student who wishes to borrow rare archives must register ________ at the main desk.",
+      "She quietly pulled the heavy oak door shut behind ________ as she left the study.",
+      "The (A) regional manager (B) absented him (C) from the quarterly audit (D) without prior notice.",
+      "He (A) carried a spare battery (B) with himself (C) throughout the entire (D) Arctic trek.",
+      "The university prides ________ (it / itself) on supporting first-generation engineering students.",
+      "Although she bought postcards for all her cousins, she kept the hand-painted bookmark ________.",
+      "The (A) finance director (B) absented him (C) from the emergency vote (D) without offering an explanation."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The coastal town prides ________ on preserving its nineteenth-century harbour architecture.",
+        "answer": "itself",
+        "explanation": "Cụm cố định `pride oneself on` bắt buộc phải đi kèm đại từ phản thân; chủ ngữ là `The coastal town` (số ít, chỉ vật) nên dùng `itself`.",
+        "out_of_scope": [
+          "coastal",
+          "preserving",
+          "nineteenth"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Employees should ________ of the new flexible working policy starting next month.",
+        "options": [
+          "A. avail them",
+          "B. avail themselves",
+          "C. avail",
+          "D. avail each other"
+        ],
+        "answer": "B. avail themselves",
+        "explanation": "Động từ `avail` (tận dụng) bắt buộc phải có đại từ phản thân theo sau (`avail oneself of something`).",
+        "out_of_scope": [
+          "avail"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Although she bought a gift for her brother, she kept the antique brooch ________.",
+        "options": [
+          "A. for her",
+          "B. for herself",
+          "C. to her",
+          "D. by her"
+        ],
+        "answer": "B. for herself",
+        "explanation": "Động từ `kept` có tân ngữ trực tiếp `the antique brooch`, nhưng ở đây cần nhấn mạnh ý giữ cho chính bản thân cô ấy (đối lập với `for her brother`), nên dùng `for herself`.",
+        "out_of_scope": [
+          "brooch"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "He busied ________ sorting through boxes of old correspondence until midnight.",
+        "options": [
+          "A. him",
+          "B. himself",
+          "C. his",
+          "D. Ø (no pronoun)"
+        ],
+        "answer": "B. himself",
+        "explanation": "Cụm `busy oneself with / doing something` bắt buộc dùng đại từ phản thân (`himself`).",
+        "out_of_scope": [
+          "correspondence",
+          "midnight"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Which sentence uses a reflexive pronoun for emphasis rather than as a direct object?",
+        "options": [
+          "A. The pianist blamed himself for the missed cue.",
+          "B. The composer herself conducted the premiere performance.",
+          "C. They introduced themselves to the visiting delegation.",
+          "D. We found ourselves stranded at the mountain station."
+        ],
+        "answer": "B. The composer herself conducted the premiere performance.",
+        "explanation": "Ở câu B, `herself` đứng sau chủ ngữ `The composer` để nhấn mạnh chính bà ấy đã chỉ huy buổi công diễn, không phải tân ngữ của động từ.",
+        "out_of_scope": [
+          "reflexive",
+          "emphasis",
+          "premiere",
+          "delegation",
+          "stranded"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "(A) Nobody in the seminar (B) was entirely satisfied (C) with itself (D) after the debate.",
+        "options": [
+          "A. Nobody",
+          "B. was entirely satisfied",
+          "C. with itself",
+          "D. after the debate"
+        ],
+        "answer": "C. with itself -> with themselves",
+        "explanation": "Chủ ngữ `Nobody` chỉ người nói chung không xác định giới tính, nên đại từ phản thân tương ứng phải là `themselves`, không phải `itself`.",
+        "out_of_scope": [
+          "debate"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Every visitor entering the cleanroom must weigh ________ (himself / themselves) on the calibrated scale.",
+        "answer": "themselves",
+        "explanation": "Khi chủ ngữ là người nói chung không xác định giới tính ('Every visitor'), dùng 'themselves' thay cho 'himself/herself'.",
+        "out_of_scope": [
+          "visitor",
+          "cleanroom",
+          "calibrated",
+          "scale"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "He quietly closed the heavy wooden gate behind ________ (him / himself) as he stepped into the lane.",
+        "answer": "him",
+        "explanation": "Sau giới từ chỉ vị trí/không gian ('behind'), ta dùng đại từ tân ngữ 'him', không dùng đại từ phản thân 'himself'.",
+        "out_of_scope": [
+          "stepped"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "One must always remind ________ (oneself / himself) to verify primary sources before citing them.",
+        "answer": "oneself",
+        "explanation": "Khi chủ ngữ là đại từ trang trọng 'One', đại từ phản thân tương ứng phải là 'oneself'.",
+        "out_of_scope": [
+          "verify"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Please help ________ (you / yourself) to fresh herbal tea and scones while we set up the projector.",
+        "answer": "yourself",
+        "explanation": "Cụm cố định 'help yourself to sth' (tự nhiên dùng món gì đó) bắt buộc dùng đại từ phản thân 'yourself'.",
+        "out_of_scope": [
+          "scones"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The hikers made ________ (them / themselves) comfortable beside the stone fireplace after the wet trek.",
+        "answer": "themselves",
+        "explanation": "Cụm 'make oneself comfortable' dùng đại từ phản thân 'themselves' tương ứng với chủ ngữ 'The hikers'.",
+        "out_of_scope": [
+          "hikers",
+          "fireplace"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "She placed the parcel on the seat beside ________ (her / herself) so it wouldn't slide during the turn.",
+        "answer": "her",
+        "explanation": "Sau giới từ chỉ vị trí 'beside', dùng đại từ tân ngữ 'her', không dùng 'herself'.",
+        "out_of_scope": [
+          "slide"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "All club members are encouraged to ________ of the complimentary climbing lessons this Friday.",
+        "options": [
+          "A. avail them",
+          "B. avail themselves",
+          "C. avail",
+          "D. avail each other"
+        ],
+        "answer": "B. avail themselves",
+        "explanation": "Ngoại động từ 'avail' bắt buộc đi kèm đại từ phản thân ('avail oneself of sth': tận dụng cơ hội/dịch vụ).",
+        "out_of_scope": [
+          "complimentary",
+          "avail"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The apprentice busied ________ oiling the lathe and sweeping wood shavings from the floor.",
+        "options": [
+          "A. him",
+          "B. himself",
+          "C. his",
+          "D. - (không cần đại từ)"
+        ],
+        "answer": "B. himself",
+        "explanation": "Động từ 'busy' (làm cho bận rộn) đi với đại từ phản thân ('busy oneself doing sth').",
+        "out_of_scope": [
+          "apprentice",
+          "lathe",
+          "shavings"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Which sentence uses a reflexive pronoun for emphasis rather than as an object?",
+        "options": [
+          "A. The cyclist blamed himself for taking the wrong turn.",
+          "B. The mayor herself handed out medals to the marathon volunteers.",
+          "C. The interns introduced themselves at the morning briefing.",
+          "D. We found ourselves locked out of the observatory."
+        ],
+        "answer": "B. The mayor herself handed out medals to the marathon volunteers.",
+        "explanation": "Trong câu B, 'herself' đứng ngay sau chủ ngữ 'The mayor' để nhấn mạnh chính bà thị trưởng đã làm việc đó (nếu bỏ 'herself' câu vẫn đủ nghĩa).",
+        "out_of_scope": [
+          "reflexive",
+          "emphasis",
+          "mayor",
+          "interns",
+          "observatory"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "If you ever find ________ stranded in fog on the moor, stay on the marked path.",
+        "options": [
+          "A. you",
+          "B. yourself",
+          "C. oneself",
+          "D. themselves"
+        ],
+        "answer": "B. yourself",
+        "explanation": "Với chủ ngữ 'you' dùng để chỉ con người nói chung trong văn phong thân mật, đại từ phản thân là 'yourself'.",
+        "out_of_scope": [
+          "stranded",
+          "moor"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The two violinists congratulated ________ warmly after their duet received a standing ovation.",
+        "options": [
+          "A. themselves",
+          "B. each other",
+          "C. himself",
+          "D. them"
+        ],
+        "answer": "B. each other",
+        "explanation": "Hành động chúc mừng lẫn nhau (tương tác qua lại giữa hai người) phải dùng 'each other', không dùng 'themselves'.",
+        "out_of_scope": [
+          "congratulated",
+          "duet"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "She (A) always carries a compact compass (B) with herself (C) whenever she hikes (D) in the highlands.",
+        "options": [
+          "A. always carries",
+          "B. with herself",
+          "C. whenever she hikes",
+          "D. in the highlands"
+        ],
+        "answer": "B. with herself -> with her",
+        "explanation": "Sau giới từ 'with' mang nghĩa mang theo bên người ('carry sth with sb'), dùng đại từ tân ngữ 'her', không dùng 'herself'.",
+        "out_of_scope": [
+          "compass"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "(A) Someone in the design team (B) should have checked (C) the measurements by itself (D) before ordering the glass.",
+        "options": [
+          "A. Someone",
+          "B. should have checked",
+          "C. the measurements by itself",
+          "D. before ordering the glass"
+        ],
+        "answer": "C. the measurements by itself -> the measurements by themselves",
+        "explanation": "Chủ ngữ là người không xác định giới tính ('Someone'), nên đại từ phản thân tương ứng phải là 'themselves', không phải 'itself'.",
+        "out_of_scope": [
+          "design",
+          "measurements"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "They (A) decided to build (B) the cedar sauna (C) by theirselves (D) using traditional joinery.",
+        "options": [
+          "A. decided to build",
+          "B. the cedar sauna",
+          "C. by theirselves",
+          "D. using traditional joinery"
+        ],
+        "answer": "C. by theirselves -> by themselves",
+        "explanation": "Không có từ 'theirselves' trong tiếng Anh chuẩn; dạng đúng là 'themselves'.",
+        "out_of_scope": [
+          "decided",
+          "cedar",
+          "sauna",
+          "theirselves",
+          "joinery"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The (A) orchestra conductor (B) blamed hisself (C) for misreading the tempo marking (D) in the third movement.",
+        "options": [
+          "A. orchestra conductor",
+          "B. blamed hisself",
+          "C. for misreading the tempo marking",
+          "D. in the third movement"
+        ],
+        "answer": "B. blamed hisself -> blamed himself",
+        "explanation": "Không có từ 'hisself' trong tiếng Anh chuẩn; dạng đúng là 'himself'.",
+        "out_of_scope": [
+          "hisself",
+          "misreading",
+          "tempo"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Every (A) applicant must (B) dress oneself (C) appropriately for the in-person (D) panel interview.",
+        "options": [
+          "A. applicant must",
+          "B. dress oneself",
+          "C. appropriately",
+          "D. panel interview"
+        ],
+        "answer": "B. dress oneself -> dress themselves / dress",
+        "explanation": "Khi chủ ngữ là 'Every applicant' (không phải 'One'), đại từ phản thân phải là 'themselves' (hoặc bỏ đại từ vì 'dress' không bắt buộc phản thân).",
+        "out_of_scope": [
+          "appropriately"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "After the argument, (A) the two brothers (B) refused to look at (C) themselves (D) across the dinner table.",
+        "options": [
+          "A. the two brothers",
+          "B. refused to look at",
+          "C. themselves",
+          "D. across the dinner table"
+        ],
+        "answer": "C. themselves -> each other",
+        "explanation": "Hai anh em từ chối nhìn nhau (hành động tương hỗ), nên phải dùng 'each other' thay vì 'themselves'.",
+        "out_of_scope": [
+          "refused"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 61,
+    "title": "One and ones",
+    "focus": "Cách dùng đại từ thay thế one/ones cho danh từ đếm được, những trường hợp cấm dùng one/ones, và khi nào có thể hoặc không thể lược bỏ one/ones. | Dùng `one` (số ít) và `ones` (số nhiều) để thay cho danh từ đếm được đã nhắc đến. Không dùng `one / ones` cho danh từ không đếm được (dùng `some` hoặc bỏ), và không dùng `ones` đứng trơ trọi mà không có từ bổ nghĩa xác định. => countable singular -> one | countable plural + modifier -> ones | uncountable -> some / Ø | Không dùng `one / ones` sau danh từ đóng vai trò tính từ (`noun adjunct`), và trong văn chuẩn thường ưu tiên đại từ sở hữu (`mine`, `yours`) thay cho `my one / your one`. => Tránh: noun + one -> lặp lại noun | Tránh: possessive + one -> mine / yours | `Ones` thường dùng cho vật hơn là người (tránh `those ones` để chỉ người mà dùng `those people / those men`), ngoại trừ khi so sánh nhóm người hoặc trong các cụm cố định (`the little",
+    "other_questions_in_unit": [
+      "A: 'Are there any fresh peaches in the basket?' B: 'No, I'm afraid we need to buy ________.'",
+      "I forgot my umbrella in the taxi, so Marcus kindly offered me ________ (he) until the rain stopped.",
+      "A: 'Have you got any spare batteries?' B: 'No, I'm afraid I don't have ________.'",
+      "She (A) poured fresh milk (B) into her mug, (C) realizing too late that she (D) needed sour one for the recipe."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My laptop battery died, so Dr. Chen kindly lent me ________ (her) for the presentation.",
+        "answer": "hers",
+        "explanation": "Không dùng `her one` trong văn chuẩn; dùng đại từ sở hữu `hers` để thay cho `her laptop`.",
+        "out_of_scope": [
+          "presentation"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "These ceramic tiles are cracked; we should replace them with stronger ________.",
+        "answer": "ones",
+        "explanation": "Danh từ đếm được số nhiều (`tiles`) có tính từ bổ nghĩa đứng trước (`stronger`) nên dùng `ones`.",
+        "out_of_scope": [
+          "ceramic"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "I wanted to buy organic olive oil, but the grocer didn't have ________ left.",
+        "answer": "any",
+        "explanation": "`Olive oil` là danh từ không đếm được nên không thể dùng `one / ones`; trong câu phủ định ta dùng `any`.",
+        "out_of_scope": [
+          "olive",
+          "grocer"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Which sentence is NOT grammatically acceptable in standard English?",
+        "options": [
+          "A. Which scarf do you prefer, the silk scarf or the woollen one?",
+          "B. The hiking boots are heavier than the running ones.",
+          "C. Every one of the manuscripts was catalogued.",
+          "D. I'll take the green (one), please."
+        ],
+        "answer": "B. The hiking boots are heavier than the running ones.",
+        "explanation": "Không dùng `one / ones` sau một danh từ đóng vai trò bổ nghĩa (`running` / `coat` / `coffee`), nên phải lặp lại danh từ (`running boots`).",
+        "out_of_scope": [
+          "acceptable",
+          "standard",
+          "catalogued"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The main ________ we rejected was the lack of independent safety data.",
+        "options": [
+          "A. Ø (leave blank)",
+          "B. one",
+          "C. ones",
+          "D. some"
+        ],
+        "answer": "B. one",
+        "explanation": "Sau `the main`, bắt buộc phải giữ lại `one` (`the main one`), không được lược bỏ.",
+        "out_of_scope": [
+          "blank"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Look at the volunteers near the gate — ________ wearing blue vests are paramedics.",
+        "options": [
+          "A. those ones",
+          "B. the ones",
+          "C. ones",
+          "D. these ones"
+        ],
+        "answer": "B. the ones",
+        "explanation": "Khi chỉ người cùng một cụm phân từ/mệnh đề xác định, dùng `the ones` (hoặc `those`), tránh dùng `those ones` để chỉ người.",
+        "out_of_scope": [
+          "paramedics"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "He (A) spilled coffee on (B) his jacket pocket, so he put his keys (C) in his (D) trouser one.",
+        "options": [
+          "A. spilled coffee",
+          "B. his jacket pocket",
+          "C. in his",
+          "D. trouser one"
+        ],
+        "answer": "D. trouser one -> trouser pocket",
+        "explanation": "Không dùng `one` sau danh từ đóng vai trò tính từ (`trouser`); phải lặp lại danh từ `pocket` (`trouser pocket`).",
+        "out_of_scope": [
+          "trouser"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "We (A) tested several prototypes, (B) and the only (C) that passed inspection (D) was model B.",
+        "options": [
+          "A. tested",
+          "B. and the only",
+          "C. that passed",
+          "D. was model B"
+        ],
+        "answer": "B. and the only -> and the only one",
+        "explanation": "Sau `the only`, không được lược bỏ `one`; phải viết đầy đủ là `the only one`.",
+        "out_of_scope": [
+          "prototypes",
+          "model"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Although (A) the new printers are faster, (B) the old are (C) far more reliable (D) for heavy cardstock.",
+        "options": [
+          "A. the new printers",
+          "B. the old",
+          "C. far more reliable",
+          "D. for heavy cardstock"
+        ],
+        "answer": "B. the old -> the old ones",
+        "explanation": "Sau tính từ (`old`) không chỉ màu sắc trong câu hoàn chỉnh, không được lược bỏ `ones` (`the old ones`).",
+        "out_of_scope": [
+          "cardstock"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "My old hiking backpack tore along the seam, so I ordered a waterproof ________ online.",
+        "answer": "one",
+        "explanation": "Dùng `one` để thay thế cho danh từ đếm được số ít (`backpack`) đã được nhắc đến trước đó khi có tính từ bổ nghĩa (`waterproof`).",
+        "out_of_scope": [
+          "backpack",
+          "seam"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "We didn't have enough distilled water for the experiment, so the lab assistant fetched ________ from the storage room.",
+        "answer": "some",
+        "explanation": "Không dùng `one / ones` cho danh từ không đếm được (`distilled water`); dùng `some` trong câu khẳng định.",
+        "out_of_scope": [
+          "distilled",
+          "storage"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Those porcelain bowls are too shallow for soup; please bring out the deeper ________ from the top shelf.",
+        "answer": "ones",
+        "explanation": "Dùng `ones` để thay thế cho danh từ đếm được số nhiều (`bowls`) khi có từ xác định/tính từ đi kèm (`the deeper`).",
+        "out_of_scope": [
+          "porcelain"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Several proposals were submitted, and each ________ was reviewed independently by three referees.",
+        "answer": "one",
+        "explanation": "Dùng `each one` (có `one`) khi nhấn mạnh từng cá thể trong nhóm hoặc trước giới từ `of`.",
+        "out_of_scope": [
+          "proposals"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "These wooden chairs are wobbling badly, whereas the metal ________ on the patio are completely sturdy.",
+        "answer": "ones",
+        "explanation": "Dùng `ones` thay cho danh từ đếm được số nhiều (`chairs`) có cụm tính từ/mạo từ xác định đi kèm (`the metal`).",
+        "out_of_scope": [
+          "wobbling"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "If you need extra graph paper for the geometry test, there is ________ in the bottom drawer.",
+        "answer": "some",
+        "explanation": "`Graph paper` là danh từ không đếm được nên không thể thay bằng `one`; dùng `some`.",
+        "out_of_scope": [
+          "graph",
+          "geometry"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Which sentence is grammatically INCORRECT in standard English?",
+        "options": [
+          "A. I prefer the blue curtains to the beige ones.",
+          "B. She lost her car keys and couldn't find the house ones either.",
+          "C. Which suitcase is yours? — The large one by the door.",
+          "D. Some of the apples were bruised, so we kept only the ripe ones."
+        ],
+        "answer": "B. She lost her car keys and couldn't find the house ones either.",
+        "explanation": "Không dùng `one / ones` sau danh từ đóng vai trò tính từ (`house`); phải lặp lại danh từ (`the house keys`).",
+        "out_of_scope": [
+          "standard"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The violinists who played in the first half were students, while ________ performing after the interval were professionals.",
+        "options": [
+          "A. ones",
+          "B. the ones",
+          "C. one",
+          "D. some ones"
+        ],
+        "answer": "B. the ones",
+        "explanation": "Khi xác định một nhóm người/vật cụ thể bằng mệnh đề phân từ (`performing after the interval`), dùng `the ones`.",
+        "out_of_scope": [
+          "interval"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "I was looking for a quiet café, and I finally found ________ tucked behind the bookshop.",
+        "options": [
+          "A. one",
+          "B. a one",
+          "C. some",
+          "D. ones"
+        ],
+        "answer": "A. one",
+        "explanation": "Thay cho cụm `a + danh từ đếm được số ít` (`a quiet café`) khi không có tính từ đi kèm, dùng `one` (không dùng `a one`).",
+        "out_of_scope": [
+          "tucked"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Which option completes the sentence naturally? 'Of all the documentaries at the festival, ________ about deep-sea exploration won the jury prize.'",
+        "options": [
+          "A. one",
+          "B. the one",
+          "C. a one",
+          "D. that one's"
+        ],
+        "answer": "B. the one",
+        "explanation": "Dùng `the one` trước cụm giới từ xác định (`about deep-sea exploration`) để chỉ một bộ phim tài liệu cụ thể.",
+        "out_of_scope": [
+          "exploration"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "A: 'Would you like another slice of sourdough bread?' B: 'No thanks, I've already had ________.'",
+        "options": [
+          "A. ones",
+          "B. any",
+          "C. one",
+          "D. it"
+        ],
+        "answer": "C. one",
+        "explanation": "`Slice` là danh từ đếm được số ít nên dùng `one` thay cho `a slice of sourdough bread`.",
+        "out_of_scope": [
+          "sourdough"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The (A) museum displays (B) ancient bronze coins alongside (C) modern silver (D) one.",
+        "options": [
+          "A. museum displays",
+          "B. ancient bronze coins",
+          "C. modern silver",
+          "D. one"
+        ],
+        "answer": "D. one -> ones",
+        "explanation": "Danh từ được thay thế là `coins` (số nhiều), nên phải dùng `ones` thay vì `one`.",
+        "out_of_scope": [
+          "ancient"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I (A) packed my winter coat, (B) but I accidentally (C) left my rain (D) one in the hallway.",
+        "options": [
+          "A. packed my winter coat",
+          "B. but I accidentally",
+          "C. left my rain",
+          "D. one in the hallway"
+        ],
+        "answer": "D. one in the hallway -> coat in the hallway",
+        "explanation": "Không dùng `one` sau danh từ bổ nghĩa (`rain`); cần lặp lại danh từ chính (`my raincoat`).",
+        "out_of_scope": [
+          "accidentally"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "We (A) sampled several local cheeses, (B) and (C) ones aged in oak barrels (D) tasted the sharpest.",
+        "options": [
+          "A. sampled several local cheeses",
+          "B. and",
+          "C. ones aged in oak barrels",
+          "D. tasted the sharpest"
+        ],
+        "answer": "C. ones aged in oak barrels -> the ones aged in oak barrels",
+        "explanation": "Không dùng `ones` đứng đầu cụm mà thiếu từ hạn định xác định (`the`) khi có cụm phân từ bổ nghĩa theo sau.",
+        "out_of_scope": [
+          "sampled"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "If (A) your bicycle tyre is flat, (B) you can borrow (C) my one (D) for the afternoon commute.",
+        "options": [
+          "A. your bicycle tyre is flat",
+          "B. you can borrow",
+          "C. my one",
+          "D. for the afternoon commute"
+        ],
+        "answer": "C. my one -> mine",
+        "explanation": "Trong tiếng Anh chuẩn, không dùng `my one`; phải dùng đại từ sở hữu `mine`.",
+        "out_of_scope": [
+          "commute"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "He (A) bought a (B) leather wallet in Florence, (C) a brown one, (D) and lost a one on the train.",
+        "options": [
+          "A. bought a",
+          "B. leather wallet in Florence",
+          "C. a brown one",
+          "D. and lost a one"
+        ],
+        "answer": "D. and lost a one -> and lost it",
+        "explanation": "Không dùng `a one` khi không có tính từ ở giữa; hơn nữa đây là chiếc ví cụ thể vừa mua nên dùng `it`.",
+        "out_of_scope": [
+          "wallet"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The (A) first draft was (B) rather vague, (C) whereas the (D) final was remarkably concise.",
+        "options": [
+          "A. first draft was",
+          "B. rather vague",
+          "C. whereas the",
+          "D. final was"
+        ],
+        "answer": "D. final was -> final one was",
+        "explanation": "Sau `the + tính từ` (`the final`) trong so sánh hai bản nháp số ít, cần có `one` (`the final one`) để tránh mơ hồ.",
+        "out_of_scope": [
+          "remarkably",
+          "concise"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_3",
+    "unit_number": 62,
+    "title": "So and not as substitutes for clauses, etc.",
+    "focus": "Cách dùng so và not để thay thế cho mệnh đề hoặc tính từ/trạng từ; phân biệt động từ đi với so và động từ không đi với so; cấu trúc phủ định và cấu trúc đồng tình/bất ngờ So + pronoun + verb. | Dùng `so` để thay thế cho một tính từ, trạng từ hoặc cả mệnh đề sau các động từ chỉ suy nghĩ và lời nói (`think`, `believe`, `expect`, `guess`, `hope`, `imagine`, `suppose`, `suspect`, `say`, `tell + O`, `be afraid`, `it appears/seems`). Không dùng `so` sau `doubt`, `accept`, `admit`, `agree`, `be certain`, `hear`, `know`, `promise`, `suggest`, `be sure`. => I think / suppose / hope / am afraid + so | I doubt / am sure + it / that (không dùng so) | Ở dạng phủ định: `appear`, `seem`, `suppose` dùng được cả `not` và `not ... so`; `believe`, `expect`, `imagine`, `think` ưu tiên `not ... so` (`I don't think so`); còn `be afraid`, `assume`, `guess`, `hope`, `presume`, `suspect` chỉ dùng `not` (`I hope ",
+    "other_questions_in_unit": [
+      "A: 'Do you think the negotiations will drag into next week?' B: 'I'm afraid ________.'",
+      "A: 'Could the train arrive early despite the snow?' B: '________, given the icy tracks.'",
+      "A: 'Could the historic theatre be demolished next year?' B: 'I certainly hope ________.' (negative)",
+      "A: 'Is the new train timetable already in effect?' B: 'It appears ________, judging by the departure board.'",
+      "A: 'Will the committee approve the budget without revisions?' B: 'I doubt ________, given the strict spending limits.'",
+      "A: 'Do you think (A) the marathon will be (B) cancelled because of the heat?' B: 'I (C) don't hope (D) so.'",
+      "A: 'Did (A) the witness recognise the (B) suspect's voice?' B: 'I (C) know (D) so, according to the report.'",
+      "A: 'Will (A) the new bridge ease (B) rush-hour congestion?' B: 'I (C) am certain (D) so.'",
+      "A: 'Look, (A) the kettle is boiling (B) over!' B: 'Oh, (C) so is (D) it! Let me turn it off.'"
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "A: 'Will the storm damage our harvest?' B: 'I certainly hope ________.' (negative)",
+        "answer": "not",
+        "explanation": "Động từ `hope` ở dạng phủ định thay thế mệnh đề chỉ dùng `I hope not`, không dùng `I don't hope so`.",
+        "out_of_scope": [
+          "harvest"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "A: 'Wait, you've left your headlights on!' B: 'Oh, ________ I have! Thanks for telling me.'",
+        "answer": "so",
+        "explanation": "Cấu trúc `so + pronoun + auxiliary` (`so I have`) diễn tả sự ngạc nhiên khi vừa mới nhận ra điều gì.",
+        "out_of_scope": [
+          "headlights"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "A: 'Is the director attending the Tokyo summit?' B: '________, though his assistant hasn't confirmed the flights.'",
+        "options": [
+          "A. I don't guess so",
+          "B. I guess not",
+          "C. I am not afraid so",
+          "D. I don't presume so"
+        ],
+        "answer": "B. I guess not",
+        "explanation": "Các động từ `guess`, `presume`, `be afraid` không dùng cấu trúc `don't ... so` mà chỉ dùng `... not` (`I guess not`).",
+        "out_of_scope": [
+          "guess"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "A: 'They've postponed the product launch until October.' B: '________; the marketing team briefed me yesterday.'",
+        "options": [
+          "A. So I hear",
+          "B. Yes, I hear",
+          "C. So have they",
+          "D. So do I"
+        ],
+        "answer": "A. So I hear",
+        "explanation": "`So I hear` mang nghĩa 'tôi cũng đã biết/nghe nói điều đó từ trước khi bạn nói' (khớp với vế sau `briefed me yesterday`).",
+        "out_of_scope": [
+          "briefed"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The new auditorium is acoustically superior to the old hall — even ________ when the balcony is full.",
+        "options": [
+          "A. more it",
+          "B. more so",
+          "C. so more",
+          "D. much it"
+        ],
+        "answer": "B. more so",
+        "explanation": "Cụm `even more so` dùng `so` để thay thế cho tính từ/cụm tính từ (`acoustically superior`) đã nhắc đến trước đó.",
+        "out_of_scope": [
+          "auditorium",
+          "acoustically"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "A: 'Will the (A) museum offer free admission (B) next month?' B: '(C) I don't hope so, because they need funds (D) for repairs.'",
+        "options": [
+          "A. museum",
+          "B. next month",
+          "C. I don't hope so",
+          "D. for repairs"
+        ],
+        "answer": "C. I don't hope so -> I hope not",
+        "explanation": "Với động từ `hope`, dạng phủ định thay thế cho mệnh đề bắt buộc là `I hope not`, không nói `I don't hope so`.",
+        "out_of_scope": [
+          "admission",
+          "funds"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "A: 'Did she (A) agree to lead the expedition?' B: '(B) I believe not, (C) or at least she (D) didn't tell me so.'",
+        "options": [
+          "A. agree to lead",
+          "B. I believe not",
+          "C. or at least",
+          "D. didn't tell me so"
+        ],
+        "answer": "B. I believe not -> I don't believe so",
+        "explanation": "Với `believe` (cũng như `think`, `expect`, `imagine`), dạng phủ định tự nhiên là `I don't believe so` thay vì `I believe not`.",
+        "out_of_scope": [
+          "expedition"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "A: 'Is the (A) lab safe to enter?' B: '(B) I'm certain so, as the (C) ventilation system was (D) just checked.'",
+        "options": [
+          "A. lab safe",
+          "B. I'm certain so",
+          "C. ventilation system",
+          "D. just checked"
+        ],
+        "answer": "B. I'm certain so -> I'm certain it is",
+        "explanation": "Không dùng `so` sau `be certain`; phải nói `I'm certain it is` hoặc `I'm certain of it`.",
+        "out_of_scope": [
+          "ventilation"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "A: 'Do you think the ferry will sail despite the fog?' B: 'I expect ________, as visibility is improving.'",
+        "answer": "so",
+        "explanation": "Dùng `so` sau động từ `expect` để thay thế cho cả mệnh đề khẳng định (`that the ferry will sail`).",
+        "out_of_scope": [
+          "visibility"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "A: 'You've forgotten to attach the spreadsheet to your email!' B: 'Oh, ________ I have! Let me resend it.'",
+        "answer": "so",
+        "explanation": "Dùng cấu trúc `So + pronoun + auxiliary/verb` (`so I have`) để bày tỏ sự ngạc nhiên khi nhận ra một sự thật.",
+        "out_of_scope": [
+          "resend"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The coastal road is notoriously steep — ________ much so that heavy lorries are banned from using it.",
+        "answer": "so",
+        "explanation": "Dùng `so much so that ...` để nhấn mạnh mức độ cao của tính chất vừa nêu dẫn đến kết quả.",
+        "out_of_scope": [
+          "coastal",
+          "notoriously",
+          "steep"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "A: 'Are you sure the parcel will arrive before Friday?' B: 'I'm afraid ________; the courier warned of delays.' (negative)",
+        "answer": "not",
+        "explanation": "Với `be afraid`, dạng phủ định luôn là `I'm afraid not`.",
+        "out_of_scope": [
+          "courier"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "A: 'Has Dr. Patel accepted the visiting professorship?' B: '________, though no formal announcement has been made.'",
+        "options": [
+          "A. I hear so",
+          "B. So I hear",
+          "C. I know so",
+          "D. I am certain so"
+        ],
+        "answer": "B. So I hear",
+        "explanation": "Không dùng `hear so`, `know so`, `be certain so`; với `hear`, dùng đảo ngữ `So I hear` để nói rằng mình nghe nói như vậy.",
+        "out_of_scope": [
+          "professorship"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "A: 'Will the museum stay open late on Thursday?' B: '________; they usually close at five on weekdays.'",
+        "options": [
+          "A. I don't suppose so",
+          "B. I suspect not",
+          "C. I don't suspect so",
+          "D. Both A and B are acceptable, though A is common"
+        ],
+        "answer": "A. I don't suppose so",
+        "explanation": "Động từ `suppose` dùng được cả `I don't suppose so` và `I suppose not`; không dùng `don't suspect so` hay `suspect not` theo cách này trong đáp án nhiễu, nên A chuẩn xác.",
+        "out_of_scope": [
+          "weekdays",
+          "acceptable"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which response is grammatically INCORRECT?",
+        "options": [
+          "A. A: 'Is the printer out of toner?' B: 'I believe so.'",
+          "B. A: 'Did the board reject the merger?' B: 'I'm afraid not.'",
+          "C. A: 'Will the flights resume tonight?' B: 'I'm sure so.'",
+          "D. A: 'Is the library closed for renovations?' B: 'It seems so.'"
+        ],
+        "answer": "C. A: 'Will the flights resume tonight?' B: 'I'm sure so.'",
+        "explanation": "Không dùng `so` sau `be sure` hoặc `be certain`; phải nói `I'm sure it will` hoặc `Yes, I'm sure of it`.",
+        "out_of_scope": [
+          "toner",
+          "renovations"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "A: 'Are the archives accessible to undergraduate students?' B: '________, provided they bring a faculty letter.'",
+        "options": [
+          "A. I imagine so",
+          "B. I promise so",
+          "C. I agree so",
+          "D. I admit so"
+        ],
+        "answer": "A. I imagine so",
+        "explanation": "Dùng `so` sau `imagine` (`I imagine so`). Không dùng `so` sau `promise`, `agree`, `admit`.",
+        "out_of_scope": [
+          "accessible",
+          "faculty"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "A: 'You promised to water the ferns, and they're thriving!' B: '________, aren't they?'",
+        "options": [
+          "A. So they are",
+          "B. So are they",
+          "C. They are so",
+          "D. Neither are they"
+        ],
+        "answer": "A. So they are",
+        "explanation": "Dùng `So + pronoun + verb` (`So they are`) để đồng tình xác nhận một nhận xét vừa được nêu.",
+        "out_of_scope": [
+          "ferns"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "If the software update fails to install, ________, please contact the IT helpdesk immediately.",
+        "options": [
+          "A. if not",
+          "B. if so",
+          "C. so if",
+          "D. not so"
+        ],
+        "answer": "B. if so",
+        "explanation": "`If so` mang nghĩa 'nếu đúng như vậy' (nếu bản cập nhật không cài được).",
+        "out_of_scope": [
+          "helpdesk"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "A: 'Is (A) the gallery hosting a (B) retrospective next month?' B: 'They (C) told (D) so yesterday.'",
+        "options": [
+          "A. the gallery hosting a",
+          "B. retrospective next month",
+          "C. told",
+          "D. so yesterday"
+        ],
+        "answer": "C. told -> told me (hoặc: said)",
+        "explanation": "Động từ `tell` khi đi với `so` bắt buộc phải có tân ngữ chỉ người (`told me so`), hoặc đổi thành `said so`.",
+        "out_of_scope": [
+          "retrospective"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "A: 'Could (A) the budget deficit be (B) larger than projected?' B: 'I (C) doubt (D) so.'",
+        "options": [
+          "A. the budget deficit be",
+          "B. larger than projected",
+          "C. doubt",
+          "D. so"
+        ],
+        "answer": "D. so -> it",
+        "explanation": "Không dùng `so` sau `doubt`; phải dùng `I doubt it` (hoặc `I doubt that`).",
+        "out_of_scope": [
+          "deficit"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The (A) manuscript was (B) badly water-damaged — (C) too much so that half the (D) ink had faded.",
+        "options": [
+          "A. manuscript was",
+          "B. badly water-damaged",
+          "C. too much so",
+          "D. ink had faded"
+        ],
+        "answer": "C. too much so -> so much so",
+        "explanation": "Cụm cố định diễn tả mức độ dẫn đến kết quả là `so much so that ...`, không dùng `too much so`.",
+        "out_of_scope": [
+          "ink"
+        ]
+      }
+    ]
+  }
+]

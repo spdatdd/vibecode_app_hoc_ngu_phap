@@ -1,0 +1,161 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': There is a nice picture ___ the front of the food box.",
+  "answer": "on",
+  "explanation": "Dùng 'on' để nói một thứ nằm trên bề mặt phía trước của vật."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': Please write your name ___ the line at the bottom.",
+  "answer": "on",
+  "explanation": "Dùng 'on' khi viết trên một đường kẻ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "There was (A) a cat (B) sitting (C) in (D) the wall above my bed.",
+  "options": [
+   "A. a cat",
+   "B. sitting",
+   "C. in",
+   "D. the wall"
+  ],
+  "answer": "C. in -> on",
+  "explanation": "Dùng 'on' khi nói một vật hoặc người ở trên bề mặt của tường."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "We put (A) a small note (B) at (C) the board (D) near the door.",
+  "options": [
+   "A. a small note",
+   "B. at",
+   "C. the board",
+   "D. near the door"
+  ],
+  "answer": "B. at -> on",
+  "explanation": "Dùng 'on' khi một tờ giấy được đặt hoặc dán trên bề mặt bảng."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': There are several nice pictures hanging ___ the wall of my room.",
+  "answer": "on",
+  "explanation": "Dùng 'on' để nói tranh được treo trên bề mặt tường."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': Keep the fresh food ___ a small bowl of cold water.",
+  "answer": "in",
+  "explanation": "Dùng 'in' khi một vật nằm bên trong một vật chứa."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': Someone is hitting ___ the front door; could you see who it is?",
+  "answer": "at",
+  "explanation": "Dùng 'at' trong cụm 'hit at the door' để chỉ hành động tác động vào cửa."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': Turn left ___ the next road crossing and you will see the shop.",
+  "answer": "at",
+  "explanation": "Dùng 'at' để chỉ một địa điểm cụ thể."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Vienna is a big city next to the Danube River.'",
+  "options": [
+   "A. in",
+   "B. on",
+   "C. at",
+   "D. inside"
+  ],
+  "answer": "B. on",
+  "explanation": "Dùng 'on' để nói một thành phố nằm bên một con sông."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The man is standing ___ the desk near the front door.'",
+  "options": [
+   "A. in",
+   "B. on",
+   "C. at",
+   "D. into"
+  ],
+  "answer": "C. at",
+  "explanation": "Dùng 'at' để chỉ vị trí của một người tại một địa điểm cụ thể."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'There is a small picture ___ the bottom of this cup.'",
+  "options": [
+   "A. in",
+   "B. on",
+   "C. at",
+   "D. to"
+  ],
+  "answer": "C. at",
+  "explanation": "Dùng 'at the bottom of' để chỉ vị trí ở đáy của một vật."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'I saw a small mark ___ the screen of my new phone.'",
+  "options": [
+   "A. in",
+   "B. at",
+   "C. on",
+   "D. inside"
+  ],
+  "answer": "C. on",
+  "explanation": "Dùng 'on' khi một dấu nhỏ xuất hiện trên bề mặt màn hình."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The birds were sitting quietly ___ the water.'",
+  "options": [
+   "A. in",
+   "B. on",
+   "C. at",
+   "D. by"
+  ],
+  "answer": "B. on",
+  "explanation": "Dùng 'on' khi nói chim ở trên mặt nước."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "My grandmother (A) spends hours (B) sitting (C) on (D) her old chair.",
+  "options": [
+   "A. spends hours",
+   "B. sitting",
+   "C. on",
+   "D. her old chair"
+  ],
+  "answer": "C. on -> in",
+  "explanation": "Dùng 'in' với một số loại ghế có chỗ ngồi sâu, như 'sit in an armchair'."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The people (A) stopped to rest (B) in (C) the top (D) of the hill.",
+  "options": [
+   "A. stopped to rest",
+   "B. in",
+   "C. the top",
+   "D. of the hill"
+  ],
+  "answer": "B. in -> at",
+  "explanation": "Dùng 'at the top of' để chỉ vị trí ở đỉnh của ngọn đồi."
+ }
+]

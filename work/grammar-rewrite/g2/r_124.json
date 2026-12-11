@@ -1,0 +1,114 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': Our hotel room is ___ the third floor, with a nice view of the garden.",
+  "answer": "on",
+  "explanation": "Dùng 'on' trước số tầng của một tòa nhà."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': Look! There are three big things ___ the sky.",
+  "answer": "in",
+  "explanation": "Dùng 'in the sky' để nói một vật ở trên bầu trời."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The shop (A) is (B) in (C) the ground floor (D) of the big building.",
+  "options": [
+   "A. is",
+   "B. in",
+   "C. the ground floor",
+   "D. of the big building"
+  ],
+  "answer": "B. in -> on",
+  "explanation": "Dùng 'on' trước tên tầng của một tòa nhà."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'at' hoặc 'on': All the students stood ___ a line for the school photo.",
+  "answer": "in",
+  "explanation": "Dùng 'in a line' để diễn tả mọi người đứng thành hàng."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The tallest building ___ the world is in Dubai.'",
+  "options": [
+   "A. on",
+   "B. at",
+   "C. of",
+   "D. in"
+  ],
+  "answer": "D. in",
+  "explanation": "Dùng 'in the world' khi nói về một thứ trong phạm vi toàn thế giới."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The teacher's desk is ___ the front of the room.'",
+  "options": [
+   "A. in",
+   "B. on",
+   "C. at",
+   "D. to"
+  ],
+  "answer": "C. at",
+  "explanation": "Dùng 'at the front of' để chỉ vị trí ở phía trước của một căn phòng."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Please write (A) your full name (B) in (C) the front (D) of your test paper.",
+  "options": [
+   "A. your full name",
+   "B. in",
+   "C. the front",
+   "D. of your test paper"
+  ],
+  "answer": "B. in -> on",
+  "explanation": "Dùng 'on the front of' để nói về bề mặt phía trước của một vật."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Look! (A) Your name isn't (B) in (C) the list of people (D) for tonight's party.",
+  "options": [
+   "A. Your name",
+   "B. in",
+   "C. the list of people",
+   "D. for tonight's party"
+  ],
+  "answer": "B. in -> on",
+  "explanation": "Dùng 'on the list' khi nói tên ai đó có trong danh sách."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The main post office (A) is (B) in (C) the right (D) as you leave the train station.",
+  "options": [
+   "A. is",
+   "B. in",
+   "C. the right",
+   "D. as you leave"
+  ],
+  "answer": "B. in -> on",
+  "explanation": "Dùng 'on the right' để chỉ vị trí ở bên phải."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I couldn't know (A) my cousin (B) on (C) that old family picture (D) at first.",
+  "options": [
+   "A. couldn't know",
+   "B. on",
+   "C. that old family picture",
+   "D. at first"
+  ],
+  "answer": "B. on -> in",
+  "explanation": "Dùng 'in a picture' khi nói một người xuất hiện trong bức ảnh."
+ }
+]

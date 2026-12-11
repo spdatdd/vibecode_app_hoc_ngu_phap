@@ -1,0 +1,180 @@
+[
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I have a terrible ______ because I looked at my computer all day.",
+  "options": [
+   "A. head ache",
+   "B. headaches",
+   "C. headache",
+   "D. aching head"
+  ],
+  "answer": "C. headache",
+  "explanation": "Headache là một từ ghép, số ít sau a terrible."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The new ______ in the town centre makes it much easier to leave your car on weekends.",
+  "options": [
+   "A. cars park",
+   "B. car park",
+   "C. parking car",
+   "D. park of car"
+  ],
+  "answer": "B. car park",
+  "explanation": "Danh từ ghép “car park” có danh từ bổ nghĩa “car” ở dạng số ít."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Our garden has (A) more than thirty (B) apples trees that (C) give us sweet fruit every (D) year.",
+  "options": [
+   "A. more than thirty",
+   "B. apples trees",
+   "C. give us sweet fruit",
+   "D. year"
+  ],
+  "answer": "B. apples trees -> apple trees",
+  "explanation": "Trong danh từ ghép, danh từ đứng trước thường ở dạng số ít: “apple trees”."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "It was (A) a four-hours drive from the city to (B) the small town, so we (C) stopped on the way for (D) lunch.",
+  "options": [
+   "A. a four-hours drive",
+   "B. the small town",
+   "C. stopped on the way",
+   "D. lunch"
+  ],
+  "answer": "A. a four-hours drive -> a four-hour drive",
+  "explanation": "Trong cụm danh từ có số đếm và đơn vị thời gian làm tính từ, danh từ thời gian dùng số ít."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "We booked a ______ (five-star / five-stars) hotel for our parents' special day.",
+  "answer": "five-star",
+  "explanation": "Trong tính từ ghép đứng trước danh từ, “star” dùng dạng số ít."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Please put the ______ (milk bottle / bottle of milk) in the bin outside.",
+  "answer": "milk bottle",
+  "explanation": "“Milk bottle” là danh từ ghép, trong đó “milk” bổ nghĩa cho “bottle”."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "She works as a ______ (bus driver / buses driver) in her town.",
+  "answer": "bus driver",
+  "explanation": "Trong danh từ ghép “bus driver”, danh từ đứng trước dùng dạng số ít."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "I need to buy a new ______ (toothbrush / toothbrushes) before we go away.",
+  "answer": "toothbrush",
+  "explanation": "Sau a new cần danh từ số ít: toothbrush."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Each person took ______ (a bottle of water / a water bottle), and they drank it all before lunch.",
+  "answer": "a bottle of water",
+  "explanation": "“A bottle of water” diễn tả một chai nước; danh từ chính là “bottle”."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The school is looking for an experienced ______ to help run the school.",
+  "options": [
+   "A. schools manager",
+   "B. manager of schools",
+   "C. school manager",
+   "D. schooles manager"
+  ],
+  "answer": "C. school manager",
+  "explanation": "Trong danh từ ghép “school manager”, danh từ đứng trước dùng dạng số ít."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "After the rain, workers had to fix several damaged ______ along the road.",
+  "options": [
+   "A. roads signs",
+   "B. road signs",
+   "C. road sign",
+   "D. sign of roads"
+  ],
+  "answer": "B. road signs",
+  "explanation": "Trong danh từ ghép “road signs”, danh từ bổ nghĩa “road” dùng dạng số ít; danh từ chính “signs” ở số nhiều."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "We planted (A) three lemons trees near (B) the house so we (C) could have fresh fruit (D) in summer.",
+  "options": [
+   "A. three lemons trees",
+   "B. the house so we",
+   "C. could have fresh fruit",
+   "D. in summer"
+  ],
+  "answer": "A. three lemons trees -> three lemon trees",
+  "explanation": "Trong danh từ ghép “lemon trees”, danh từ bổ nghĩa “lemon” dùng dạng số ít."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "They are (A) building a new (B) ten-storeys building near (C) the town centre in (D) this area.",
+  "options": [
+   "A. building a new",
+   "B. ten-storeys building",
+   "C. the town centre in",
+   "D. this area"
+  ],
+  "answer": "B. ten-storeys building -> ten-storey building",
+  "explanation": "Trong tính từ ghép có số đếm, danh từ chỉ đơn vị dùng dạng số ít."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The trip from (A) Hanoi to Seoul (B) took nearly (C) four-hour because of (D) bad weather.",
+  "options": [
+   "A. Hanoi to Seoul",
+   "B. took nearly",
+   "C. four-hour",
+   "D. bad weather"
+  ],
+  "answer": "C. four-hour -> four hours",
+  "explanation": "Sau “took nearly” để chỉ khoảng thời gian, dùng cụm danh từ số nhiều “four hours”."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I always keep (A) one spare (B) car keys in (C) my desk drawer in case I (D) lose my main set.",
+  "options": [
+   "A. one spare",
+   "B. car keys",
+   "C. my desk drawer in case I",
+   "D. lose my main set"
+  ],
+  "answer": "B. car keys -> car key",
+  "explanation": "Sau “one” cần danh từ số ít; trong danh từ ghép “car key”, “car” cũng dùng dạng số ít."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Before the family arrived, I put (A) six clean (B) glasses of wine on (C) the table next to (D) the plates.",
+  "options": [
+   "A. six clean",
+   "B. glasses of wine",
+   "C. the table next to",
+   "D. the plates"
+  ],
+  "answer": "B. glasses of wine -> wine glasses",
+  "explanation": "“Wine glasses” là danh từ ghép chỉ những chiếc ly dùng để uống rượu."
+ }
+]

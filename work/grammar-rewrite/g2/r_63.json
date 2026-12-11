@@ -1,0 +1,181 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Some older people had difficulty ______ (climb) the high steps to the old temple.",
+  "answer": "climbing",
+  "explanation": "Have difficulty + V-ing: gặp khó khăn khi làm việc gì."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "The cook is busy ______ (cook) the special food for tonight's party.",
+  "answer": "cooking",
+  "explanation": "Be busy + V-ing: bận làm việc gì."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "That film about life under the sea is definitely worth ______.",
+  "options": [
+   "A. to watch",
+   "B. watching",
+   "C. watch",
+   "D. watched"
+  ],
+  "answer": "B. watching",
+  "explanation": "Worth + V-ing: đáng để làm việc gì."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "It's no use ______ to fix that broken screen; buying a new tablet will cost less.",
+  "options": [
+   "A. trying",
+   "B. to try",
+   "C. try",
+   "D. tried"
+  ],
+  "answer": "A. trying",
+  "explanation": "It's no use + V-ing: thật vô ích khi làm việc gì."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Last Sunday, my friends and I went ______ in the woods.",
+  "options": [
+   "A. to walk",
+   "B. walk",
+   "C. walking",
+   "D. walked"
+  ],
+  "answer": "C. walking",
+  "explanation": "Go + V-ing diễn tả hoạt động giải trí, ví dụ go walking."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Lucas spent the whole weekend ______ his room and putting old things in order.",
+  "options": [
+   "A. to clean",
+   "B. clean",
+   "C. cleaned",
+   "D. cleaning"
+  ],
+  "answer": "D. cleaning",
+  "explanation": "Spend time + V-ing: dành thời gian làm việc gì."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "It's no use ______ (complain) about the weather; let's just put on our coats and go.",
+  "answer": "complaining",
+  "explanation": "It's no use + V-ing: thật vô ích khi làm việc gì."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "We had a hard time ______ (find) a place to leave the car near the night market on Saturday.",
+  "answer": "finding",
+  "explanation": "Have a hard time + V-ing: gặp khó khăn khi làm việc gì."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Don't waste your energy ______ (argue) with someone who does not listen to facts.",
+  "answer": "arguing",
+  "explanation": "Waste energy + V-ing: lãng phí sức lực vào việc gì."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "There is no point in ______ (lock) the small room now that the grass-cutting machine has already been taken.",
+  "answer": "locking",
+  "explanation": "There is no point in + V-ing: không có ích gì khi làm việc gì."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The people helping others were busy ______ (pack) food boxes for families who lost their homes in the flood.",
+  "answer": "packing",
+  "explanation": "Be busy + V-ing: bận làm việc gì."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Is the museum about people and their lives really worth ______ if we only have half a day in Hanoi?",
+  "options": [
+   "A. to visit",
+   "B. visiting",
+   "C. visit",
+   "D. visited"
+  ],
+  "answer": "B. visiting",
+  "explanation": "Worth + V-ing: đáng để làm việc gì."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "My brother spent almost three hours ______ his old guitar last Sunday.",
+  "options": [
+   "A. cleaning",
+   "B. to clean",
+   "C. clean",
+   "D. cleaned"
+  ],
+  "answer": "A. cleaning",
+  "explanation": "Spend time + V-ing: dành thời gian làm việc gì."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Next weekend, everyone in our office is going ______ on the river to celebrate the end of our work.",
+  "options": [
+   "A. to go by boat",
+   "B. go by boat",
+   "C. boating",
+   "D. went by boat"
+  ],
+  "answer": "C. boating",
+  "explanation": "Go + V-ing diễn tả hoạt động giải trí, ví dụ go boating."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Because of (A) the strong way he speaks, (B) I had difficulty (C) to know what (D) the man said.",
+  "options": [
+   "A. the strong way he speaks",
+   "B. I had difficulty",
+   "C. to know what",
+   "D. the man said"
+  ],
+  "answer": "C. to know what -> knowing what",
+  "explanation": "Have difficulty + V-ing: gặp khó khăn khi làm việc gì."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "My sister (A) is busy (B) to write letters (C) for her school party (D) this evening.",
+  "options": [
+   "A. is busy",
+   "B. to write letters",
+   "C. for her school party",
+   "D. this evening"
+  ],
+  "answer": "B. to write letters -> writing letters",
+  "explanation": "Be busy + V-ing: bận làm việc gì."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Whenever (A) there is fresh snow, (B) people who live near us (C) love to go (D) to ski in the hills.",
+  "options": [
+   "A. there is fresh snow",
+   "B. people who live near us",
+   "C. love to go",
+   "D. to ski in the hills"
+  ],
+  "answer": "D. to ski in the hills -> skiing in the hills",
+  "explanation": "Go + V-ing diễn tả hoạt động giải trí, ví dụ go skiing."
+ }
+]

@@ -1,0 +1,148 @@
+[
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Sorry, I didn't mean to keep you _____ in the hall.",
+  "options": [
+   "A. wait",
+   "B. to wait",
+   "C. waiting",
+   "D. waited"
+  ],
+  "answer": "C. waiting",
+  "explanation": "Cấu trúc keep someone doing something."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Have you finished (A) to write (B) your letter (C) for the new job yet (D)?",
+  "options": [
+   "A. Have you finished",
+   "B. to write",
+   "C. your letter",
+   "D. for the new job yet"
+  ],
+  "answer": "B. to write -> writing",
+  "explanation": "Sau finish dùng động từ thêm -ing."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "We had to put off (A) to clean (B) the garden wall (C) because of the heavy rain (D).",
+  "options": [
+   "A. put off",
+   "B. to clean",
+   "C. the garden wall",
+   "D. because of the heavy rain"
+  ],
+  "answer": "B. to clean -> cleaning",
+  "explanation": "Sau put off dùng động từ thêm -ing."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The child admitted _____ (break) the house window with his ball.",
+  "answer": "breaking / having broken",
+  "explanation": "Sau admit dùng động từ thêm -ing; có thể dùng having + V3 để nhấn mạnh hành động đã xảy ra trước đó."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "If you keep _____ (talk) while the teacher speaks, we will never end the class on time.",
+  "answer": "talking",
+  "explanation": "Sau keep dùng động từ thêm -ing."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Does your new job involve _____ (travel) to other towns every month?",
+  "answer": "travelling / traveling",
+  "explanation": "Sau involve dùng động từ thêm -ing."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "She admitted _____ (make) a mistake in the numbers.",
+  "answer": "making / having made",
+  "explanation": "Sau admit dùng động từ thêm -ing hoặc having + V3."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Do you fancy _____ (go) out for a bowl of soup after the film?",
+  "answer": "going",
+  "explanation": "Sau fancy dùng động từ thêm -ing."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "You risk _____ (lose) all your work if you don't plug in your charger.",
+  "answer": "losing",
+  "explanation": "Sau risk dùng động từ thêm -ing."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Why don't we practise _____ the words together before the test?",
+  "options": [
+   "A. speaking",
+   "B. to speak",
+   "C. speak",
+   "D. spoke"
+  ],
+  "answer": "A. speaking",
+  "explanation": "Sau practise dùng động từ thêm -ing."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Would you mind (A) to close the door (B) because the wind (C) is bringing leaves inside (D)?",
+  "options": [
+   "A. Would you mind",
+   "B. to close the door",
+   "C. because the wind",
+   "D. is bringing leaves inside"
+  ],
+  "answer": "B. to close the door -> closing the door",
+  "explanation": "Sau would you mind dùng động từ thêm -ing."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "My brother (A) gave up (B) to collect old coins (C) when he started university (D).",
+  "options": [
+   "A. My brother",
+   "B. gave up",
+   "C. to collect old coins",
+   "D. when he started university"
+  ],
+  "answer": "C. to collect old coins -> collecting old coins",
+  "explanation": "Sau give up dùng động từ thêm -ing."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I'm considering (A) to apply for (B) a summer job (C) in Nha Trang (D).",
+  "options": [
+   "A. I'm considering",
+   "B. to apply for",
+   "C. a summer job",
+   "D. in Nha Trang"
+  ],
+  "answer": "B. to apply for -> applying for",
+  "explanation": "Sau consider dùng động từ thêm -ing."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The man (A) avoided to be (B) anywhere near (C) the big building that night (D).",
+  "options": [
+   "A. The man",
+   "B. avoided to be",
+   "C. anywhere near",
+   "D. the big building that night"
+  ],
+  "answer": "B. avoided to be -> avoided being",
+  "explanation": "Sau avoid dùng động từ thêm -ing."
+ }
+]

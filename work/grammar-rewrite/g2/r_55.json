@@ -1,0 +1,219 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "The man at the door reminded everyone ______ (keep) their name cards easy to see at all times.",
+  "answer": "to keep",
+  "explanation": "Cấu trúc remind someone to do something."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Because of the sudden storm, the people were made ______ (wait) inside the house for three hours.",
+  "answer": "to wait",
+  "explanation": "Ở thể bị động, make someone do something chuyển thành be made to do something."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "My aunt doesn't let anyone ______ (use) her old sewing machine without asking.",
+  "answer": "use",
+  "explanation": "Sau let someone dùng động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Would you like ______ you look at the pictures this afternoon?",
+  "options": [
+   "A. that I help",
+   "B. me helping",
+   "C. me to help",
+   "D. me help"
+  ],
+  "answer": "C. me to help",
+  "explanation": "Cấu trúc would like someone to do something."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The bright sun and cool wind made the whole afternoon ______ nice.",
+  "options": [
+   "A. to feel",
+   "B. feeling",
+   "C. felt",
+   "D. feel"
+  ],
+  "answer": "D. feel",
+  "explanation": "Sau make someone/something dùng động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The new app (A) enables people (B) arrange their bills (C) in order (D).",
+  "options": [
+   "A. The new app",
+   "B. enables people",
+   "C. arrange their bills",
+   "D. in order"
+  ],
+  "answer": "C. arrange their bills -> to arrange their bills",
+  "explanation": "Cấu trúc enable someone to do something."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "My parents encouraged me _____ (apply) for a job in another country.",
+  "answer": "to apply",
+  "explanation": "Cấu trúc encourage someone to do something."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The long walk made every person _____ (sweat) a lot in the sun.",
+  "answer": "sweat",
+  "explanation": "Sau make someone dùng động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Who taught you _____ so well?",
+  "options": [
+   "A. write",
+   "B. writing",
+   "C. to write",
+   "D. wrote"
+  ],
+  "answer": "C. to write",
+  "explanation": "Cấu trúc teach someone to do something."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "The loud thunder caused the dog _____ under the sofa.",
+  "options": [
+   "A. hide",
+   "B. hiding",
+   "C. to hide",
+   "D. hid"
+  ],
+  "answer": "C. to hide",
+  "explanation": "Cấu trúc cause someone to do something."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "At the door, people are made _____ their bags for the police.",
+  "options": [
+   "A. open",
+   "B. opening",
+   "C. to open",
+   "D. opened"
+  ],
+  "answer": "C. to open",
+  "explanation": "Ở thể bị động, make someone do something chuyển thành be made to do something."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The teacher _____ that we wear comfortable shoes for the walk around the old town.",
+  "options": [
+   "A. advised",
+   "B. suggested",
+   "C. persuaded",
+   "D. reminded"
+  ],
+  "answer": "B. suggested",
+  "explanation": "Suggest that + chủ ngữ + động từ nguyên mẫu."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "We invited the people next door _____ dinner with us on Saturday evening.",
+  "options": [
+   "A. to have",
+   "B. having",
+   "C. have",
+   "D. had"
+  ],
+  "answer": "A. to have",
+  "explanation": "Cấu trúc invite someone to do something."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "The dentist (A) advised me (B) brushing my teeth (C) twice a day with toothpaste (D).",
+  "options": [
+   "A. The dentist",
+   "B. advised me",
+   "C. brushing my teeth",
+   "D. twice a day with toothpaste"
+  ],
+  "answer": "C. brushing my teeth -> to brush my teeth",
+  "explanation": "Cấu trúc advise someone to do something."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The museum doesn't allow (A) people taking (B) photos (C) inside the old building (D).",
+  "options": [
+   "A. The museum doesn't allow",
+   "B. people taking",
+   "C. photos",
+   "D. inside the old building"
+  ],
+  "answer": "B. people taking -> people to take",
+  "explanation": "Cấu trúc allow someone to do something."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The short film (A) made all the children (B) to laugh (C) loudly in the waiting room (D).",
+  "options": [
+   "A. The short film",
+   "B. made all the children",
+   "C. to laugh",
+   "D. loudly in the waiting room"
+  ],
+  "answer": "C. to laugh -> laugh",
+  "explanation": "Sau make someone dùng động từ nguyên mẫu không có to."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "She persuaded (A) her sister (B) joining (C) the weekend music club (D).",
+  "options": [
+   "A. She persuaded",
+   "B. her sister",
+   "C. joining",
+   "D. the weekend music club"
+  ],
+  "answer": "C. joining -> to join",
+  "explanation": "Cấu trúc persuade someone to do something."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Our manager (A) got a man (B) fixing (C) the shared printer (D).",
+  "options": [
+   "A. Our manager",
+   "B. got a man",
+   "C. fixing",
+   "D. the shared printer"
+  ],
+  "answer": "C. fixing -> to fix",
+  "explanation": "Cấu trúc get someone to do something."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Because of the power cut, (A) the people were made (B) wait outside (C) until the lights came back (D).",
+  "options": [
+   "A. Because of the power cut,",
+   "B. the people were made",
+   "C. wait outside",
+   "D. until the lights came back"
+  ],
+  "answer": "C. wait outside -> to wait outside",
+  "explanation": "Ở thể bị động, make someone do something chuyển thành be made to do something."
+ }
+]

@@ -1,0 +1,1096 @@
+[
+  {
+    "book": "grammar_1",
+    "unit_number": 106,
+    "items": [
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Look at those fish swimming _____ the lake!",
+        "options": [
+          "A. on",
+          "B. in",
+          "C. at",
+          "D. by"
+        ],
+        "answer": "B. in",
+        "explanation": "Dùng \"in\" với nước/không gian chứa đựng: cá bơi \"in the lake\" (trong hồ)."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "There is (A) a cup of tea (B) in (C) the table right next to (D) my bed.",
+        "options": [
+          "A. a cup of tea",
+          "B. in",
+          "C. the table",
+          "D. my bed"
+        ],
+        "answer": "B. in -> on",
+        "explanation": "Cốc trà nằm trên bề mặt cái bàn nên phải dùng \"on the table\", không dùng \"in\"."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Have you ever ridden _____ a motorbike along the road by the sea?",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "B. on",
+        "explanation": "Với phương tiện cưỡi như xe máy, xe đạp, ngựa ta dùng \"on\": \"ridden on a motorbike\"."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "My uncle owns a small shop _____ the centre of Hoi An.",
+        "options": [
+          "A. on",
+          "B. at",
+          "C. in",
+          "D. to"
+        ],
+        "answer": "C. in",
+        "explanation": "Dùng \"in\" với khu vực trong thành phố: \"in the centre of Hoi An\" (ở trung tâm Hội An)."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "There is a police officer sitting _____ the reception desk.",
+        "options": [
+          "A. on",
+          "B. in",
+          "C. at",
+          "D. under"
+        ],
+        "answer": "C. at",
+        "explanation": "Dùng \"at\" cho một vị trí cụ thể như bàn làm việc/quầy: \"sitting at the reception desk\" (ngồi tại quầy lễ tân)."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 107,
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Who is that smiling child standing _____ the left in this photograph?",
+        "answer": "on",
+        "explanation": "Chỉ vị trí bên trái/bên phải trong ảnh ta dùng \"on the left / on the right\"."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The main reception desk (A) is (B) in (C) the ground floor near (D) the entrance.",
+        "options": [
+          "A. is",
+          "B. in",
+          "C. the ground floor",
+          "D. the entrance"
+        ],
+        "answer": "B. in -> on",
+        "explanation": "Với tầng của tòa nhà ta dùng \"on\": \"on the ground floor\" (ở tầng trệt)."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "I read an interesting article about new cars _____ the newspaper this morning.",
+        "answer": "in",
+        "explanation": "Thông tin nằm trong báo, sách, tạp chí ta dùng \"in\": \"in the newspaper\"."
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Our class is _____ the second floor, right next to the science room.",
+        "answer": "on",
+        "explanation": "Với tầng của tòa nhà ta dùng \"on\": \"on the second floor\" (ở tầng hai)."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Look at that big bird flying high _____ the sky!",
+        "answer": "in",
+        "explanation": "Bầu trời là một không gian rộng nên ta dùng \"in the sky\"."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Tom is (A) feeling ill, so (B) he is staying (C) on (D) bed all morning.",
+        "options": [
+          "A. feeling ill",
+          "B. he is staying",
+          "C. on",
+          "D. all morning"
+        ],
+        "answer": "C. on -> in",
+        "explanation": "Cụm cố định \"in bed\" (nằm trên giường, đang nghỉ/ngủ), không dùng \"on bed\"."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 108,
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "After the concert ended, we took a taxi and _____ at twelve o'clock at night.",
+        "options": [
+          "A. got to home",
+          "B. arrived to home",
+          "C. got home",
+          "D. went to home"
+        ],
+        "answer": "C. got home",
+        "explanation": "Với \"home\" không dùng giới từ \"to\": \"get home\", \"arrive home\", \"go home\". Vì vậy chọn \"got home\"."
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Our friends will arrive _____ the hotel just before lunch.",
+        "options": [
+          "A. to",
+          "B. in",
+          "C. at",
+          "D. into"
+        ],
+        "answer": "C. at",
+        "explanation": "Dùng \"arrive at\" với một địa điểm/tòa nhà cụ thể như khách sạn: \"arrive at the hotel\". Không dùng \"arrive to\"."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Why don't you stay _____ home tonight and watch a film with us?",
+        "answer": "at",
+        "explanation": "Cụm cố định \"stay at home\" (ở nhà)."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The tour bus arrived _____ the temple gates right on time.",
+        "answer": "at",
+        "explanation": "Dùng \"arrive at\" với một điểm/địa điểm cụ thể: \"arrived at the temple gates\"."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "We usually _____ home at 5:30 p.m. after our last class of the day.",
+        "options": [
+          "A. arrive to",
+          "B. get to",
+          "C. get",
+          "D. go to"
+        ],
+        "answer": "C. get",
+        "explanation": "Trước \"home\" không dùng \"to\": \"get home\" (về đến nhà)."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The team arrived _____ the airport ten minutes early.",
+        "options": [
+          "A. to",
+          "B. in",
+          "C. at",
+          "D. on"
+        ],
+        "answer": "C. at",
+        "explanation": "Dùng \"arrive at\" với một địa điểm cụ thể như sân bay, nhà ga: \"arrived at the airport\"."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 109,
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Our small house is _____ the lake, so we hear the water every morning.",
+        "options": [
+          "A. between",
+          "B. by",
+          "C. under",
+          "D. below"
+        ],
+        "answer": "B. by",
+        "explanation": "\"by\" = ngay bên cạnh, gần: \"by the lake\" (cạnh hồ), nên nghe được tiếng nước mỗi sáng."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Our apartment is on the third floor, and a dentist's office is on the second floor, right _____ us.",
+        "options": [
+          "A. above",
+          "B. below",
+          "C. beside",
+          "D. in front of"
+        ],
+        "answer": "B. below",
+        "explanation": "Tầng hai thấp hơn tầng ba nên phòng khám nha sĩ ở \"below us\" (bên dưới chúng tôi)."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The cinema (A) is (B) next the (C) shopping centre on (D) Le Loi Street.",
+        "options": [
+          "A. is",
+          "B. next",
+          "C. shopping centre",
+          "D. Le Loi Street"
+        ],
+        "answer": "B. next -> next to",
+        "explanation": "Phải dùng đầy đủ \"next to\" (bên cạnh): \"next to the shopping centre\"."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "During the interview, (A) the two teachers sat (B) in front of (C) the student across (D) the desk.",
+        "options": [
+          "A. the two teachers",
+          "B. in front of",
+          "C. the student",
+          "D. the desk"
+        ],
+        "answer": "B. in front of -> opposite",
+        "explanation": "Hai người ngồi đối diện nhau qua chiếc bàn dùng \"opposite\" (đối diện), không dùng \"in front of\"."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The cat (A) is sleeping (B) between (C) the box; it loves (D) small spaces.",
+        "options": [
+          "A. is sleeping",
+          "B. between",
+          "C. the box",
+          "D. small spaces"
+        ],
+        "answer": "B. between -> in",
+        "explanation": "\"between\" cần hai vật (between A and B). Con mèo nằm bên trong cái hộp nên dùng \"in the box\"."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The cat likes to sleep _____ the warm fire in winter.",
+        "answer": "by",
+        "explanation": "\"by\" = ngay bên cạnh: con mèo thích ngủ \"by the warm fire\" (cạnh bếp lửa ấm)."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The bank is _____ the supermarket and the post office on Tran Hung Dao Street.",
+        "answer": "between",
+        "explanation": "Ở giữa hai vật/địa điểm ta dùng \"between ... and ...\": \"between the supermarket and the post office\"."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "There is a wooden seat _____ the big tree in the park.",
+        "options": [
+          "A. under",
+          "B. between",
+          "C. above",
+          "D. opposite"
+        ],
+        "answer": "A. under",
+        "explanation": "\"under\" = bên dưới: chiếc ghế gỗ đặt \"under the big tree\" (dưới gốc cây lớn)."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Please come and sit _____ me; there is a free chair right here.",
+        "options": [
+          "A. between",
+          "B. beside",
+          "C. under",
+          "D. above"
+        ],
+        "answer": "B. beside",
+        "explanation": "\"beside\" = bên cạnh: \"sit beside me\" (ngồi cạnh tôi), vì có một chiếc ghế trống ngay đây."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "A small helicopter flew _____ the stadium during the opening ceremony.",
+        "options": [
+          "A. below",
+          "B. under",
+          "C. above",
+          "D. between"
+        ],
+        "answer": "C. above",
+        "explanation": "Trực thăng bay ở phía trên sân vận động nên dùng \"above\" (bên trên)."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 110,
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "We rode our bikes _____ the river bank for nearly two hours.",
+        "options": [
+          "A. through",
+          "B. along",
+          "C. over",
+          "D. into"
+        ],
+        "answer": "B. along",
+        "explanation": "\"along\" = dọc theo: đạp xe \"along the river bank\" (dọc bờ sông)."
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "A group of birds flew _____ the houses at sunset.",
+        "options": [
+          "A. through",
+          "B. into",
+          "C. over",
+          "D. along"
+        ],
+        "answer": "C. over",
+        "explanation": "\"over\" = bay qua phía trên: đàn chim bay \"over the houses\" (qua phía trên những ngôi nhà)."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The little child ran _____ the corner and met his teacher.",
+        "options": [
+          "A. through",
+          "B. round",
+          "C. between",
+          "D. under"
+        ],
+        "answer": "B. round",
+        "explanation": "\"round the corner\" = vòng qua góc đường."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "We walked slowly _____ the big hill until we reached the top.",
+        "answer": "up",
+        "explanation": "\"up\" = đi lên: \"walked up the hill\" (đi bộ lên đồi) cho đến khi tới đỉnh."
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The swimmer jumped _____ the deep end of the pool.",
+        "options": [
+          "A. onto",
+          "B. into",
+          "C. through",
+          "D. across"
+        ],
+        "answer": "B. into",
+        "explanation": "\"into\" = đi vào bên trong: nhảy \"into the deep end of the pool\" (xuống phần nước sâu của hồ bơi)."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "We walked _____ the sandy beach for an hour, looking at the sea.",
+        "options": [
+          "A. along",
+          "B. through",
+          "C. into",
+          "D. out of"
+        ],
+        "answer": "A. along",
+        "explanation": "\"along\" = dọc theo: \"walked along the sandy beach\" (đi dọc bãi cát)."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The little cat climbed _____ the tree, and now it is afraid to come down.",
+        "options": [
+          "A. off",
+          "B. up",
+          "C. through",
+          "D. across"
+        ],
+        "answer": "B. up",
+        "explanation": "\"climb up\" = trèo lên; con mèo trèo lên cây và giờ sợ không dám xuống (\"come down\")."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The cyclist fell _____ his bike when he hit a large stone.",
+        "options": [
+          "A. out of",
+          "B. off",
+          "C. through",
+          "D. over"
+        ],
+        "answer": "B. off",
+        "explanation": "\"fall off\" = ngã khỏi (xe đạp, ngựa...): \"fell off his bike\"."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The child (A) threw the ball (B) through (C) the high fence into (D) the next garden.",
+        "options": [
+          "A. threw",
+          "B. through",
+          "C. the high fence",
+          "D. the next garden"
+        ],
+        "answer": "B. through -> over",
+        "explanation": "Quả bóng bay qua phía trên hàng rào cao nên dùng \"over the high fence\", không dùng \"through\"."
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Look! A small cat (A) just ran (B) into (C) that narrow space in (D) the fence.",
+        "options": [
+          "A. just ran",
+          "B. into",
+          "C. narrow space",
+          "D. the fence"
+        ],
+        "answer": "B. into -> through",
+        "explanation": "Chạy xuyên qua khe hở hẹp trong hàng rào ta dùng \"through\" (xuyên qua)."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The cat (A) went (B) over (C) the bed to hide from (D) the dog.",
+        "options": [
+          "A. went",
+          "B. over",
+          "C. the bed",
+          "D. the dog"
+        ],
+        "answer": "B. over -> under",
+        "explanation": "Để trốn con chó, con mèo chui xuống gầm giường: \"went under the bed\", không phải \"over\"."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 111,
+    "items": [
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Sorry I can't help you right now; I'm _____ the phone with a customer.",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. by"
+        ],
+        "answer": "B. on",
+        "explanation": "Cụm cố định \"on the phone\" (đang nói chuyện điện thoại)."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The driver (A) was stopped for (B) driving (C) in (D) 120 miles an hour.",
+        "options": [
+          "A. was stopped",
+          "B. driving",
+          "C. in",
+          "D. 120 miles an hour"
+        ],
+        "answer": "C. in -> at",
+        "explanation": "Nói về tốc độ ta dùng \"at\": \"at 120 miles an hour\"."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "We are (A) looking for a house (B) by (C) a large garden and (D) plenty of light.",
+        "options": [
+          "A. looking for",
+          "B. by",
+          "C. a large garden",
+          "D. plenty of light"
+        ],
+        "answer": "B. by -> with",
+        "explanation": "\"with\" = có (đặc điểm): \"a house with a large garden\" (ngôi nhà có vườn rộng)."
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The firefighters arrived quickly because the old building was _____ fire.",
+        "answer": "on",
+        "explanation": "Cụm cố định \"on fire\" (đang bốc cháy)."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Water boils _____ 100 degrees.",
+        "answer": "at",
+        "explanation": "Nói về nhiệt độ ta dùng \"at\": \"at 100 degrees\"."
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Can I pay for this food _____ credit card?",
+        "answer": "by",
+        "explanation": "Hình thức thanh toán dùng \"by\": \"by credit card\" (bằng thẻ tín dụng)."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Do you know anything _____ the new show at the museum?",
+        "answer": "about",
+        "explanation": "\"about\" = về (chủ đề): \"know anything about the new show\"."
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "This famous picture was drawn _____ a Vietnamese artist in 1962.",
+        "options": [
+          "A. with",
+          "B. from",
+          "C. by",
+          "D. of"
+        ],
+        "answer": "C. by",
+        "explanation": "Tác phẩm do ai làm ra dùng \"by\": \"drawn by a Vietnamese artist\" (được vẽ bởi một họa sĩ Việt Nam)."
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "I heard an interesting interview with a famous singer _____ the radio this morning.",
+        "options": [
+          "A. in",
+          "B. at",
+          "C. on",
+          "D. by"
+        ],
+        "answer": "C. on",
+        "explanation": "Cụm cố định \"on the radio\" (trên đài)."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Who is that young woman _____ long hair sitting in the front row?",
+        "options": [
+          "A. by",
+          "B. with",
+          "C. on",
+          "D. about"
+        ],
+        "answer": "B. with",
+        "explanation": "\"with\" = có (đặc điểm ngoại hình): \"a young woman with long hair\" (người phụ nữ trẻ tóc dài)."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "She fixed the broken chair leg _____ a hammer and some nails.",
+        "options": [
+          "A. by",
+          "B. on",
+          "C. with",
+          "D. at"
+        ],
+        "answer": "C. with",
+        "explanation": "Dùng dụng cụ để làm gì ta dùng \"with\": \"with a hammer and some nails\" (bằng búa và đinh)."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Because the bus (A) was late, we (B) chose to walk (C) to school (D) by foot.",
+        "options": [
+          "A. was late",
+          "B. chose to walk",
+          "C. to school",
+          "D. by foot"
+        ],
+        "answer": "D. by foot -> on foot",
+        "explanation": "Đi bộ là cụm cố định \"on foot\", không dùng \"by foot\"."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "You can't (A) open that locked box (B) by (C) a pen; you need (D) the real key.",
+        "options": [
+          "A. open",
+          "B. by",
+          "C. a pen",
+          "D. the real key"
+        ],
+        "answer": "B. by -> with",
+        "explanation": "Dùng một dụng cụ để làm gì ta dùng \"with\": \"open it with a pen\", không dùng \"by\"."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 112,
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The street was full _____ tourists taking photos of the old houses.",
+        "answer": "of",
+        "explanation": "Cấu trúc \"full of\" (đầy...): \"full of tourists\"."
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The staff at this hotel are always very nice _____ their customers.",
+        "options": [
+          "A. of",
+          "B. to",
+          "C. for",
+          "D. about"
+        ],
+        "answer": "B. to",
+        "explanation": "\"nice to somebody\" = tử tế với ai: \"nice to their customers\"."
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "We feel sorry _____ the people whose homes were damaged by the flood.",
+        "options": [
+          "A. about",
+          "B. with",
+          "C. for",
+          "D. to"
+        ],
+        "answer": "C. for",
+        "explanation": "\"feel sorry for somebody\" = thương cảm cho ai: \"sorry for the people\"."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Life in a big city is quite different _____ life in a quiet village by the sea.",
+        "options": [
+          "A. with",
+          "B. from",
+          "C. of",
+          "D. about"
+        ],
+        "answer": "B. from",
+        "explanation": "\"different from\" = khác với: cuộc sống ở thành phố lớn khác với ở một ngôi làng yên tĩnh ven biển."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Lan is (A) very good (B) in (C) speaking English, and she loves (D) group discussions.",
+        "options": [
+          "A. very good",
+          "B. in",
+          "C. speaking English",
+          "D. group discussions"
+        ],
+        "answer": "B. in -> at",
+        "explanation": "Cấu trúc \"good at + V-ing/danh từ\" (giỏi về): \"good at speaking English\"."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Are you interested _____ joining our school photo club this term?",
+        "answer": "in",
+        "explanation": "Cấu trúc \"interested in + V-ing\" (quan tâm/hứng thú với): \"interested in joining\"."
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Instead of _____ (take) a taxi, we chose to walk along the river.",
+        "answer": "taking",
+        "explanation": "Sau giới từ \"instead of\" động từ ở dạng V-ing: \"instead of taking a taxi\"."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "My younger brother is very good _____ doing difficult maths problems.",
+        "answer": "at",
+        "explanation": "Cấu trúc \"good at + V-ing\" (giỏi làm gì): \"good at doing difficult maths problems\"."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The new library building is quite different _____ the old one.",
+        "options": [
+          "A. with",
+          "B. about",
+          "C. from",
+          "D. for"
+        ],
+        "answer": "C. from",
+        "explanation": "\"different from\" = khác với: tòa nhà thư viện mới khác với tòa nhà cũ."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Thank you (A) very much for (B) invite me to (C) your birthday party (D) this Friday.",
+        "options": [
+          "A. Thank you",
+          "B. invite",
+          "C. birthday party",
+          "D. this Friday"
+        ],
+        "answer": "B. invite -> inviting",
+        "explanation": "Sau giới từ \"for\" động từ phải ở dạng V-ing: \"Thank you for inviting me\"."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Are you (A) interested (B) on (C) learning how to bake (D) French bread?",
+        "options": [
+          "A. interested",
+          "B. on",
+          "C. learning",
+          "D. French bread"
+        ],
+        "answer": "B. on -> in",
+        "explanation": "Cấu trúc đúng là \"interested in + V-ing\": \"interested in learning\"."
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "We feel (A) very sorry (B) about (C) the poor dogs living (D) on this street.",
+        "options": [
+          "A. feel",
+          "B. about",
+          "C. living",
+          "D. on this street"
+        ],
+        "answer": "B. about -> for",
+        "explanation": "Thương cảm cho người/con vật ta dùng \"sorry for\": \"sorry for the poor dogs\"."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 113,
+    "items": [
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Who does this old bicycle belong _____? It has been outside our house all week.",
+        "options": [
+          "A. with",
+          "B. for",
+          "C. to",
+          "D. at"
+        ],
+        "answer": "C. to",
+        "explanation": "\"belong to somebody\" = thuộc về ai: \"Who does this old bicycle belong to?\""
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Does this red umbrella belong _____ anyone in the class?",
+        "answer": "to",
+        "explanation": "\"belong to\" = thuộc về: \"belong to anyone in the class\" (của ai trong lớp)."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "I need to speak _____ the teacher about my science homework.",
+        "answer": "to",
+        "explanation": "\"speak to somebody\" = nói chuyện với ai: \"speak to the teacher\"."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Let's thank Uncle Minh _____ bringing us this delicious fruit.",
+        "answer": "for",
+        "explanation": "\"thank somebody for + V-ing\" = cảm ơn ai vì đã làm gì: \"thank Uncle Minh for bringing us...\"."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "I haven't written _____ my friend in France for two months.",
+        "options": [
+          "A. for",
+          "B. to",
+          "C. at",
+          "D. with"
+        ],
+        "answer": "B. to",
+        "explanation": "\"write to somebody\" = viết thư cho ai: \"written to my friend\"."
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Who were you talking _____ on the phone just now?",
+        "options": [
+          "A. for",
+          "B. to",
+          "C. at",
+          "D. on"
+        ],
+        "answer": "B. to",
+        "explanation": "\"talk to somebody\" = nói chuyện với ai: \"Who were you talking to?\""
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "(A) Please (B) text to me as soon as (C) you get (D) home.",
+        "options": [
+          "A. Please",
+          "B. text to",
+          "C. you get",
+          "D. home"
+        ],
+        "answer": "B. text to -> text",
+        "explanation": "\"text somebody\" (nhắn tin cho ai) không cần giới từ: \"text me\", không dùng \"text to me\"."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "That leather bag (A) belongs (B) for (C) the exchange student from (D) Japan.",
+        "options": [
+          "A. belongs",
+          "B. for",
+          "C. exchange student",
+          "D. Japan"
+        ],
+        "answer": "B. for -> to",
+        "explanation": "\"belong to somebody\" = thuộc về ai: \"belongs to the exchange student\"."
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "We (A) all listened (B) the teacher (C) carefully as she explained (D) the history.",
+        "options": [
+          "A. all listened",
+          "B. the teacher",
+          "C. carefully",
+          "D. the history"
+        ],
+        "answer": "A. all listened -> all listened to",
+        "explanation": "\"listen to somebody/something\" luôn cần giới từ \"to\": \"listened to the teacher\"."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 114,
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "I usually get _____ at six o'clock on school days to go running.",
+        "answer": "up",
+        "explanation": "\"get up\" = thức dậy, ra khỏi giường."
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "When the head teacher walked into the room, all the students stood _____.",
+        "answer": "up",
+        "explanation": "\"stand up\" = đứng dậy: khi thầy hiệu trưởng bước vào, học sinh đứng dậy (\"stood up\")."
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Please turn _____ the page and read the questions on the back.",
+        "answer": "over",
+        "explanation": "\"turn over\" = lật sang mặt sau: lật trang và đọc các câu hỏi ở mặt sau."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "We heard a loud noise behind us, so we stopped and _____.",
+        "options": [
+          "A. sat down",
+          "B. looked round",
+          "C. went away",
+          "D. got up"
+        ],
+        "answer": "B. looked round",
+        "explanation": "\"look round\" = quay lại nhìn: nghe tiếng ồn phía sau nên dừng lại và quay lại nhìn."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The taxi (A) stopped by the road, (B) the passenger paid, and she (C) got out (D) away.",
+        "options": [
+          "A. stopped",
+          "B. the passenger",
+          "C. got out",
+          "D. away"
+        ],
+        "answer": "D. away -> (bỏ away)",
+        "explanation": "\"get out\" (ra khỏi xe) đã đủ nghĩa; thêm \"away\" là thừa và sai. Câu đúng: \"she got out\"."
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "A heavy glass (A) was near the side of the table and almost (B) fell (C) up onto (D) the floor.",
+        "options": [
+          "A. near the side",
+          "B. fell",
+          "C. up",
+          "D. the floor"
+        ],
+        "answer": "C. up -> off",
+        "explanation": "\"fall off\" = rơi khỏi (bàn): cái cốc gần mép bàn suýt \"fell off\" xuống sàn, không dùng \"up\"."
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Don't (A) sit (B) up on that wet seat; you will (C) ruin your (D) trousers.",
+        "options": [
+          "A. sit",
+          "B. up",
+          "C. ruin",
+          "D. trousers"
+        ],
+        "answer": "B. up -> down",
+        "explanation": "\"sit down\" = ngồi xuống: \"Don't sit down on that wet seat\"."
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Our car broke _____ on the main road, so we had to call for help.",
+        "answer": "down",
+        "explanation": "\"break down\" = (xe, máy móc) bị hỏng: \"Our car broke down\"."
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The little child hit a stone with his foot and fell _____ on the road.",
+        "answer": "over",
+        "explanation": "\"fall over\" = ngã, té xuống: đứa bé vấp phải hòn đá và ngã \"fell over\"."
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "I forgot my umbrella at school, so I had to _____ and get it.",
+        "options": [
+          "A. run away",
+          "B. go back",
+          "C. fall off",
+          "D. look up"
+        ],
+        "answer": "B. go back",
+        "explanation": "\"go back\" = quay lại: để quên ô ở trường nên phải quay lại lấy."
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "We heard a plane above us, so we all _____ at the sky.",
+        "options": [
+          "A. looked up",
+          "B. looked down",
+          "C. looked in",
+          "D. looked off"
+        ],
+        "answer": "A. looked up",
+        "explanation": "\"look up\" = ngước lên nhìn: nghe tiếng máy bay phía trên nên mọi người ngước lên nhìn bầu trời."
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The little child (A) was riding too fast (B) and fell (C) out (D) her bicycle.",
+        "options": [
+          "A. was riding too fast",
+          "B. and fell",
+          "C. out",
+          "D. her bicycle"
+        ],
+        "answer": "C. out -> off",
+        "explanation": "\"fall off\" = ngã khỏi (xe đạp): \"fell off her bicycle\", không dùng \"out\"."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "It was (A) starting to rain, (B) so we chose to (C) go out (D) inside the shop.",
+        "options": [
+          "A. starting to rain",
+          "B. so we chose to",
+          "C. go out",
+          "D. inside the shop"
+        ],
+        "answer": "C. go out -> go in",
+        "explanation": "Trời bắt đầu mưa nên đi vào trong cửa hàng: \"go in\" (đi vào), không phải \"go out\" (đi ra)."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "When the music (A) stopped, everyone (B) stood down (C) and smiled (D) happily.",
+        "options": [
+          "A. stopped",
+          "B. stood down",
+          "C. and smiled",
+          "D. happily"
+        ],
+        "answer": "B. stood down -> stood up",
+        "explanation": "\"stand up\" = đứng dậy; không có cụm \"stand down\" với nghĩa này. Câu đúng: \"everyone stood up and smiled\"."
+      }
+    ]
+  },
+  {
+    "book": "grammar_1",
+    "unit_number": 115,
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "When you have used the scissors, please put them _____ in the drawer.",
+        "answer": "back",
+        "explanation": "\"put something back\" = đặt lại chỗ cũ: \"put them back in the drawer\"."
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Your boots (A) are very dirty; (B) please (C) take off them before (D) coming inside.",
+        "options": [
+          "A. are very dirty",
+          "B. please",
+          "C. take off them",
+          "D. coming inside"
+        ],
+        "answer": "C. take off them -> take them off",
+        "explanation": "Với cụm động từ có tân ngữ là đại từ (them, it...), đại từ phải đứng giữa: \"take them off\"."
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Don't throw those glass jars _____; we can use them again to keep sugar.",
+        "answer": "away",
+        "explanation": "\"throw away\" = vứt đi: đừng vứt những lọ thủy tinh đó, có thể dùng lại để đựng đường."
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "If you (A) make a mistake (B) on the form, just (C) cross out it (D) carefully.",
+        "options": [
+          "A. make a mistake",
+          "B. on the form",
+          "C. cross out it",
+          "D. carefully"
+        ],
+        "answer": "C. cross out it -> cross it out",
+        "explanation": "Với đại từ \"it\", phải đặt giữa động từ và tiểu từ: \"cross it out\"."
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "When you (A) are done with (B) my dictionary, please (C) bring back it (D) to my desk.",
+        "options": [
+          "A. are done with",
+          "B. my dictionary",
+          "C. bring back it",
+          "D. to my desk"
+        ],
+        "answer": "C. bring back it -> bring it back",
+        "explanation": "Với đại từ \"it\", phải đặt giữa động từ và tiểu từ: \"bring it back\"."
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "I don't know (A) this new word, (B) so I will (C) look up it (D) in my app.",
+        "options": [
+          "A. don't know",
+          "B. so I will",
+          "C. look up it",
+          "D. in my app"
+        ],
+        "answer": "C. look up it -> look it up",
+        "explanation": "Với đại từ \"it\", phải đặt giữa động từ và tiểu từ: \"look it up\"."
+      }
+    ]
+  }
+]

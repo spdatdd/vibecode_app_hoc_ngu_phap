@@ -1,0 +1,167 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "The weather report ______ (be) right this week; it rained at the time they said.",
+  "answer": "was",
+  "explanation": "Chủ ngữ The weather report là số ít và câu nói về sự việc đã xảy ra trong quá khứ."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "You can find ______ about bus times and ticket prices on the website.",
+  "options": [
+   "A. many informations",
+   "B. an information",
+   "C. some information",
+   "D. a lot of informations"
+  ],
+  "answer": "C. some information",
+  "explanation": "Information là danh từ không đếm được, không thêm -s và không dùng a/an."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The storm caused ______ to the roofs of several old houses near the sea.",
+  "options": [
+   "A. many damages",
+   "B. a lot of damage",
+   "C. a damage",
+   "D. several damages"
+  ],
+  "answer": "B. a lot of damage",
+  "explanation": "Damage mang nghĩa thiệt hại nói chung là danh từ không đếm được."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "We are looking for a ______ near the school because we don't have a car.",
+  "options": [
+   "A. good accommodation",
+   "B. good accommodations",
+   "C. place to stay",
+   "D. an accommodation"
+  ],
+  "answer": "C. place to stay",
+  "explanation": "Accommodation thường không đếm được; place to stay là cách nói tự nhiên để chỉ chỗ ở."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "My teacher gave me some useful ______ (advice) before my first job interview.",
+  "answer": "advice",
+  "explanation": "Advice là danh từ không đếm được nên không thêm -s."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "I dropped a glass bowl on the floor, and there was broken ______ (glass) everywhere.",
+  "answer": "glass",
+  "explanation": "Glass chỉ chất liệu là danh từ không đếm được."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "All the old wooden furniture in that room ______ (look) nice.",
+  "answer": "looks",
+  "explanation": "Furniture là danh từ không đếm được nên dùng động từ số ít."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Have you got ______ (a / any) paper? I need to write down this phone number.",
+  "answer": "any",
+  "explanation": "Paper mang nghĩa giấy là danh từ không đếm được, thường dùng any trong câu hỏi."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "When I opened the door, I noticed ______ lying on the floor.",
+  "options": [
+   "A. a paper",
+   "B. paper",
+   "C. some papers",
+   "D. the papers"
+  ],
+  "answer": "A. a paper",
+  "explanation": "A paper có thể chỉ một tờ giấy hoặc một tài liệu cụ thể."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Helping at the animal center was ______; I learned a lot about animals.",
+  "options": [
+   "A. great experience",
+   "B. a great experience",
+   "C. many experiences",
+   "D. some experience"
+  ],
+  "answer": "B. a great experience",
+  "explanation": "Experience mang nghĩa một trải nghiệm cụ thể là danh từ đếm được số ít, cần mạo từ a."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The heavy rain caused ______ to the road in the park.",
+  "options": [
+   "A. many damages",
+   "B. a damage",
+   "C. a lot of damage",
+   "D. several damages"
+  ],
+  "answer": "C. a lot of damage",
+  "explanation": "Damage là danh từ không đếm được khi nói về thiệt hại nói chung."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The woman at the desk (A) gave us (B) a useful information (C) about bus times (D) and places to visit.",
+  "options": [
+   "A. gave us",
+   "B. a useful information",
+   "C. about bus times",
+   "D. and places to visit"
+  ],
+  "answer": "B. a useful information -> some useful information",
+  "explanation": "Information là danh từ không đếm được nên không dùng a trước nó."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The news (A) about the school (B) winners were (C) shared during (D) the morning meeting.",
+  "options": [
+   "A. about the school",
+   "B. winners were",
+   "C. shared during",
+   "D. the morning meeting"
+  ],
+  "answer": "B. winners were -> winners was",
+  "explanation": "News là danh từ không đếm được và luôn dùng động từ số ít."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Because of (A) the new road, (B) the traffic in this area (C) have become much lighter (D) this year.",
+  "options": [
+   "A. the new road",
+   "B. the traffic in this area",
+   "C. have become much lighter",
+   "D. this year"
+  ],
+  "answer": "C. have become much lighter -> has become much lighter",
+  "explanation": "Traffic là danh từ không đếm được nên dùng động từ số ít has."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "I'm looking for (A) a part-time work (B) at a small shop (C) to save money (D) for a new bike.",
+  "options": [
+   "A. a part-time work",
+   "B. at a small shop",
+   "C. to save money",
+   "D. for a new bike"
+  ],
+  "answer": "A. a part-time work -> a part-time job",
+  "explanation": "Work là danh từ không đếm được; khi nói về một công việc cụ thể, dùng job."
+ }
+]

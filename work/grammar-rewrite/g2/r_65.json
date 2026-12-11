@@ -1,0 +1,247 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "It was very kind ______ (preposition) your uncle to lend us his van for the trip.",
+  "answer": "of",
+  "explanation": "It is + tính từ + of + người + to V dùng để nhận xét hành động của người đó."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Our team was sad ______ (learn) that the music show had been put off.",
+  "answer": "to learn",
+  "explanation": "Be + tính từ cảm xúc + to V diễn tả cảm xúc khi biết hoặc làm việc gì."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "If you keep practicing every evening, your pronunciation is likely ______ (improve) soon.",
+  "answer": "to improve",
+  "explanation": "Be likely + to V: có khả năng xảy ra."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "These steps are written in simple words, so they are very easy ______.",
+  "options": [
+   "A. to follow them",
+   "B. following",
+   "C. to follow",
+   "D. for following them"
+  ],
+  "answer": "C. to follow",
+  "explanation": "Easy + to V; không lặp lại tân ngữ khi nó đã là chủ ngữ của câu."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Because the air became very cold, the water on the road is likely ______ during the night.",
+  "options": [
+   "A. freezing",
+   "B. freeze",
+   "C. to freeze",
+   "D. frozen"
+  ],
+  "answer": "C. to freeze",
+  "explanation": "Be likely + to V: có khả năng xảy ra."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Elena was (A) the only student (B) in the class (C) answering all five (D) questions correctly.",
+  "options": [
+   "A. the only student",
+   "B. in the class",
+   "C. answering",
+   "D. questions correctly"
+  ],
+  "answer": "C. answering -> to answer",
+  "explanation": "The only + danh từ + to V: người duy nhất làm việc gì."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "It was very kind ______ (preposition) you to bring fresh fruit for my grandmother.",
+  "answer": "of",
+  "explanation": "It is + tính từ + of + người + to V dùng để nhận xét hành động của người đó."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "I was very happy ______ (hear) that our local park is getting new seats.",
+  "answer": "to hear",
+  "explanation": "Be + tính từ cảm xúc + to V diễn tả cảm xúc."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "With such dark clouds in the sky, it is likely ______ (rain) within the hour.",
+  "answer": "to rain",
+  "explanation": "Be likely + to V: có khả năng xảy ra."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "He was the first person ______ (walk) on the moon.",
+  "answer": "to walk",
+  "explanation": "The first + danh từ + to V: người đầu tiên làm việc gì."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "It's silly of me ______ (forget) my umbrella on a day when it may rain a lot.",
+  "answer": "to forget",
+  "explanation": "It is + tính từ + of + người + to V dùng để nhận xét hành động."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "If you practice every morning, your piano playing is sure ______ (improve).",
+  "answer": "to improve",
+  "explanation": "Be sure + to V: chắc chắn sẽ xảy ra."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "My writing is rather hard to read, so my notes can be quite hard ______.",
+  "options": [
+   "A. reading",
+   "B. to read",
+   "C. to read them",
+   "D. for reading them"
+  ],
+  "answer": "B. to read",
+  "explanation": "Hard + to V: khó để làm gì; không cần lặp lại tân ngữ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Who was the second person ______ the line in the race yesterday?",
+  "options": [
+   "A. crossing",
+   "B. crossed",
+   "C. to cross",
+   "D. cross"
+  ],
+  "answer": "C. to cross",
+  "explanation": "The second + danh từ + to V: người thứ hai làm việc gì."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "It was really kind ______ the people next door to share their fruit with us.",
+  "options": [
+   "A. for",
+   "B. to",
+   "C. of",
+   "D. with"
+  ],
+  "answer": "C. of",
+  "explanation": "It is + tính từ + of + người + to V."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Our team was happy ______ that the boat service had not stopped because of the wind.",
+  "options": [
+   "A. learn",
+   "B. learning",
+   "C. to learn",
+   "D. learned"
+  ],
+  "answer": "C. to learn",
+  "explanation": "Be + tính từ cảm xúc + to V."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Prices for fresh fruit are likely ______ next month.",
+  "options": [
+   "A. drop",
+   "B. dropping",
+   "C. to drop",
+   "D. dropped"
+  ],
+  "answer": "C. to drop",
+  "explanation": "Be likely + to V: có khả năng xảy ra."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "That glass vase is very easy to break, so it is impossible ______ without a box.",
+  "options": [
+   "A. to send",
+   "B. sending it",
+   "C. to send it",
+   "D. send"
+  ],
+  "answer": "A. to send",
+  "explanation": "Impossible + to V; không lặp lại tân ngữ khi nó đã là chủ ngữ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Those math (A) questions are (B) too hard (C) to do them (D) without a calculator.",
+  "options": [
+   "A. questions are",
+   "B. too hard",
+   "C. to do them",
+   "D. without a calculator"
+  ],
+  "answer": "C. to do them -> to do",
+  "explanation": "Too + tính từ + to V; không dùng thêm tân ngữ them vì questions đã là đối tượng của do."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Minh was (A) the only person (B) in our group (C) staying behind (D) to clean the room.",
+  "options": [
+   "A. Minh was",
+   "B. the only person",
+   "C. in our group",
+   "D. staying behind"
+  ],
+  "answer": "D. staying behind -> to stay behind",
+  "explanation": "The only + danh từ + to V: người duy nhất làm việc gì."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The hotel (A) workers were (B) surprised seeing (C) how well the children (D) folded their blankets.",
+  "options": [
+   "A. The hotel",
+   "B. workers were",
+   "C. surprised seeing",
+   "D. how well the children"
+  ],
+  "answer": "C. surprised seeing -> surprised to see",
+  "explanation": "Be surprised + to V: ngạc nhiên khi biết hoặc thấy điều gì."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Because of (A) the ice on the road, (B) the hill (C) is dangerous (D) to walk down it.",
+  "options": [
+   "A. the ice on the road",
+   "B. the hill",
+   "C. is dangerous",
+   "D. to walk down it"
+  ],
+  "answer": "D. to walk down it -> to walk down",
+  "explanation": "Dangerous + to V; không dùng thêm it khi hill đã là đối tượng của walk down."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "With his (A) good work, (B) Daniel is sure (C) getting accepted (D) into the school.",
+  "options": [
+   "A. good work",
+   "B. Daniel is sure",
+   "C. getting accepted",
+   "D. into the school"
+  ],
+  "answer": "C. getting accepted -> to get accepted",
+  "explanation": "Be sure + to V: chắc chắn sẽ làm hoặc đạt được điều gì."
+ }
+]

@@ -1,0 +1,206 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "How often _____ the office floors _____ (clean)?",
+  "answer": "are ... cleaned",
+  "explanation": "Câu bị động hiện tại đơn có dạng am/is/are + quá khứ phân từ."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "This famous picture _____ by an Italian man many years ago.",
+  "options": [
+   "A. made",
+   "B. was made",
+   "C. is made",
+   "D. were made"
+  ],
+  "answer": "B. was made",
+  "explanation": "Sự việc xảy ra trong quá khứ và chủ ngữ nhận hành động nên dùng was + quá khứ phân từ."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Cheese _____ from milk.",
+  "options": [
+   "A. makes",
+   "B. made",
+   "C. is made",
+   "D. was made"
+  ],
+  "answer": "C. is made",
+  "explanation": "Sự thật chung dùng hiện tại đơn bị động: is + quá khứ phân từ."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The parcel was delivered _____ a man early this afternoon.",
+  "options": [
+   "A. with",
+   "B. from",
+   "C. by",
+   "D. to"
+  ],
+  "answer": "C. by",
+  "explanation": "By đứng trước người thực hiện hành động trong câu bị động."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The new school (A) was build (B) in less than (C) eight months (D).",
+  "options": [
+   "A. The new school",
+   "B. was build",
+   "C. in less than",
+   "D. eight months"
+  ],
+  "answer": "B. was build -> was built",
+  "explanation": "Câu bị động quá khứ dùng was/were + quá khứ phân từ."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "How much (A) money were spent (B) on the new library (C) last year (D)?",
+  "options": [
+   "A. How much",
+   "B. were spent",
+   "C. on the new library",
+   "D. last year"
+  ],
+  "answer": "B. were spent -> was spent",
+  "explanation": "Money là danh từ không đếm được nên dùng was trong câu bị động."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The old stone bridge ________ (build) more than three hundred years ago.",
+  "answer": "was built",
+  "explanation": "Câu bị động quá khứ đơn dùng was/were + quá khứ phân từ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "How often ________ (the lights / check) by the people who work for the town?",
+  "answer": "are the lights checked",
+  "explanation": "Câu hỏi bị động hiện tại đơn có dạng Am/Is/Are + chủ ngữ + quá khứ phân từ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Three laptops ________ (steal) from the computer room last weekend.",
+  "answer": "were stolen",
+  "explanation": "Chủ ngữ số nhiều và hành động xảy ra trong quá khứ nên dùng were + quá khứ phân từ."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "All bags ________ (check) before people enter the office.",
+  "answer": "are checked",
+  "explanation": "Thói quen thường xuyên dùng hiện tại đơn bị động: are + quá khứ phân từ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "These pots ________ entirely by hand in a small village near Hanoi.",
+  "options": [
+   "A. makes",
+   "B. are made",
+   "C. was make",
+   "D. is made"
+  ],
+  "answer": "B. are made",
+  "explanation": "Chủ ngữ số nhiều và hành động ở hiện tại nên dùng are + quá khứ phân từ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "The concert hall ________ by a famous Japanese man in 2012.",
+  "options": [
+   "A. built",
+   "B. was built",
+   "C. is built",
+   "D. were built"
+  ],
+  "answer": "B. was built",
+  "explanation": "Hành động xảy ra trong quá khứ, chủ ngữ số ít nên dùng was + quá khứ phân từ."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "How much water ________ in this factory every month?",
+  "options": [
+   "A. is used",
+   "B. are used",
+   "C. uses",
+   "D. was using"
+  ],
+  "answer": "A. is used",
+  "explanation": "Water là danh từ không đếm được nên dùng is + quá khứ phân từ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Nobody ________ in the fire yesterday, though several machines were broken.",
+  "options": [
+   "A. hurt",
+   "B. was hurt",
+   "C. were hurt",
+   "D. is hurt"
+  ],
+  "answer": "B. was hurt",
+  "explanation": "Nobody được xem là chủ ngữ số ít; câu bị động quá khứ dùng was + quá khứ phân từ."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The kitchen window (A) broke (B) by a ball (C) yesterday afternoon (D).",
+  "options": [
+   "A. The kitchen window",
+   "B. broke",
+   "C. by a ball",
+   "D. yesterday afternoon"
+  ],
+  "answer": "B. broke -> was broken",
+  "explanation": "Cửa sổ nhận hành động nên cần câu bị động quá khứ: was + quá khứ phân từ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Every afternoon, fresh cakes (A) are bake (B) and put (C) in the front window (D).",
+  "options": [
+   "A. fresh cakes",
+   "B. are bake",
+   "C. and put",
+   "D. in the front window"
+  ],
+  "answer": "B. are bake -> are baked",
+  "explanation": "Câu bị động hiện tại đơn dùng are + quá khứ phân từ."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "This room (A) isn't use (B) very often, so we keep (C) some chairs in here (D).",
+  "options": [
+   "A. This room",
+   "B. isn't use",
+   "C. so we keep",
+   "D. some chairs in here"
+  ],
+  "answer": "B. isn't use -> isn't used",
+  "explanation": "Sau isn't trong câu bị động cần dùng quá khứ phân từ."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The lost bag (A) was found (B) on the bus (C) with a man walking past (D).",
+  "options": [
+   "A. The lost bag",
+   "B. was found",
+   "C. on the bus",
+   "D. with a man walking past"
+  ],
+  "answer": "D. with a man walking past -> by a man walking past",
+  "explanation": "By dùng để chỉ người thực hiện hành động trong câu bị động."
+ }
+]

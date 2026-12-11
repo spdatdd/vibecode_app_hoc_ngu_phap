@@ -1,0 +1,206 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "I'll leave the spare key under the plant pot so ______ (conjunction) you can get inside if I'm late.",
+  "answer": "that",
+  "explanation": "So that + mệnh đề diễn tả mục đích: để mà."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "We stopped at a quiet place ______ some photos of the valley.",
+  "options": [
+   "A. for taking",
+   "B. to take",
+   "C. so take",
+   "D. for to take"
+  ],
+  "answer": "B. to take",
+  "explanation": "To + động từ nguyên mẫu diễn tả mục đích."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "I always carry a small notebook in my bag to write ______.",
+  "options": [
+   "A. ideas in",
+   "B. ideas",
+   "C. in ideas",
+   "D. for ideas"
+  ],
+  "answer": "A. ideas in",
+  "explanation": "Write ideas in something: viết ý tưởng vào một vật."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "What (A) is that (B) plastic thing (C) on the table (D) using for?",
+  "options": [
+   "A. What",
+   "B. is that",
+   "C. plastic thing",
+   "D. using for"
+  ],
+  "answer": "D. using for -> used for",
+  "explanation": "Be used for + V-ing diễn tả công dụng của một vật."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "This small silver tool is used ______ (preposition) opening jars that are hard to open.",
+  "answer": "for",
+  "explanation": "Be used for + V-ing: được dùng để làm gì."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Let's take a short break ______ (preposition) a cup of iced coffee before we go on.",
+  "answer": "for",
+  "explanation": "For + danh từ diễn tả mục đích hoặc việc muốn làm."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The coach spoke quietly so that the other team ______ (not / hear) what he planned to do.",
+  "answer": "wouldn't hear",
+  "explanation": "So that + would/wouldn't diễn tả mục đích trong quá khứ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "I need a strong box to pack these bowls ______ (preposition).",
+  "answer": "in",
+  "explanation": "Pack something in a box: đóng gói thứ gì vào hộp."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "We left the city at 5 a.m. ______ avoid the busy roads during the holiday.",
+  "options": [
+   "A. for",
+   "B. to",
+   "C. so that",
+   "D. for to"
+  ],
+  "answer": "B. to",
+  "explanation": "To + động từ nguyên mẫu diễn tả mục đích."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "This long wooden spoon is only ______ stirring soup.",
+  "options": [
+   "A. to",
+   "B. for",
+   "C. so that",
+   "D. with"
+  ],
+  "answer": "B. for",
+  "explanation": "Be for + V-ing diễn tả công dụng của đồ vật."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Please write down the Wi-Fi password clearly ______ everyone can use it easily.",
+  "options": [
+   "A. in order to",
+   "B. for",
+   "C. so that",
+   "D. to"
+  ],
+  "answer": "C. so that",
+  "explanation": "So that + mệnh đề diễn tả mục đích."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "I'm very busy today; I don't have time ______ a long lunch.",
+  "options": [
+   "A. for",
+   "B. to",
+   "C. so that",
+   "D. for having"
+  ],
+  "answer": "A. for",
+  "explanation": "Have time for + danh từ: có thời gian cho việc gì."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "She wore a big hat so that the afternoon sun ______ burn her face.",
+  "options": [
+   "A. won't",
+   "B. can't",
+   "C. wouldn't",
+   "D. doesn't"
+  ],
+  "answer": "C. wouldn't",
+  "explanation": "So that + wouldn't diễn tả mục đích trong quá khứ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "My sister (A) went to the shop (B) for buying (C) some bandages and (D) cough medicine.",
+  "options": [
+   "A. went to the shop",
+   "B. for buying",
+   "C. some bandages and",
+   "D. cough medicine"
+  ],
+  "answer": "B. for buying -> to buy",
+  "explanation": "To + động từ nguyên mẫu diễn tả mục đích đến một nơi."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "He turned off (A) all the sounds (B) on his phone (C) so that he can study (D) for his test last night.",
+  "options": [
+   "A. all the sounds",
+   "B. on his phone",
+   "C. so that he can study",
+   "D. for his test last night"
+  ],
+  "answer": "C. so that he can study -> so that he could study",
+  "explanation": "Mệnh đề chỉ mục đích trong quá khứ dùng could để phù hợp với thì quá khứ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "They stopped (A) at a small place (B) eating (C) a quick (D) meal.",
+  "options": [
+   "A. at a small place",
+   "B. eating",
+   "C. a quick",
+   "D. meal"
+  ],
+  "answer": "B. eating -> to eat",
+  "explanation": "Stop + to V diễn tả dừng lại để làm một việc khác."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I bought (A) a small bag (B) so that (C) to keep my passport (D) dry in the rain.",
+  "options": [
+   "A. I bought",
+   "B. a small bag",
+   "C. so that",
+   "D. to keep my passport"
+  ],
+  "answer": "C. so that -> to",
+  "explanation": "To + động từ nguyên mẫu diễn tả mục đích; không dùng so that trước cụm động từ nguyên mẫu."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "We don't (A) have enough (B) forks for all (C) the people eating (D) the cake.",
+  "options": [
+   "A. We don't",
+   "B. have enough",
+   "C. forks for all",
+   "D. the people eating"
+  ],
+  "answer": "D. the people eating -> the people to eat",
+  "explanation": "Enough + danh từ + to V diễn tả đủ thứ gì để làm việc gì."
+ }
+]

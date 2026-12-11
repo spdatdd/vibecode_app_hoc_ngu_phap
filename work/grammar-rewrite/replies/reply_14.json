@@ -1,0 +1,618 @@
+```
+{
+  "60": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "I'm really looking forward to ______ (see) the new science show this Saturday.",
+      "answer": "seeing",
+      "explanation": "Cấu trúc look forward to + V-ing: mong chờ làm việc gì."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Always turn off the toaster before ______ (clean) the tray.",
+      "answer": "cleaning",
+      "explanation": "Sau giới từ before, động từ dùng dạng V-ing."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "She managed to do the math task ______ using a calculator.",
+      "options": ["A. without", "B. instead", "C. despite of", "D. for"],
+      "answer": "A. without",
+      "explanation": "Without là giới từ, theo sau là danh từ hoặc V-ing."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "In spite of ______ a slight cold, Liam still gave a great talk.",
+      "options": ["A. have", "B. to have", "C. having", "D. had"],
+      "answer": "C. having",
+      "explanation": "In spite of + danh từ hoặc V-ing."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "You can save a lot of money ______ turning off lights when leaving a room.",
+      "options": ["A. with", "B. by", "C. for", "D. to"],
+      "answer": "B. by",
+      "explanation": "By + V-ing diễn tả cách thức thực hiện một việc."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Some people who own local stores objected to ______ the street into a car-free area.",
+      "options": ["A. turn", "B. turning", "C. turned", "D. be turned"],
+      "answer": "B. turning",
+      "explanation": "Object to + V-ing: phản đối việc gì."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Instead of (A) drive through the (B) busy city center, we (C) took the road (D) around town.",
+      "options": ["A. drive", "B. busy", "C. took the road", "D. around town"],
+      "answer": "A. drive -> driving",
+      "explanation": "Instead of là giới từ, theo sau là V-ing."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "We are (A) all looking forward (B) to hear your (C) ideas about the (D) new plan.",
+      "options": ["A. all looking forward", "B. to hear", "C. ideas about the", "D. new plan"],
+      "answer": "B. to hear -> to hearing",
+      "explanation": "Look forward to + V-ing; to ở đây là giới từ."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "The people (A) walked for four hours (B) without stop (C) to take a break (D) at all.",
+      "options": ["A. walked for four hours", "B. without stop", "C. to take a break", "D. at all"],
+      "answer": "B. without stop -> without stopping",
+      "explanation": "Without là giới từ nên theo sau là V-ing."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "After _____ (complete) her work at the hospital, Mai went straight home to rest.",
+      "answer": "completing",
+      "explanation": "After là giới từ trong cấu trúc này, theo sau là V-ing."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Instead of _____ (complain) about the slow internet, why don't we turn the device off and on again?",
+      "answer": "complaining",
+      "explanation": "Instead of + V-ing: thay vì làm việc gì."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "What are the good things about _____ (live) near a train station?",
+      "answer": "living",
+      "explanation": "Sau giới từ about, động từ dùng dạng V-ing."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "_____ turning off the main water tap, the man started changing the broken part.",
+      "options": ["A. After", "B. Without", "C. Instead", "D. In spite"],
+      "answer": "A. After",
+      "explanation": "After + V-ing diễn tả hành động xảy ra trước một hành động khác."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Several people who live nearby objected to _____ a noisy club next to the primary school.",
+      "options": ["A. build", "B. building", "C. built", "D. be built"],
+      "answer": "B. building",
+      "explanation": "Object to + V-ing: phản đối việc gì."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Before _____ the room, please make sure all the tools are turned off.",
+      "options": ["A. leave", "B. to leave", "C. leaving", "D. left"],
+      "answer": "C. leaving",
+      "explanation": "Before là giới từ trong cấu trúc này, theo sau là V-ing."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "She said sorry (A) for arrive late (B) to the morning meeting (C) because her car had a flat tyre (D).",
+      "options": ["A. She said sorry", "B. for arrive late", "C. to the morning meeting", "D. because her car had a flat tyre"],
+      "answer": "B. for arrive late -> for arriving late",
+      "explanation": "For là giới từ nên động từ theo sau phải ở dạng V-ing."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "You can open (A) the front door (B) by press (C) the code on the number pad (D).",
+      "options": ["A. You can open", "B. the front door", "C. by press", "D. the code on the number pad"],
+      "answer": "C. by press -> by pressing",
+      "explanation": "By + V-ing diễn tả cách thức thực hiện hành động."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Many people (A) objected to (B) raise the bridge price (C) without making bus and train services better (D).",
+      "options": ["A. Many people", "B. objected to", "C. raise the bridge price", "D. without making bus and train services better"],
+      "answer": "C. raise the bridge price -> raising the bridge price",
+      "explanation": "Object to + V-ing: phản đối việc gì."
+    }
+  ],
+  "61": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Because he grew up in a town by the sea, he is used to ______ (swim) in cold water.",
+      "answer": "swimming",
+      "explanation": "Be used to + V-ing diễn tả việc đã quen với điều gì."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Are you used to ______ with other people in different countries yet?",
+      "options": ["A. work", "B. working", "C. worked", "D. be worked"],
+      "answer": "B. working",
+      "explanation": "Be used to + V-ing: quen với việc gì."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "She is (A) a designer, (B) so she is (C) used to work (D) from home.",
+      "options": ["A. a designer", "B. so she is", "C. used to work", "D. from home"],
+      "answer": "C. used to work -> used to working",
+      "explanation": "Be used to + V-ing diễn tả sự quen thuộc với một việc."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "It took (A) the new dog (B) several days to (C) get used to sleep (D) in its bed.",
+      "options": ["A. the new dog", "B. several days", "C. get used to sleep", "D. in its bed"],
+      "answer": "C. get used to sleep -> get used to sleeping",
+      "explanation": "Get used to + V-ing: dần quen với việc gì."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "Ten years ago, (A) my family (B) was used to live (C) in a small flat (D) near the sea.",
+      "options": ["A. my family", "B. was used to live", "C. in a small flat", "D. near the sea"],
+      "answer": "B. was used to live -> used to live",
+      "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen trong quá khứ."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Working at night was hard at first, but now I am used to ______ (sleep) during the day.",
+      "answer": "sleeping",
+      "explanation": "Be used to + V-ing: đã quen với việc gì."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Before the new road was built, people used to ______ (spend) two hours going over the mountain.",
+      "answer": "spend",
+      "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen trong quá khứ."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Since I grew up in a noisy city flat, I ______ (be) used to the sound of trains passing by.",
+      "answer": "am",
+      "explanation": "Am used to + danh từ diễn tả sự quen thuộc ở hiện tại."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Did your parents use to ______ (grow) their own food in the garden when you lived in Hue?",
+      "answer": "grow",
+      "explanation": "Did + chủ ngữ + use to + động từ nguyên mẫu."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Give the new computer program a few days; you'll soon get used ______ (preposition) how it works.",
+      "answer": "to",
+      "explanation": "Cụm get used to có giới từ to cố định."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "My grandmother ______ walk a long way to the market every morning, though she takes a taxi nowadays.",
+      "options": ["A. is used to", "B. used to", "C. gets used to", "D. was used to"],
+      "answer": "B. used to",
+      "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen đã chấm dứt trong quá khứ."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Life in a very hot place is hard, but the people who live there are completely ______ the heat.",
+      "options": ["A. used to", "B. use to", "C. using to", "D. used for"],
+      "answer": "A. used to",
+      "explanation": "Be used to + danh từ hoặc V-ing: quen với điều gì."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "I work from home, so I ______ my own work hours rather than working from nine to five.",
+      "options": ["A. used to set", "B. am used to setting", "C. get used to set", "D. am used to set"],
+      "answer": "B. am used to setting",
+      "explanation": "Be used to + V-ing diễn tả việc đã quen với một hoạt động."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "There ______ an old bridge over this river before the new one was opened.",
+      "options": ["A. was used to be", "B. got used to being", "C. used to be", "D. is used to being"],
+      "answer": "C. used to be",
+      "explanation": "Used to be diễn tả một sự việc từng tồn tại trong quá khứ."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "After moving to (A) a small town, my parents (B) quickly got (C) used to wake up (D) early.",
+      "options": ["A. a small town", "B. quickly got", "C. used to wake up", "D. early"],
+      "answer": "C. used to wake up -> used to waking up",
+      "explanation": "Get used to + V-ing: dần quen với một việc."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "I haven't (A) got used to (B) the cold weather yet, (C) because I am used to live (D) in a hot place.",
+      "options": ["A. got used to", "B. the cold weather yet", "C. because I am used to live", "D. in a hot place"],
+      "answer": "C. because I am used to live -> because I am used to living",
+      "explanation": "Be used to + V-ing: quen với một điều hoặc hoạt động."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Are you (A) use to (B) working under (C) a lot of pressure in (D) your new job?",
+      "options": ["A. use to", "B. working under", "C. a lot of pressure in", "D. your new job"],
+      "answer": "A. use to -> used to",
+      "explanation": "Cấu trúc đúng là be used to + V-ing hoặc danh từ."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Don't worry (A) about the new dog; (B) it will soon (C) get used to stay (D) in the garden.",
+      "options": ["A. about the new dog", "B. it will soon", "C. get used to stay", "D. in the garden"],
+      "answer": "C. get used to stay -> get used to staying",
+      "explanation": "Get used to + V-ing: dần quen với việc gì."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "My uncle (A) has been (B) a man who catches fish for twenty years, (C) so he is used to (D) wake up early.",
+      "options": ["A. has been", "B. a man who catches fish for twenty years", "C. so he is used to", "D. wake up early"],
+      "answer": "D. wake up early -> waking up early",
+      "explanation": "Be used to + V-ing: đã quen với một hoạt động."
+    }
+  ],
+  "62": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "My aunt insisted ______ (preposition) paying for everyone's lunch at the small restaurant.",
+      "answer": "on",
+      "explanation": "Insist on + V-ing: nhất quyết làm việc gì."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "The heavy fog stopped the helicopter ______ (preposition) landing on the hill.",
+      "answer": "from",
+      "explanation": "Stop someone from + V-ing: ngăn ai làm việc gì."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The woman at the front desk ______ the people for leaving the room a little late.",
+      "options": ["A. thanked", "B. said sorry to", "C. blamed", "D. said it was OK"],
+      "answer": "D. said it was OK",
+      "explanation": "Forgive someone for doing something có nghĩa là tha thứ cho ai vì việc gì; trong câu này, đáp án diễn đạt ý tha thứ."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Daniel's friends congratulated him ______ the winning goal in the last minute.",
+      "options": ["A. for score", "B. on scoring", "C. about scoring", "D. to score"],
+      "answer": "B. on scoring",
+      "explanation": "Congratulate someone on + V-ing: chúc mừng ai vì việc gì."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "We are thinking ______ to a quieter part of town next spring.",
+      "options": ["A. to move", "B. of move", "C. about moving", "D. on moving"],
+      "answer": "C. about moving",
+      "explanation": "Think about + V-ing: cân nhắc hoặc nghĩ đến việc gì."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "The man (A) thought the night worker (B) for stealing (C) the missing key (D) from the desk.",
+      "options": ["A. The man", "B. thought the night worker", "C. for stealing", "D. from the desk"],
+      "answer": "C. for stealing -> of stealing",
+      "explanation": "Suspect someone of + V-ing: nghi ngờ ai làm việc gì."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "After months of practice, (A) our school music group (B) finally succeeded (C) to win the local (D) music contest.",
+      "options": ["A. After months of practice", "B. our school music group", "C. to win", "D. music contest"],
+      "answer": "C. to win -> in winning",
+      "explanation": "Succeed in + V-ing: thành công trong việc gì."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "The firefighters succeeded ______ (preposition) helping all the people leave the building.",
+      "answer": "in",
+      "explanation": "Succeed in + V-ing: thành công trong việc gì."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Lan said sorry ______ (preposition) her boss for sending the report an hour late.",
+      "answer": "to",
+      "explanation": "Apologize to someone: xin lỗi ai."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "The police officer blamed the young man for ______ (write) on the wall with paint.",
+      "answer": "writing",
+      "explanation": "Blame someone for + V-ing: đổ lỗi cho ai vì việc gì."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "A sudden power cut stopped us from ______ (watch) the live tennis game.",
+      "answer": "watching",
+      "explanation": "Stop someone from + V-ing: ngăn ai làm việc gì."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "I've always dreamed ______ (preposition) opening a small bookshop by the river.",
+      "answer": "of",
+      "explanation": "Dream of + V-ing: mơ ước làm việc gì."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "The customer thanked the man for ______ (fix) his computer before the big talk.",
+      "answer": "fixing",
+      "explanation": "Thank someone for + V-ing: cảm ơn ai vì việc gì."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "After thinking about the high price, we decided ______ opening a second small shop in the city.",
+      "options": ["A. against", "B. on", "C. for", "D. to"],
+      "answer": "A. against",
+      "explanation": "Decide against + V-ing: quyết định không làm việc gì."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "My parents don't really like my younger brother ______ video games late at night.",
+      "options": ["A. play", "B. to play", "C. playing", "D. played"],
+      "answer": "C. playing",
+      "explanation": "Like someone + V-ing: thích ai làm việc gì; cấu trúc này dùng V-ing."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "The coach congratulated all the players ______ staying strong throughout the autumn games.",
+      "options": ["A. for staying", "B. on staying", "C. to stay", "D. of staying"],
+      "answer": "B. on staying",
+      "explanation": "Congratulate someone on + V-ing: chúc mừng ai vì việc gì."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "The woman at the front desk said sorry for ______ our room request to the kitchen team earlier.",
+      "options": ["A. not to send", "B. didn't send", "C. not sending", "D. sending not"],
+      "answer": "C. not sending",
+      "explanation": "Apologize for + V-ing; dạng phủ định là not + V-ing."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Do you feel like ______ for a walk along the beach before dinner?",
+      "options": ["A. go", "B. to go", "C. going", "D. gone"],
+      "answer": "C. going",
+      "explanation": "Feel like + V-ing: muốn làm việc gì."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Nothing could stop the people from ______ the cave once the water went down.",
+      "options": ["A. from entering", "B. to enter", "C. of entering", "D. in entering"],
+      "answer": "A. from entering",
+      "explanation": "Prevent someone from + V-ing: ngăn ai làm việc gì."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "The company (A) blamed its old (B) worker for (C) changing the money (D) records.",
+      "options": ["A. The company", "B. blamed its old", "C. worker for", "D. changing the money records"],
+      "answer": "C. worker for -> worker of",
+      "explanation": "Accuse someone of + V-ing: buộc tội ai làm việc gì."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "I'm really (A) looking forward (B) to visit (C) the market on the river (D) in Can Tho next month.",
+      "options": ["A. I'm really", "B. looking forward", "C. to visit", "D. the market on the river"],
+      "answer": "C. to visit -> to visiting",
+      "explanation": "Look forward to + V-ing: mong chờ làm việc gì."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "You should (A) say sorry your friend (B) for letting (C) your dog dig up (D) her flowers.",
+      "options": ["A. You should", "B. say sorry your friend", "C. for letting", "D. your dog dig up"],
+      "answer": "B. say sorry your friend -> say sorry to your friend",
+      "explanation": "Say sorry to someone: xin lỗi ai."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "After three tries, (A) the young man (B) finally succeeded (C) to build a water machine (D) for the garden.",
+      "options": ["A. the young man", "B. finally succeeded", "C. to build a water machine", "D. for the garden"],
+      "answer": "C. to build a water machine -> in building a water machine",
+      "explanation": "Succeed in + V-ing: thành công trong việc gì."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "The heavy rain (A) stopped the people (B) to reach (C) their place to stay (D) before dark.",
+      "options": ["A. The heavy rain", "B. stopped the people", "C. to reach", "D. their place to stay"],
+      "answer": "C. to reach -> from reaching",
+      "explanation": "Stop someone from + V-ing: ngăn ai làm việc gì."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "She said it was OK (A) for her brother (B) of losing (C) the old camera she had lent (D) him.",
+      "options": ["A. She said it was OK", "B. for her brother", "C. of losing", "D. him"],
+      "answer": "C. of losing -> for losing",
+      "explanation": "Forgive someone for + V-ing: tha thứ cho ai vì việc gì."
+    }
+  ],
+  "63": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Some older people had difficulty ______ (climb) the high steps to the old temple.",
+      "answer": "climbing",
+      "explanation": "Have difficulty + V-ing: gặp khó khăn khi làm việc gì."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "The cook is busy ______ (prepare) the special food for tonight's guests.",
+      "answer": "preparing",
+      "explanation": "Be busy + V-ing: bận làm việc gì."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "That film about life under the sea is definitely worth ______.",
+      "options": ["A. to watch", "B. watching", "C. watch", "D. watched"],
+      "answer": "B. watching",
+      "explanation": "Worth + V-ing: đáng để làm việc gì."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "It's no use ______ to fix that broken screen; buying a new tablet will cost less.",
+      "options": ["A. trying", "B. to try", "C. try", "D. tried"],
+      "answer": "A. trying",
+      "explanation": "It's no use + V-ing: thật vô ích khi làm việc gì."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Last Sunday, my friends and I went ______ in the woods.",
+      "options": ["A. to walk", "B. walk", "C. walking", "D. walked"],
+      "answer": "C. walking",
+      "explanation": "Go + V-ing diễn tả hoạt động giải trí, ví dụ go walking."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Lucas spent the whole weekend ______ his room and putting old things in order.",
+      "options": ["A. to clean", "B. clean", "C. cleaned", "D. cleaning"],
+      "answer": "D. cleaning",
+      "explanation": "Spend time + V-ing: dành thời gian làm việc gì."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "It's no use ______ (complain) about the weather; let's just put on our coats and go.",
+      "answer": "complaining",
+      "explanation": "It's no use + V-ing: thật vô ích khi làm việc gì."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "We had a hard time ______ (find) a place to leave the car near the night market on Saturday.",
+      "answer": "finding",
+      "explanation": "Have a hard time + V-ing: gặp khó khăn khi làm việc gì."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Don't waste your energy ______ (argue) with someone who does not listen to facts.",
+      "answer": "arguing",
+      "explanation": "Waste energy + V-ing: lãng phí sức lực vào việc gì."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "There is no point in ______ (lock) the small room now that the grass-cutting machine has already been taken.",
+      "answer": "locking",
+      "explanation": "There is no point in + V-ing: không có ích gì khi làm việc gì."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "The people helping others were busy ______ (pack) food boxes for families who lost their homes in the flood.",
+      "answer": "packing",
+      "explanation": "Be busy + V-ing: bận làm việc gì."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Is the museum about people and their lives really worth ______ if we only have half a day in Hanoi?",
+      "options": ["A. to visit", "B. visiting", "C. visit", "D. visited"],
+      "answer": "B. visiting",
+      "explanation": "Worth + V-ing: đáng để làm việc gì."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "My brother spent almost three hours ______ his old guitar last Sunday.",
+      "options": ["A. cleaning", "B. to clean", "C. clean", "D. cleaned"],
+      "answer": "A. cleaning",
+      "explanation": "Spend time + V-ing: dành thời gian làm việc gì."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Next weekend, everyone in our office is going ______ on the river to celebrate the end of our work.",
+      "options": ["A. to go by boat", "B. go by boat", "C. boating", "D. went by boat"],
+      "answer": "C. boating",
+      "explanation": "Go + V-ing diễn tả hoạt động giải trí, ví dụ go boating."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Because of (A) the strong way he speaks, (B) I had difficulty (C) to know what (D) the man said.",
+      "options": ["A. the strong way he speaks", "B. I had difficulty", "C. to know what", "D. the man said"],
+      "answer": "C. to know what -> knowing what",
+      "explanation": "Have difficulty + V-ing: gặp khó khăn khi làm việc gì."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "My sister (A) is busy (B) to write letters (C) for her school party (D) this evening.",
+      "options": ["A. is busy", "B. to write letters", "C. for her school party", "D. this evening"],
+      "answer": "B. to write letters -> writing letters",
+      "explanation": "Be busy + V-ing: bận làm việc gì."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Whenever (A) there is fresh snow, (B) people who live near us (C) love to go (D) to ski in the hills.",
+      "options": ["A. there is fresh snow", "B. people who live near us", "C. love to go", "D. to ski in the hills"],
+      "answer": "D. to ski in the hills -> skiing in the hills",
+      "explanation": "Go + V-ing diễn tả hoạt động giải trí, ví dụ go skiing."
+    }
+  ]
+}
+```

@@ -1,0 +1,344 @@
+```
+{
+  "48": [
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Good to see you here! Maria said you _____ sick in bed today.",
+      "options": ["A. are", "B. were", "C. will be", "D. have been"],
+      "answer": "B. were",
+      "explanation": "Lùi thì trong câu tường thuật: hiện tại đơn chuyển thành quá khứ đơn."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "The sign at the door told people _____ their shoes before going in.",
+      "options": ["A. remove", "B. removing", "C. to remove", "D. removed"],
+      "answer": "C. to remove",
+      "explanation": "Cấu trúc tell someone to do something."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "The teacher told (A) that the short essay (B) was due (C) on Friday afternoon (D).",
+      "options": ["A. told", "B. that the short essay", "C. was due", "D. on Friday afternoon"],
+      "answer": "A. told -> said",
+      "explanation": "Dùng say that khi không nhắc đến người nghe; tell cần có tân ngữ chỉ người."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "My dentist advised (A) me to not eat (B) too many sweet cakes (C) at night (D).",
+      "options": ["A. advised", "B. me to not eat", "C. too many sweet cakes", "D. at night"],
+      "answer": "B. me to not eat -> me not to eat",
+      "explanation": "Trong cấu trúc advise someone, not đứng trước to."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Please don't _____ (say/tell) anyone that I'm planning a party for Linh.",
+      "answer": "tell",
+      "explanation": "Dùng tell someone khi nói với một người."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "The man asked the students _____ (not/touch) the glass boxes.",
+      "answer": "not to touch",
+      "explanation": "Cấu trúc ask someone not to do something."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "What did your boss _____ (say/tell) about the new plan?",
+      "answer": "say",
+      "explanation": "Dùng say khi không có tân ngữ chỉ người ngay sau động từ."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "The man told the swimmers _____ (stay) inside the white lines.",
+      "answer": "to stay",
+      "explanation": "Cấu trúc tell someone to do something."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "The bus driver asked people _____ their bags before the trip.",
+      "options": ["A. check", "B. checking", "C. to check", "D. checked"],
+      "answer": "C. to check",
+      "explanation": "Sau ask someone dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Could you _____ me what time the last bus leaves?",
+      "options": ["A. say", "B. tell", "C. speak", "D. talk"],
+      "answer": "B. tell",
+      "explanation": "Cấu trúc tell someone something."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "In yesterday's class, the teacher _____ that the Earth goes around the Sun once a year.",
+      "options": ["A. told", "B. said", "C. said us", "D. told to us"],
+      "answer": "B. said",
+      "explanation": "Dùng said that để thuật lại lời nói mà không có tân ngữ chỉ người."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "He told to me (A) that the shop (B) was closed (C) for lunch until two o'clock (D).",
+      "options": ["A. told to me", "B. that the shop", "C. was closed", "D. for lunch until two o'clock"],
+      "answer": "A. told to me -> told me",
+      "explanation": "Tell đi trực tiếp với người nghe, không dùng to trước tân ngữ."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "My aunt (A) said us that (B) we could pick (C) fresh apples from the garden (D).",
+      "options": ["A. My aunt", "B. said us that", "C. we could pick", "D. fresh apples from the garden"],
+      "answer": "B. said us that -> told us that",
+      "explanation": "Dùng tell someone that, không dùng say someone that."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "The police officer (A) told that everyone (B) had to move (C) behind the wall (D).",
+      "options": ["A. The police officer", "B. told that everyone", "C. had to move", "D. behind the wall"],
+      "answer": "B. told that everyone -> said that everyone",
+      "explanation": "Dùng say that khi không có người nghe làm tân ngữ."
+    }
+  ],
+  "49": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Who _____ (leave) these marks on the floor?",
+      "answer": "left",
+      "explanation": "Dùng quá khứ đơn left để hỏi về việc đã xảy ra."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "_____ the new pictures at the city art room?",
+      "options": ["A. Have you seen", "B. Did you saw", "C. You have seen", "D. Have seen you"],
+      "answer": "A. Have you seen",
+      "explanation": "Câu hỏi hiện tại hoàn thành có dạng Have/Has + chủ ngữ + V3."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Who did break (A) the glass cup (B) on the kitchen table (C) this morning (D)?",
+      "options": ["A. did break", "B. the glass cup", "C. on the kitchen table", "D. this morning"],
+      "answer": "A. did break -> broke",
+      "explanation": "Who làm chủ ngữ nên dùng trực tiếp động từ quá khứ, không thêm did."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Where have gone (A) all the people (B) who were helping (C) at the front desk (D)?",
+      "options": ["A. have gone", "B. all the people", "C. who were helping", "D. at the front desk"],
+      "answer": "A. have gone -> have all the people gone",
+      "explanation": "Trong câu hỏi hiện tại hoàn thành, trợ động từ đứng trước chủ ngữ."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Who _____ (make) the poster for this year's music show?",
+      "answer": "made",
+      "explanation": "Dùng quá khứ đơn made để hỏi ai đã làm tấm áp phích."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "What _____ (take place) at the end of the film? I fell asleep ten minutes before it finished.",
+      "answer": "took place",
+      "explanation": "Dùng quá khứ đơn took place để hỏi sự việc đã xảy ra."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "How many people _____ (attend) the computer class yesterday afternoon?",
+      "answer": "attended",
+      "explanation": "Dùng quá khứ đơn attended vì có mốc thời gian yesterday afternoon."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "What did fall (A) from the old tree (B) at the corner (C) of the school yard (D)?",
+      "options": ["A. did fall", "B. from the old tree", "C. at the corner", "D. of the school yard"],
+      "answer": "A. did fall -> fell",
+      "explanation": "What làm chủ ngữ nên dùng trực tiếp động từ quá khứ fell."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Which student (A) did win (B) the school game (C) last Friday (D)?",
+      "options": ["A. Which student", "B. did win", "C. the school game", "D. last Friday"],
+      "answer": "B. did win -> won",
+      "explanation": "Which student làm chủ ngữ nên dùng trực tiếp động từ quá khứ won."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "When will arrive (A) the people (B) from the other school (C) in Busan (D)?",
+      "options": ["A. When will arrive", "B. the people", "C. from the other school", "D. in Busan"],
+      "answer": "A. When will arrive -> When will the people arrive",
+      "explanation": "Trong câu hỏi có will, chủ ngữ phải đứng giữa will và động từ nguyên mẫu."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "What kind of computer program (A) you use (B) to make your travel videos (C) look so good (D)?",
+      "options": ["A. What kind of computer program", "B. you use", "C. to make your travel videos", "D. look so good"],
+      "answer": "B. you use -> do you use",
+      "explanation": "Câu hỏi hiện tại đơn với chủ ngữ you cần trợ động từ do."
+    }
+  ],
+  "50": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "I don't remember what time _____ (the class / start) yesterday.",
+      "answer": "the class started",
+      "explanation": "Dùng quá khứ đơn started vì sự việc xảy ra yesterday."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "The woman asked the man how long _____.",
+      "options": ["A. would he stay", "B. he would stay", "C. will he stay", "D. is he staying"],
+      "answer": "B. he would stay",
+      "explanation": "Câu hỏi gián tiếp dùng trật tự chủ ngữ trước động từ."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Can you tell me how much _____ to rent a bike for a day?",
+      "options": ["A. does it cost", "B. it costs", "C. costs it", "D. did it cost"],
+      "answer": "B. it costs",
+      "explanation": "Câu hỏi gián tiếp dùng trật tự câu kể: chủ ngữ + động từ."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Do you have any idea (A) where did (B) they put (C) the chairs (D)?",
+      "options": ["A. Do you have any idea", "B. where did", "C. they put", "D. the chairs"],
+      "answer": "B. where did -> where",
+      "explanation": "Câu hỏi gián tiếp không đảo trợ động từ did lên trước chủ ngữ."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "She asked me (A) what was (B) my best food (C) at that place (D).",
+      "options": ["A. She asked me", "B. what was", "C. my best food", "D. at that place"],
+      "answer": "B. what was -> what my best food was",
+      "explanation": "Câu hỏi gián tiếp dùng trật tự chủ ngữ + động từ."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Do you know what time _____ (the shop / close) on Sundays?",
+      "answer": "the shop closes",
+      "explanation": "Dùng hiện tại đơn closes để nói về giờ đóng cửa thường lệ."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "She asked me (A) where did I buy (B) those cups (C) for the kitchen (D).",
+      "options": ["A. She asked me", "B. where did I buy", "C. those cups", "D. for the kitchen"],
+      "answer": "B. where did I buy -> where I had bought",
+      "explanation": "Câu hỏi gián tiếp không đảo trợ động từ; khi động từ tường thuật ở quá khứ, có thể lùi thì về quá khứ hoàn thành."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "I wonder (A) that (B) he will accept (C) our plan for the dinner (D).",
+      "options": ["A. I wonder", "B. that", "C. he will accept", "D. our plan for the dinner"],
+      "answer": "B. that -> if / whether",
+      "explanation": "Dùng if hoặc whether để mở đầu câu hỏi gián tiếp dạng có/không."
+    }
+  ],
+  "51": [
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "A: 'I won't be able to come to Friday's class.' B: '_____'",
+      "options": ["A. So won't I.", "B. Neither will I.", "C. Neither won't I.", "D. I won't neither."],
+      "answer": "B. Neither will I.",
+      "explanation": "Neither + trợ động từ + chủ ngữ dùng để đồng tình với câu phủ định."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "A: 'My cousin just won a big art prize.' B: '_____ That's great!'",
+      "options": ["A. Did he?", "B. Didn't he?", "C. Was he?", "D. Has he?"],
+      "answer": "A. Did he?",
+      "explanation": "Did he? dùng để thể hiện sự ngạc nhiên về một việc vừa xảy ra trong quá khứ."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "A: 'I didn't know (A) the last English question.' B: 'Neither didn't (B) I, it was (C) very hard (D).' ",
+      "options": ["A. didn't know", "B. Neither didn't", "C. it was", "D. very hard"],
+      "answer": "B. Neither didn't -> Neither did",
+      "explanation": "Sau Neither dùng trợ động từ khẳng định để đồng tình với câu phủ định."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "A: 'Will they fix (A) the room by lunch?' B: 'I don't hope so (B), because (C) we need the room at one (D).'",
+      "options": ["A. Will they fix", "B. I don't hope so", "C. because", "D. we need the room at one"],
+      "answer": "B. I don't hope so -> I hope not",
+      "explanation": "Dùng I hope not để nói rằng mình không mong điều đó xảy ra."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "The woman enjoys (A) hot food (B), and so is (C) her younger sister (D).",
+      "options": ["A. enjoys", "B. hot food", "C. so is", "D. her younger sister"],
+      "answer": "C. so is -> so does",
+      "explanation": "Dùng so does để đồng tình với câu hiện tại đơn có động từ thường."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "A: 'Will we have to pay more for our bags?' B: 'I'm afraid _____.'",
+      "answer": "so",
+      "explanation": "I'm afraid so dùng để xác nhận một điều không mong muốn."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "A: 'I've planned to join the art class.' B: '_____ you? That sounds fun!'",
+      "answer": "Have",
+      "explanation": "Have you? dùng để hỏi lại khi người nói vừa nghe một câu ở hiện tại hoàn thành."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "A: 'Is Ms. Lan coming to the team lunch?' B: '_____, she has a dentist visit at twelve.'",
+      "options": ["A. I don't think so", "B. I think not so", "C. I'm afraid so", "D. I suppose so"],
+      "answer": "A. I don't think so",
+      "explanation": "I don't think so dùng để diễn đạt dự đoán hoặc ý kiến phủ định."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "A: 'I'd love to visit a town in the fall.' B: '_____ It's famous for its red leaves.'",
+      "options": ["A. So would I.", "B. So had I.", "C. Neither would I.", "D. So did I."],
+      "answer": "A. So would I.",
+      "explanation": "So would I dùng để đồng tình với câu có would."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "A: 'Is there (A) a dish with no meat on the menu?' B: 'I'm afraid no (B), only (C) rice and eggs (D).'",
+      "options": ["A. Is there", "B. I'm afraid no", "C. only", "D. rice and eggs"],
+      "answer": "B. I'm afraid no -> I'm afraid not",
+      "explanation": "Cụm đúng là I'm afraid not khi muốn trả lời phủ định một cách lịch sự."
+    }
+  ]
+}
+```

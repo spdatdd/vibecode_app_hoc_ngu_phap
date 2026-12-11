@@ -1,0 +1,180 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Someone is at the front door. Wait here—I ________ (see) who it is.",
+  "answer": "'ll see / will see",
+  "explanation": "Dùng will để diễn tả quyết định được đưa ra ngay lúc nói."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "________ you please close the window? The wind is blowing my papers everywhere.",
+  "options": [
+   "A. Shall",
+   "B. Do",
+   "C. Will",
+   "D. Are"
+  ],
+  "answer": "C. Will",
+  "explanation": "Will you...? được dùng để đưa ra lời yêu cầu lịch sự."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I promise I ________ anyone about your birthday party for Lan.",
+  "options": [
+   "A. won't tell",
+   "B. don't tell",
+   "C. am not telling",
+   "D. shan't telling"
+  ],
+  "answer": "A. won't tell",
+  "explanation": "Won't diễn tả lời hứa không làm một việc trong tương lai."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "(A) Shall you (B) help me (C) check this letter (D) before I send it?",
+  "options": [
+   "A. Shall you",
+   "B. help me",
+   "C. check this letter",
+   "D. before I send it"
+  ],
+  "answer": "A. Shall you -> Will you",
+  "explanation": "Dùng Will you...? để yêu cầu người khác giúp đỡ; không dùng Shall you."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "\"These bags look heavy!\" — \"Wait, I ______ (help) you carry them upstairs.\"",
+  "answer": "'ll help / will help",
+  "explanation": "Dùng will để diễn tả lời đề nghị giúp đỡ ngay lúc nói."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "I've tried turning the key twice, but the old lock ______ (not / open).",
+  "answer": "won't open / will not open",
+  "explanation": "Won't có thể diễn tả một vật không chịu hoạt động hoặc không thể thực hiện hành động."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "We've finished all the work. Where ______ we ______ (go) for lunch to celebrate?",
+  "answer": "shall / go",
+  "explanation": "Shall we...? dùng để hỏi ý kiến hoặc đưa ra lời đề nghị."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "\"Did you remember to send the message to the shop?\" — \"Oh, no! I forgot. I ______ (send) it right away.\"",
+  "answer": "'ll send / will send",
+  "explanation": "Dùng will để diễn tả quyết định vừa được đưa ra."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "\"I left my money at home.\" — \"That's okay, I ______ for your bus ticket.\"",
+  "options": [
+   "A. pay",
+   "B. 'll pay",
+   "C. am paying",
+   "D. shall paying"
+  ],
+  "answer": "B. 'll pay",
+  "explanation": "Dùng will để đưa ra lời đề nghị giúp đỡ ngay lúc nói."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "My cat ______ eat dry food now; she only wants fresh fish.",
+  "options": [
+   "A. shall not",
+   "B. isn't",
+   "C. won't",
+   "D. doesn't will"
+  ],
+  "answer": "C. won't",
+  "explanation": "Won't diễn tả việc con mèo không chịu ăn loại thức ăn đó."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "______ we take the road by the sea instead of the main road?",
+  "options": [
+   "A. Shall",
+   "B. Will",
+   "C. Are",
+   "D. Did"
+  ],
+  "answer": "A. Shall",
+  "explanation": "Shall we...? dùng để đưa ra lời đề nghị hoặc hỏi ý kiến."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Don't worry about the broken chair—I ______ it as soon as I find my tools.",
+  "options": [
+   "A. fix",
+   "B. am fixing",
+   "C. shall to fix",
+   "D. 'll fix"
+  ],
+  "answer": "D. 'll fix",
+  "explanation": "Dùng will để diễn tả quyết định hoặc lời hứa thực hiện việc gì trong tương lai."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "(A) Shall you (B) pass me the bottle (C) at the end (D) of the table, please?",
+  "options": [
+   "A. Shall you",
+   "B. pass me the bottle",
+   "C. at the end",
+   "D. of the table, please"
+  ],
+  "answer": "A. Shall you -> Will you",
+  "explanation": "Dùng Will you...? để đưa ra lời yêu cầu lịch sự."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "My printer (A) doesn't will (B) connect to the home Wi-Fi, (C) even though I turned it off and on (D) twice.",
+  "options": [
+   "A. doesn't will",
+   "B. connect to the home Wi-Fi",
+   "C. even though I turned it off and on",
+   "D. twice"
+  ],
+  "answer": "A. doesn't will -> won't",
+  "explanation": "Dạng phủ định của will là won't; không dùng doesn't will."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The soup (A) tastes a bit plain; (B) shall I (C) adding some (D) black pepper?",
+  "options": [
+   "A. tastes a bit plain",
+   "B. shall I",
+   "C. adding some",
+   "D. black pepper"
+  ],
+  "answer": "C. adding some -> add some",
+  "explanation": "Sau Shall I cần dùng động từ nguyên mẫu."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "\"I can't open (A) this glass jar.\" — \"Give it (B) to me; I (C) am going to try (D) opening it for you.\"",
+  "options": [
+   "A. this glass jar",
+   "B. to me",
+   "C. am going to try",
+   "D. opening it for you"
+  ],
+  "answer": "C. am going to try -> 'll try",
+  "explanation": "Dùng will để diễn tả quyết định thử giúp đỡ được đưa ra ngay lúc nói."
+ }
+]

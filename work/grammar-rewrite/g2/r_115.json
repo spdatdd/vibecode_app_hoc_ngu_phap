@@ -1,0 +1,193 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: We'll cancel the boat trip unless the wind ___ (stop) by tomorrow.",
+  "answer": "stops",
+  "explanation": "'Unless' có nghĩa là trừ khi. Trong mệnh đề điều kiện nói về tương lai, dùng hiện tại đơn."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Hoàn thành câu với 'provided': You may enter the room ___ you wear eye glasses.",
+  "answer": "provided",
+  "explanation": "'Provided' có nghĩa là với điều kiện là, dùng để đưa ra điều kiện."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The owner lets people keep pets in the flat ___ they do not make too much noise.'",
+  "options": [
+   "A. unless",
+   "B. so long as",
+   "C. in case of",
+   "D. despite"
+  ],
+  "answer": "B. so long as",
+  "explanation": "'So long as' có nghĩa là miễn là, với điều kiện là."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '___ it stops raining soon, the road to the hill will stay closed.'",
+  "options": [
+   "A. Provided",
+   "B. As long as",
+   "C. Unless",
+   "D. Providing that"
+  ],
+  "answer": "C. Unless",
+  "explanation": "'Unless' có nghĩa là trừ khi. Câu có nghĩa: trừ khi trời ngừng mưa, con đường vẫn đóng."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Unless (A) the man (B) will come (C) in ten minutes, we'll have to (D) do it another day.",
+  "options": [
+   "A. the man",
+   "B. will come",
+   "C. in ten minutes",
+   "D. do it another day"
+  ],
+  "answer": "B. will come -> comes",
+  "explanation": "Sau 'unless' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn, không dùng 'will'."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "You can (A) use the room (B) until 9 p.m. (C) providing that you (D) will clean it.",
+  "options": [
+   "A. use the room",
+   "B. until 9 p.m.",
+   "C. providing that you",
+   "D. will clean it"
+  ],
+  "answer": "D. will clean it -> clean it",
+  "explanation": "Sau 'providing that' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: We can use my uncle's boat tomorrow provided the river _______ (stay) calm.",
+  "answer": "stays",
+  "explanation": "Sau 'provided' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn. Chủ ngữ số ít nên thêm '-s'."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: Unless the box _______ (come) by 5 p.m., we'll have to call the shop.",
+  "answer": "comes",
+  "explanation": "Sau 'unless' dùng hiện tại đơn khi nói về điều kiện tương lai. Chủ ngữ số ít nên thêm '-s'."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: Providing that everyone _______ (agree) to the plan, we can start on Monday.",
+  "answer": "agrees",
+  "explanation": "'Providing that' dùng để nêu điều kiện. Chủ ngữ 'everyone' là số ít nên động từ thêm '-s'."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The shop will pay for repairs _______ you keep the paper that shows you bought it.'",
+  "options": [
+   "A. unless",
+   "B. as long as",
+   "C. in case of",
+   "D. despite"
+  ],
+  "answer": "B. as long as",
+  "explanation": "'As long as' có nghĩa là miễn là, diễn tả một điều kiện cần đáp ứng."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Nobody can go into the room _______ they have a special card.'",
+  "options": [
+   "A. provided",
+   "B. as long as",
+   "C. unless",
+   "D. so long as"
+  ],
+  "answer": "C. unless",
+  "explanation": "'Unless' có nghĩa là trừ khi. Câu có nghĩa: không ai được vào phòng trừ khi có thẻ đặc biệt."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. I'll not speak to him unless he says sorry.",
+   "B. I'll not speak to him unless he won't say sorry.",
+   "C. I'll not speak to him unless he doesn't say sorry.",
+   "D. I'll not speak to him provided he says sorry."
+  ],
+  "answer": "A. I'll not speak to him unless he says sorry.",
+  "explanation": "Sau 'unless' dùng hiện tại đơn. Không dùng 'will' hoặc dạng phủ định không cần thiết trong mệnh đề này."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Unless (A) the players (B) won't play (C) more often, the game (D) will be moved to another day.",
+  "options": [
+   "A. the players",
+   "B. won't play",
+   "C. more often",
+   "D. will be moved to another day"
+  ],
+  "answer": "B. won't play -> play",
+  "explanation": "Sau 'unless' không dùng 'won't'. Dùng hiện tại đơn để diễn tả điều kiện tương lai."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "You can (A) have the party (B) in our home (C) as long as you (D) will clean up later.",
+  "options": [
+   "A. have the party",
+   "B. in our home",
+   "C. as long as you",
+   "D. will clean up"
+  ],
+  "answer": "D. will clean up -> clean up",
+  "explanation": "Sau 'as long as' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "He (A) does not want to (B) sign the paper (C) unless the words (D) aren't changed.",
+  "options": [
+   "A. does not want to",
+   "B. sign the paper",
+   "C. unless the words",
+   "D. aren't changed"
+  ],
+  "answer": "D. aren't changed -> are changed",
+  "explanation": "'Unless' đã mang nghĩa phủ định. Vì vậy, dùng 'are changed' để diễn tả điều kiện cần thiết."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Provided (A) that the weather (B) will stay sunny, (C) we'll have (D) the party outside.",
+  "options": [
+   "A. that the weather",
+   "B. will stay sunny",
+   "C. we'll have",
+   "D. the party outside"
+  ],
+  "answer": "B. will stay sunny -> stays sunny",
+  "explanation": "Sau 'provided that' trong mệnh đề điều kiện tương lai, dùng hiện tại đơn."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "So long (A) you follow (B) the simple rules, (C) the game is (D) very safe.",
+  "options": [
+   "A. So long",
+   "B. you follow",
+   "C. the simple rules",
+   "D. very safe"
+  ],
+  "answer": "A. So long -> So long as",
+  "explanation": "Cụm từ đúng là 'so long as', có nghĩa là miễn là."
+ }
+]

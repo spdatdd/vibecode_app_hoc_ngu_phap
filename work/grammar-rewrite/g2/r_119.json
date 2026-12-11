@@ -1,0 +1,219 @@
+[
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Please turn off your phone ___ the test.'",
+  "options": [
+   "A. while",
+   "B. for",
+   "C. during",
+   "D. since"
+  ],
+  "answer": "C. during",
+  "explanation": "'During' đứng trước danh từ để nói một việc xảy ra trong suốt một sự kiện."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '___ we were walking through the woods, we saw a deer.'",
+  "options": [
+   "A. During",
+   "B. For",
+   "C. While",
+   "D. Until"
+  ],
+  "answer": "C. While",
+  "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Please (A) sit down (B) while (C) the short film (D) at the start of the trip.",
+  "options": [
+   "A. sit down",
+   "B. while",
+   "C. the short film",
+   "D. at the start of the trip"
+  ],
+  "answer": "B. while -> during",
+  "explanation": "'During' đứng trước cụm danh từ 'the short film', còn 'while' đứng trước mệnh đề."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "During (A) I was (B) making dinner, (C) my son set (D) the table.",
+  "options": [
+   "A. During",
+   "B. making dinner",
+   "C. my son set",
+   "D. the table"
+  ],
+  "answer": "A. During -> While",
+  "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền 'during', 'for' hoặc 'while': Nobody is allowed to take photos _______ the school play.",
+  "answer": "during",
+  "explanation": "'During' đứng trước danh từ chỉ một sự kiện."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền 'during', 'for' hoặc 'while': _______ I was cutting the food, my brother made the soup.",
+  "answer": "While",
+  "explanation": "'While' đứng trước một mệnh đề diễn tả hành động đang xảy ra."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: Don't forget to water the plants while I _______ (be) away next week.",
+  "answer": "am",
+  "explanation": "Sau 'while' khi nói về tương lai, dùng hiện tại đơn 'am'."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền 'during' hoặc 'for': I haven't heard from my friend _______ more than six months.",
+  "answer": "for",
+  "explanation": "'For' đứng trước khoảng thời gian để diễn tả một việc kéo dài bao lâu."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Điền 'during', 'for' hoặc 'while': Please watch my bag _______ I buy the bus tickets.",
+  "answer": "while",
+  "explanation": "'While' diễn tả hai hành động xảy ra cùng lúc."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Some people felt sick _______ the school party.'",
+  "options": [
+   "A. while",
+   "B. for",
+   "C. during",
+   "D. since"
+  ],
+  "answer": "C. during",
+  "explanation": "'During' đứng trước danh từ chỉ sự kiện."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '_______ she was waiting for the bus, she drew a picture in her book.'",
+  "options": [
+   "A. During",
+   "B. For",
+   "C. While",
+   "D. Until"
+  ],
+  "answer": "C. While",
+  "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The people next door have been working on their kitchen _______ the past three weeks.'",
+  "options": [
+   "A. during",
+   "B. while",
+   "C. for",
+   "D. when"
+  ],
+  "answer": "C. for",
+  "explanation": "'For' đứng trước khoảng thời gian để nói một hành động kéo dài bao lâu."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'He dropped coffee on his paper _______ the English lesson.'",
+  "options": [
+   "A. while",
+   "B. during",
+   "C. for",
+   "D. until"
+  ],
+  "answer": "B. during",
+  "explanation": "'During' đứng trước danh từ chỉ một sự kiện hoặc hoạt động."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "They (A) talked about the new plan (B) during (C) almost an hour (D) before leaving.",
+  "options": [
+   "A. talked about the new plan",
+   "B. during",
+   "C. almost an hour",
+   "D. before leaving"
+  ],
+  "answer": "B. during -> for",
+  "explanation": "'For' đứng trước khoảng thời gian như 'almost an hour'."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Please (A) turn off your phones (B) while (C) the school show (D) in the main room.",
+  "options": [
+   "A. turn off your phones",
+   "B. while",
+   "C. the school show",
+   "D. in the main room"
+  ],
+  "answer": "B. while -> during",
+  "explanation": "'During' đứng trước cụm danh từ 'the school show'."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "(A) During (B) we were walking by the river, (C) we saw a bird (D) looking for food.",
+  "options": [
+   "A. During",
+   "B. we were walking by the river",
+   "C. we saw a bird",
+   "D. looking for food"
+  ],
+  "answer": "A. During -> While",
+  "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I'll (A) read your story (B) while I (C) will wait (D) at the doctor's office.",
+  "options": [
+   "A. read your story",
+   "B. while I",
+   "C. will wait",
+   "D. at the doctor's office"
+  ],
+  "answer": "C. will wait -> wait / am waiting",
+  "explanation": "Trong mệnh đề thời gian với 'while', không dùng 'will' để nói về tương lai."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Nobody (A) left the room (B) for (C) the teacher's long (D) talk.",
+  "options": [
+   "A. left the room",
+   "B. for",
+   "C. the teacher's long",
+   "D. talk"
+  ],
+  "answer": "B. for -> during",
+  "explanation": "'During' đứng trước danh từ chỉ sự kiện hoặc hoạt động."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "(A) For (B) the lights were off, (C) we used three small lights (D) and played card games.",
+  "options": [
+   "A. For",
+   "B. the lights were off",
+   "C. we used three small lights",
+   "D. and played card games"
+  ],
+  "answer": "A. For -> As",
+  "explanation": "'As' đứng trước mệnh đề để nêu lý do. 'For' không phù hợp với cách nối câu này."
+ }
+]

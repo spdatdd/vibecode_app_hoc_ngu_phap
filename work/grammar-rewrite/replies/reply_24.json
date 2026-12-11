@@ -1,0 +1,586 @@
+```
+{
+  "100": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "The school party was _______ (terrible) planned, so people waited an hour for chairs.",
+      "answer": "terribly",
+      "explanation": "Dùng trạng từ terribly để bổ nghĩa cho động từ planned."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Our new friends are very _______ and invited us over for tea.",
+      "options": ["A. friend", "B. friendly", "C. friendlily", "D. friendship"],
+      "answer": "B. friendly",
+      "explanation": "Sau động từ to be cần tính từ friendly."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "The boy learned the new words _______.",
+      "options": ["A. surprising quick", "B. surprisingly quick", "C. surprising quickly", "D. very quickly"],
+      "answer": "D. very quickly",
+      "explanation": "Dùng trạng từ quickly để bổ nghĩa cho động từ learned."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "The house was _______ damaged by the strong wind.",
+      "options": ["A. severe", "B. severity", "C. severely", "D. more severe"],
+      "answer": "C. severely",
+      "explanation": "Dùng trạng từ severely để bổ nghĩa cho damaged."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Why does the machine keep making such a _______ sound?",
+      "options": ["A. strangely", "B. unusual", "C. strangeness", "D. stranger"],
+      "answer": "B. unusual",
+      "explanation": "Sau mạo từ a và trước danh từ sound cần tính từ."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "The teacher (A) explained the hard (B) lesson (C) very clear (D) to the class.",
+      "options": ["A. explained", "B. the hard", "C. very clear", "D. to the class"],
+      "answer": "C. very clear -> very clearly",
+      "explanation": "Cần trạng từ clearly để bổ nghĩa cho động từ explained."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "They found (A) an absolute (B) quiet place (C) near some trees (D) by the lake.",
+      "options": ["A. an absolute", "B. quiet place", "C. near some trees", "D. by the lake"],
+      "answer": "A. an absolute -> an absolutely",
+      "explanation": "Absolutely là trạng từ bổ nghĩa cho tính từ quiet."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "The teacher explained the steps _______ (clear) to the students.",
+      "answer": "clearly",
+      "explanation": "Dùng trạng từ clearly để bổ nghĩa cho explained."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "The room was _______ (complete) quiet after everyone left.",
+      "answer": "completely",
+      "explanation": "Dùng completely để bổ nghĩa cho tính từ quiet."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Please hold those glass cups _______ (gentle) when you put them in the box.",
+      "answer": "gently",
+      "explanation": "Dùng trạng từ gently để bổ nghĩa cho hold."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Two boys were _______ (serious) hurt in the car crash near the school.",
+      "answer": "seriously",
+      "explanation": "Dùng seriously để bổ nghĩa cho hurt."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Our bus arrived _______ (exact) on time despite the heavy rain.",
+      "answer": "exactly",
+      "explanation": "Dùng exactly để bổ nghĩa cho cụm on time."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "She stayed _______ (calm) during the big fire.",
+      "answer": "calm",
+      "explanation": "Sau động từ nối stayed dùng tính từ calm."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "The boys were _______ (extreme) happy with the warm tea.",
+      "answer": "extremely",
+      "explanation": "Dùng extremely để bổ nghĩa cho tính từ happy."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "The teacher spoke _______ so as not to wake anyone sleeping.",
+      "options": ["A. quiet", "B. quietly", "C. quietness", "D. quieter"],
+      "answer": "B. quietly",
+      "explanation": "Dùng trạng từ quietly để bổ nghĩa cho spoke."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "It was _______ dark inside the room, so we turned on the lights.",
+      "options": ["A. total", "B. totally", "C. totality", "D. more total"],
+      "answer": "B. totally",
+      "explanation": "Dùng trạng từ totally để bổ nghĩa cho tính từ dark."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "The bus driver spoke to all people in a _______ way.",
+      "options": ["A. friend", "B. friendly", "C. friendship", "D. friendlily"],
+      "answer": "B. friendly",
+      "explanation": "Friendly là tính từ bổ nghĩa cho danh từ way."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "The new program started _______ on both computers.",
+      "options": ["A. automatic", "B. automatically", "C. automation", "D. automatical"],
+      "answer": "B. automatically",
+      "explanation": "Dùng trạng từ automatically để bổ nghĩa cho started."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "The words seemed _______ at first, but the picture made them clear.",
+      "options": ["A. unusually", "B. complicate", "C. complicated", "D. complicatedly"],
+      "answer": "C. complicated",
+      "explanation": "Sau động từ seemed cần tính từ complicated."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "The weather changed _______ just as we reached the top of the hill.",
+      "options": ["A. dramatic", "B. suddenly", "C. drama", "D. dramatical"],
+      "answer": "B. suddenly",
+      "explanation": "Dùng trạng từ suddenly để bổ nghĩa cho changed."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The girl (A) sang the last (B) song so (C) beautiful that nobody (D) moved.",
+      "options": ["A. sang the last", "B. song so", "C. beautiful that nobody", "D. moved"],
+      "answer": "C. beautiful that nobody -> beautifully that nobody",
+      "explanation": "Cần trạng từ beautifully để bổ nghĩa cho sang."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "We were (A) surprising happy (B) to find an old (C) car right (D) outside the house.",
+      "options": ["A. surprising happy", "B. to find an old", "C. car right", "D. outside the house"],
+      "answer": "A. surprising happy -> surprisingly happy",
+      "explanation": "Dùng trạng từ surprisingly để bổ nghĩa cho tính từ happy."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "She answered (A) every question (B) honest and (C) got good (D) marks.",
+      "options": ["A. every question", "B. honest and", "C. got good", "D. marks"],
+      "answer": "B. honest and -> honestly and",
+      "explanation": "Cần trạng từ honestly để bổ nghĩa cho answered."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "It's (A) reasonable cheap (B) to rent a room (C) for one night (D) near the beach.",
+      "options": ["A. reasonable cheap", "B. to rent a room", "C. for one night", "D. near the beach"],
+      "answer": "A. reasonable cheap -> reasonably cheap",
+      "explanation": "Dùng trạng từ reasonably để bổ nghĩa cho tính từ cheap."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "The new music player (A) works very (B) smooth on old (C) phones (D) too.",
+      "options": ["A. works very", "B. smooth on old", "C. phones", "D. too"],
+      "answer": "B. smooth on old -> smoothly on old",
+      "explanation": "Cần trạng từ smoothly để bổ nghĩa cho works."
+    }
+  ],
+  "101": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Even though the words were in French, I understood them quite _______ (good).",
+      "answer": "well",
+      "explanation": "Dùng well là trạng từ của good để bổ nghĩa cho understood."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The boy ran _______ to get home before lunch.",
+      "options": ["A. fastly", "B. fast", "C. hardly", "D. lately"],
+      "answer": "B. fast",
+      "explanation": "Fast vừa là tính từ vừa là trạng từ, không thêm -ly."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "It is _______ possible that the shop is closed on Sunday.",
+      "options": ["A. hard", "B. hardly", "C. well", "D. late"],
+      "answer": "B. hardly",
+      "explanation": "Hardly mang nghĩa hầu như không, bổ nghĩa cho possible."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Although she studied _______ for the English test, she felt calm on test day.",
+      "options": ["A. hardly", "B. hard", "C. good", "D. lately"],
+      "answer": "B. hard",
+      "explanation": "Hard là trạng từ mang nghĩa chăm chỉ, không thêm -ly."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Our class (A) did very (B) good during (C) the school game (D) last Saturday.",
+      "options": ["A. did very", "B. good", "C. during", "D. the school game"],
+      "answer": "B. good -> well",
+      "explanation": "Sau động từ did cần trạng từ well để chỉ cách thực hiện."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "The new bus (A) goes very fastly (B) between the town (C) and the city (D) every morning.",
+      "options": ["A. goes very", "B. fastly", "C. between the town", "D. every morning"],
+      "answer": "B. fastly -> fast",
+      "explanation": "Fast là trạng từ đúng, không dùng fastly."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "I've been sleeping much better _______ (late) since I stopped drinking tea at night.",
+      "answer": "lately",
+      "explanation": "Lately là trạng từ chỉ thời gian gần đây."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "The boys walked _______ (fast) to get home before the rain started.",
+      "answer": "fast",
+      "explanation": "Fast là trạng từ chỉ cách thức di chuyển nhanh."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "They worked _______ (hard) all weekend to clean the school.",
+      "answer": "hard",
+      "explanation": "Hard là trạng từ chỉ cách thức làm việc chăm chỉ."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "My grandfather speaks English surprisingly _______ (good) for someone who never lived abroad.",
+      "answer": "well",
+      "explanation": "Well là trạng từ của good, bổ nghĩa cho speaks."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "She _______ ever checks her phone during the day.",
+      "answer": "hardly",
+      "explanation": "Hardly ever có nghĩa là hầu như không bao giờ."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Why are you home so _______? Did the class end early?",
+      "options": ["A. lately", "B. early", "C. fastly", "D. hardly"],
+      "answer": "B. early",
+      "explanation": "Early là trạng từ chỉ thời gian sớm."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "The boat moved _______ through the water.",
+      "options": ["A. fastly", "B. fast", "C. fasterly", "D. hardly"],
+      "answer": "B. fast",
+      "explanation": "Fast là trạng từ đúng, không thêm đuôi -ly."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "I could (A) hardly not hear (B) the teacher (C) over the loud music (D) in the room.",
+      "options": ["A. could", "B. hardly not hear", "C. the teacher", "D. over the loud music"],
+      "answer": "B. hardly not hear -> hardly hear",
+      "explanation": "Hardly đã mang nghĩa phủ định nên không dùng thêm not."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The new machine (A) makes small (B) boxes very fastly (C) without stopping (D) at all.",
+      "options": ["A. makes small", "B. boxes very fastly", "C. without stopping", "D. at all"],
+      "answer": "B. boxes very fastly -> boxes very fast",
+      "explanation": "Fast là trạng từ đúng, không dùng fastly."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "She has been (A) working hardly (B) on her English (C) all week (D) at home.",
+      "options": ["A. has been", "B. working hardly", "C. on her English", "D. all week"],
+      "answer": "B. working hardly -> working hard",
+      "explanation": "Hard mang nghĩa chăm chỉ; hardly mang nghĩa hầu như không."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Have you (A) visited any (B) good shops (C) late in the (D) town?",
+      "options": ["A. visited any", "B. good shops", "C. late in the", "D. town"],
+      "answer": "C. late in the -> lately in the",
+      "explanation": "Lately mang nghĩa gần đây, phù hợp với câu hỏi về trải nghiệm."
+    }
+  ],
+  "102": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Why did it take _______ long to get the email?",
+      "answer": "so",
+      "explanation": "Dùng so trước trạng từ long để nhấn mạnh mức độ."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "There is no _______ word in this book; please check the spelling again.",
+      "answer": "such",
+      "explanation": "Dùng such trước danh từ để nhấn mạnh loại hoặc mức độ."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "I didn't expect the house to be _______ from the main road.",
+      "options": ["A. such far", "B. so a long way", "C. such a long way", "D. so way"],
+      "answer": "C. such a long way",
+      "explanation": "Dùng such a long way vì phía sau such là cụm danh từ."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "We got _______ calls after the TV ad that our phones stopped working.",
+      "options": ["A. such many", "B. so a lot of", "C. so many", "D. such much"],
+      "answer": "C. so many",
+      "explanation": "Dùng so many trước danh từ đếm được số nhiều."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "We waited (A) for so a long time (B) at the bus stop (C) that we missed (D) the last bus.",
+      "options": ["A. for so a long time", "B. at the bus stop", "C. that we missed", "D. the last bus"],
+      "answer": "A. for so a long time -> for such a long time",
+      "explanation": "Dùng such a trước cụm danh từ số ít."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "The hole was _______ deep that we couldn't see the bottom.",
+      "answer": "so",
+      "explanation": "Dùng so trước tính từ deep trong cấu trúc so...that."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "I didn't know the road had _______ many turns.",
+      "answer": "so",
+      "explanation": "Dùng so many trước danh từ đếm được số nhiều."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "There is no _______ person in this office; you may have called the wrong place.",
+      "answer": "such",
+      "explanation": "Dùng such trước danh từ person."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "They brought _______ good food that everything was gone in ten minutes.",
+      "answer": "such",
+      "explanation": "Dùng such trước cụm danh từ good food."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "The children sang _______ well that everyone stopped to listen.",
+      "answer": "so",
+      "explanation": "Dùng so trước trạng từ well trong cấu trúc so...that."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "She has _______ a nice smile that new students feel happy around her.",
+      "options": ["A. so", "B. such", "C. very", "D. too"],
+      "answer": "B. such",
+      "explanation": "Dùng such a trước cụm danh từ số ít."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "It was (A) a such nice (B) day that we sat (C) in the garden (D) until evening.",
+      "options": ["A. a such nice", "B. day that we sat", "C. in the garden", "D. until evening"],
+      "answer": "A. a such nice -> such a nice",
+      "explanation": "Trật tự đúng là such + a + tính từ + danh từ."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The shop (A) made such (B) good food (C) until I stayed awake (D) past two a.m.",
+      "options": ["A. made such", "B. good food", "C. until I stayed awake", "D. past two a.m."],
+      "answer": "C. until I stayed awake -> that I stayed awake",
+      "explanation": "Dùng that để nối kết quả trong cấu trúc such...that."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "We packed (A) such many (B) clothes for the trip (C) that our bag (D) was too full.",
+      "options": ["A. such many", "B. clothes for the trip", "C. that our bag", "D. was too full"],
+      "answer": "A. such many -> so many",
+      "explanation": "Dùng so many trước danh từ đếm được số nhiều."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "He spoke (A) with such quiet (B) voice that the (C) people could not hear (D) his words.",
+      "options": ["A. with such quiet", "B. voice that the", "C. people could not hear", "D. his words"],
+      "answer": "A. with such quiet -> with such a quiet",
+      "explanation": "Dùng such a trước cụm tính từ và danh từ số ít."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "She made (A) so good (B) cakes that everyone (C) asked for (D) another one.",
+      "options": ["A. made", "B. so good", "C. cakes that everyone", "D. asked for"],
+      "answer": "B. so good -> such good",
+      "explanation": "Dùng such trước cụm tính từ và danh từ số nhiều."
+    }
+  ],
+  "103": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "My writing isn't good _______ (enough) for the teacher to read.",
+      "answer": "enough",
+      "explanation": "Enough đứng sau tính từ good."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Do we have _______ (sugar / enough) to make two cakes?",
+      "answer": "enough sugar",
+      "explanation": "Enough đứng trước danh từ không đếm được sugar."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "I couldn't do my work because I didn't have _______.",
+      "options": ["A. time enough", "B. enough time", "C. too time", "D. enough of time"],
+      "answer": "B. enough time",
+      "explanation": "Enough đứng trước danh từ time."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "These shoes (A) are comfortable enough (B) to wear them (C) on a long (D) walk.",
+      "options": ["A. are comfortable enough", "B. to wear them", "C. on a long", "D. walk"],
+      "answer": "B. to wear them -> to wear",
+      "explanation": "Không dùng tân ngữ them vì these shoes đã là tân ngữ của wear."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "The lesson (A) was too much difficult (B) for new students (C) to do without (D) help.",
+      "options": ["A. was too much difficult", "B. for new students", "C. to do without", "D. help"],
+      "answer": "A. was too much difficult -> was too difficult",
+      "explanation": "Dùng too + tính từ, không dùng much giữa too và tính từ."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "The table isn't strong _______ (enough) to hold all these books.",
+      "answer": "enough",
+      "explanation": "Enough đứng sau tính từ strong."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Do you have _______ (chairs / enough) for all the people?",
+      "answer": "enough chairs",
+      "explanation": "Enough đứng trước danh từ đếm được số nhiều chairs."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "The room is _______ small for two people to sit in at the same time.",
+      "answer": "too",
+      "explanation": "Dùng too + tính từ để diễn tả quá mức."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "They couldn't get a big dog because their house wasn't _______.",
+      "options": ["A. enough large", "B. large enough", "C. too large", "D. largely enough"],
+      "answer": "B. large enough",
+      "explanation": "Enough đứng sau tính từ large."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "We had to stop playing because there were _______ flies near the food.",
+      "options": ["A. enough", "B. too much", "C. too many", "D. very much"],
+      "answer": "C. too many",
+      "explanation": "Too many dùng trước danh từ đếm được số nhiều."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "The bag was _______ big to fit in the car.",
+      "options": ["A. big enough", "B. too big", "C. big too", "D. too much big"],
+      "answer": "B. too big",
+      "explanation": "Dùng too + tính từ để diễn tả quá mức."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The soup (A) wasn't enough hot (B) to give to (C) the children, so I heated (D) it again.",
+      "options": ["A. wasn't enough hot", "B. to give to", "C. the children, so I heated", "D. it again"],
+      "answer": "A. wasn't enough hot -> wasn't hot enough",
+      "explanation": "Enough đứng sau tính từ hot."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "This question (A) is too hard (B) to answer it (C) without a small (D) book.",
+      "options": ["A. is too hard", "B. to answer it", "C. without a small", "D. book"],
+      "answer": "B. to answer it -> to answer",
+      "explanation": "Không dùng tân ngữ it vì this question đã là tân ngữ của answer."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "We didn't bring (A) enough food (B) for the long (C) trip with our (D) friends.",
+      "options": ["A. didn't bring", "B. enough food", "C. for the long", "D. trip with our"],
+      "answer": "B. enough food -> enough food",
+      "explanation": "Enough đứng trước danh từ food; câu này cần giữ đúng cấu trúc nên không có lỗi khác."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "The music (A) was too much loud (B) for new people (C) to hear well (D) at home.",
+      "options": ["A. was too much loud", "B. for new people", "C. to hear well", "D. at home"],
+      "answer": "A. was too much loud -> was too loud",
+      "explanation": "Dùng too + tính từ loud, không dùng much ở giữa."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "She speaks (A) clear enough (B) for everyone in (C) the room (D) to hear.",
+      "options": ["A. speaks", "B. clear enough", "C. for everyone in", "D. the room"],
+      "answer": "B. clear enough -> clearly enough",
+      "explanation": "Cần trạng từ clearly để bổ nghĩa cho speaks."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "The table (A) is strong enough (B) for three people (C) to sit on it (D) together.",
+      "options": ["A. is strong enough", "B. for three people", "C. to sit on it", "D. together"],
+      "answer": "C. to sit on it -> to sit on",
+      "explanation": "Không dùng it vì the table đã là đối tượng của giới từ on."
+    }
+  ]
+}
+```

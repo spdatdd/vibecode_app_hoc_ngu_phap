@@ -1,0 +1,219 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "______ (All / Everybody) in the office was happy to hear about the free day off.",
+  "answer": "Everybody",
+  "explanation": "Everybody là đại từ chỉ tất cả mọi người và đi với động từ số ít."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "I've been waiting for your package ______ (all / every) morning; did it arrive?",
+  "answer": "all",
+  "explanation": "All đi với danh từ chỉ khoảng thời gian morning."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "She has lived in this small town ______.",
+  "options": [
+   "A. whole her life",
+   "B. her whole life",
+   "C. all her the life",
+   "D. every her life"
+  ],
+  "answer": "B. her whole life",
+  "explanation": "Cấu trúc đúng là tính từ sở hữu + whole + danh từ."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "We check our phones ______ to make sure they work well.",
+  "options": [
+   "A. all six months",
+   "B. whole six months",
+   "C. every six months",
+   "D. six every months"
+  ],
+  "answer": "C. every six months",
+  "explanation": "Every + khoảng thời gian số nhiều diễn tả việc lặp lại theo chu kỳ."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "______ in the room has been cleaned and put back in its place.",
+  "options": [
+   "A. All",
+   "B. Everything",
+   "C. Whole",
+   "D. Every"
+  ],
+  "answer": "B. Everything",
+  "explanation": "Everything là đại từ chỉ tất cả mọi thứ và đi với động từ số ít."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Did you manage to read (A) the whole news in the (B) book before (C) your mother (D) came home?",
+  "options": [
+   "A. the whole news",
+   "B. book",
+   "C. your mother",
+   "D. came home"
+  ],
+  "answer": "A. the whole news -> all the news",
+  "explanation": "News là danh từ không đếm được nên không dùng whole trực tiếp trước nó. Dùng all the news."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "______ (All / Everything) in the old room was covered in a lot of paper.",
+  "answer": "Everything",
+  "explanation": "Everything đi với động từ số ít; all in the room không tự nhiên."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "My grandparents spent ______ (all / the whole) afternoon in the garden.",
+  "answer": "the whole",
+  "explanation": "Cấu trúc the whole + danh từ số ít chỉ toàn bộ khoảng thời gian."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "We worked ______ (all / every) day on our homework so it would be ready for Monday.",
+  "answer": "all",
+  "explanation": "All day nghĩa là suốt cả ngày."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "She read ______ in one weekend because it was very interesting.",
+  "options": [
+   "A. whole the book",
+   "B. the whole book",
+   "C. all book",
+   "D. every the book"
+  ],
+  "answer": "B. the whole book",
+  "explanation": "Cấu trúc the whole + danh từ số ít mang nghĩa toàn bộ cuốn sách."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "______ in the room was happy before the school show began.",
+  "options": [
+   "A. All",
+   "B. Everyone",
+   "C. Every",
+   "D. Whole"
+  ],
+  "answer": "B. Everyone",
+  "explanation": "Everyone là đại từ chỉ tất cả mọi người và đi với động từ số ít."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "I've told you ______ I know about the trip; I don't know anything else.",
+  "options": [
+   "A. everything",
+   "B. whole",
+   "C. every",
+   "D. all the"
+  ],
+  "answer": "A. everything",
+  "explanation": "Everything có thể đứng một mình làm tân ngữ, chỉ tất cả mọi thứ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "______ in the town helped build a new bridge after the big storm.",
+  "options": [
+   "A. All",
+   "B. Everybody",
+   "C. Whole",
+   "D. Every"
+  ],
+  "answer": "B. Everybody",
+  "explanation": "Everybody là đại từ chỉ tất cả mọi người, không cần danh từ theo sau."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "He spent (A) whole the morning (B) cleaning his room and putting (C) his old books (D) away.",
+  "options": [
+   "A. whole the morning",
+   "B. cleaning his room",
+   "C. his old books",
+   "D. away"
+  ],
+  "answer": "A. whole the morning -> the whole morning",
+  "explanation": "The phải đứng trước whole trong cấu trúc the whole + danh từ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "(A) All in the room (B) smiled happily when (C) the man (D) finished.",
+  "options": [
+   "A. All in the room",
+   "B. smiled happily when",
+   "C. the man",
+   "D. finished"
+  ],
+  "answer": "A. All in the room -> Everyone / Everybody in the room",
+  "explanation": "Chỉ người dùng everyone/everybody, không dùng all."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The family lost (A) their whole bags (B) when their plane (C) went to another city (D) yesterday.",
+  "options": [
+   "A. their whole bags",
+   "B. when their plane",
+   "C. went to another city",
+   "D. yesterday"
+  ],
+  "answer": "A. their whole bags -> all their bags",
+  "explanation": "Whole thường đi với danh từ số ít; dùng all trước tính từ sở hữu và danh từ số nhiều."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "It rained heavily (A) all the night, (B) so the road (C) was very wet (D) this morning.",
+  "options": [
+   "A. all the night",
+   "B. so the road",
+   "C. was very wet",
+   "D. this morning"
+  ],
+  "answer": "A. all the night -> all night / the whole night",
+  "explanation": "Không dùng the trong cấu trúc all night; có thể dùng the whole night."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Everyone who came to (A) the class (B) were asked to fill out (C) a short paper (D) about the lesson.",
+  "options": [
+   "A. the class",
+   "B. were asked to fill out",
+   "C. a short paper",
+   "D. about the lesson"
+  ],
+  "answer": "B. were asked to fill out -> was asked to fill out",
+  "explanation": "Everyone là chủ ngữ số ít nên động từ phải chia ở dạng số ít: was asked."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "We check the water (A) in the pool (B) all two hours to (C) make sure it is (D) clean for everyone.",
+  "options": [
+   "A. in the pool",
+   "B. all two hours",
+   "C. make sure it is",
+   "D. clean for everyone"
+  ],
+  "answer": "B. all two hours -> every two hours",
+  "explanation": "Dùng every two hours để diễn tả hành động lặp lại sau mỗi hai giờ."
+ }
+]

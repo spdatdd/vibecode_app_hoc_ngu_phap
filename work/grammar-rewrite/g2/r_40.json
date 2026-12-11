@@ -1,0 +1,128 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I wish I _____ (bring) an umbrella; I got very wet yesterday.",
+  "answer": "had brought",
+  "explanation": "Dùng wish + quá khứ hoàn thành để diễn tả sự tiếc nuối về việc đã xảy ra."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "If the team _____ ten minutes later, the people on the hill might have died from the cold.",
+  "options": [
+   "A. arrived",
+   "B. would arrive",
+   "C. had arrived",
+   "D. have arrived"
+  ],
+  "answer": "C. had arrived",
+  "explanation": "Câu điều kiện loại 3 dùng had + quá khứ phân từ trong mệnh đề If."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "I wish I would have (A) asked more questions (B) during the first meeting (C) last week (D).",
+  "options": [
+   "A. would have",
+   "B. asked more questions",
+   "C. during the first meeting",
+   "D. last week"
+  ],
+  "answer": "A. would have -> had",
+  "explanation": "Diễn tả tiếc nuối về quá khứ: wish + had + quá khứ phân từ."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "If you had checked the weather, you ________ (not / get) caught in the heavy rain yesterday.",
+  "answer": "wouldn't have got",
+  "explanation": "Câu điều kiện loại 3 dùng would have + quá khứ phân từ ở mệnh đề chính."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "If he had taken the earlier train this morning, he ________ (be) in the meeting room right now.",
+  "answer": "would be",
+  "explanation": "Đây là câu điều kiện hỗn hợp: điều kiện quá khứ, kết quả ở hiện tại."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The firefighters arrived quickly; otherwise, the whole building ________ (burn) down.",
+  "answer": "would have burned",
+  "explanation": "Would have + quá khứ phân từ diễn tả kết quả có thể đã xảy ra trong quá khứ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "If I ________ (know) you did not like nuts, I would have made a different cake.",
+  "answer": "had known",
+  "explanation": "Mệnh đề If trong câu điều kiện loại 3 dùng had + quá khứ phân từ."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "If I hadn't stayed up playing games until 3 a.m., I ________ so tired right now.",
+  "options": [
+   "A. wouldn't have been",
+   "B. wouldn't be",
+   "C. won't be",
+   "D. hadn't been"
+  ],
+  "answer": "B. wouldn't be",
+  "explanation": "Kết quả ở hiện tại của một điều kiện không có thật trong quá khứ dùng would + động từ nguyên mẫu."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "If the doctor ________ five minutes later, the hurt man might not have lived.",
+  "options": [
+   "A. arrived",
+   "B. had arrived",
+   "C. would arrive",
+   "D. arrives"
+  ],
+  "answer": "B. had arrived",
+  "explanation": "Câu điều kiện loại 3 dùng had + quá khứ phân từ sau If."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "If she (A) didn't forget (B) her umbrella yesterday, she (C) wouldn't have got (D) wet.",
+  "options": [
+   "A. didn't forget",
+   "B. her umbrella",
+   "C. wouldn't have got",
+   "D. wet"
+  ],
+  "answer": "A. didn't forget -> hadn't forgotten",
+  "explanation": "Điều kiện trái với quá khứ dùng If + had + quá khứ phân từ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "If they (A) had bought (B) a new heater five years ago, they (C) would have saved (D) a lot on bills today.",
+  "options": [
+   "A. had bought",
+   "B. a new heater",
+   "C. would have saved",
+   "D. today"
+  ],
+  "answer": "C. would have saved -> would save",
+  "explanation": "Điều kiện ở quá khứ nhưng kết quả ở hiện tại dùng would + động từ nguyên mẫu."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "He wishes (A) he didn't sell (B) his old guitar (C) two years ago (D).",
+  "options": [
+   "A. wishes",
+   "B. didn't sell",
+   "C. his old guitar",
+   "D. two years ago"
+  ],
+  "answer": "B. didn't sell -> hadn't sold",
+  "explanation": "Wish diễn tả sự tiếc nuối về quá khứ dùng had + quá khứ phân từ."
+ }
+]

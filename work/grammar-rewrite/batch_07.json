@@ -1,0 +1,4443 @@
+[
+  {
+    "book": "grammar_2",
+    "unit_number": 54,
+    "title": "Verb + to ... (decide to ... / forget to ... etc.)",
+    "focus": "Unit 54 tổng hợp các động từ theo sau bởi nguyên mẫu có to (decide, offer, manage, afford, promise...), cách dùng dare, dạng tiếp diễn và hoàn thành (to be V-ing / to have V3/ed) sau seem/appear/pretend/claim, và cấu trúc từ để hỏi + to V. | Nhiều động từ theo sau bởi `to V` (nguyên mẫu có `to`), như `offer`, `agree`, `refuse`, `decide`, `plan`, `arrange`, `hope`, `forget`, `manage`, `fail`, `promise`, `threaten`, `deserve`, `afford`, `learn`, `tend`; dạng phủ định là `not to V`. => V + (not) to + V(nguyên mẫu) | Sau `dare` có thể dùng `to V` hoặc `V` nguyên mẫu không `to`, nhưng sau `dare not` / `daren't` thì không dùng `to`. => dare (to) + V | daren't / dare not + V (không to) | Sau `seem`, `appear`, `pretend`, `claim`, ngoài `to V` còn có thể dùng dạng tiếp diễn `to be V-ing` và dạng hoàn thành `to have V3/ed`. => seem / appear / pretend / claim + to V / to be V-ing / to have V3/ed | ",
+    "other_questions_in_unit": [
+      "My parents can't afford _____ (buy) a larger house right now.",
+      "He daren't to complain (A) about the noisy air conditioner (B) because the hotel (C) is fully booked (D).",
+      "She forgot (A) where putting (B) the spare apartment keys (C) before leaving for work (D).",
+      "The receptionist seems _____ (have) forgotten our room reservation.",
+      "They are planning _____ (open) a second branch near the university campus.",
+      "Our new printer tends _____ whenever we print double-sided pages.",
+      "The witness claimed _____ the suspect near the back exit at 9 p.m.",
+      "She promised (A) calling me (B) as soon as her flight (C) landed in Singapore (D).",
+      "I daren't to ask (A) my boss for (B) another day off (C) this month (D).",
+      "They agreed (A) sharing the cost (B) of the birthday gift (C) equally among five people (D)."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "They agreed _____ (not/tell) anyone about the merger until Monday.",
+        "answer": "not to tell",
+        "explanation": "Dạng phủ định của động từ nguyên mẫu có 'to' sau 'agree' đặt 'not' trước 'to': 'not to tell'.",
+        "out_of_scope": [
+          "merger"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "I don't know how _____ (use) this espresso machine properly.",
+        "answer": "to use",
+        "explanation": "Sau cấu trúc 'know + từ để hỏi (how)' dùng 'to V' -> 'to use'.",
+        "out_of_scope": [
+          "espresso"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The delivery driver refused _____ the heavy boxes up to the fourth floor.",
+        "options": [
+          "A. carrying",
+          "B. to carry",
+          "C. carry",
+          "D. carried"
+        ],
+        "answer": "B. to carry",
+        "explanation": "Sau 'refuse' luôn dùng nguyên mẫu có 'to' -> 'to carry'.",
+        "out_of_scope": [
+          "refused"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "She pretended _____ asleep when her roommate came home late.",
+        "options": [
+          "A. be",
+          "B. being",
+          "C. to be",
+          "D. been"
+        ],
+        "answer": "C. to be",
+        "explanation": "Sau 'pretend' dùng 'to V' -> 'to be'.",
+        "out_of_scope": [
+          "pretended"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The hikers appear _____ their way in the dense fog earlier today.",
+        "options": [
+          "A. to lose",
+          "B. to have lost",
+          "C. losing",
+          "D. having lost"
+        ],
+        "answer": "B. to have lost",
+        "explanation": "Hành động bị lạc đã xảy ra trước đó ('earlier today'), sau 'appear' dùng nguyên mẫu hoàn thành 'to have lost'.",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I daren't _____ him that we accidentally deleted his presentation.",
+        "options": [
+          "A. to tell",
+          "B. telling",
+          "C. tell",
+          "D. told"
+        ],
+        "answer": "C. tell",
+        "explanation": "Sau 'daren't / dare not' phải dùng động từ nguyên mẫu không 'to' -> 'tell'.",
+        "out_of_scope": [
+          "accidentally",
+          "presentation"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "We decided (A) taking (B) the early morning train (C) to avoid the crowds (D).",
+        "options": [
+          "A. decided",
+          "B. taking",
+          "C. morning train",
+          "D. avoid the crowds"
+        ],
+        "answer": "B. taking -> to take",
+        "explanation": "Sau 'decide' phải dùng nguyên mẫu có 'to' ('to take'), không dùng V-ing.",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The firefighters managed _____ (rescue) the stray cat from the narrow drain.",
+        "answer": "to rescue",
+        "explanation": "Sau động từ 'manage' (xoay xở làm được gì), dùng 'to-infinitive': 'managed to rescue'.",
+        "out_of_scope": [
+          "rescue",
+          "stray",
+          "drain"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "He promised _____ (not/be) late for the rehearsal again.",
+        "answer": "not to be",
+        "explanation": "Dạng phủ định của 'promise + to-infinitive' là 'promise not to do': 'not to be'.",
+        "out_of_scope": [
+          "rehearsal"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "My neighbours offered _____ (water) our indoor plants while we were in Dalat.",
+        "answer": "to water",
+        "explanation": "Sau 'offer' (đề nghị giúp đỡ), dùng 'to-infinitive': 'offered to water'.",
+        "out_of_scope": [
+          "neighbours",
+          "indoor"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "After working hard all year, the team deserves _____ (take) a long holiday.",
+        "answer": "to take",
+        "explanation": "Sau 'deserve' (xứng đáng), dùng 'to-infinitive': 'deserves to take'.",
+        "out_of_scope": [
+          "deserves"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I haven't decided whether _____ (accept) the job offer in Ho Chi Minh City.",
+        "answer": "to accept",
+        "explanation": "Sau từ để hỏi 'whether', dùng 'to-infinitive': 'whether to accept'.",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The hotel staff arranged _____ a shuttle bus for the conference guests.",
+        "options": [
+          "A. providing",
+          "B. to provide",
+          "C. provide",
+          "D. provided"
+        ],
+        "answer": "B. to provide",
+        "explanation": "Sau động từ 'arrange' (sắp xếp), dùng 'to-infinitive': 'arranged to provide'.",
+        "out_of_scope": [
+          "shuttle",
+          "conference",
+          "guests"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "He threatened _____ the police if the noisy construction continued after midnight.",
+        "options": [
+          "A. calling",
+          "B. call",
+          "C. to call",
+          "D. called"
+        ],
+        "answer": "C. to call",
+        "explanation": "Sau 'threaten' (đe dọa), dùng 'to-infinitive': 'threatened to call'.",
+        "out_of_scope": [
+          "construction",
+          "continued",
+          "midnight"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "I hope _____ all my final exams before the end of June.",
+        "options": [
+          "A. finishing",
+          "B. to finish",
+          "C. finish",
+          "D. finished"
+        ],
+        "answer": "B. to finish",
+        "explanation": "Sau 'hope', dùng 'to-infinitive': 'hope to finish'.",
+        "out_of_scope": [
+          "finishing",
+          "finish"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Unfortunately, the athlete failed _____ for the national finals by half a second.",
+        "options": [
+          "A. qualifying",
+          "B. qualify",
+          "C. to qualify",
+          "D. qualified"
+        ],
+        "answer": "C. to qualify",
+        "explanation": "Sau 'fail' (thất bại/không làm được), dùng 'to-infinitive': 'failed to qualify'.",
+        "out_of_scope": [
+          "unfortunately"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "We can't afford (A) eating out (B) at expensive restaurants (C) every weekend (D).",
+        "options": [
+          "A. We can't afford",
+          "B. eating out",
+          "C. at expensive restaurants",
+          "D. every weekend"
+        ],
+        "answer": "B. eating out -> to eat out",
+        "explanation": "Cấu trúc 'can't afford' luôn đi với 'to-infinitive' ('to eat out').",
+        "out_of_scope": [
+          "expensive"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The customer refused (A) paying for (B) the cold soup (C) and asked to see the manager (D).",
+        "options": [
+          "A. The customer refused",
+          "B. paying for",
+          "C. the cold soup",
+          "D. and asked to see the manager"
+        ],
+        "answer": "B. paying for -> to pay for",
+        "explanation": "Sau 'refuse' (từ chối), dùng 'to-infinitive' ('to pay for').",
+        "out_of_scope": [
+          "refused"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Do you know (A) how operating (B) this automatic coffee grinder (C) safely (D)?",
+        "options": [
+          "A. Do you know",
+          "B. how operating",
+          "C. this automatic coffee grinder",
+          "D. safely"
+        ],
+        "answer": "B. how operating -> how to operate",
+        "explanation": "Sau từ để hỏi 'how/what/where...', dùng 'to-infinitive' ('how to operate'), không dùng V-ing.",
+        "out_of_scope": [
+          "automatic",
+          "grinder"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The children pretended (A) being pirates (B) while playing (C) on the wooden boat (D).",
+        "options": [
+          "A. The children pretended",
+          "B. being pirates",
+          "C. while playing",
+          "D. on the wooden boat"
+        ],
+        "answer": "B. being pirates -> to be pirates",
+        "explanation": "Động từ 'pretend' (giả vờ) đi với 'to-infinitive' ('pretended to be').",
+        "out_of_scope": [
+          "pretended",
+          "pirates"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 55,
+    "title": "Verb (+ object) + to ... (I want you to ...)",
+    "focus": "Unit này hướng dẫn cấu trúc động từ đi với 'to V' trực tiếp hoặc kèm tân ngữ ('verb + object + to V'), cách dùng bị động với các động từ này, lưu ý không dùng tân ngữ + 'to V' với 'suggest', và sự khác biệt của 'make/let' giữa chủ động (V nguyên mẫu) và bị động ('be made to V'). | Các động từ `want`, `expect`, `ask`, `help`, `would like`, `would prefer` có thể đi trực tiếp với `to V` hoặc theo cấu trúc `verb + object + to V`. Lưu ý không dùng `want that ...`, và động từ `help` có thể giữ hoặc lược bỏ `to`. => S + want / expect / ask / help / would like / would prefer (+ O) + (not) + to V | Các động từ `tell`, `advise`, `remind`, `warn`, `invite`, `encourage`, `persuade`, `get`, `force`, `teach`, `allow`, `enable` bắt buộc phải có tân ngữ trước `to V` trong câu chủ động; khi chuyển sang bị động, cấu trúc trở thành `be + V3/ed + (not) to V`. => Chủ động: S + V + O + (not) to V | Bị động: S",
+    "other_questions_in_unit": [
+      "The doctor strongly advised ______ more water and avoiding salty snacks.",
+      "Our team leader ______ that we postpone the launch until the bugs are fixed.",
+      "The travel agent (A) suggested us (B) to book the train tickets (C) at least two weeks (D) in advance.",
+      "Do your parents (A) want that you (B) study medicine, or (C) are you free (D) to choose your major?",
+      "Don't forget to remind your brother _____ (bring) his student card to the museum.",
+      "The airport staff didn't allow passengers _____ (carry) large bottles of liquid through security.",
+      "We were all warned _____ (not/swim) near the rocky cliffs when the tide is high.",
+      "Did the coach let the injured player _____ (stay) on the pitch for the second half?",
+      "I didn't expect the parcel _____ (arrive) so early in the morning.",
+      "My landlord doesn't allow _____ pets inside the apartment building.",
+      "My parents (A) don't let me (B) to stay out (C) past eleven o'clock on school nights (D)."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "The security guard reminded everyone ______ (keep) their badges visible at all times.",
+        "answer": "to keep",
+        "explanation": "Động từ 'remind' bắt buộc dùng cấu trúc 'remind + O + to V'.",
+        "out_of_scope": [
+          "guard",
+          "visible"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Because of the sudden storm, the hikers were made ______ (wait) inside the shelter for three hours.",
+        "answer": "to wait",
+        "explanation": "Ở thể bị động của 'make', ta phải dùng 'to V' ('were made to wait').",
+        "out_of_scope": [
+          "hikers",
+          "shelter"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "My aunt doesn't let anyone ______ (use) her vintage sewing machine without asking.",
+        "answer": "use",
+        "explanation": "Động từ 'let' ở thể chủ động đi với 'O + V nguyên mẫu không to' ('let anyone use').",
+        "out_of_scope": [
+          "vintage"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Would you like ______ you review the presentation slides this afternoon?",
+        "options": [
+          "A. that I help",
+          "B. me helping",
+          "C. me to help",
+          "D. me help"
+        ],
+        "answer": "C. me to help",
+        "explanation": "Cấu trúc 'would like + O + to V' dùng để diễn đạt mong muốn ai đó làm gì.",
+        "out_of_scope": [
+          "presentation",
+          "slides"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "The bright sunshine and cool breeze made the whole afternoon ______ effortless.",
+        "options": [
+          "A. to feel",
+          "B. feeling",
+          "C. felt",
+          "D. feel"
+        ],
+        "answer": "D. feel",
+        "explanation": "Ở thể chủ động, 'make + O + V nguyên mẫu không to' ('made ... feel').",
+        "out_of_scope": [
+          "effortless"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The new software (A) enables users (B) organizing their receipts (C) automatically (D) within seconds.",
+        "options": [
+          "A. enables users",
+          "B. organizing",
+          "C. automatically",
+          "D. within seconds"
+        ],
+        "answer": "B. organizing -> to organize",
+        "explanation": "Động từ 'enable' đi với cấu trúc 'enable + O + to V', không dùng V-ing.",
+        "out_of_scope": [
+          "users",
+          "organizing",
+          "automatically"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "My parents encouraged me _____ (apply) for the overseas exchange scholarship.",
+        "answer": "to apply",
+        "explanation": "Cấu trúc 'encourage somebody to do something' -> 'to apply'.",
+        "out_of_scope": [
+          "overseas"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The steep climb made every cyclist _____ (sweat) heavily in the midday sun.",
+        "answer": "sweat",
+        "explanation": "Trong câu chủ động với 'make', dùng cấu trúc 'make somebody + V nguyên mẫu không to': 'made every cyclist sweat'.",
+        "out_of_scope": [
+          "steep",
+          "midday"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Who taught you _____ such neat calligraphy?",
+        "options": [
+          "A. write",
+          "B. writing",
+          "C. to write",
+          "D. wrote"
+        ],
+        "answer": "C. to write",
+        "explanation": "Cấu trúc 'teach somebody to do something' -> 'to write'.",
+        "out_of_scope": [
+          "neat",
+          "calligraphy"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "The loud thunder caused the puppy _____ under the sofa.",
+        "options": [
+          "A. hide",
+          "B. hiding",
+          "C. to hide",
+          "D. hid"
+        ],
+        "answer": "C. to hide",
+        "explanation": "Sau 'cause + object', dùng 'to-infinitive': 'caused the puppy to hide'.",
+        "out_of_scope": [
+          "puppy"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "At the border checkpoint, travellers are made _____ their luggage for inspection.",
+        "options": [
+          "A. open",
+          "B. opening",
+          "C. to open",
+          "D. opened"
+        ],
+        "answer": "C. to open",
+        "explanation": "Ở thể bị động của 'make' ('be made'), phải dùng 'to-infinitive': 'are made to open'.",
+        "out_of_scope": [
+          "border",
+          "checkpoint",
+          "travellers"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The tour guide _____ that we wear comfortable walking shoes for the old town tour.",
+        "options": [
+          "A. advised",
+          "B. suggested",
+          "C. persuaded",
+          "D. reminded"
+        ],
+        "answer": "B. suggested",
+        "explanation": "Chỉ có 'suggest' dùng trực tiếp với mệnh đề 'that + S + (should) V nguyên mẫu' mà không cần tân ngữ chỉ người.",
+        "out_of_scope": [
+          "guide"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "We invited our new neighbours _____ dinner with us on Saturday evening.",
+        "options": [
+          "A. to have",
+          "B. having",
+          "C. have",
+          "D. had"
+        ],
+        "answer": "A. to have",
+        "explanation": "Cấu trúc 'invite somebody to do something' -> 'to have'.",
+        "out_of_scope": [
+          "neighbours"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The dentist (A) advised me (B) brushing my teeth (C) twice a day with fluoride toothpaste (D).",
+        "options": [
+          "A. The dentist",
+          "B. advised me",
+          "C. brushing my teeth",
+          "D. twice a day with fluoride toothpaste"
+        ],
+        "answer": "C. brushing my teeth -> to brush my teeth",
+        "explanation": "Khi có tân ngữ 'me' sau 'advise', dùng 'to-infinitive': 'advised me to brush'.",
+        "out_of_scope": [
+          "fluoride"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The museum doesn't allow (A) visitors taking (B) flash photographs (C) inside the ancient gallery (D).",
+        "options": [
+          "A. The museum doesn't allow",
+          "B. visitors taking",
+          "C. flash photographs",
+          "D. inside the ancient gallery"
+        ],
+        "answer": "B. visitors taking -> visitors to take",
+        "explanation": "Khi có tân ngữ chỉ người ('visitors') sau 'allow', phải dùng 'to-infinitive': 'allow visitors to take'.",
+        "out_of_scope": [
+          "visitors",
+          "ancient"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The funny cartoon (A) made all the children (B) to laugh (C) loudly in the waiting room (D).",
+        "options": [
+          "A. The funny cartoon",
+          "B. made all the children",
+          "C. to laugh",
+          "D. loudly in the waiting room"
+        ],
+        "answer": "C. to laugh -> laugh",
+        "explanation": "Trong câu chủ động với 'make', dùng động từ nguyên mẫu không 'to' ('laugh').",
+        "out_of_scope": [
+          "funny"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "She persuaded (A) her sister (B) joining (C) the weekend photography club (D).",
+        "options": [
+          "A. She persuaded",
+          "B. her sister",
+          "C. joining",
+          "D. the weekend photography club"
+        ],
+        "answer": "C. joining -> to join",
+        "explanation": "Cấu trúc 'persuade somebody to do something' dùng 'to-infinitive' ('to join').",
+        "out_of_scope": [
+          "photography"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Our manager (A) got an IT specialist (B) fixing (C) the shared network printer (D).",
+        "options": [
+          "A. Our manager",
+          "B. got an IT specialist",
+          "C. fixing",
+          "D. the shared network printer"
+        ],
+        "answer": "C. fixing -> to fix",
+        "explanation": "Cấu trúc nhờ ai đó làm gì với 'get': 'get somebody to do something' ('got an IT specialist to fix').",
+        "out_of_scope": [
+          "specialist"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Because of the power cut, (A) the customers were made (B) wait outside (C) until the generator started (D).",
+        "options": [
+          "A. Because of the power cut,",
+          "B. the customers were made",
+          "C. wait outside",
+          "D. until the generator started"
+        ],
+        "answer": "C. wait outside -> to wait outside",
+        "explanation": "Trong câu bị động với 'make' ('were made'), phải dùng 'to-infinitive' ('to wait outside').",
+        "out_of_scope": [
+          "generator"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 56,
+    "title": "Verb + -ing or to ... 1 (remember, regret etc.)",
+    "focus": "Unit này phân biệt sự khác nhau về nghĩa khi dùng V-ing và to V sau các động từ remember, regret, go on, đồng thời lưu ý nhóm động từ begin, start, continue, intend, bother có thể dùng cả hai dạng mà không đổi nghĩa. | `remember + V-ing` diễn tả việc nhớ lại một hành động đã xảy ra trong quá khứ; ngược lại, `remember + to V` diễn tả việc nhớ phải làm một nhiệm vụ trước khi thực hiện nó. => remember + V-ing (nhớ đã làm) ≠ remember + to V (nhớ phải làm) | `regret + V-ing` mang nghĩa hối tiếc vì một việc đã làm trong quá khứ; còn `regret + to V` thường dùng trong văn phong trang trọng để nói lấy làm tiếc khi sắp phải thông báo tin không vui. => regret + V-ing (hối hận đã làm) ≠ regret + to say/tell/inform (lấy làm tiếc phải báo) | `go on + V-ing` nghĩa là tiếp tục làm cùng một việc đang làm; còn `go on + to V` nghĩa là kết thúc việc trước rồi chuyển sang làm hoặc nói một việc mới tiếp theo.",
+    "other_questions_in_unit": [
+      "Look outside! The wind is beginning ______ much stronger.",
+      "The sky (A) is getting dark (B) and it's (C) starting pouring with (D) rain.",
+      "We regret _____ (inform) passengers that the 4:15 p.m. train to Hue has been cancelled.",
+      "She shouldn't regret _____ (turn) down that stressful sales job; she's much happier now.",
+      "How long can he go on _____ (work) twelve hours a day without taking a break?",
+      "It's already 7 a.m. and the sky is beginning _____ (clear) after the storm.",
+      "I'll never forget _____ the sunrise from the top of Fansipan for the first time.",
+      "Don't forget _____ the plants on the balcony before you leave for your trip!",
+      "Although the audience looked tired, the lecturer went on _____ for another forty minutes.",
+      "Did you remember (A) mailing the signed contract (B) before the post office (C) closed at five (D)?",
+      "We regret (A) informing you (B) that all tickets for Saturday's concert (C) have sold out (D).",
+      "Look at the thermometer! (A) The temperature (B) is beginning dropping (C) very rapidly (D).",
+      "After graduating from high school, (A) my cousin went on (B) studying civil engineering (C) in Danang (D)."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Did you remember ______ (turn) off the gas stove before we left the apartment?",
+        "answer": "to turn",
+        "explanation": "Hỏi xem có nhớ phải thực hiện việc tắt bếp trước khi rời đi không -> dùng 'remember to V'.",
+        "out_of_scope": [
+          "stove"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "I'll never forget ______ (meet) my favorite author at the book fair in Hanoi.",
+        "answer": "meeting",
+        "explanation": "Nhớ lại kỷ niệm đã xảy ra trong quá khứ (tương tự remember V-ing) -> dùng 'meeting'.",
+        "out_of_scope": [
+          "favorite"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "After finishing her degree in biology, Priya went on ______ (study) marine conservation.",
+        "answer": "to study",
+        "explanation": "Chuyển sang một giai đoạn/hoạt động mới tiếp theo -> dùng 'go on to V'.",
+        "out_of_scope": [
+          "finishing",
+          "marine"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "I regret ______ so harshly to my younger brother during yesterday's argument.",
+        "options": [
+          "A. to speak",
+          "B. speaking",
+          "C. speak",
+          "D. to speaking"
+        ],
+        "answer": "B. speaking",
+        "explanation": "Hối tiếc về hành động đã làm trong quá khứ -> dùng 'regret + V-ing'.",
+        "out_of_scope": [
+          "harshly"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "We regret ______ that your application for the summer internship was unsuccessful.",
+        "options": [
+          "A. informing you",
+          "B. inform you",
+          "C. to inform you",
+          "D. to informing you"
+        ],
+        "answer": "C. to inform you",
+        "explanation": "Thông báo tin buồn một cách trang trọng -> dùng 'regret + to inform/tell/say'.",
+        "out_of_scope": [
+          "internship"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Although several people left the room, the guest speaker went on ______ his slides.",
+        "options": [
+          "A. presenting",
+          "B. to present",
+          "C. present",
+          "D. presented"
+        ],
+        "answer": "A. presenting",
+        "explanation": "Tiếp tục làm cùng một việc đang thực hiện dở -> dùng 'go on + V-ing'.",
+        "out_of_scope": [
+          "guest",
+          "slides"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "I distinctly (A) remember to lock (B) the bicycle to the metal rack (C) outside the library (D) this morning.",
+        "options": [
+          "A. remember to lock",
+          "B. the bicycle",
+          "C. outside",
+          "D. this morning"
+        ],
+        "answer": "A. remember to lock -> remember locking",
+        "explanation": "Diễn tả việc nhớ lại hành động đã làm sáng nay -> phải dùng 'remember locking'.",
+        "out_of_scope": [
+          "distinctly"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Please (A) remember bringing (B) a reusable water bottle (C) when you join (D) the hike tomorrow.",
+        "options": [
+          "A. remember bringing",
+          "B. a reusable",
+          "C. when you join",
+          "D. the hike"
+        ],
+        "answer": "A. remember bringing -> remember to bring",
+        "explanation": "Nhắc nhở ai nhớ phải làm gì cho ngày mai -> phải dùng 'remember to bring'.",
+        "out_of_scope": [
+          "reusable"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "I clearly remember _____ (put) the spare key in the ceramic bowl by the front door.",
+        "answer": "putting",
+        "explanation": "'remember + V-ing' diễn tả việc nhớ lại một hành động đã làm trong quá khứ ('remember putting').",
+        "out_of_scope": [
+          "ceramic"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Please remember _____ (back) up your thesis files onto an external drive tonight.",
+        "answer": "to back",
+        "explanation": "'remember + to-infinitive' mang nghĩa nhớ phải làm việc gì đó trong tương lai/hiện tại ('remember to back up').",
+        "out_of_scope": [
+          "external"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "After introducing the main characters, the novelist went on _____ (describe) the coastal village.",
+        "answer": "to describe",
+        "explanation": "'go on + to-infinitive' có nghĩa là chuyển sang làm một việc/nội dung mới tiếp theo.",
+        "out_of_scope": [
+          "describe",
+          "coastal"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "He paused to take a sip of water, and then went on _____ the budget figures.",
+        "options": [
+          "A. explaining",
+          "B. to explain",
+          "C. explain",
+          "D. explained"
+        ],
+        "answer": "B. to explain",
+        "explanation": "Sau khi tạm dừng, chuyển sang giải thích phần tiếp theo -> dùng 'went on to explain'.",
+        "out_of_scope": [
+          "sip",
+          "budget"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "I regret _____ so much money on gadgets that I barely ever use.",
+        "options": [
+          "A. to spend",
+          "B. spending",
+          "C. spend",
+          "D. spent"
+        ],
+        "answer": "B. spending",
+        "explanation": "Hối tiếc về hành động đã làm trong quá khứ -> dùng 'regret + V-ing' ('regret spending').",
+        "out_of_scope": [
+          "gadgets"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The leaves on the maple trees are starting _____ bright orange.",
+        "options": [
+          "A. turning",
+          "B. turn",
+          "C. to turn",
+          "D. turned"
+        ],
+        "answer": "C. to turn",
+        "explanation": "Sau dạng tiếp diễn 'are starting', dùng 'to-infinitive' ('to turn').",
+        "out_of_scope": [
+          "maple"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I will never (A) forget to swim (B) with sea turtles (C) in Con Dao last summer (D).",
+        "options": [
+          "A. I will never",
+          "B. forget to swim",
+          "C. with sea turtles",
+          "D. in Con Dao last summer"
+        ],
+        "answer": "B. forget to swim -> forget swimming",
+        "explanation": "Nhớ lại kỷ niệm đã trải qua trong quá khứ -> dùng 'forget swimming'.",
+        "out_of_scope": [
+          "turtles"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "I vaguely (A) remember to meet (B) her at a design conference (C) two years ago (D).",
+        "options": [
+          "A. I vaguely",
+          "B. remember to meet",
+          "C. her at a design conference",
+          "D. two years ago"
+        ],
+        "answer": "B. remember to meet -> remember meeting",
+        "explanation": "Nhớ lại sự việc đã xảy ra hai năm trước -> dùng 'remember meeting'.",
+        "out_of_scope": [
+          "vaguely",
+          "design",
+          "conference"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "He apologised (A) and said he (B) regretted to shout (C) at his teammate during the match (D).",
+        "options": [
+          "A. He apologised",
+          "B. and said he",
+          "C. regretted to shout",
+          "D. at his teammate during the match"
+        ],
+        "answer": "C. regretted to shout -> regretted shouting",
+        "explanation": "Hối tiếc về hành động đã làm trong quá khứ -> dùng 'regretted shouting'.",
+        "out_of_scope": [
+          "teammate"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 57,
+    "title": "Verb + -ing or to ... 2 (try, need, help)",
+    "focus": "Unit này phân biệt cách dùng 'try to V' và 'try V-ing', 'need to V' và 'need V-ing' (mang nghĩa bị động), cách dùng 'help (to) V', và cấu trúc cố định 'can't help V-ing'. | `try + to V` mang nghĩa cố gắng, nỗ lực làm một việc gì đó (thường đòi hỏi công sức); còn `try + V-ing` mang nghĩa làm thử một phương án nào đó để xem kết quả ra sao. => try + to V (cố gắng làm) ≠ try + V-ing (thử làm xem sao) | `need + to V` dùng khi chủ ngữ là người cần thực hiện hành động; ngược lại, `something + needs + V-ing` mang nghĩa bị động (tương đương `needs to be V3/ed`) — tức là vật đó cần được sửa chữa, làm sạch hoặc xử lý. => S (người) + need + to V ≠ S (vật) + need + V-ing (= need to be V3/ed) | Sau động từ `help` (có hoặc không có tân ngữ), ta có thể dùng cả `to V` lẫn `V` nguyên mẫu không `to` mà nghĩa không đổi. => help (+ O) + (to) V | Cấu trúc `can't help + V-ing` diễn tả việc không thể nhịn được,",
+    "other_questions_in_unit": [
+      "I tried ______ the tiny print on the medicine bottle, even with my glasses on, but it was impossible.",
+      "These leather boots are completely worn out; they need ______ right away.",
+      "I can't help ______ whether we should have booked a hotel closer to the train station.",
+      "When I heard (A) the announcement about (B) the free dessert, I (C) couldn't help to feel (D) excited.",
+      "I tried _____ (lift) the wooden crate onto the truck, but it was far too heavy for one person.",
+      "Could you help me _____ (carry) this potted plant out onto the terrace?",
+      "Please try _____ quiet when you come in late tonight; everyone else will be asleep.",
+      "When the toddler dropped his ice cream, I couldn't help _____ sorry for him.",
+      "These curtains (A) have been hanging there (B) for two years and badly (C) need to wash (D).",
+      "Although she (A) was nervous before the speech, (B) she couldn't help (C) to smile at the friendly audience (D)."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My laptop is running very slowly today; try ______ (restart) it to see if that fixes the issue.",
+        "answer": "restarting",
+        "explanation": "Đưa ra giải pháp thử nghiệm để xem kết quả -> dùng 'try + V-ing'.",
+        "out_of_scope": [
+          "restart",
+          "restarting"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The grass in the backyard has grown too tall; it really needs ______ (cut).",
+        "answer": "cutting",
+        "explanation": "Chủ ngữ chỉ vật ('it' = the grass) cần được cắt (nghĩa bị động) -> dùng 'needs + V-ing'.",
+        "out_of_scope": [
+          "backyard"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "When the comedian tripped over the microphone cable, the whole audience couldn't help ______ (laugh).",
+        "answer": "laughing",
+        "explanation": "Cấu trúc cố định 'couldn't help + V-ing' (không thể nhịn cười).",
+        "out_of_scope": [
+          "cable"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Could you help me ______ these groceries from the trunk of the car?",
+        "options": [
+          "A. carrying",
+          "B. carried",
+          "C. carry",
+          "D. to carrying"
+        ],
+        "answer": "C. carry",
+        "explanation": "Sau 'help + O' có thể dùng 'V' hoặc 'to V'; trong các lựa chọn chỉ có 'carry' đúng.",
+        "out_of_scope": [
+          "groceries"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The air conditioner (A) is making a strange noise (B) and definitely (C) needs to clean (D) before summer.",
+        "options": [
+          "A. is making",
+          "B. strange noise",
+          "C. needs to clean",
+          "D. before summer"
+        ],
+        "answer": "C. needs to clean -> needs cleaning",
+        "explanation": "Máy điều hòa cần được vệ sinh (nghĩa bị động), phải dùng 'needs cleaning' hoặc 'needs to be cleaned'.",
+        "out_of_scope": [
+          "strange"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Have you (A) tried to hold (B) your breath for ten seconds (C) to stop (D) the hiccups?",
+        "options": [
+          "A. tried to hold",
+          "B. your breath",
+          "C. to stop",
+          "D. the hiccups"
+        ],
+        "answer": "A. tried to hold -> tried holding",
+        "explanation": "Gợi ý làm thử một cách để xem có hết nấc cụt không -> dùng 'tried holding'.",
+        "out_of_scope": [
+          "hiccups"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "If the soup tastes a bit bland, try _____ (add) a pinch of sea salt and some lemon juice.",
+        "answer": "adding",
+        "explanation": "'try + V-ing' nghĩa là thử làm một việc gì đó xem có hiệu quả hay không ('try adding').",
+        "out_of_scope": [
+          "pinch"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The windows are covered in dust; they really need _____ (wash).",
+        "answer": "washing",
+        "explanation": "'need + V-ing' mang nghĩa bị động ('cần được làm gì'): 'need washing' (= need to be washed).",
+        "out_of_scope": [
+          "dust"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "You don't need _____ (print) the boarding pass; you can show the QR code on your phone.",
+        "answer": "to print",
+        "explanation": "Chủ ngữ là người thực hiện hành động ('You') -> dùng cấu trúc chủ động 'need to print'.",
+        "out_of_scope": [
+          "qr"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Every time I hear that nostalgic song, I can't help _____ (smile).",
+        "answer": "smiling",
+        "explanation": "Cấu trúc 'can't help + V-ing' nghĩa là không thể nhịn được / không thể ngừng làm gì ('can't help smiling').",
+        "out_of_scope": [
+          "nostalgic"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The chain on my bicycle is making a squeaking sound; it needs _____ (oil).",
+        "answer": "oiling",
+        "explanation": "Chủ ngữ là vật ('it' = the chain) nên dùng 'needs + V-ing' mang nghĩa bị động: 'needs oiling'.",
+        "out_of_scope": [
+          "squeaking"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "The kitchen sink is blocked! Have you tried _____ boiling water down the drain?",
+        "options": [
+          "A. pour",
+          "B. to pour",
+          "C. pouring",
+          "D. poured"
+        ],
+        "answer": "C. pouring",
+        "explanation": "Thử một cách giải quyết xem có thông tắc được không -> dùng 'try + V-ing' ('tried pouring').",
+        "out_of_scope": [
+          "drain"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Your smartphone battery is swollen; it needs _____ immediately.",
+        "options": [
+          "A. replace",
+          "B. replacing",
+          "C. to replace",
+          "D. replaced"
+        ],
+        "answer": "B. replacing",
+        "explanation": "'it needs replacing' = 'it needs to be replaced' (mang nghĩa bị động).",
+        "out_of_scope": [
+          "swollen"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "We need _____ the hotel before noon if we want to avoid a late check-out fee.",
+        "options": [
+          "A. leaving",
+          "B. to leave",
+          "C. leave",
+          "D. left"
+        ],
+        "answer": "B. to leave",
+        "explanation": "Chủ ngữ 'We' tự thực hiện hành động rời đi -> dùng 'need to leave'.",
+        "out_of_scope": [
+          "noon"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Drinking warm ginger tea might help _____ your sore throat.",
+        "options": [
+          "A. soothing",
+          "B. soothe",
+          "C. soothed",
+          "D. to soothing"
+        ],
+        "answer": "B. soothe",
+        "explanation": "Sau 'help', dùng động từ nguyên mẫu không 'to' (hoặc 'to-infinitive'): 'help soothe'.",
+        "out_of_scope": [
+          "soothing",
+          "soothe",
+          "soothed"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "If you can't (A) fall asleep, why don't you (B) try to drink (C) a cup of chamomile tea (D)?",
+        "options": [
+          "A. If you can't",
+          "B. why don't you",
+          "C. try to drink",
+          "D. a cup of chamomile tea"
+        ],
+        "answer": "C. try to drink -> try drinking",
+        "explanation": "Gợi ý thử một phương pháp xem có tác dụng không -> dùng 'try drinking'.",
+        "out_of_scope": [
+          "chamomile"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The wooden roof (A) has several loose tiles (B) and definitely (C) needs to repair before the monsoon (D).",
+        "options": [
+          "A. The wooden roof",
+          "B. has several loose tiles",
+          "C. definitely",
+          "D. needs to repair before the monsoon"
+        ],
+        "answer": "D. needs to repair before the monsoon -> needs repairing before the monsoon",
+        "explanation": "Mái nhà cần được sửa chữa -> dùng 'needs repairing' (hoặc 'needs to be repaired').",
+        "out_of_scope": [
+          "monsoon"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I tried (A) opening the jammed jar (B) with both hands, (C) but the lid wouldn't move at all (D).",
+        "options": [
+          "A. I tried",
+          "B. opening the jammed jar",
+          "C. with both hands,",
+          "D. but the lid wouldn't move at all"
+        ],
+        "answer": "B. opening the jammed jar -> to open the jammed jar",
+        "explanation": "Diễn tả sự cố gắng làm một việc khó nhưng không thành công -> dùng 'tried to open'.",
+        "out_of_scope": [
+          "lid"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Could you (A) help me (B) packing these fragile bowls (C) into the cardboard box (D)?",
+        "options": [
+          "A. Could you",
+          "B. help me",
+          "C. packing these fragile bowls",
+          "D. into the cardboard box"
+        ],
+        "answer": "C. packing these fragile bowls -> pack these fragile bowls",
+        "explanation": "Sau 'help somebody', dùng động từ nguyên mẫu 'pack' hoặc 'to pack', không dùng V-ing.",
+        "out_of_scope": [
+          "cardboard"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "The garden hedge (A) has grown (B) over the footpath and (C) needs to trim soon (D).",
+        "options": [
+          "A. The garden hedge",
+          "B. has grown",
+          "C. over the footpath and",
+          "D. needs to trim soon"
+        ],
+        "answer": "D. needs to trim soon -> needs trimming soon",
+        "explanation": "Hàng rào cần được cắt tỉa -> dùng 'needs trimming' (hoặc 'needs to be trimmed').",
+        "out_of_scope": [
+          "hedge",
+          "trim"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 58,
+    "title": "Verb + -ing or to ... 3 (like / would like etc.)",
+    "focus": "Unit này giải thích cách dùng V-ing và to V sau nhóm động từ chỉ sở thích (like, love, hate, enjoy, mind), sự khác biệt giữa 'like' (nói chung) và 'would like' (mong muốn cụ thể), cũng như cấu trúc tiếc nuối 'would like to have V3/ed'. | Khi nói về hành động lặp đi lặp lại, `like`, `love`, `hate` có thể đi với cả `V-ing` lẫn `to V`. Tuy nhiên, khi nói về một trạng thái hoặc tình huống đã và đang tồn tại, chỉ được dùng `V-ing`. => Hành động lặp lại: like/love/hate + V-ing hoặc to V | Trạng thái tồn tại: like/love/hate + V-ing | `like + V-ing` nhấn mạnh việc làm và thấy thích thú, còn `like + to V` có thể diễn tả một thói quen hoặc lựa chọn hợp lý dù chưa chắc đã thích. Riêng `enjoy` và `mind` luôn luôn chỉ đi với `V-ing`. => like + V-ing (thích thú) ≠ like + to V (thói quen/lựa chọn) | enjoy / mind + V-ing | `would like` / `would love` / `would hate` / `would prefer` thường đi với `to V` ",
+    "other_questions_in_unit": [
+      "My grandmother really enjoys ______ (tend) to her vegetable garden every morning.",
+      "Linh has lived in Kyoto for three years, and she really likes ______ there.",
+      "I would hate ______ my flight because of a delay at baggage check.",
+      "Would you (A) mind to turn (B) down the radio (C) while I am (D) on a phone call?",
+      "We'd love _____ (visit) your new studio whenever you have some free time.",
+      "Nam really enjoys _____ (cook) traditional Vietnamese dishes for his flatmates.",
+      "What a pity I couldn't attend your wedding! I would like _____ (be) there.",
+      "Do you enjoy _____ detective novels on long train journeys?",
+      "I'm exhausted after the hike, so I would love _____ straight to bed.",
+      "I like _____ the kitchen tidy before I go to sleep, even if I'm tired.",
+      "Would you mind _____ your suitcase slightly so I can pass through the aisle?",
+      "My grandfather (A) really enjoys (B) to listen to (C) classical folk music on the radio (D).",
+      "Would you like (A) joining us (B) for a quick cup of coffee (C) after the meeting (D)?",
+      "I wouldn't mind (A) to share a taxi (B) with you to the airport (C) tomorrow morning (D).",
+      "She would hate (A) missing the opening ceremony (B) of the film festival (C) on Friday evening (D)."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "I'd love ______ (join) your hiking group this weekend if there is still an open spot.",
+        "answer": "to join",
+        "explanation": "'would love' dùng cho tình huống cụ thể luôn đi với 'to V'.",
+        "out_of_scope": [
+          "spot"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Would you mind ______ (wait) in the lobby for five minutes while I print the contract?",
+        "answer": "waiting",
+        "explanation": "Cụm 'would mind' luôn đi với V-ing.",
+        "out_of_scope": [
+          "lobby"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "I'm sorry I missed your graduation ceremony; I would like ______ there to celebrate with you.",
+        "options": [
+          "A. to be",
+          "B. to have been",
+          "C. being",
+          "D. having been"
+        ],
+        "answer": "B. to have been",
+        "explanation": "Diễn tả sự tiếc nuối vì đã không thể có mặt trong quá khứ -> dùng 'would like to have + V3/ed'.",
+        "out_of_scope": [
+          "graduation"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "I don't really enjoy scrubbing pots, so I like ______ the dishes immediately after dinner so they don't dry.",
+        "options": [
+          "A. to wash",
+          "B. wash",
+          "C. washed",
+          "D. to washing"
+        ],
+        "answer": "A. to wash",
+        "explanation": "Diễn tả thói quen/lựa chọn hợp lý (không hẳn là thích thú) -> dùng 'like to V'.",
+        "out_of_scope": [
+          "scrubbing"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "David enjoys (A) to sketch landscapes (B) in his notebook (C) whenever he travels (D) by train.",
+        "options": [
+          "A. to sketch",
+          "B. in his notebook",
+          "C. whenever",
+          "D. by train"
+        ],
+        "answer": "A. to sketch -> sketching",
+        "explanation": "Động từ 'enjoy' bắt buộc đi với V-ing ('enjoys sketching').",
+        "out_of_scope": [
+          "sketch"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "I would prefer (A) staying indoors (B) tonight because (C) the wind outside (D) is freezing.",
+        "options": [
+          "A. staying",
+          "B. tonight",
+          "C. the wind outside",
+          "D. is freezing"
+        ],
+        "answer": "A. staying -> to stay",
+        "explanation": "'would prefer' nói về mong muốn trong tình huống cụ thể phải đi với 'to V' ('would prefer to stay').",
+        "out_of_scope": [
+          "indoors"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "I wouldn't mind _____ (live) on a quiet island for a few months to finish my novel.",
+        "answer": "living",
+        "explanation": "Sau 'wouldn't mind', luôn dùng V-ing: 'wouldn't mind living'.",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I hate _____ (wake) up by loud construction noise on Sunday mornings.",
+        "answer": "being woken",
+        "explanation": "Sau 'hate', dùng V-ing; ở đây mang nghĩa bị động ('bị đánh thức') nên dùng 'being woken'.",
+        "out_of_scope": [
+          "construction"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Would you like _____ (try) a piece of homemade passionfruit cheesecake?",
+        "answer": "to try",
+        "explanation": "Lời mời lịch sự với 'Would you like...' luôn đi với 'to-infinitive': 'to try'.",
+        "out_of_scope": [
+          "homemade",
+          "passionfruit",
+          "cheesecake"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "I'd hate _____ (disappoint) my teammates by missing the final practice session.",
+        "answer": "to disappoint",
+        "explanation": "Sau 'would hate' ('d hate), dùng 'to-infinitive': 'to disappoint'.",
+        "out_of_scope": [
+          "disappoint",
+          "teammates",
+          "session"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "We wanted to see the solar eclipse, and we would like _____ a clearer view, but it was too cloudy.",
+        "options": [
+          "A. having",
+          "B. to have",
+          "C. to have had",
+          "D. had"
+        ],
+        "answer": "C. to have had",
+        "explanation": "Nói về một điều ước đã không thành hiện thực trong quá khứ -> 'would like to have had'.",
+        "out_of_scope": [
+          "solar",
+          "eclipse"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Lan loves _____ in the mountains; she goes trekking almost every month.",
+        "options": [
+          "A. hike",
+          "B. hiking",
+          "C. hiked",
+          "D. to hiking"
+        ],
+        "answer": "B. hiking",
+        "explanation": "'love + V-ing' diễn tả sở thích nói chung ('loves hiking').",
+        "out_of_scope": [
+          "trekking"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "I'd love (A) visiting the ancient temples (B) in Bagan when I travel (C) to Myanmar next year (D).",
+        "options": [
+          "A. I'd love",
+          "B. visiting the ancient temples",
+          "C. in Bagan when I travel",
+          "D. to Myanmar next year"
+        ],
+        "answer": "B. visiting the ancient temples -> to visit the ancient temples",
+        "explanation": "Sau 'would love' ('d love), phải dùng 'to-infinitive' ('to visit').",
+        "out_of_scope": [
+          "ancient"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I'm sorry I missed (A) your piano recital; I would like (B) to be there (C) to cheer for you (D).",
+        "options": [
+          "A. I'm sorry I missed",
+          "B. to be there",
+          "C. I would like",
+          "D. to cheer for you"
+        ],
+        "answer": "B. to be there -> to have been there",
+        "explanation": "Diễn tả điều ước đã không xảy ra trong quá khứ (buổi biểu diễn đã qua), dùng 'would like to have been there'.",
+        "out_of_scope": [
+          "recital",
+          "cheer"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Do you mind (A) to wait outside (B) for a few minutes (C) while we mop the floor (D)?",
+        "options": [
+          "A. Do you mind",
+          "B. to wait outside",
+          "C. for a few minutes",
+          "D. while we mop the floor"
+        ],
+        "answer": "B. to wait outside -> waiting outside",
+        "explanation": "Sau 'Do you mind', luôn dùng V-ing ('waiting outside').",
+        "out_of_scope": [
+          "mop"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 59,
+    "title": "prefer and would rather",
+    "focus": "Unit này hướng dẫn các cấu trúc diễn tả sự thích hơn với 'prefer' (sở thích chung), 'would prefer' (lựa chọn cụ thể), 'would rather' (đi với V nguyên mẫu) và cấu trúc 'I'd rather + S + V-ed' khi muốn người khác làm gì. | Khi nói sở thích chung, ta dùng `prefer + to V` hoặc `prefer + V-ing`. Khi so sánh hai lựa chọn, chú ý giới từ đi kèm: `prefer A to B` (với danh từ hoặc `V-ing`), hoặc `prefer to V rather than (V)`. => prefer sth to sth | prefer V-ing to V-ing | prefer to V rather than (V) | `would prefer` (`'d prefer`) dùng cho tình huống cụ thể và thường đi với `to V` (ít khi dùng `V-ing`). Khi so sánh, dùng `rather than + V` nguyên mẫu. => S + would prefer + to V (+ rather than + V) | `would rather` (`'d rather`) đồng nghĩa với `would prefer` nhưng đi với động từ nguyên mẫu không `to`. Phủ định là `would rather not + V`, và khi so sánh dùng `than`. => S + would rather + (not) + V (+ t",
+    "other_questions_in_unit": [
+      "My sister prefers herbal tea ______ (preposition) strong black coffee.",
+      "It's pouring outside; I'd rather ______ (stay) inside and read a novel.",
+      "I'd rather you ______ (not / tell) anyone about my job interview until I hear back.",
+      "Sarah prefers ______ her bicycle to work rather than ______ the crowded bus.",
+      "We'd prefer ______ the museum tomorrow morning when there are fewer tourists.",
+      "I'd rather ______ for a hike in the hills than sit in front of a screen all Sunday.",
+      "I prefer (A) listening to podcasts (B) than watching (C) late-night talk shows (D) on television.",
+      "It's getting late, (A) so I'd rather (B) to take a taxi (C) back to the hotel (D) than wait for the night bus.",
+      "To be honest, (A) I'd rather you (B) don't borrow my camera (C) without asking me (D) first.",
+      "I prefer travelling by train _____ (preposition) taking long-distance coaches.",
+      "I'm a bit tired tonight; I'd rather _____ (cook) something simple at home than go out.",
+      "We'd prefer _____ (book) a morning flight rather than arrive late at night.",
+      "My brother prefers to read paper books _____ (than / rather than) use an e-reader.",
+      "Would you rather _____ (sit) by the window or next to the aisle?",
+      "Shall we walk to the museum, or would you prefer _____ a tram?",
+      "I'd rather _____ at the campsite than drive back in the dark.",
+      "Minh prefers _____ badminton on weekends to _____ video games.",
+      "I'd rather you _____ anyone about the salary offer until I sign the contract.",
+      "Would you rather we _____ the meeting to Thursday morning?",
+      "Most locals (A) prefer fresh market produce (B) than packaged vegetables (C) from the supermarket (D).",
+      "It's quite noisy in here; (A) I'd rather (B) to study in the quiet reading room (C) upstairs (D).",
+      "He prefers (A) working early in the morning (B) than staying up (C) late at night (D).",
+      "I'd rather not (A) to drive across the mountain pass (B) while the fog (C) is this thick (D).",
+      "My parents (A) would rather I (B) study law, (C) but I'm more interested in architecture (D)."
+    ],
+    "items": [
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I'd rather you ______ your muddy boots on the porch before coming into the living room.",
+        "options": [
+          "A. leave",
+          "B. left",
+          "C. to leave",
+          "D. leaving"
+        ],
+        "answer": "B. left",
+        "explanation": "Khi có chủ ngữ thứ hai sau 'would rather', động từ chia ở quá khứ đơn ('left') mang nghĩa hiện tại/tương lai.",
+        "out_of_scope": [
+          "muddy"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "I'd rather you _____ (call) me after six o'clock because I'm in a workshop all afternoon.",
+        "answer": "called",
+        "explanation": "Cấu trúc 'I'd rather you + V2/ed' dùng thì quá khứ đơn để diễn tả mong muốn ở hiện tại hoặc tương lai ('called').",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "I'd rather you _____ (not/park) your motorbike in front of the garage gate.",
+        "answer": "didn't park",
+        "explanation": "Cấu trúc phủ định 'I'd rather someone didn't do something' dùng quá khứ đơn phủ định 'didn't park'.",
+        "out_of_scope": [
+          "garage"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "She prefers to cycle along the canal _____ the bus in heavy traffic.",
+        "options": [
+          "A. than take",
+          "B. to taking",
+          "C. rather than take",
+          "D. instead take"
+        ],
+        "answer": "C. rather than take",
+        "explanation": "Cấu trúc 'prefer to do A rather than (do) B'.",
+        "out_of_scope": [
+          "cycle"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I'd rather you (A) pay the electricity bill (B) today instead of (C) waiting until the deadline (D).",
+        "options": [
+          "A. I'd rather you",
+          "B. pay the electricity bill",
+          "C. today instead of",
+          "D. waiting until the deadline"
+        ],
+        "answer": "B. pay the electricity bill -> paid the electricity bill",
+        "explanation": "Khi có chủ ngữ mới sau 'I'd rather' ('I'd rather you...'), động từ phải chia ở quá khứ đơn giả định ('paid').",
+        "out_of_scope": [
+          "electricity",
+          "deadline"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "We'd prefer (A) going to a local noodle shop (B) rather than eat (C) at a fast-food chain (D).",
+        "options": [
+          "A. We'd prefer",
+          "B. going to a local noodle shop",
+          "C. rather than eat",
+          "D. at a fast-food chain"
+        ],
+        "answer": "B. going to a local noodle shop -> to go to a local noodle shop",
+        "explanation": "Sau 'would prefer' ('d prefer), phải dùng 'to-infinitive' ('to go'), không dùng V-ing.",
+        "out_of_scope": [
+          "noodle"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 60,
+    "title": "Preposition (in/for/about etc.) + -ing",
+    "focus": "Unit này tổng hợp quy tắc động từ theo sau mọi giới từ đều phải ở dạng V-ing, cách phân biệt 'to' là giới từ với 'to' của động từ nguyên mẫu, và cách dùng 'before/after/by/without + V-ing'. | Sau bất kỳ giới từ nào (`in`, `at`, `with`, `of`, `for`, `about`, `instead of`, `in spite of`...), động từ theo sau luôn ở dạng `V-ing`. Có thể đặt tân ngữ chỉ người trước `V-ing` để làm rõ chủ thể thực hiện hành động. => Giới từ (+ O) + V-ing | Cần phân biệt `'to'` là phần của động từ nguyên mẫu (`to V`) với `'to'` là giới từ (như trong `look forward to`, `prefer ... to ...`, `be/get used to`, `object to`). Khi `'to'` là giới từ, theo sau nó phải là danh từ hoặc `V-ing`. => look forward to + V-ing | object to + V-ing | prefer V-ing to V-ing | Các giới từ chỉ thời gian, phương thức hoặc trạng thái như `before`, `after`, `by`, `without` cũng đi trực tiếp với `V-ing` (hoặc `being V3/ed` ở dạng bị động",
+    "other_questions_in_unit": [
+      "Thank you for ______ (help) me carry these heavy suitcases up the stairs.",
+      "Are you interested in _____ (join) the university's weekend hiking club?",
+      "He left the café without _____ (pay) for his iced coffee by mistake.",
+      "Despite _____ (study) all weekend, he still found the physics paper quite challenging.",
+      "How about _____ (take) the ferry across the river instead of sitting in traffic?",
+      "You can improve your pronunciation _____ listening to English podcasts every morning.",
+      "She isn't very good at _____ directions in an unfamiliar neighbourhood.",
+      "I'm really looking forward to _____ my cousins in Hoi An next month.",
+      "We're all (A) very excited about (B) to travel to Da Lat (C) by sleeper bus tonight (D).",
+      "In spite of (A) feel exhausted (B) after the long flight, (C) they went out to explore the night market (D).",
+      "He's fed up with (A) to wait for (B) delayed buses (C) every single rainy morning (D).",
+      "Before to submit (A) your essay online, (B) check that your student ID (C) is on the cover page (D)."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "I'm really looking forward to ______ (see) the new science exhibition this Saturday.",
+        "answer": "seeing",
+        "explanation": "Trong cụm 'look forward to', 'to' là giới từ nên động từ theo sau phải chia V-ing.",
+        "out_of_scope": [
+          "exhibition"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Always unplug the toaster before ______ (clean) the crumb tray.",
+        "answer": "cleaning",
+        "explanation": "Sau giới từ 'before' dùng V-ing ('before cleaning').",
+        "out_of_scope": [
+          "unplug",
+          "crumb"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "She managed to solve the math puzzle ______ using a calculator.",
+        "options": [
+          "A. without",
+          "B. instead",
+          "C. despite of",
+          "D. for"
+        ],
+        "answer": "A. without",
+        "explanation": "'without + V-ing' mang nghĩa 'mà không cần làm gì' (không dùng máy tính).",
+        "out_of_scope": [
+          "solve",
+          "puzzle"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "In spite of ______ a slight cold, Liam still delivered a brilliant presentation.",
+        "options": [
+          "A. have",
+          "B. to have",
+          "C. having",
+          "D. had"
+        ],
+        "answer": "C. having",
+        "explanation": "Sau cụm giới từ 'in spite of' phải dùng V-ing.",
+        "out_of_scope": [
+          "presentation"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "You can save a lot of electricity ______ turning off lights when leaving a room.",
+        "options": [
+          "A. with",
+          "B. by",
+          "C. for",
+          "D. to"
+        ],
+        "answer": "B. by",
+        "explanation": "'by + V-ing' dùng để diễn đạt phương thức, cách thức thực hiện điều gì.",
+        "out_of_scope": [
+          "electricity"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Some local shopkeepers objected to ______ the street into a pedestrian-only zone.",
+        "options": [
+          "A. turn",
+          "B. turning",
+          "C. turned",
+          "D. be turned"
+        ],
+        "answer": "B. turning",
+        "explanation": "Trong 'object to', 'to' là giới từ nên theo sau là V-ing ('objected to turning').",
+        "out_of_scope": [
+          "shopkeepers",
+          "zone"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Instead of (A) drive through the (B) congested city center, we (C) took the ring road (D) around town.",
+        "options": [
+          "A. drive",
+          "B. congested",
+          "C. took",
+          "D. around town"
+        ],
+        "answer": "A. drive -> driving",
+        "explanation": "Sau giới từ 'Instead of' phải dùng V-ing ('driving').",
+        "out_of_scope": [
+          "congested"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "We are (A) all looking forward (B) to hear your (C) feedback on the (D) revised schedule.",
+        "options": [
+          "A. looking forward",
+          "B. to hear",
+          "C. feedback",
+          "D. revised schedule"
+        ],
+        "answer": "B. to hear -> to hearing",
+        "explanation": "'to' trong 'look forward to' là giới từ, nên phải dùng 'to hearing'.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "The hikers (A) walked for four hours (B) without stop (C) to take a break (D) at all.",
+        "options": [
+          "A. walked",
+          "B. without stop",
+          "C. to take",
+          "D. at all"
+        ],
+        "answer": "B. without stop -> without stopping",
+        "explanation": "Sau giới từ 'without' phải dùng V-ing ('without stopping').",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "After _____ (finish) her shift at the hospital, Mai went straight home to rest.",
+        "answer": "finishing",
+        "explanation": "Sau giới từ 'After', dùng V-ing ('finishing').",
+        "out_of_scope": [
+          "finish",
+          "shift",
+          "finishing"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Instead of _____ (complain) about the slow Wi-Fi, why don't we restart the router?",
+        "answer": "complaining",
+        "explanation": "Sau cụm giới từ 'Instead of', dùng V-ing ('complaining').",
+        "out_of_scope": [
+          "restart",
+          "router"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "What are the advantages of _____ (live) near a metro station?",
+        "answer": "living",
+        "explanation": "Sau giới từ 'of', động từ phải ở dạng V-ing ('living').",
+        "out_of_scope": [
+          "metro"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "_____ turning off the main water valve, the plumber started replacing the pipe.",
+        "options": [
+          "A. After",
+          "B. Without",
+          "C. Instead",
+          "D. In spite"
+        ],
+        "answer": "A. After",
+        "explanation": "Về nghĩa và ngữ pháp: 'After turning off...' (Sau khi khóa van nước chính...). 'Instead' và 'In spite' thiếu 'of'.",
+        "out_of_scope": [
+          "valve",
+          "pipe"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Several residents objected to _____ a noisy night club next to the primary school.",
+        "options": [
+          "A. build",
+          "B. building",
+          "C. built",
+          "D. be built"
+        ],
+        "answer": "B. building",
+        "explanation": "Trong 'object to', 'to' là giới từ nên đi với V-ing ('building').",
+        "out_of_scope": [
+          "residents"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Before _____ the lab, please make sure all microscopes are switched off.",
+        "options": [
+          "A. leave",
+          "B. to leave",
+          "C. leaving",
+          "D. left"
+        ],
+        "answer": "C. leaving",
+        "explanation": "Sau giới từ 'Before', dùng V-ing ('leaving').",
+        "out_of_scope": [
+          "microscopes"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "She apologised (A) for arrive late (B) to the morning briefing (C) because of a flat tyre (D).",
+        "options": [
+          "A. She apologised",
+          "B. for arrive late",
+          "C. to the morning briefing",
+          "D. because of a flat tyre"
+        ],
+        "answer": "B. for arrive late -> for arriving late",
+        "explanation": "Sau giới từ 'for', động từ phải ở dạng V-ing ('arriving').",
+        "out_of_scope": [
+          "briefing"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "You can unlock (A) the front door (B) by press (C) the four-digit code on the keypad (D).",
+        "options": [
+          "A. You can unlock",
+          "B. the front door",
+          "C. by press",
+          "D. the four-digit code on the keypad"
+        ],
+        "answer": "C. by press -> by pressing",
+        "explanation": "Sau giới từ 'by', dùng V-ing ('by pressing').",
+        "out_of_scope": [
+          "digit",
+          "keypad"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Many commuters (A) objected to (B) raise the bridge toll (C) without improving public transport (D).",
+        "options": [
+          "A. Many commuters",
+          "B. objected to",
+          "C. raise the bridge toll",
+          "D. without improving public transport"
+        ],
+        "answer": "C. raise the bridge toll -> raising the bridge toll",
+        "explanation": "Trong 'object to', 'to' là giới từ nên động từ theo sau phải ở dạng V-ing ('raising').",
+        "out_of_scope": [
+          "toll"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 61,
+    "title": "be/get used to ... (I'm used to ...)",
+    "focus": "Unit này giải thích cấu trúc 'be/get used to + N/V-ing' (đã quen / đang dần quen với việc gì) và giúp phân biệt rõ với 'used to + V' (từng làm gì trong quá khứ nhưng nay không còn nữa). | `be used to` diễn tả trạng thái đã quen với một điều gì đó (không còn thấy lạ hay khó khăn); `get used to` diễn tả quá trình đang dần thích nghi với điều mới. => S + be / get + used to + something / V-ing | Trong cấu trúc `be/get used to`, từ '`to`' là giới từ (không phải `to-infinitive`), vì vậy theo sau bắt buộc là danh từ, đại từ hoặc động từ dạng `V-ing`. => be/get used to + N / Pronoun / V-ing (KHÔNG dùng: be used to + V) | Phân biệt rõ '`be used to + V-ing`' (dùng được ở hiện tại, quá khứ hoặc tương lai: đã quen với việc gì) với '`used to + V` nguyên mẫu' (chỉ dùng ở quá khứ: từng làm gì thường xuyên trước đây nhưng bây giờ không làm nữa). => S + be used to + V-ing (đã quen với) ≠ S + used to + V ",
+    "other_questions_in_unit": [
+      "Don't worry about the spicy food; you will soon get used to ______ (eat) it.",
+      "My grandfather used to ______ (play) the violin in a small orchestra when he was young.",
+      "Moving from a quiet village to a crowded metropolis was tough, and I still haven't ______ the traffic.",
+      "There ______ a large bakery on this corner, but it closed down last winter.",
+      "When I started my first job, I wasn't used to ______ formal suits every day.",
+      "It took our exchange student nearly a month to get used to ______ (drive) on the left side of the road.",
+      "She isn't used to ______ (speak) in front of large audiences yet, so her hands are shaking.",
+      "How long did it take you to ______ waking up at five in the morning for bakery training?",
+      "Kevin has lived in Tokyo for five years, so he is used to ______ chopsticks for every meal.",
+      "In high school, (A) Tuan was used to (B) ride his bicycle (C) along the canal (D) every afternoon.",
+      "When we (A) were children, we (B) didn't used to (C) have smartphones (D) or tablets."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Because he grew up in a coastal town, he is used to ______ (swim) in cold water.",
+        "answer": "swimming",
+        "explanation": "Diễn tả sự quen thuộc ở hiện tại -> 'is used to + V-ing' ('swimming').",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Are you used to ______ with teammates across different time zones yet?",
+        "options": [
+          "A. collaborate",
+          "B. collaborating",
+          "C. collaborated",
+          "D. be collaborated"
+        ],
+        "answer": "B. collaborating",
+        "explanation": "Cấu trúc 'be used to + V-ing' ('Are you used to collaborating...').",
+        "out_of_scope": [
+          "teammates",
+          "zones",
+          "collaborate",
+          "collaborating",
+          "collaborated"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "She is (A) a freelance designer, (B) so she is (C) used to work (D) from home.",
+        "options": [
+          "A. a freelance",
+          "B. so she is",
+          "C. used to work",
+          "D. from home"
+        ],
+        "answer": "C. used to work -> used to working",
+        "explanation": "Sau 'is used to' phải dùng V-ing ('used to working').",
+        "out_of_scope": [
+          "freelance"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "It took (A) the new puppy (B) several days to (C) get used to sleep (D) in its crate.",
+        "options": [
+          "A. the new puppy",
+          "B. several days",
+          "C. get used to sleep",
+          "D. in its crate"
+        ],
+        "answer": "C. get used to sleep -> get used to sleeping",
+        "explanation": "'get used to' phải đi với V-ing ('get used to sleeping').",
+        "out_of_scope": [
+          "puppy"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Ten years ago, (A) my family (B) was used to live (C) in a small apartment (D) near the harbor.",
+        "options": [
+          "A. my family",
+          "B. was used to live",
+          "C. in a small apartment",
+          "D. near the harbor"
+        ],
+        "answer": "B. was used to live -> used to live",
+        "explanation": "Diễn tả nơi từng sinh sống trong quá khứ (không phải 'đã quen với'), phải bỏ 'was' -> 'used to live'.",
+        "out_of_scope": [
+          "harbor"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Working night shifts was exhausting at first, but now I am used to ______ (sleep) during the day.",
+        "answer": "sleeping",
+        "explanation": "Cấu trúc 'be used to + V-ing' diễn tả trạng thái đã quen với việc gì.",
+        "out_of_scope": [
+          "exhausting"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Before the highway was built, commuters used to ______ (spend) two hours crossing the mountain pass.",
+        "answer": "spend",
+        "explanation": "Cấu trúc 'used to + V nguyên mẫu' diễn tả thói quen trong quá khứ nay không còn nữa.",
+        "out_of_scope": [
+          "highway"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Since I grew up in a noisy downtown apartment, I ______ (be) used to the sound of passing trains.",
+        "answer": "am",
+        "explanation": "Chủ ngữ 'I' ở hiện tại dùng với 'am used to + N' để chỉ sự việc đã quen thuộc.",
+        "out_of_scope": [
+          "downtown"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Did your parents use to ______ (grow) their own vegetables in the backyard when you lived in Hue?",
+        "answer": "grow",
+        "explanation": "Trong câu hỏi quá khứ với 'Did ... use to', động từ theo sau luôn ở dạng nguyên mẫu.",
+        "out_of_scope": [
+          "backyard"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Give the new software a few days; you'll soon get used ______ (preposition) its layout.",
+        "answer": "to",
+        "explanation": "Cụm cố định là 'get used to + danh từ' (dần quen với cái gì).",
+        "out_of_scope": [
+          "layout"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "My grandmother ______ walk three kilometers to the market every morning, though she takes a taxi nowadays.",
+        "options": [
+          "A. is used to",
+          "B. used to",
+          "C. gets used to",
+          "D. was used to"
+        ],
+        "answer": "B. used to",
+        "explanation": "Diễn tả thói quen trong quá khứ (nay không còn) dùng 'used to + V nguyên mẫu' (walk).",
+        "out_of_scope": [
+          "kilometers"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Life in a desert climate is harsh, but the local nomads are completely ______ the extreme heat.",
+        "options": [
+          "A. used to",
+          "B. use to",
+          "C. using to",
+          "D. used for"
+        ],
+        "answer": "A. used to",
+        "explanation": "'be used to + cụm danh từ' (the extreme heat) mang nghĩa đã quen với điều gì.",
+        "out_of_scope": [
+          "harsh",
+          "nomads"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "I'm a freelance writer, so I ______ my own flexible schedule rather than working nine to five.",
+        "options": [
+          "A. used to set",
+          "B. am used to setting",
+          "C. get used to set",
+          "D. am used to set"
+        ],
+        "answer": "B. am used to setting",
+        "explanation": "Diễn tả thói quen hiện tại đã quen thuộc dùng 'am used to + V-ing'.",
+        "out_of_scope": [
+          "freelance",
+          "schedule"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "There ______ an old stone bridge over this river before the new concrete one was opened.",
+        "options": [
+          "A. was used to be",
+          "B. got used to being",
+          "C. used to be",
+          "D. is used to being"
+        ],
+        "answer": "C. used to be",
+        "explanation": "'There used to be...' diễn tả sự vật từng tồn tại trong quá khứ nhưng nay không còn.",
+        "out_of_scope": [
+          "concrete"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "After moving to (A) the countryside, my parents (B) quickly got (C) used to wake up (D) to birdsong.",
+        "options": [
+          "A. the countryside",
+          "B. quickly got",
+          "C. used to wake up",
+          "D. to birdsong"
+        ],
+        "answer": "C. used to wake up -> used to waking up",
+        "explanation": "Sau 'get used to' phải dùng V-ing (waking up), không dùng động từ nguyên mẫu.",
+        "out_of_scope": [
+          "birdsong"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I haven't (A) got used to (B) the cold weather yet, (C) because I am used to live (D) near the equator.",
+        "options": [
+          "A. got used to",
+          "B. the cold weather yet",
+          "C. because I am used to live",
+          "D. near the equator"
+        ],
+        "answer": "C. because I am used to live -> because I am used to living",
+        "explanation": "'be used to' phải đi với V-ing (living), không dùng 'live'.",
+        "out_of_scope": [
+          "equator"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Are you (A) use to (B) working under (C) tight deadlines in (D) your new agency?",
+        "options": [
+          "A. use to",
+          "B. working under",
+          "C. tight deadlines in",
+          "D. your new agency"
+        ],
+        "answer": "A. use to -> used to",
+        "explanation": "Cấu trúc đúng là 'be used to + V-ing' (có chữ 'd' ở 'used').",
+        "out_of_scope": [
+          "deadlines",
+          "agency"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Don't worry (A) about the new puppy; (B) she will soon (C) get used to stay (D) in the backyard.",
+        "options": [
+          "A. about the new puppy",
+          "B. she will soon",
+          "C. get used to stay",
+          "D. in the backyard"
+        ],
+        "answer": "C. get used to stay -> get used to staying",
+        "explanation": "'get used to' đi với danh động từ V-ing (staying).",
+        "out_of_scope": [
+          "puppy",
+          "backyard"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "My uncle (A) has been (B) a fisherman for twenty years, (C) so he is used to (D) wake before dawn.",
+        "options": [
+          "A. has been",
+          "B. a fisherman for twenty years",
+          "C. so he is used to",
+          "D. wake before dawn"
+        ],
+        "answer": "D. wake before dawn -> waking before dawn",
+        "explanation": "Sau 'is used to' là giới từ 'to' nên động từ phải chia ở dạng V-ing (waking).",
+        "out_of_scope": [
+          "fisherman",
+          "dawn"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 62,
+    "title": "Verb + preposition + -ing (succeed in -ing / insist on -ing etc.)",
+    "focus": "Unit này tổng hợp các cụm 'động từ + giới từ + V-ing' (như succeed in, insist on, apologise for...), cấu trúc 'verb + object + preposition + V-ing' (prevent from, accuse of...), dạng phủ định 'not + V-ing' và lưu ý dùng 'apologise to somebody for something'. | Khi theo sau cụm động từ + giới từ là một động từ khác, động từ đó luôn chia ở dạng `V-ing` (ví dụ: `talk about`, `apologise for`, `approve of`, `decide against`, `dream of`, `feel like`, `insist on`, `look forward to`, `succeed in`, `think of/about`). => Verb + preposition + V-ing | Có thể chèn tân ngữ chỉ người (hoặc đại từ) vào ngay trước `V-ing` để chỉ rõ ai là người thực hiện hành động đó. => Verb + preposition + somebody + V-ing | Một số động từ bắt buộc đi theo mẫu `verb + object + preposition + V-ing`: `accuse ... of`, `congratulate ... on`, `prevent ... from`, `stop ... from`, `suspect ... of`, `thank ... for`. Riêng '`sto",
+    "other_questions_in_unit": [
+      "I don't really feel like ______ (cook) tonight; let's just heat up some soup.",
+      "The witness was accused of ______ the police where the package had been hidden.",
+      "I must (A) apologise you (B) for forgetting (C) to return your textbook (D) yesterday.",
+      "We are looking forward to ______ (meet) our cousins from Da Nang at the airport tomorrow.",
+      "My colleague (A) insisted in (B) driving me (C) to the train station (D) during the downpour."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My aunt insisted ______ (preposition) paying for everyone's lunch at the seafood restaurant.",
+        "answer": "on",
+        "explanation": "Động từ 'insist' đi với giới từ 'on' ('insist on + V-ing').",
+        "out_of_scope": [
+          "seafood"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "The heavy fog prevented the rescue helicopter ______ (preposition) landing on the cliff.",
+        "answer": "from",
+        "explanation": "Cấu trúc 'prevent somebody/something from + V-ing'.",
+        "out_of_scope": [
+          "prevented",
+          "rescue"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The receptionist ______ the guests for checking out a little late.",
+        "options": [
+          "A. thanked",
+          "B. apologised",
+          "C. accused",
+          "D. forgave"
+        ],
+        "answer": "D. forgave",
+        "explanation": "'forgive somebody for doing something' (tha thứ cho ai vì đã làm gì); 'apologise' phải có 'to', 'thank' không hợp nghĩa, 'accuse' đi với 'of'.",
+        "out_of_scope": [
+          "guests",
+          "forgave"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Daniel's teammates congratulated him ______ the winning goal in the final minute.",
+        "options": [
+          "A. for score",
+          "B. on scoring",
+          "C. about scoring",
+          "D. to score"
+        ],
+        "answer": "B. on scoring",
+        "explanation": "Cấu trúc chuẩn là 'congratulate somebody on + V-ing'.",
+        "out_of_scope": [
+          "teammates",
+          "congratulated"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "We are thinking ______ to a quieter neighborhood next spring.",
+        "options": [
+          "A. to move",
+          "B. of move",
+          "C. about moving",
+          "D. on moving"
+        ],
+        "answer": "C. about moving",
+        "explanation": "Động từ 'think' đi với 'of/about + V-ing' khi cân nhắc làm gì.",
+        "out_of_scope": [
+          "neighborhood"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "The detective (A) suspected the night guard (B) for stealing (C) the missing key (D) from the desk.",
+        "options": [
+          "A. suspected",
+          "B. for stealing",
+          "C. the missing key",
+          "D. from the desk"
+        ],
+        "answer": "B. for stealing -> of stealing",
+        "explanation": "Cấu trúc đúng là 'suspect somebody of + V-ing', không dùng 'for'.",
+        "out_of_scope": [
+          "guard"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "After months of practice, (A) our school choir (B) finally succeeded (C) to win the regional (D) music competition.",
+        "options": [
+          "A. After months",
+          "B. finally succeeded",
+          "C. to win",
+          "D. music competition"
+        ],
+        "answer": "C. to win -> in winning",
+        "explanation": "Động từ 'succeed' đi với giới từ 'in + V-ing' ('succeeded in winning').",
+        "out_of_scope": [
+          "choir"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "The firefighters succeeded ______ (preposition) rescuing all the residents from the third floor.",
+        "answer": "in",
+        "explanation": "Cụm động từ 'succeed in + V-ing' mang nghĩa thành công trong việc làm gì.",
+        "out_of_scope": [
+          "rescuing",
+          "residents"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Lan apologized ______ (preposition) her supervisor for submitting the quarterly report an hour late.",
+        "answer": "to",
+        "explanation": "Cấu trúc chuẩn là 'apologise to somebody for (doing) something'.",
+        "out_of_scope": [
+          "apologized"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The security guard accused the teenager of ______ (spray) paint on the subway wall.",
+        "answer": "spraying",
+        "explanation": "Cấu trúc 'accuse somebody of + V-ing' (buộc tội ai đã làm gì).",
+        "out_of_scope": [
+          "guard",
+          "paint"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "A sudden power outage stopped us from ______ (watch) the live broadcast of the tennis final.",
+        "answer": "watching",
+        "explanation": "'stop somebody from + V-ing' mang nghĩa ngăn cản ai làm gì.",
+        "out_of_scope": [
+          "outage"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "I've always dreamed ______ (preposition) opening a small riverside bookshop with a tea corner.",
+        "answer": "of",
+        "explanation": "Động từ 'dream' đi với giới từ 'of' (hoặc 'about') + V-ing: mơ ước làm gì.",
+        "out_of_scope": [
+          "riverside"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The customer thanked the technician for ______ (fix) his laptop before the presentation.",
+        "answer": "fixing",
+        "explanation": "'thank somebody for + V-ing' dùng để cảm ơn ai vì đã làm gì.",
+        "out_of_scope": [
+          "technician",
+          "presentation"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "After considering the high rent, we decided ______ opening a second café in the city center.",
+        "options": [
+          "A. against",
+          "B. on",
+          "C. for",
+          "D. to"
+        ],
+        "answer": "A. against",
+        "explanation": "'decide against + V-ing' mang nghĩa quyết định không làm gì.",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "My parents don't really approve of my younger brother ______ video games past midnight.",
+        "options": [
+          "A. play",
+          "B. to play",
+          "C. playing",
+          "D. played"
+        ],
+        "answer": "C. playing",
+        "explanation": "'approve of + (sb) + V-ing' mang nghĩa tán thành việc ai đó làm gì.",
+        "out_of_scope": [
+          "approve",
+          "midnight"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The coach congratulated the whole squad ______ undefeated throughout the autumn tournament.",
+        "options": [
+          "A. for staying",
+          "B. on staying",
+          "C. to stay",
+          "D. of staying"
+        ],
+        "answer": "B. on staying",
+        "explanation": "'congratulate somebody on + V-ing' (chúc mừng ai về việc gì).",
+        "out_of_scope": [
+          "congratulated",
+          "squad",
+          "undefeated"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The receptionist apologized for ______ our reservation request to the catering team earlier.",
+        "options": [
+          "A. not to forward",
+          "B. didn't forward",
+          "C. not forwarding",
+          "D. forwarding not"
+        ],
+        "answer": "C. not forwarding",
+        "explanation": "Dạng phủ định sau giới từ là 'not + V-ing': apologized for not forwarding.",
+        "out_of_scope": [
+          "apologized"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Do you feel like ______ for a brisk walk along the beach before dinner?",
+        "options": [
+          "A. go",
+          "B. to go",
+          "C. going",
+          "D. gone"
+        ],
+        "answer": "C. going",
+        "explanation": "'feel like + V-ing' mang nghĩa có hứng, muốn làm gì.",
+        "out_of_scope": [
+          "brisk"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Nothing could prevent the rescue divers ______ the submerged cave once the tide went down.",
+        "options": [
+          "A. from entering",
+          "B. to enter",
+          "C. of entering",
+          "D. in entering"
+        ],
+        "answer": "A. from entering",
+        "explanation": "Cấu trúc 'prevent somebody from + V-ing' (ngăn cản ai làm gì).",
+        "out_of_scope": [
+          "prevent",
+          "rescue",
+          "divers",
+          "submerged"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The company (A) accused its former (B) accountant for (C) altering the financial (D) spreadsheets.",
+        "options": [
+          "A. accused its former",
+          "B. accountant for",
+          "C. altering the financial",
+          "D. spreadsheets"
+        ],
+        "answer": "B. accountant for -> accountant of",
+        "explanation": "'accuse somebody of + V-ing', không dùng giới từ 'for'.",
+        "out_of_scope": [
+          "financial"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "I'm really (A) looking forward (B) to visit (C) the floating market (D) in Can Tho next month.",
+        "options": [
+          "A. looking forward",
+          "B. to visit",
+          "C. the floating market",
+          "D. in Can Tho next month"
+        ],
+        "answer": "B. to visit -> to visiting",
+        "explanation": "Sau 'look forward to' phải dùng V-ing (visiting), không dùng động từ nguyên mẫu.",
+        "out_of_scope": [
+          "floating"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "You should (A) apologise your neighbor (B) for letting (C) your dog dig up (D) her flowerbed.",
+        "options": [
+          "A. apologise your neighbor",
+          "B. for letting",
+          "C. your dog dig up",
+          "D. her flowerbed"
+        ],
+        "answer": "A. apologise your neighbor -> apologise to your neighbor",
+        "explanation": "'apologise' là nội động từ, cần giới từ 'to' trước tân ngữ chỉ người: apologise to somebody.",
+        "out_of_scope": [
+          "neighbor",
+          "dig",
+          "flowerbed"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "After three attempts, (A) the young inventor (B) finally succeeded (C) to build a solar-powered (D) water filter.",
+        "options": [
+          "A. the young inventor",
+          "B. finally succeeded",
+          "C. to build a solar-powered",
+          "D. water filter"
+        ],
+        "answer": "C. to build a solar-powered -> in building a solar-powered",
+        "explanation": "Cấu trúc đúng là 'succeed in + V-ing', không dùng 'succeed to V'.",
+        "out_of_scope": [
+          "inventor",
+          "solar",
+          "filter"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "The heavy snowfall (A) prevented the mountain (B) climbers to reach (C) the base camp (D) before dark.",
+        "options": [
+          "A. prevented the mountain",
+          "B. climbers to reach",
+          "C. the base camp",
+          "D. before dark"
+        ],
+        "answer": "B. climbers to reach -> climbers from reaching",
+        "explanation": "'prevent somebody from + V-ing', không dùng 'to reach'.",
+        "out_of_scope": [
+          "snowfall",
+          "prevented",
+          "climbers",
+          "base",
+          "camp"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "She forgave (A) her brother (B) of losing (C) the vintage camera she had lent (D) him.",
+        "options": [
+          "A. her brother",
+          "B. of losing",
+          "C. the vintage camera she had lent",
+          "D. him"
+        ],
+        "answer": "B. of losing -> for losing",
+        "explanation": "'forgive somebody for + V-ing' (tha thứ cho ai vì đã làm gì), không dùng 'of'.",
+        "out_of_scope": [
+          "forgave",
+          "vintage"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 63,
+    "title": "there's no point in -ing, it's worth -ing etc.",
+    "focus": "Unit này giới thiệu các cụm thành ngữ quen thuộc luôn đi với V-ing: diễn đạt sự vô ích ('there's no point in', 'it's no use/good'), sự đáng giá ('it's worth'), sự khó khăn ('have trouble/difficulty'), thời gian/sự bận rộn ('spend/waste time', 'be busy') và các hoạt động giải trí ('go + V-ing'). | Các cụm diễn đạt làm gì đó là vô ích đều đi với `V-ing`: `there's no point in -ing`, `it's no use -ing`, `it's no good -ing`. Khi đặt câu hỏi về mục đích, dùng `What's the point of -ing?` => there's no point in + V-ing | it's no use / no good + V-ing | What's the point of + V-ing? | Cấu trúc `it's (not) worth + V-ing` (hoặc `worth it` / `not worth it`) dùng để nhận xét việc gì đó đáng hay không đáng để làm. Cũng có thể dùng dạng danh từ + `be worth + V-ing`. => it's (not) worth + V-ing | sth + be + worth + V-ing | Sau các cụm `have trouble` / `have difficulty` / `have a problem`, ta dùng trực ti",
+    "other_questions_in_unit": [
+      "There is no point in ______ (rush) to the gate; the plane hasn't even boarded yet.",
+      "I had (A) a lot of trouble (B) to connect my wireless printer (C) to the office network (D) this morning.",
+      "What's (A) the point in (B) buying a gym membership (C) if you only go (D) once a month?",
+      "The castle (A) on the hill (B) is a bit far, (C) but it's really worth (D) to visit.",
+      "This second-hand bicycle is in great condition and definitely worth ______ (buy).",
+      "My grandparents go ______ (walk) around the lake every morning at six o'clock.",
+      "It's no good ______ to him right now; he is too upset to make a calm decision.",
+      "Did you have any trouble ______ the directions to the remote campsite?",
+      "What's the point ______ a brand-new camera if you never take it out of the box?",
+      "There is (A) no point (B) to wait for the last bus; (C) it stopped running (D) twenty minutes ago.",
+      "That historic (A) temple is (B) a little crowded, (C) but it's well worth (D) to see.",
+      "It's no use (A) to cry over (B) spilled milk; let's (C) clean it up (D) together.",
+      "She wasted (A) the entire morning (B) to look for (C) her missing car keys (D) in the garden."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Some elderly visitors had difficulty ______ (climb) the steep stone steps to the pagoda.",
+        "answer": "climbing",
+        "explanation": "Sau 'have difficulty' dùng trực tiếp V-ing ('had difficulty climbing').",
+        "out_of_scope": [
+          "visitors",
+          "steep",
+          "pagoda"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The chef is busy ______ (prepare) the special tasting menu for tonight's VIP guests.",
+        "answer": "preparing",
+        "explanation": "Cấu trúc 'be busy + V-ing'.",
+        "out_of_scope": [
+          "prepare",
+          "vip",
+          "guests",
+          "preparing"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "That documentary about deep-sea exploration is definitely worth ______.",
+        "options": [
+          "A. to watch",
+          "B. watching",
+          "C. watch",
+          "D. watched"
+        ],
+        "answer": "B. watching",
+        "explanation": "Sau 'be worth' luôn dùng V-ing ('worth watching').",
+        "out_of_scope": [
+          "exploration"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "It's no use ______ to repair that cracked screen; buying a new tablet will be cheaper.",
+        "options": [
+          "A. trying",
+          "B. to try",
+          "C. try",
+          "D. tried"
+        ],
+        "answer": "A. trying",
+        "explanation": "Cụm 'it's no use + V-ing' (vô ích khi làm gì).",
+        "out_of_scope": [
+          "cheaper"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Last Sunday, my friends and I went ______ along the pine forest trail.",
+        "options": [
+          "A. to hike",
+          "B. hike",
+          "C. hiking",
+          "D. hiked"
+        ],
+        "answer": "C. hiking",
+        "explanation": "Dùng 'go + V-ing' cho các hoạt động ngoài trời/thể thao ('went hiking').",
+        "out_of_scope": [
+          "pine",
+          "trail"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Lucas spent the entire weekend ______ his garage and sorting out old tools.",
+        "options": [
+          "A. to clean",
+          "B. clean",
+          "C. cleaned",
+          "D. cleaning"
+        ],
+        "answer": "D. cleaning",
+        "explanation": "Cấu trúc 'spend + khoảng thời gian + V-ing' ('spent the entire weekend cleaning').",
+        "out_of_scope": [
+          "garage"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "It's no use ______ (complain) about the weather; let's just put on our raincoats and go.",
+        "answer": "complaining",
+        "explanation": "Cụm 'It's no use + V-ing' diễn tả việc làm gì đó là vô ích.",
+        "out_of_scope": [
+          "raincoats"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "We had a hard time ______ (find) a parking spot near the night market on Saturday.",
+        "answer": "finding",
+        "explanation": "Cấu trúc 'have a hard time / trouble / difficulty + V-ing' (gặp khó khăn khi làm gì).",
+        "out_of_scope": [
+          "spot"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Don't waste your energy ______ (argue) with someone who refuses to listen to facts.",
+        "answer": "arguing",
+        "explanation": "'waste time / energy + V-ing' diễn tả việc lãng phí thời gian/sức lực làm gì.",
+        "out_of_scope": [
+          "refuses"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "There is no point in ______ (lock) the shed door now that the lawnmower has already been stolen.",
+        "answer": "locking",
+        "explanation": "Cụm 'there is no point in + V-ing' diễn tả sự vô ích.",
+        "out_of_scope": [
+          "lawnmower"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The volunteers were busy ______ (pack) food boxes for the flood-affected families.",
+        "answer": "packing",
+        "explanation": "Cấu trúc 'be busy + V-ing' (bận rộn làm gì).",
+        "out_of_scope": [
+          "volunteers"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Is the museum of ethnography really worth ______ if we only have half a day in Hanoi?",
+        "options": [
+          "A. to visit",
+          "B. visiting",
+          "C. visit",
+          "D. visited"
+        ],
+        "answer": "B. visiting",
+        "explanation": "'be worth + V-ing' dùng để hỏi/nói cái gì có đáng để làm không.",
+        "out_of_scope": [
+          "ethnography"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "My brother spent almost three hours ______ his old acoustic guitar last Sunday.",
+        "options": [
+          "A. polishing",
+          "B. to polish",
+          "C. polish",
+          "D. polished"
+        ],
+        "answer": "A. polishing",
+        "explanation": "'spend + khoảng thời gian + V-ing' diễn tả việc dành thời gian làm gì.",
+        "out_of_scope": [
+          "acoustic"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Next weekend, our whole department is going ______ on the river to celebrate the project launch.",
+        "options": [
+          "A. to kayak",
+          "B. kayak",
+          "C. kayaking",
+          "D. kayaked"
+        ],
+        "answer": "C. kayaking",
+        "explanation": "Hoạt động thể thao/dã ngoại dùng 'go + V-ing': go kayaking.",
+        "out_of_scope": [
+          "project",
+          "kayak",
+          "kayaked"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Because of (A) the heavy accent, (B) I had difficulty (C) to understand what (D) the tour guide said.",
+        "options": [
+          "A. the heavy accent",
+          "B. I had difficulty",
+          "C. to understand what",
+          "D. the tour guide said"
+        ],
+        "answer": "C. to understand what -> understanding what",
+        "explanation": "'have difficulty + V-ing', không dùng 'to understand'.",
+        "out_of_scope": [
+          "understand",
+          "guide"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "My sister (A) is busy (B) to write invitations (C) for her graduation party (D) this evening.",
+        "options": [
+          "A. is busy",
+          "B. to write invitations",
+          "C. for her graduation party",
+          "D. this evening"
+        ],
+        "answer": "B. to write invitations -> writing invitations",
+        "explanation": "Cấu trúc chuẩn là 'be busy + V-ing' (writing).",
+        "out_of_scope": [
+          "invitations",
+          "graduation"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Whenever (A) the snow is fresh, (B) our neighbors (C) love to go (D) to ski in the hills.",
+        "options": [
+          "A. the snow is fresh",
+          "B. our neighbors",
+          "C. love to go",
+          "D. to ski in the hills"
+        ],
+        "answer": "D. to ski in the hills -> skiing in the hills",
+        "explanation": "Sau 'go' chỉ hoạt động thể thao phải dùng V-ing: go skiing.",
+        "out_of_scope": [
+          "neighbors"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 64,
+    "title": "to ... , for ... and so that ...",
+    "focus": "Unit này phân biệt các cách diễn đạt mục đích và công dụng: dùng 'to V' cho mục đích hành động hoặc sau danh từ, phân biệt 'for + N' với 'to + V', dùng 'for + V-ing' cho công dụng của vật (không dùng cho lý do người làm gì), và dùng 'so (that)' với mệnh đề chứa can/could/will/would. | Dùng `to + V` để chỉ mục đích thực hiện một hành động, hoặc đứng sau danh từ/đại từ bất định để chỉ nhu cầu hay công dụng. Nếu động từ đi kèm giới từ, phải giữ nguyên giới từ ở cuối cụm. => V + to V (để làm gì) | Noun / something + to V (+ giới từ) | Phân biệt `for` + danh từ và `to` + động từ khi nói về mục đích; có thể dùng cấu trúc `for somebody to do something` để chỉ rõ đối tượng thực hiện hành động. => for + Noun ≠ to + V | Noun + for somebody + to V | Dùng `for + V-ing` (hoặc `What ... for?`) để nói về chức năng, công dụng của một đồ vật hoặc thiết bị; nhưng KHÔNG dùng `for + V-ing` để giải thích mục",
+    "other_questions_in_unit": [
+      "My brother went to the post office ______ (mail) a parcel to his friend in Da Lat.",
+      "This wooden board is ______ (preposition) chopping vegetables, not raw meat.",
+      "Would you like something warm ______ before we head out into the snow?",
+      "The teacher spoke loudly and slowly ______ every student in the back row could hear her.",
+      "I came (A) to the library (B) early this morning (C) for borrowing (D) the reference books.",
+      "She bought (A) a thicker winter coat (B) so that she (C) won't catch (D) a cold in January.",
+      "Minh set two alarms on his phone ______ (make) sure he wouldn't oversleep before the exam.",
+      "We booked a quiet corner table ______ (conjunction) we could discuss the contract without noise.",
+      "Is there anything warm ______ (eat) in the fridge? I'm freezing.",
+      "Do you have a comfortable armchair for me ______ while I read this novel?",
+      "What (A) is this (B) tiny metal brush (C) on your desk (D) using for?",
+      "Can you (A) lend me (B) a pen to write (C) this phone number (D) down on?"
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "I'll leave the spare key under the flowerpot so ______ (conjunction) you can get inside if I'm late.",
+        "answer": "that",
+        "explanation": "Cụm liên từ chỉ mục đích 'so that + S + can ...'.",
+        "out_of_scope": [
+          "flowerpot"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "We stopped at a quiet viewpoint ______ some photos of the valley.",
+        "options": [
+          "A. for taking",
+          "B. to take",
+          "C. so take",
+          "D. for to take"
+        ],
+        "answer": "B. to take",
+        "explanation": "Giải thích lý do con người làm hành động gì -> dùng 'to V' ('to take'), không dùng 'for taking'.",
+        "out_of_scope": [
+          "viewpoint"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I always carry a small notebook in my backpack to write ______.",
+        "options": [
+          "A. ideas in",
+          "B. ideas",
+          "C. in ideas",
+          "D. for ideas"
+        ],
+        "answer": "A. ideas in",
+        "explanation": "Hoặc 'write ideas in' (giữ giới từ 'in' vì viết *vào* sổ tay); ở đây 'a small notebook ... to write ideas in' là tự nhiên và chính xác nhất về giới từ đi kèm.",
+        "out_of_scope": [
+          "backpack"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "What (A) is that strange (B) plastic gadget (C) on the counter (D) using for?",
+        "options": [
+          "A. What",
+          "B. plastic gadget",
+          "C. on the counter",
+          "D. using for"
+        ],
+        "answer": "D. using for -> used for",
+        "explanation": "Hỏi công dụng của đồ vật ở thể bị động phải dùng 'What is ... used for?' (hoặc 'What is ... for?').",
+        "out_of_scope": [
+          "strange",
+          "gadget"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "This small silver tool is used ______ (preposition) opening stubborn jar lids.",
+        "answer": "for",
+        "explanation": "Dùng 'for + V-ing' để nói về công dụng của một đồ vật.",
+        "out_of_scope": [
+          "lids"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Let's take a short break ______ (preposition) a cup of iced coffee before we continue.",
+        "answer": "for",
+        "explanation": "Trước danh từ chỉ mục đích (a cup of iced coffee), ta dùng giới từ 'for'.",
+        "out_of_scope": [
+          "continue"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The coach lowered his voice so that the opposing team ______ (not / hear) his strategy.",
+        "answer": "wouldn't hear",
+        "explanation": "Mệnh đề chính ở quá khứ (lowered), nên sau 'so that' dùng 'wouldn't/couldn't + V'.",
+        "out_of_scope": [
+          "opposing",
+          "strategy"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "I need a sturdy cardboard box to pack these ceramic bowls ______ (preposition).",
+        "answer": "in",
+        "explanation": "Cụm 'a box to pack things in' (đựng đồ vào trong hộp).",
+        "out_of_scope": [
+          "cardboard",
+          "ceramic"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "We left the city at 5 a.m. ______ avoid the holiday traffic on the expressway.",
+        "options": [
+          "A. for",
+          "B. to",
+          "C. so that",
+          "D. for to"
+        ],
+        "answer": "B. to",
+        "explanation": "Dùng 'to + V nguyên mẫu' (to avoid) để chỉ mục đích của hành động.",
+        "out_of_scope": [
+          "expressway"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "This long wooden spoon is strictly ______ stirring soups and sauces.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. so that",
+          "D. with"
+        ],
+        "answer": "B. for",
+        "explanation": "Diễn đạt công dụng của vật: 'be for + V-ing' (for stirring).",
+        "out_of_scope": [
+          "sauces"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Please write down the Wi-Fi password clearly ______ the guests can log in easily.",
+        "options": [
+          "A. in order to",
+          "B. for",
+          "C. so that",
+          "D. to"
+        ],
+        "answer": "C. so that",
+        "explanation": "Theo sau là một mệnh đề đầy đủ (the guests can log in), nên dùng 'so that'.",
+        "out_of_scope": [
+          "guests"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "I'm terribly busy today; I simply don't have time ______ a long lunch.",
+        "options": [
+          "A. for",
+          "B. to",
+          "C. so that",
+          "D. for having"
+        ],
+        "answer": "A. for",
+        "explanation": "'have time for + danh từ' (a long lunch) mang nghĩa có thời gian cho việc gì.",
+        "out_of_scope": [
+          "simply"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "She wore a wide-brimmed hat so that the afternoon sun ______ burn her face.",
+        "options": [
+          "A. won't",
+          "B. can't",
+          "C. wouldn't",
+          "D. doesn't"
+        ],
+        "answer": "C. wouldn't",
+        "explanation": "Động từ chính ở quá khứ (wore) nên mệnh đề 'so that' dùng 'wouldn't'.",
+        "out_of_scope": [
+          "brimmed"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "My sister (A) went to the pharmacy (B) for buying (C) some bandages and (D) cough syrup.",
+        "options": [
+          "A. went to the pharmacy",
+          "B. for buying",
+          "C. some bandages and",
+          "D. cough syrup"
+        ],
+        "answer": "B. for buying -> to buy",
+        "explanation": "Không dùng 'for + V-ing' để chỉ mục đích hành động của người; phải dùng 'to buy'.",
+        "out_of_scope": [
+          "pharmacy",
+          "syrup"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "He turned off (A) all notifications (B) on his phone (C) so that he can focus (D) on his essay last night.",
+        "options": [
+          "A. all notifications",
+          "B. on his phone",
+          "C. so that he can focus",
+          "D. on his essay last night"
+        ],
+        "answer": "C. so that he can focus -> so that he could focus",
+        "explanation": "Hành động diễn ra tối qua (turned off), nên sau 'so that' phải dùng 'could', không dùng 'can'.",
+        "out_of_scope": [
+          "focus"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "They stopped (A) at a roadside (B) diner for (C) eat a quick (D) bowl of noodles.",
+        "options": [
+          "A. at a roadside",
+          "B. diner for",
+          "C. eat a quick",
+          "D. bowl of noodles"
+        ],
+        "answer": "B. diner for -> diner to",
+        "explanation": "Trước động từ nguyên mẫu chỉ mục đích (eat), dùng 'to', không dùng 'for'.",
+        "out_of_scope": [
+          "roadside",
+          "noodles"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I bought (A) a waterproof (B) pouch so that (C) to keep my passport (D) dry in the rain.",
+        "options": [
+          "A. a waterproof",
+          "B. pouch so that",
+          "C. to keep my passport",
+          "D. dry in the rain"
+        ],
+        "answer": "B. pouch so that -> pouch",
+        "explanation": "'so that' đi với mệnh đề (S + V), không đi trực tiếp với 'to keep'. Bỏ 'so that' để dùng 'to keep'.",
+        "out_of_scope": [
+          "waterproof",
+          "pouch"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "We don't (A) have enough (B) forks for all (C) the guests eating (D) the cake.",
+        "options": [
+          "A. have enough",
+          "B. forks for all",
+          "C. the guests eating",
+          "D. the cake"
+        ],
+        "answer": "C. the guests eating -> the guests to eat",
+        "explanation": "Cấu trúc 'for + somebody + to V' (cho các vị khách ăn bánh).",
+        "out_of_scope": [
+          "guests"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 65,
+    "title": "Adjective + to ...",
+    "focus": "Unit này hướng dẫn các cấu trúc 'tính từ + to V': cấu trúc đảo tân ngữ lên làm chủ ngữ ('He is hard to understand'), cấu trúc đánh giá hành động ('It's kind of you to...'), tính từ chỉ cảm xúc/phản ứng ('glad to hear'), từ chỉ thứ tự ('the first to...') và 'sure/likely/bound to'. | Với nhiều tính từ như `easy`, `hard`, `difficult`, `safe`, `dangerous`, `impossible`, `interesting`..., có thể dùng '`It is + adj + to V + O`' hoặc đưa tân ngữ lên làm chủ ngữ '`S + be + adj + to V`' (lưu ý KHÔNG lặp lại đại từ tân ngữ ở cuối). Tương tự với cụm '`adj + noun + to V`'. => It is + adj + to V + O  =  O + be + adj + to V (không lặp đại từ cuối câu) | Cấu trúc '`It is + nice/kind/generous/silly/unfair/... + of somebody + to V`' dùng để nhận xét về tính cách hoặc hành động của ai đó. => It is + adj (tính chất hành động) + of somebody + to V | Các tính từ chỉ cảm xúc hoặc phản ứng (`sorry`, `glad`, `p",
+    "other_questions_in_unit": [
+      "Who was the last person ______ the office lights before locking up yesterday?",
+      "Is the tap water in this mountain village safe ______ without boiling?",
+      "That heavy antique (A) wardrobe is (B) quite difficult (C) to move it (D) up the narrow stairs.",
+      "It was (A) really careless (B) for me to leave (C) my umbrella on (D) the commuter train.",
+      "This old wooden bridge looks fragile, so it may not be safe ______ (cross).",
+      "It was (A) very careless (B) for Tom to leave (C) his bicycle unlocked (D) outside the café.",
+      "It was (A) polite for (B) the young man (C) to offer his seat (D) to the elderly passenger."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "It was very generous ______ (preposition) your uncle to lend us his camper van for the trip.",
+        "answer": "of",
+        "explanation": "Cấu trúc nhận xét hành động của ai: 'It is + adj + of somebody + to V'.",
+        "out_of_scope": [
+          "camper"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Our team was disappointed ______ (learn) that the outdoor festival had been postponed.",
+        "answer": "to learn",
+        "explanation": "Sau tính từ chỉ cảm xúc ('disappointed') dùng 'to V' để chỉ nguyên nhân.",
+        "out_of_scope": [
+          "outdoor"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "If you keep practicing every evening, your pronunciation is bound ______ (improve) soon.",
+        "answer": "to improve",
+        "explanation": "Cấu trúc 'be bound + to V' (chắc chắn sẽ...).",
+        "out_of_scope": [
+          "bound"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "These instructions are written in plain language, so they are very easy ______.",
+        "options": [
+          "A. to follow them",
+          "B. following",
+          "C. to follow",
+          "D. for following them"
+        ],
+        "answer": "C. to follow",
+        "explanation": "Khi tân ngữ ('These instructions') đã làm chủ ngữ, chỉ dùng 'to follow', không lặp lại 'them' ở cuối.",
+        "out_of_scope": [
+          "instructions"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Because of the steep drop in temperature, the puddles on the road are likely ______ overnight.",
+        "options": [
+          "A. freezing",
+          "B. freeze",
+          "C. to freeze",
+          "D. frozen"
+        ],
+        "answer": "C. to freeze",
+        "explanation": "Cấu trúc 'be likely + to V' (có khả năng sẽ...).",
+        "out_of_scope": [
+          "steep",
+          "puddles",
+          "overnight"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Elena was (A) the only student (B) in the class (C) answering all five (D) bonus questions correctly.",
+        "options": [
+          "A. the only student",
+          "B. in the class",
+          "C. answering",
+          "D. bonus questions"
+        ],
+        "answer": "C. answering -> to answer",
+        "explanation": "Sau 'the only + danh từ' dùng 'to V' ('the only student ... to answer').",
+        "out_of_scope": [
+          "bonus"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "It was very thoughtful ______ (preposition) you to bring fresh fruit for my grandmother.",
+        "answer": "of",
+        "explanation": "Cấu trúc đánh giá tính cách/hành động của ai: 'It is + adj + of + somebody + to V'.",
+        "out_of_scope": [
+          "thoughtful"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "I was thrilled ______ (hear) that our neighborhood park is getting new swings.",
+        "answer": "to hear",
+        "explanation": "Sau tính từ chỉ cảm xúc (thrilled, glad, surprised...) dùng 'to + V'.",
+        "out_of_scope": [
+          "neighborhood",
+          "swings"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "With such dark clouds gathering overhead, it is bound ______ (rain) within the hour.",
+        "answer": "to rain",
+        "explanation": "Cụm 'be bound to + V' diễn tả điều gì đó chắc chắn sẽ xảy ra.",
+        "out_of_scope": [
+          "bound"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Neil Armstrong was the first human ______ (walk) on the surface of the moon.",
+        "answer": "to walk",
+        "explanation": "Sau 'the first / second / last / only + danh từ', dùng 'to + V'.",
+        "out_of_scope": [
+          "neil"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "It's silly of me ______ (forget) my umbrella on a day with a ninety-percent chance of showers.",
+        "answer": "to forget",
+        "explanation": "Sau 'It is + adj + of somebody' dùng 'to + V'.",
+        "out_of_scope": [
+          "percent"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "If you practice scales every morning, your piano technique is sure ______ (improve).",
+        "answer": "to improve",
+        "explanation": "Cụm 'be sure to + V' mang nghĩa chắc chắn sẽ...",
+        "out_of_scope": [
+          "technique"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "My handwriting is rather messy, so my notes can be quite hard ______.",
+        "options": [
+          "A. reading",
+          "B. to read",
+          "C. to read them",
+          "D. for reading them"
+        ],
+        "answer": "B. to read",
+        "explanation": "Khi tân ngữ đã làm chủ ngữ (my notes), sau 'hard to read' không thêm đại từ 'them'.",
+        "out_of_scope": [
+          "handwriting"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Who was the second runner ______ the finish line in the marathon yesterday?",
+        "options": [
+          "A. crossing",
+          "B. crossed",
+          "C. to cross",
+          "D. cross"
+        ],
+        "answer": "C. to cross",
+        "explanation": "Sau số thứ tự (the second runner) dùng 'to + V' (to cross).",
+        "out_of_scope": [
+          "finish"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "It was really generous ______ your neighbors to share their homegrown mangoes with us.",
+        "options": [
+          "A. for",
+          "B. to",
+          "C. of",
+          "D. with"
+        ],
+        "answer": "C. of",
+        "explanation": "Tính từ đánh giá hành động của người (generous, kind...) đi với giới từ 'of'.",
+        "out_of_scope": [
+          "neighbors",
+          "homegrown",
+          "mangoes"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Our team was relieved ______ that the ferry service hadn't been canceled due to the wind.",
+        "options": [
+          "A. learn",
+          "B. learning",
+          "C. to learn",
+          "D. learned"
+        ],
+        "answer": "C. to learn",
+        "explanation": "Sau tính từ chỉ cảm xúc (relieved) dùng 'to + V'.",
+        "out_of_scope": [
+          "relieved"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Prices for fresh strawberries are likely ______ next month when the harvest peaks.",
+        "options": [
+          "A. drop",
+          "B. dropping",
+          "C. to drop",
+          "D. dropped"
+        ],
+        "answer": "C. to drop",
+        "explanation": "Cấu trúc 'be likely + to V' (có khả năng xảy ra).",
+        "out_of_scope": [
+          "harvest"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "That porcelain vase is extremely delicate, so it is impossible ______ without bubble wrap.",
+        "options": [
+          "A. to ship",
+          "B. shipping it",
+          "C. to ship it",
+          "D. ship"
+        ],
+        "answer": "A. to ship",
+        "explanation": "Chủ ngữ 'that porcelain vase' là đối tượng của 'ship', nên chỉ dùng 'to ship' (không thêm 'it').",
+        "out_of_scope": [
+          "porcelain",
+          "bubble"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Those physics (A) equations are (B) too complicated (C) to solve them (D) without a calculator.",
+        "options": [
+          "A. equations are",
+          "B. too complicated",
+          "C. to solve them",
+          "D. without a calculator"
+        ],
+        "answer": "C. to solve them -> to solve",
+        "explanation": "Chủ ngữ 'Those physics equations' đã là tân ngữ của 'solve', nên bỏ 'them'.",
+        "out_of_scope": [
+          "equations",
+          "solve"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Minh was (A) the only volunteer (B) in our group (C) staying behind (D) to sweep the hall.",
+        "options": [
+          "A. the only volunteer",
+          "B. in our group",
+          "C. staying behind",
+          "D. to sweep the hall"
+        ],
+        "answer": "C. staying behind -> to stay behind",
+        "explanation": "Sau 'the only + danh từ' dùng 'to + V' (to stay behind).",
+        "out_of_scope": [
+          "volunteer"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The hotel (A) staff were (B) amazed seeing (C) how neatly the children (D) folded their blankets.",
+        "options": [
+          "A. staff were",
+          "B. amazed seeing",
+          "C. how neatly the children",
+          "D. folded their blankets"
+        ],
+        "answer": "B. amazed seeing -> amazed to see",
+        "explanation": "Sau tính từ chỉ cảm xúc 'amazed' dùng 'to see', không dùng 'seeing'.",
+        "out_of_scope": [
+          "neatly"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Because of (A) the icy pavement, (B) the steep hill (C) is dangerous (D) to walk down it.",
+        "options": [
+          "A. the icy pavement",
+          "B. the steep hill",
+          "C. is dangerous",
+          "D. to walk down it"
+        ],
+        "answer": "D. to walk down it -> to walk down",
+        "explanation": "Chủ ngữ 'the steep hill' là tân ngữ của 'walk down', nên bỏ 'it' ở cuối.",
+        "out_of_scope": [
+          "steep"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "With his (A) strong portfolio, (B) Daniel is sure (C) getting accepted (D) into the design program.",
+        "options": [
+          "A. strong portfolio",
+          "B. Daniel is sure",
+          "C. getting accepted",
+          "D. into the design program"
+        ],
+        "answer": "C. getting accepted -> to get accepted",
+        "explanation": "Cấu trúc 'be sure to + V' (to get accepted), không dùng V-ing.",
+        "out_of_scope": [
+          "portfolio",
+          "design",
+          "program"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 66,
+    "title": "to ... (afraid to do) and preposition + -ing (afraid of -ing)",
+    "focus": "Unit này phân biệt sắc thái nghĩa giữa 'to V' và 'preposition + V-ing' sau các tính từ quen thuộc như afraid (to do vs of -ing), interested (in -ing vs to hear/see), sorry (for -ing vs to do), và nhắc lại nhóm động từ đi với 'to V' so với 'giới từ + V-ing'. | `afraid to do` mang nghĩa ngần ngại không dám chủ động làm điều gì vì sợ nguy hiểm hoặc hậu quả xấu; trong khi `afraid of -ing` mang nghĩa lo sợ một kết quả xấu ngoài ý muốn sẽ xảy ra với mình. => afraid to V (không dám làm) ≠ afraid of V-ing (lo sợ điều xấu xảy ra) | `interested in -ing` dùng để nói về sở thích hoặc sự hứng thú muốn làm điều gì; còn `interested to hear / see / know / read` diễn tả cảm giác thú vị khi tiếp nhận một thông tin nào đó. => interested in + V-ing (hứng thú làm gì) ≠ interested to hear/see/know (thú vị khi biết tin) | `sorry for -ing` (hoặc `sorry about -ing`) dùng để xin lỗi về một việc đã làm trong quá k",
+    "other_questions_in_unit": [
+      "The hiker wore boots with thick soles because he was afraid of ______ (twist) his ankle on the rocks.",
+      "She kept (A) her voice low (B) because she was (C) afraid to wake (D) the sleeping baby.",
+      "I was (A) really interested (B) in hearing that (C) your sister got accepted (D) into medical school.",
+      "He failed (A) passing the (B) practical driving test (C) on his first (D) attempt.",
+      "I'm sorry ______ (inform) you that the afternoon ferry has been delayed by forty minutes.",
+      "Even though the water looked shallow, Mai was afraid ______ into the pool.",
+      "I walked (A) slowly on the wet tiles (B) because I was (C) afraid to slip (D) and drop the dishes.",
+      "Sorry (A) for bothering you (B) right now, (C) could you tell me (D) the way to the subway?"
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "I'm sorry ______ (disturb) you so late, but our front door key snapped in the lock.",
+        "answer": "to disturb",
+        "explanation": "Xin lỗi ngay tại thời điểm đang làm phiền ai -> dùng 'sorry to V' ('to disturb').",
+        "out_of_scope": [
+          "snapped"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Have you ever been interested in ______ (learn) how to repair mechanical watches?",
+        "answer": "learning",
+        "explanation": "Diễn tả sự hứng thú muốn tìm hiểu/làm gì -> 'interested in + V-ing'.",
+        "out_of_scope": [
+          "mechanical"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "I was very ______ to hear that our neighborhood library will stay open on Sundays.",
+        "options": [
+          "A. interested",
+          "B. interested in",
+          "C. interesting",
+          "D. interest"
+        ],
+        "answer": "A. interested",
+        "explanation": "Cấu trúc 'interested to hear/know/see' diễn tả cảm giác thú vị khi biết tin.",
+        "out_of_scope": [
+          "neighborhood"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Tom is afraid ______ the manager for a day off because the team is behind schedule.",
+        "options": [
+          "A. asking",
+          "B. of ask",
+          "C. to ask",
+          "D. for asking"
+        ],
+        "answer": "C. to ask",
+        "explanation": "Ngần ngại không dám chủ động làm việc gì vì sợ phản ứng/hậu quả -> 'afraid to ask'.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Please accept my apologies; I'm really sorry ______ your favorite ceramic mug.",
+        "options": [
+          "A. to break",
+          "B. for breaking",
+          "C. of breaking",
+          "D. breaking"
+        ],
+        "answer": "B. for breaking",
+        "explanation": "Xin lỗi về một việc đã lỡ làm trong quá khứ -> 'sorry for + V-ing'.",
+        "out_of_scope": [
+          "favorite",
+          "ceramic"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Our club plans ______ a charity book swap at the community center next month.",
+        "options": [
+          "A. organizing",
+          "B. to organize",
+          "C. of organizing",
+          "D. organize"
+        ],
+        "answer": "B. to organize",
+        "explanation": "Động từ 'plan' đi trực tiếp với 'to V' ('plans to organize').",
+        "out_of_scope": [
+          "charity",
+          "community",
+          "organizing",
+          "organize"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Nobody wanted to swim near the reef because they were afraid of ______ (get) stung by jellyfish.",
+        "answer": "getting",
+        "explanation": "'afraid of + V-ing' diễn tả nỗi sợ điều gì đó ngoài ý muốn có thể xảy ra.",
+        "out_of_scope": [
+          "reef",
+          "stung",
+          "jellyfish"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "The little girl was afraid ______ (step) onto the glass skywalk at the top of the tower.",
+        "answer": "to step",
+        "explanation": "'afraid to + V' diễn tả sự ngần ngại, không dám chủ động làm việc gì vì sợ nguy hiểm.",
+        "out_of_scope": [
+          "girl",
+          "step",
+          "skywalk"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "My cousin has always been interested in ______ (collect) vintage postage stamps from Southeast Asia.",
+        "answer": "collecting",
+        "explanation": "'interested in + V-ing' diễn tả sở thích hoặc sự quan tâm đến một hoạt động.",
+        "out_of_scope": [
+          "vintage",
+          "postage"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "I was really surprised ______ (hear) that our quiet neighbor used to be a stunt pilot.",
+        "answer": "to hear",
+        "explanation": "'interested / surprised + to hear/see/learn' diễn tả cảm xúc khi tiếp nhận thông tin.",
+        "out_of_scope": [
+          "neighbor",
+          "stunt"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The delivery driver apologized and said he was sorry for ______ (leave) the parcel in the rain.",
+        "answer": "leaving",
+        "explanation": "'sorry for + V-ing' dùng để xin lỗi về một việc đã làm trong quá khứ.",
+        "out_of_scope": [
+          "apologized"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The hikers finally managed ______ (reach) the mountain hut before the thunderstorm hit.",
+        "answer": "to reach",
+        "explanation": "Động từ 'manage' luôn đi với 'to + V' (manage to do something).",
+        "out_of_scope": [
+          "hikers",
+          "hut"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "We were very ______ to hear that the city council decided to preserve the historic theater.",
+        "options": [
+          "A. interesting",
+          "B. interested",
+          "C. interest",
+          "D. interested in"
+        ],
+        "answer": "B. interested",
+        "explanation": "'be interested to hear' diễn tả cảm giác quan tâm, hứng thú khi nghe tin gì.",
+        "out_of_scope": [
+          "council",
+          "decided",
+          "preserve",
+          "theater"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Kevin whispered during the movie because he was afraid ______ the people sitting in front of him.",
+        "options": [
+          "A. to annoy",
+          "B. of annoying",
+          "C. annoying",
+          "D. for annoying"
+        ],
+        "answer": "B. of annoying",
+        "explanation": "Sợ vô tình gây ra hậu quả ngoài ý muốn (làm phiền người khác) dùng 'afraid of + V-ing'.",
+        "out_of_scope": [
+          "movie",
+          "annoy"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "I'm sorry ______ you waiting outside in the cold; my phone was on silent mode.",
+        "options": [
+          "A. to keep",
+          "B. for keeping",
+          "C. of keeping",
+          "D. keep"
+        ],
+        "answer": "B. for keeping",
+        "explanation": "Xin lỗi vì một hành động đã xảy ra dùng 'sorry for + V-ing'.",
+        "out_of_scope": [
+          "mode"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Are you interested ______ how traditional conical hats are woven in this village?",
+        "options": [
+          "A. to learn",
+          "B. in learning",
+          "C. for learning",
+          "D. on learning"
+        ],
+        "answer": "B. in learning",
+        "explanation": "Hỏi về sự quan tâm, muốn tìm hiểu điều gì dùng 'interested in + V-ing'.",
+        "out_of_scope": [
+          "conical",
+          "woven"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Our neighborhood association hopes ______ twenty new shade trees along the main avenue this spring.",
+        "options": [
+          "A. planting",
+          "B. in planting",
+          "C. to plant",
+          "D. plant"
+        ],
+        "answer": "C. to plant",
+        "explanation": "Động từ 'hope' đi với 'to + V' (hope to do something).",
+        "out_of_scope": [
+          "neighborhood",
+          "association"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "I was (A) very interested (B) in seeing (C) that my old classmate won (D) the national photography prize.",
+        "options": [
+          "A. very interested",
+          "B. in seeing",
+          "C. that my old classmate won",
+          "D. the national photography prize"
+        ],
+        "answer": "B. in seeing -> to see",
+        "explanation": "Khi bày tỏ phản ứng lúc thấy/nghe một tin tức cụ thể, dùng 'interested to see'.",
+        "out_of_scope": [
+          "photography"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Although (A) she had studied (B) the map carefully, she (C) failed finding (D) the hidden alley.",
+        "options": [
+          "A. she had studied",
+          "B. the map carefully, she",
+          "C. failed finding",
+          "D. the hidden alley"
+        ],
+        "answer": "C. failed finding -> failed to find",
+        "explanation": "Động từ 'fail' đi với 'to + V' (fail to find), không dùng V-ing.",
+        "out_of_scope": [
+          "alley"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "My younger brother (A) is thinking (B) to apply for (C) a summer internship (D) at the botanical garden.",
+        "options": [
+          "A. is thinking",
+          "B. to apply for",
+          "C. a summer internship",
+          "D. at the botanical garden"
+        ],
+        "answer": "B. to apply for -> of applying for",
+        "explanation": "'think of/about + V-ing' mang nghĩa cân nhắc làm gì, không dùng 'think to V'.",
+        "out_of_scope": [
+          "internship"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "He refused (A) of signing (B) the delivery receipt (C) until he checked (D) the screen for scratches.",
+        "options": [
+          "A. of signing",
+          "B. the delivery receipt",
+          "C. until he checked",
+          "D. the screen for scratches"
+        ],
+        "answer": "A. of signing -> to sign",
+        "explanation": "Động từ 'refuse' đi trực tiếp với 'to + V' (refuse to sign).",
+        "out_of_scope": [
+          "refused",
+          "scratches"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "She is (A) very keen (B) to learn (C) traditional pottery, so she signed up (D) for a weekend workshop.",
+        "options": [
+          "A. very keen",
+          "B. to learn",
+          "C. traditional pottery, so she signed up",
+          "D. for a weekend workshop"
+        ],
+        "answer": "B. to learn -> on learning",
+        "explanation": "Cụm tính từ diễn tả sự yêu thích lâu dài là 'keen on + V-ing' (keen on learning).",
+        "out_of_scope": [
+          "workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 67,
+    "title": "see somebody do and see somebody doing",
+    "focus": "Unit này phân biệt hai cấu trúc sau động từ tri giác (see, hear, watch, listen to, feel...): 'verb + O + V nguyên mẫu' (chứng kiến toàn bộ hành động từ đầu đến cuối) và 'verb + O + V-ing' (chứng kiến hành động đang diễn ra dở dang). | Các động từ tri giác như `see`, `hear`, `listen to`, `watch`, `feel` đi với tân ngữ + động từ nguyên mẫu không `to` (`bare infinitive`) để diễn tả việc bạn chứng kiến trọn vẹn toàn bộ hành động từ lúc bắt đầu đến lúc kết thúc. => see / hear / watch / listen to / feel + O + V (nguyên mẫu) | Các động từ tri giác (`see`, `hear`, `listen to`, `watch`, `feel`, `smell`, `find`) đi với tân ngữ + `V-ing` để diễn tả việc bạn bắt gặp hoặc chứng kiến một hành động đang diễn ra dở dang tại một thời điểm (chưa chắc đã thấy từ đầu đến cuối). => see / hear / watch / feel / smell / find + O + V-ing | Trong nhiều ngữ cảnh nói chung chung, không cần nhấn mạnh tính trọn vẹn h",
+    "other_questions_in_unit": [
+      "When I walked into the living room, I found my cat ______ (sleep) on top of my keyboard.",
+      "As I glanced out of the train window, I saw two farmers ______ rice in the field.",
+      "Everybody stopped talking and listened to the violinist ______ the final solo.",
+      "I saw (A) the delivery driver (B) to place the box (C) on the porch and (D) drive away.",
+      "I felt a tiny spider ______ (crawl) across my arm, so I brushed it off right away.",
+      "I heard (A) my roommate (B) to lock the front door (C) and leave for work (D) at seven.",
+      "She listened (A) to the rain (B) to patter against (C) the attic window (D) while reading."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "We stood on the pier and watched the ferry ______ (leave) the harbor until it disappeared.",
+        "answer": "leave",
+        "explanation": "Chứng kiến toàn bộ hành động từ lúc rời bến đến khi khuất hẳn -> dùng V nguyên mẫu 'leave'.",
+        "out_of_scope": [
+          "harbor"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Can you hear someone ______ (knock) at the back door right now?",
+        "answer": "knocking",
+        "explanation": "Nghe thấy hành động đang diễn ra ngay lúc này ('right now') -> dùng 'knocking'.",
+        "out_of_scope": [
+          "knock",
+          "knocking"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "I felt a cold raindrop ______ on my cheek, so I opened my umbrella immediately.",
+        "options": [
+          "A. land",
+          "B. to land",
+          "C. landed",
+          "D. lands"
+        ],
+        "answer": "A. land",
+        "explanation": "Hành động diễn ra trọn vẹn trong khoảnh khắc ('cảm thấy một giọt mưa rơi trúng má') -> dùng V nguyên mẫu 'land'.",
+        "out_of_scope": [
+          "raindrop"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "While camping in the woods, we could hear owls ______ in the distance all night.",
+        "options": [
+          "A. to hoot",
+          "B. hooting",
+          "C. hooted",
+          "D. hoots"
+        ],
+        "answer": "B. hooting",
+        "explanation": "Hành động kéo dài, lặp đi lặp lại trong suốt đêm -> dùng V-ing ('hooting').",
+        "out_of_scope": [
+          "hoot",
+          "hooting",
+          "hooted",
+          "hoots"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "When I opened (A) the kitchen door, (B) I smelled garlic (C) to fry in (D) olive oil.",
+        "options": [
+          "A. opened",
+          "B. I smelled",
+          "C. to fry",
+          "D. olive oil"
+        ],
+        "answer": "C. to fry -> frying",
+        "explanation": "Động từ 'smell' đi với 'O + V-ing' ('smelled garlic frying').",
+        "out_of_scope": [
+          "olive"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "She watched (A) the street artist (B) to draw a portrait (C) with charcoal (D) in ten minutes.",
+        "options": [
+          "A. watched",
+          "B. to draw",
+          "C. with charcoal",
+          "D. in ten minutes"
+        ],
+        "answer": "B. to draw -> draw",
+        "explanation": "Chứng kiến toàn bộ quá trình vẽ trong 10 phút -> dùng V nguyên mẫu 'draw' (không dùng 'to draw').",
+        "out_of_scope": [
+          "charcoal"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "From the balcony, we watched the street sweeper ______ (clear) all the fallen leaves until the road was spotless.",
+        "answer": "clear",
+        "explanation": "Chứng kiến toàn bộ hành động từ đầu đến cuối (until the road was spotless) dùng 'watch + O + V nguyên mẫu' (clear).",
+        "out_of_scope": [
+          "spotless"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "As I walked past the music room, I heard someone ______ (practice) a Chopin waltz on the piano.",
+        "answer": "practicing",
+        "explanation": "Chỉ nghe một phần hành động đang diễn ra khi đi ngang qua nên dùng 'hear + O + V-ing' (practicing).",
+        "out_of_scope": [
+          "waltz"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Did you see the goalkeeper ______ (dive) and catch the penalty kick in the last second?",
+        "answer": "dive",
+        "explanation": "Chứng kiến trọn vẹn một hành động nhanh, ngắn dùng 'see + O + V nguyên mẫu' (dive).",
+        "out_of_scope": [
+          "dive",
+          "kick"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "When I opened the oven door, I could smell the cinnamon rolls ______ (bake) inside.",
+        "answer": "baking",
+        "explanation": "Sau động từ 'smell + O' chỉ hành động đang diễn ra dùng V-ing (baking).",
+        "out_of_scope": [
+          "cinnamon"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The teacher caught two students ______ (whisper) answers to each other during the quiz.",
+        "answer": "whispering",
+        "explanation": "Cấu trúc 'catch somebody + V-ing' (bắt gặp ai đang làm gì).",
+        "out_of_scope": [
+          "quiz"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "We sat on the bench and listened to the choir ______ (sing) the entire folk song from start to finish.",
+        "answer": "sing",
+        "explanation": "Nghe toàn bộ bài hát từ đầu đến cuối (from start to finish) dùng 'listen to + O + V nguyên mẫu' (sing).",
+        "out_of_scope": [
+          "bench",
+          "choir",
+          "finish"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "When I glanced out of the café window, I saw two cyclists ______ past the intersection.",
+        "options": [
+          "A. to speed",
+          "B. speeding",
+          "C. sped",
+          "D. are speeding"
+        ],
+        "answer": "B. speeding",
+        "explanation": "Liếc nhìn thấy hành động đang diễn ra dở dang dùng 'see + O + V-ing'.",
+        "out_of_scope": [
+          "intersection",
+          "sped"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Nobody noticed the stray cat ______ through the half-open back door and hide under the stairs.",
+        "options": [
+          "A. to slip",
+          "B. slipping",
+          "C. slip",
+          "D. slipped"
+        ],
+        "answer": "C. slip",
+        "explanation": "Chứng kiến trọn vẹn chuỗi hành động liên tiếp (slip ... and hide) dùng V nguyên mẫu (slip).",
+        "out_of_scope": [
+          "stray"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "When the firefighters arrived, they could already see thick smoke ______ from the warehouse roof.",
+        "options": [
+          "A. rising",
+          "B. to rise",
+          "C. rose",
+          "D. risen"
+        ],
+        "answer": "A. rising",
+        "explanation": "Khói đang bốc lên liên tục tại thời điểm quan sát dùng 'see + O + V-ing' (rising).",
+        "out_of_scope": [
+          "warehouse"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "I heard the front gate ______ and then saw my father walk up the garden path.",
+        "options": [
+          "A. creaking",
+          "B. creak",
+          "C. to creak",
+          "D. creaked"
+        ],
+        "answer": "B. creak",
+        "explanation": "Hành động ngắn, hoàn tất nối tiếp nhau (creak ... and walk) dùng V nguyên mẫu (creak).",
+        "out_of_scope": [
+          "creaking",
+          "creak",
+          "creaked"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "In the quiet forest, the campers could hear crickets ______ in the tall grass all evening.",
+        "options": [
+          "A. to chirp",
+          "B. chirped",
+          "C. chirping",
+          "D. chirp to"
+        ],
+        "answer": "C. chirping",
+        "explanation": "Âm thanh kéo dài liên tục suốt buổi tối dùng 'hear + O + V-ing' (chirping).",
+        "out_of_scope": [
+          "campers",
+          "crickets",
+          "chirp",
+          "chirped",
+          "chirping"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "I was shocked to find my little brother ______ on the living room wall with blue markers.",
+        "options": [
+          "A. to draw",
+          "B. draw",
+          "C. drawing",
+          "D. drew"
+        ],
+        "answer": "C. drawing",
+        "explanation": "'find somebody + V-ing' (bắt gặp/thấy ai đang làm gì).",
+        "out_of_scope": [
+          "markers"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "We watched (A) the chef (B) to slice the fresh (C) tuna into thin pieces (D) for sashimi.",
+        "options": [
+          "A. the chef",
+          "B. to slice the fresh",
+          "C. tuna into thin pieces",
+          "D. for sashimi"
+        ],
+        "answer": "B. to slice the fresh -> slice the fresh",
+        "explanation": "Sau động từ tri giác 'watch + O', không dùng 'to V'; phải dùng V nguyên mẫu 'slice' (hoặc 'slicing').",
+        "out_of_scope": [
+          "tuna",
+          "sashimi"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "When I stepped (A) onto the porch, (B) I felt the cool (C) evening breeze (D) to blow through the trees.",
+        "options": [
+          "A. onto the porch",
+          "B. I felt the cool",
+          "C. evening breeze",
+          "D. to blow through the trees"
+        ],
+        "answer": "D. to blow through the trees -> blowing through the trees",
+        "explanation": "Sau 'feel + O' không dùng 'to V'; dùng V-ing (blowing) cho hành động đang diễn ra.",
+        "out_of_scope": [
+          "stepped"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The security officer (A) saw a suspicious man (B) to climb over (C) the fence and run (D) down the lane.",
+        "options": [
+          "A. saw a suspicious man",
+          "B. to climb over",
+          "C. the fence and run",
+          "D. down the lane"
+        ],
+        "answer": "B. to climb over -> climb over",
+        "explanation": "Sau 'see + O' dùng V nguyên mẫu không 'to' (climb ... and run).",
+        "out_of_scope": [
+          "suspicious"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "As we drove (A) past the stadium, (B) we could hear (C) thousands of fans (D) to cheer loudly.",
+        "options": [
+          "A. past the stadium",
+          "B. we could hear",
+          "C. thousands of fans",
+          "D. to cheer loudly"
+        ],
+        "answer": "D. to cheer loudly -> cheering loudly",
+        "explanation": "Nghe hành động đang diễn ra khi lái xe ngang qua dùng 'hear + O + V-ing' (cheering).",
+        "out_of_scope": [
+          "cheer"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "I walked (A) into the kitchen (B) and smelled (C) the soup (D) to boil over on the stove.",
+        "options": [
+          "A. into the kitchen",
+          "B. and smelled",
+          "C. the soup",
+          "D. to boil over on the stove"
+        ],
+        "answer": "D. to boil over on the stove -> boiling over on the stove",
+        "explanation": "Sau 'smell + O' luôn dùng V-ing (boiling over), không dùng 'to V'.",
+        "out_of_scope": [
+          "stove"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 68,
+    "title": "-ing clauses (He hurt his knee playing football.)",
+    "focus": "Unit này hướng dẫn cách dùng mệnh đề V-ing để rút gọn hai hành động xảy ra đồng thời, dùng 'Having + V3/ed' cho hành động xảy ra trước, dùng mệnh đề V-ing ở đầu câu để giải thích nguyên nhân, và quy tắc dấu phẩy ngăn cách. | Dùng mệnh đề `V-ing` khi một người thực hiện hai hành động đồng thời, hoặc khi một hành động xảy ra trong lúc một hành động khác đang diễn ra (có thể thêm `while/when` trước `V-ing`). => S + V1 + V2-ing  |  S + V1 + (while/when) + V2-ing | Khi một hành động hoàn tất trước khi hành động khác bắt đầu, ta dùng '`Having + V3/ed`' (hoặc '`After + V-ing`') cho hành động xảy ra trước. => Having + V3/ed ..., S + V (quá khứ) | Mệnh đề `V-ing` (hoặc `Not + V-ing`, `Having + V3/ed`) đứng ở đầu câu còn dùng để giải thích nguyên nhân cho mệnh đề chính (chủ ngữ hai vế phải giống nhau). => (Not) V-ing ..., S + V (mệnh đề chính) | Các cấu trúc mở đầu câu bằng `V-ing` hoặc `Having + ",
+    "other_questions_in_unit": [
+      "______ the directions carefully, the tourists easily found the hidden waterfall.",
+      "Do not knowing (A) which bus (B) went to the airport, (C) we asked a police officer (D) for help.",
+      "I dropped (A) my glass of water (B) while reached (C) for the salt shaker (D) across the table.",
+      "______ exhausted from the twelve-hour flight, Elena went straight to sleep at the hotel.",
+      "Having (A) complete the marathon (B) in under four hours, (C) Lan celebrated with (D) her running club.",
+      "Having (A) never visit (B) Japan before, (C) Tom was amazed by (D) the bullet trains."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "______ (finish) all her household chores, Linh sat down with a cup of jasmine tea.",
+        "answer": "Having finished",
+        "explanation": "Hành động làm xong việc nhà hoàn tất trước khi ngồi xuống uống trà -> dùng 'Having finished'.",
+        "out_of_scope": [
+          "finish",
+          "household",
+          "chores",
+          "jasmine"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "______ (not / want) to wake his roommates, he tiptoed quietly into the kitchen.",
+        "answer": "Not wanting",
+        "explanation": "Mệnh đề V-ing phủ định chỉ nguyên nhân ở đầu câu -> 'Not wanting'.",
+        "out_of_scope": [
+          "tiptoed"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Sarah accidentally burned her thumb ______ (take) the hot baking tray out of the oven.",
+        "answer": "taking",
+        "explanation": "Hành động xảy ra trong lúc đang làm một việc khác -> dùng V-ing ('taking').",
+        "out_of_scope": [
+          "accidentally"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "______ a bit dizzy from the heat, the runner slowed down to a brisk walk.",
+        "options": [
+          "A. Felt",
+          "B. Feel",
+          "C. Feeling",
+          "D. To feel"
+        ],
+        "answer": "C. Feeling",
+        "explanation": "Mệnh đề phân từ hiện tại ở đầu câu giải thích nguyên nhân -> 'Feeling'.",
+        "out_of_scope": [
+          "brisk"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The little boy stood by the bakery window ______ at the chocolate pastries.",
+        "options": [
+          "A. stared",
+          "B. staring",
+          "C. to stare",
+          "D. stare"
+        ],
+        "answer": "B. staring",
+        "explanation": "Hai hành động xảy ra đồng thời ('đứng bên cửa sổ' và 'nhìn chằm chằm') -> dùng 'staring'.",
+        "out_of_scope": [
+          "boy",
+          "pastries"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "______ in a small coastal town, Maya has always loved watching fishing boats.",
+        "options": [
+          "A. Having grown up",
+          "B. Growing up",
+          "C. Grown up",
+          "D. To grow up"
+        ],
+        "answer": "A. Having grown up",
+        "explanation": "Việc lớn lên ở thị trấn ven biển đã hoàn tất trước thời điểm hiện tại -> dùng 'Having grown up'.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Having (A) pack all the (B) camping gear into the trunk, (C) they set off (D) before sunrise.",
+        "options": [
+          "A. Having",
+          "B. pack",
+          "C. into the trunk",
+          "D. before sunrise"
+        ],
+        "answer": "B. pack -> packed",
+        "explanation": "Sau 'Having' phải dùng quá khứ phân từ V3/ed ('Having packed').",
+        "out_of_scope": [
+          "gear"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "______ (check) all the doors and windows, the night guard locked the main gate.",
+        "answer": "Having checked",
+        "explanation": "Hành động kiểm tra xảy ra hoàn tất trước hành động khóa cổng nên dùng 'Having + V3/ed'.",
+        "out_of_scope": [
+          "guard"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "______ (not / have) enough cash on him, David paid for the groceries by bank transfer.",
+        "answer": "Not having",
+        "explanation": "Mệnh đề V-ing phủ định ở đầu câu giải thích nguyên nhân: 'Not having...'.",
+        "out_of_scope": [
+          "groceries"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Minh twisted his ankle ______ (run) down the wet concrete steps.",
+        "answer": "running",
+        "explanation": "Hai hành động xảy ra đồng thời: dùng mệnh đề V-ing (running) sau mệnh đề chính.",
+        "out_of_scope": [
+          "concrete"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "______ (live) in Hoi An for ten years, Linh knows every quiet alley in the old town.",
+        "answer": "Having lived",
+        "explanation": "Hành động sống trong quá khứ dẫn đến kết quả ở hiện tại dùng 'Having lived'.",
+        "out_of_scope": [
+          "alley"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The hikers sat around the campfire ______ (roast) marshmallows and telling stories.",
+        "answer": "roasting",
+        "explanation": "Hành động phụ diễn ra song song với hành động chính (sat) dùng V-ing (roasting).",
+        "out_of_scope": [
+          "hikers",
+          "campfire",
+          "marshmallows"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "______ (realize) that the train had already departed, we decided to take the coastal bus.",
+        "answer": "Realizing",
+        "explanation": "Mệnh đề V-ing ở đầu câu diễn tả nguyên nhân xảy ra ngay lúc đó.",
+        "out_of_scope": [
+          "decided",
+          "coastal"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "______ (not / want) to miss the sunrise, they set off from the base camp at 4 a.m.",
+        "answer": "Not wanting",
+        "explanation": "Dạng phủ định của mệnh đề V-ing chỉ lý do là 'Not + V-ing' (Not wanting).",
+        "out_of_scope": [
+          "base",
+          "camp"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "______ her homework early, Mia went outside to play badminton with her neighbors.",
+        "options": [
+          "A. Finished",
+          "B. Having finished",
+          "C. To finish",
+          "D. Being finish"
+        ],
+        "answer": "B. Having finished",
+        "explanation": "Hành động làm xong bài tập xảy ra trước khi ra ngoài chơi, dùng 'Having + V3/ed'.",
+        "out_of_scope": [
+          "neighbors",
+          "finish"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "______ what the street sign meant, the tourists asked a shopkeeper for clarification.",
+        "options": [
+          "A. Didn't understand",
+          "B. Not to understand",
+          "C. Not understanding",
+          "D. Understanding not"
+        ],
+        "answer": "C. Not understanding",
+        "explanation": "Mệnh đề V-ing phủ định chỉ nguyên nhân: 'Not understanding...'.",
+        "out_of_scope": [
+          "shopkeeper",
+          "clarification",
+          "understand",
+          "understanding"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The little boy lay on the grass ______ at the drifting clouds.",
+        "options": [
+          "A. gazed",
+          "B. to gaze",
+          "C. gazing",
+          "D. was gazing"
+        ],
+        "answer": "C. gazing",
+        "explanation": "Hai hành động xảy ra đồng thời (nằm và ngắm mây) dùng mệnh đề V-ing (gazing).",
+        "out_of_scope": [
+          "boy"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "______ all his savings on a new bakery, Tuan worked tirelessly to attract regular customers.",
+        "options": [
+          "A. Having invested",
+          "B. Invested",
+          "C. To invest",
+          "D. Investing have"
+        ],
+        "answer": "A. Having invested",
+        "explanation": "Hành động đầu tư xảy ra trước chuỗi ngày làm việc chăm chỉ, dùng 'Having invested'.",
+        "out_of_scope": [
+          "tirelessly",
+          "invested",
+          "invest",
+          "investing"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Be careful ______ across that narrow wooden plank over the stream.",
+        "options": [
+          "A. walked",
+          "B. walking",
+          "C. to walk",
+          "D. walk"
+        ],
+        "answer": "B. walking",
+        "explanation": "Diễn tả hành động đang diễn ra đồng thời ('Hãy cẩn thận khi đi qua...'): 'Be careful walking...'.",
+        "out_of_scope": [
+          "plank"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Do not knowing (A) the manager's (B) email address, I sent (C) my resume to the (D) general office.",
+        "options": [
+          "A. Do not knowing",
+          "B. email address, I sent",
+          "C. my resume to the",
+          "D. general office"
+        ],
+        "answer": "A. Do not knowing -> Not knowing",
+        "explanation": "Mệnh đề V-ing phủ định không dùng trợ động từ 'Do'; chỉ dùng 'Not knowing'.",
+        "out_of_scope": [
+          "resume"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "She accidentally (A) cut her finger (B) while chopped (C) fresh ginger (D) for the soup.",
+        "options": [
+          "A. cut her finger",
+          "B. while chopped",
+          "C. fresh ginger",
+          "D. for the soup"
+        ],
+        "answer": "B. while chopped -> while chopping",
+        "explanation": "Rút gọn mệnh đề chủ động sau 'while' phải dùng V-ing (chopping).",
+        "out_of_scope": [
+          "accidentally"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Felt (A) hungry after (B) the long hike, (C) we stopped at a roadside stall (D) for steamed buns.",
+        "options": [
+          "A. Felt",
+          "B. the long hike",
+          "C. we stopped at a roadside stall",
+          "D. for steamed buns"
+        ],
+        "answer": "A. Felt -> Feeling",
+        "explanation": "Chủ ngữ 'we' tự cảm thấy đói (chủ động), nên đầu câu phải dùng V-ing (Feeling).",
+        "out_of_scope": [
+          "roadside",
+          "steamed",
+          "buns"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The students (A) stood in the courtyard (B) waited for (C) the school bus (D) to arrive.",
+        "options": [
+          "A. stood in the courtyard",
+          "B. waited for",
+          "C. the school bus",
+          "D. to arrive"
+        ],
+        "answer": "B. waited for -> waiting for",
+        "explanation": "Hành động xảy ra song song với 'stood' phải dùng V-ing (waiting for).",
+        "out_of_scope": [
+          "courtyard"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Not wanted (A) to disturb (B) the sleeping baby, (C) she closed the bedroom door (D) very gently.",
+        "options": [
+          "A. Not wanted",
+          "B. the sleeping baby",
+          "C. she closed the bedroom door",
+          "D. very gently"
+        ],
+        "answer": "A. Not wanted -> Not wanting",
+        "explanation": "Chủ ngữ 'she' mang nghĩa chủ động (không muốn làm phiền), nên dùng 'Not wanting'.",
+        "out_of_scope": [
+          "gently"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1515 @@
+[
+ {
+  "book": "grammar_2",
+  "unit_number": 139,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "She closed her eyes, made a wish, and blew ___ all the lights.",
+    "answer": "out",
+    "explanation": "Blow out: thổi tắt."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "People stood at the gate to hand ___ free bottles of water to the runners.",
+    "answer": "out",
+    "explanation": "Hand out: phát hoặc phân phát thứ gì."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "Before we start using the app, we will try it ___ with a small group of people.",
+    "answer": "out",
+    "explanation": "Try something out: thử dùng hoặc kiểm tra thứ gì."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "We need to ___ the seats before the wedding starts.",
+    "options": [
+     "A. run out",
+     "B. sort out",
+     "C. go out",
+     "D. carry out"
+    ],
+    "answer": "B. sort out",
+    "explanation": "Sort something out: sắp xếp hoặc giải quyết việc gì."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "The people (A) were a little afraid (B) when they saw (C) they had run out (D) fresh water.",
+    "options": [
+     "A. were a little afraid",
+     "B. when they saw",
+     "C. they had run out",
+     "D. fresh water"
+    ],
+    "answer": "C. they had run out -> they had run out of",
+    "explanation": "Run out of something: dùng hết hoặc cạn kiệt thứ gì."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "The doctors (A) will carry on (B) many tests (C) over the next (D) six months.",
+    "options": [
+     "A. will carry on",
+     "B. many tests",
+     "C. over the next",
+     "D. six months"
+    ],
+    "answer": "A. will carry on -> will carry out",
+    "explanation": "Carry out a test: tiến hành một bài kiểm tra hoặc xét nghiệm."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "During the storm, (A) all the lights (B) suddenly put out (C) and left the road (D) very dark.",
+    "options": [
+     "A. all the lights",
+     "B. suddenly put out",
+     "C. and left the road",
+     "D. very dark"
+    ],
+    "answer": "B. suddenly put out -> suddenly went out",
+    "explanation": "Go out: đèn tắt."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "Before going to sleep, please turn ___ the light outside the front door.",
+    "answer": "out",
+    "explanation": "Turn out: tắt đèn."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "The firemen worked for three hours to put ___ the fire in the big building.",
+    "answer": "out",
+    "explanation": "Put out a fire: dập tắt đám cháy."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "I thought the test would be very hard, but it turned ___ to be quite easy.",
+    "answer": "out",
+    "explanation": "Turn out to be: hóa ra là."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "The man pointed ___ a small name in the corner of the picture.",
+    "answer": "out",
+    "explanation": "Point out: chỉ ra hoặc làm cho ai chú ý đến điều gì."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "People stood outside the train station to ___ papers about the music show.",
+    "options": [
+     "A. give out",
+     "B. run out",
+     "C. try out",
+     "D. point out"
+    ],
+    "answer": "A. give out",
+    "explanation": "Give out: phát hoặc phân phát thứ gì."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "Before buying the bike, I asked if I could ___ for ten minutes around the block.",
+    "options": [
+     "A. try it out",
+     "B. work it out",
+     "C. sort it out",
+     "D. put it out"
+    ],
+    "answer": "A. try it out",
+    "explanation": "Try something out: dùng thử để xem nó có tốt không."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The man (A) told everyone (B) to go out (C) the fire before leaving the woods (D) that night.",
+    "options": [
+     "A. told everyone",
+     "B. to go out",
+     "C. the fire",
+     "D. before leaving the woods"
+    ],
+    "answer": "B. to go out -> to put out",
+    "explanation": "Put out a fire: dập tắt lửa."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "We couldn't (A) make the cake (B) because we (C) ran out (D) brown sugar.",
+    "options": [
+     "A. make the cake",
+     "B. because we",
+     "C. ran out",
+     "D. brown sugar"
+    ],
+    "answer": "C. ran out -> ran out of",
+    "explanation": "Run out of something: dùng hết thứ gì."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "This maths question (A) is hard, (B) but I'm sure (C) you can (D) work out it.",
+    "options": [
+     "A. is hard",
+     "B. but I'm sure",
+     "C. you can",
+     "D. work out it"
+    ],
+    "answer": "D. work out it -> work it out",
+    "explanation": "Với đại từ tân ngữ, work out phải đặt đại từ ở giữa."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "The man (A) pointed up (B) a mistake (C) in the old plan (D) during the meeting.",
+    "options": [
+     "A. pointed up",
+     "B. a mistake",
+     "C. in the old plan",
+     "D. during the meeting"
+    ],
+    "answer": "A. pointed up -> pointed out",
+    "explanation": "Point out: chỉ ra một lỗi hoặc điều gì đó."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "Before the show starts, (A) the workers will (B) hand out to (C) papers (D) at the front door.",
+    "options": [
+     "A. the workers will",
+     "B. hand out to",
+     "C. papers",
+     "D. at the front door"
+    ],
+    "answer": "B. hand out to -> hand out",
+    "explanation": "Hand out something: phát thứ gì cho mọi người; không cần to trong cấu trúc này."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "They promised (A) to carry on (B) a full check (C) of the factory (D) next Monday.",
+    "options": [
+     "A. to carry on",
+     "B. a full check",
+     "C. of the factory",
+     "D. next Monday"
+    ],
+    "answer": "A. to carry on -> to carry out",
+    "explanation": "Carry out a check: tiến hành kiểm tra."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "Here is (A) a cup of the new coffee; (B) why don't you (C) try out it (D) and tell me what you think?",
+    "options": [
+     "A. a cup of the new coffee",
+     "B. why don't you",
+     "C. try out it",
+     "D. and tell me what you think"
+    ],
+    "answer": "C. try out it -> try it out",
+    "explanation": "Với đại từ tân ngữ, try out phải đặt đại từ ở giữa."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 140,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "If the bad weather does not stop, the referee might call ___ the football match.",
+    "answer": "off",
+    "explanation": "Call off + sự kiện: hủy một sự kiện."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "Because the main speaker was ill, we had to ___ the talk until next Friday.",
+    "options": [
+     "A. call off",
+     "B. put off",
+     "C. set off",
+     "D. take off"
+    ],
+    "answer": "B. put off",
+    "explanation": "Put off: hoãn một việc sang thời gian khác."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "I heard loud music from the street and went outside to see what was ___.",
+    "options": [
+     "A. going on",
+     "B. putting on",
+     "C. setting off",
+     "D. seeing off"
+    ],
+    "answer": "A. going on",
+    "explanation": "Go on: diễn ra, xảy ra."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "The people ___ early in the morning so they could reach the top before lunch.",
+    "options": [
+     "A. saw off",
+     "B. put off",
+     "C. set off",
+     "D. turned on"
+    ],
+    "answer": "C. set off",
+    "explanation": "Set off: bắt đầu một chuyến đi."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "I really like (A) this jacket; (B) where are the changing rooms (C) so I can (D) try on it?",
+    "options": [
+     "A. this jacket",
+     "B. where are the changing rooms",
+     "C. so I can",
+     "D. try on it"
+    ],
+    "answer": "D. try on it -> try it on",
+    "explanation": "Với đại từ tân ngữ, try on phải đặt đại từ ở giữa."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "Could you put the kettle ___? I'd love a hot cup of tea.",
+    "answer": "on",
+    "explanation": "Put the kettle on: bật ấm nước."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "Please take ___ your shoes before you walk onto the clean floor.",
+    "answer": "off",
+    "explanation": "Take off: cởi hoặc tháo thứ gì ra."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "The music show had to be called ___ because of the strong winds.",
+    "answer": "off",
+    "explanation": "Call off: hủy một sự kiện."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "We planned to put ___ our trip by the sea until the rainy season ends.",
+    "answer": "off",
+    "explanation": "Put off: hoãn lại."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "As soon as the sign was switched ___, people stood up to get their bags.",
+    "answer": "off",
+    "explanation": "Switch off: tắt một thiết bị hoặc công tắc."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "Before going into the room, all students must ___ glasses to protect their eyes.",
+    "options": [
+     "A. put on",
+     "B. try on",
+     "C. take off",
+     "D. call off"
+    ],
+    "answer": "A. put on",
+    "explanation": "Put on: mặc hoặc đeo thứ gì lên người."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Let's ___ some quiet music while we make dinner.",
+    "options": [
+     "A. put ... off",
+     "B. put ... on",
+     "C. set ... off",
+     "D. see ... off"
+    ],
+    "answer": "B. put ... on",
+    "explanation": "Put music on: bật nhạc."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "All of Lan's friends came to the bus station to ___ before she moved to another city.",
+    "options": [
+     "A. see her off",
+     "B. put her off",
+     "C. call her off",
+     "D. take her off"
+    ],
+    "answer": "A. see her off",
+    "explanation": "See someone off: tiễn ai lên đường."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The school (A) planned to (B) put off to tell (C) the parents the news (D) until next Monday.",
+    "options": [
+     "A. planned to",
+     "B. put off to tell",
+     "C. the parents the news",
+     "D. until next Monday"
+    ],
+    "answer": "B. put off to tell -> put off telling",
+    "explanation": "Put off + V-ing: hoãn làm việc gì."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "I'm off (A) at the supermarket (B) to buy some fresh food; (C) do you need (D) anything else?",
+    "options": [
+     "A. I'm off",
+     "B. to buy some fresh food",
+     "C. do you need",
+     "D. anything else"
+    ],
+    "answer": "A. I'm off -> I'm going",
+    "explanation": "Go to the supermarket: đi đến siêu thị. I'm off at the supermarket không đúng trong câu này."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "The school play (A) was put off (B) for good because (C) the main actor (D) hurt his leg.",
+    "options": [
+     "A. was put off",
+     "B. for good because",
+     "C. the main actor",
+     "D. hurt his leg"
+    ],
+    "answer": "A. was put off -> was called off",
+    "explanation": "Call off: hủy hẳn một sự kiện; put off là hoãn lại."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 141,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "The film was so slow that I fell asleep ___ in the middle of the second part.",
+    "answer": "off",
+    "explanation": "Doze off: ngủ thiếp đi."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "Don't mind him; he's just showing ___ in front of the new workers.",
+    "answer": "off",
+    "explanation": "Show off: khoe khoang hoặc thể hiện để gây chú ý."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "The cold weather ___ me ___ going for a walk this morning.",
+    "options": [
+     "A. told ... off",
+     "B. put ... off",
+     "C. finished ... off",
+     "D. got ... on"
+    ],
+    "answer": "B. put ... off",
+    "explanation": "Put someone off doing something: khiến ai không muốn làm việc gì."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "There are only two toys left on the floor, so let's ___ them ___ before lunch.",
+    "options": [
+     "A. pick ... up",
+     "B. carry ... on",
+     "C. show ... off",
+     "D. turn ... down"
+    ],
+    "answer": "A. pick ... up",
+    "explanation": "Pick something up: nhặt thứ gì lên."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Although it was noisy outside, the piano player ___ playing the song.",
+    "options": [
+     "A. got off",
+     "B. went off",
+     "C. carried on",
+     "D. told off"
+    ],
+    "answer": "C. carried on",
+    "explanation": "Carry on + V-ing: tiếp tục làm việc gì."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "The fire alarm (A) suddenly went on (B) during the science class, (C) so everyone left (D) the building calmly.",
+    "options": [
+     "A. suddenly went on",
+     "B. during the science class",
+     "C. so everyone left",
+     "D. the building calmly"
+    ],
+    "answer": "A. suddenly went on -> suddenly went off",
+    "explanation": "Go off: chuông báo động kêu."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "I'm happy (A) because I (B) get on well to (C) all the people I work with (D) every day.",
+    "options": [
+     "A. I'm happy",
+     "B. because I",
+     "C. get on well to",
+     "D. all the people I work with"
+    ],
+    "answer": "C. get on well to -> get on well with",
+    "explanation": "Get on well with someone: hòa thuận với ai."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "After a short break (A) to drink some water, (B) the teacher carried on (C) to read (D) from her notes.",
+    "options": [
+     "A. After a short break",
+     "B. to drink some water",
+     "C. the teacher carried on",
+     "D. to read"
+    ],
+    "answer": "D. to read -> reading",
+    "explanation": "Carry on + V-ing: tiếp tục làm việc gì."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "My alarm clock didn't go ___ at six this morning, so I missed the early bus.",
+    "answer": "off",
+    "explanation": "Go off: chuông báo thức reo."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "The teacher told the two children ___ for throwing a ball at the school window.",
+    "answer": "off",
+    "explanation": "Tell someone off: mắng ai vì làm điều sai."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "There is only one piece of cake left—would you like to eat it ___?",
+    "answer": "up",
+    "explanation": "Eat something up: ăn hết phần còn lại."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "I was so tired after working at night that I nodded ___ on the sofa while watching the news.",
+    "answer": "off",
+    "explanation": "Nod off: ngủ gật."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "People often feel they are ___ when shops near the old building ask them to pay three times the normal price.",
+    "options": [
+     "A. told off",
+     "B. ripped off",
+     "C. put off",
+     "D. finished off"
+    ],
+    "answer": "B. ripped off",
+    "explanation": "Rip someone off: lừa hoặc lấy quá nhiều tiền của ai."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "He only bought that new car to ___ in front of his old school friends.",
+    "options": [
+     "A. go off",
+     "B. take off",
+     "C. show off",
+     "D. carry on"
+    ],
+    "answer": "C. show off",
+    "explanation": "Show off: khoe khoang để gây chú ý."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "We didn't stop at the first road; we ___ for another twenty miles until we found a place to buy petrol.",
+    "options": [
+     "A. drove on",
+     "B. drove off",
+     "C. went off",
+     "D. nodded off"
+    ],
+    "answer": "A. drove on",
+    "explanation": "Drive on: tiếp tục lái xe."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "A loud noise (A) suddenly went on (B) in the garden, (C) waking up all the birds (D) in the trees.",
+    "options": [
+     "A. suddenly went on",
+     "B. in the garden",
+     "C. waking up all the birds",
+     "D. in the trees"
+    ],
+    "answer": "A. suddenly went on -> suddenly went off",
+    "explanation": "Go off: phát ra tiếng nổ hoặc tiếng động lớn."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "The angry man (A) told off to the child (B) for dropping (C) a pile of food boxes (D) in the shop.",
+    "options": [
+     "A. told off to the child",
+     "B. for dropping",
+     "C. a pile of food boxes",
+     "D. in the shop"
+    ],
+    "answer": "A. told off to the child -> told the child off",
+    "explanation": "Tell someone off: tell + người + off, không dùng to."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "That taxi driver (A) definitely ripped off us (B) by taking (C) a very long way (D) from the airport.",
+    "options": [
+     "A. definitely ripped off us",
+     "B. by taking",
+     "C. a very long way",
+     "D. from the airport"
+    ],
+    "answer": "A. definitely ripped off us -> definitely ripped us off",
+    "explanation": "Với đại từ tân ngữ, rip off phải đặt đại từ ở giữa."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "The high price (A) put many people (B) away from visiting (C) the garden (D) last summer.",
+    "options": [
+     "A. The high price",
+     "B. put many people",
+     "C. away from visiting",
+     "D. the garden"
+    ],
+    "answer": "C. away from visiting -> off visiting",
+    "explanation": "Put someone off doing something: khiến ai không muốn làm việc gì."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "After the man (A) moved his hand, (B) the music group (C) went on to play (D) the next song without a break.",
+    "options": [
+     "A. After the man",
+     "B. moved his hand",
+     "C. the music group",
+     "D. went on to play"
+    ],
+    "answer": "D. went on to play -> went on playing",
+    "explanation": "Go on + V-ing: tiếp tục hoạt động đang làm."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 142,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "I dropped my travel card on the floor and bent ___ to pick it up.",
+    "answer": "down",
+    "explanation": "Bend down: cúi xuống."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "Several bookshops in the town centre had to ___ because the rent was too high.",
+    "options": [
+     "A. burn down",
+     "B. close down",
+     "C. turn down",
+     "D. calm down"
+    ],
+    "answer": "B. close down",
+    "explanation": "Close down: đóng cửa, ngừng kinh doanh."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "I can hardly hear the man on the radio. Can you ___ the radio ___?",
+    "options": [
+     "A. turn ... up",
+     "B. turn ... down",
+     "C. put ... down",
+     "D. take ... down"
+    ],
+    "answer": "A. turn ... up",
+    "explanation": "Turn something up: tăng âm lượng."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "The old wooden house ___ completely after lightning hit the roof.",
+    "options": [
+     "A. broke down",
+     "B. cut down",
+     "C. burned down",
+     "D. slowed down"
+    ],
+    "answer": "C. burned down",
+    "explanation": "Burn down: bị cháy rụi."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "The school ___ our request for money because we did not explain it well.",
+    "options": [
+     "A. wrote down",
+     "B. knocked down",
+     "C. turned down",
+     "D. put down"
+    ],
+    "answer": "C. turned down",
+    "explanation": "Turn down: từ chối một lời đề nghị hoặc yêu cầu."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "If you want (A) to save more money (B) this year, you should (C) cut down at (D) buying things online.",
+    "options": [
+     "A. to save more money",
+     "B. this year",
+     "C. cut down at",
+     "D. buying things online"
+    ],
+    "answer": "C. cut down at -> cut down on",
+    "explanation": "Cut down on + danh từ/V-ing: cắt giảm việc gì."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "Now that the show is over, (A) the people who work there (B) are going to (C) put down all the pictures (D) in the room.",
+    "options": [
+     "A. the people who work there",
+     "B. are going to",
+     "C. put down all the pictures",
+     "D. in the room"
+    ],
+    "answer": "C. put down all the pictures -> take down all the pictures",
+    "explanation": "Take down: tháo hoặc gỡ thứ gì đang được treo lên."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "I'll read out the code slowly so you can write it ___ in your book.",
+    "answer": "down",
+    "explanation": "Write something down: ghi lại thông tin."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "The town leaders wanted to take ___ the unsafe old cinema and build a new place for local people.",
+    "answer": "down",
+    "explanation": "Take down: phá bỏ một tòa nhà hoặc công trình."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "A strong winter storm blew ___ three big trees along the main road.",
+    "answer": "down",
+    "explanation": "Blow down: làm cây hoặc vật gì đổ xuống do gió."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Our washing machine broke ___ while it was washing the clothes.",
+    "answer": "down",
+    "explanation": "Break down: bị hỏng, ngừng hoạt động."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "After the New Year holiday, we always ___ the lights and put them away.",
+    "options": [
+     "A. put down",
+     "B. take down",
+     "C. turn down",
+     "D. write down"
+    ],
+    "answer": "B. take down",
+    "explanation": "Take down: tháo hoặc gỡ đồ đang được treo."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "She was offered a new job in another office, but she ___ because of her family.",
+    "options": [
+     "A. turned it down",
+     "B. let it down",
+     "C. closed it down",
+     "D. put it down"
+    ],
+    "answer": "A. turned it down",
+    "explanation": "Turn something down: từ chối một lời đề nghị."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Please ___ your big bag on the floor and rest for a few minutes.",
+    "options": [
+     "A. pick ... up",
+     "B. put ... down",
+     "C. cut ... down",
+     "D. calm ... down"
+    ],
+    "answer": "B. put ... down",
+    "explanation": "Put something down: đặt thứ gì xuống."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "The woman waited until the happy people ___ before she began to speak.",
+    "options": [
+     "A. slowed down",
+     "B. calmed down",
+     "C. broke down",
+     "D. closed down"
+    ],
+    "answer": "B. calmed down",
+    "explanation": "Calm down: bình tĩnh lại."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "An old man on a bike was ___ by a fast van near the bus stop yesterday.",
+    "options": [
+     "A. knocked down",
+     "B. burned down",
+     "C. cut down",
+     "D. turned down"
+    ],
+    "answer": "A. knocked down",
+    "explanation": "Knock someone down: đâm hoặc làm ai ngã."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "The small factory had to ___ after it lost its two biggest orders.",
+    "options": [
+     "A. slow down",
+     "B. close down",
+     "C. write down",
+     "D. bend down"
+    ],
+    "answer": "B. close down",
+    "explanation": "Close down: đóng cửa hoặc ngừng hoạt động."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The music (A) in this café (B) is far too loud; (C) could you ask the waiter (D) to turn down it?",
+    "options": [
+     "A. in this café",
+     "B. is far too loud",
+     "C. could you ask the waiter",
+     "D. to turn down it"
+    ],
+    "answer": "D. to turn down it -> to turn it down",
+    "explanation": "Với đại từ tân ngữ, turn down phải đặt đại từ ở giữa."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "Our team (A) is counting on you (B) to bring the papers on time, (C) so please don't (D) let down us.",
+    "options": [
+     "A. is counting on you",
+     "B. to bring the papers on time",
+     "C. so please don't",
+     "D. let down us"
+    ],
+    "answer": "D. let down us -> let us down",
+    "explanation": "Với đại từ tân ngữ, let down phải đặt đại từ ở giữa."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "People in the area (A) were angry when (B) the man tried (C) to cut off (D) the old trees.",
+    "options": [
+     "A. were angry when",
+     "B. the man tried",
+     "C. to cut off",
+     "D. the old trees"
+    ],
+    "answer": "C. to cut off -> to cut down",
+    "explanation": "Cut down: chặt cây."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "To lower (A) your monthly bill, (B) try to cut down (C) for using (D) the clothes dryer.",
+    "options": [
+     "A. your monthly bill",
+     "B. try to cut down",
+     "C. for using",
+     "D. the clothes dryer"
+    ],
+    "answer": "C. for using -> on using",
+    "explanation": "Cut down on + V-ing: giảm bớt việc gì."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "Before the man (A) arrived, (B) people put down (C) bright signs (D) along the main road.",
+    "options": [
+     "A. arrived",
+     "B. people put down",
+     "C. bright signs",
+     "D. along the main road"
+    ],
+    "answer": "B. people put down -> people put up",
+    "explanation": "Put up: dựng hoặc treo thứ gì lên."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "I dropped (A) my ring (B) near the door (C) and had to bend up (D) to look for it.",
+    "options": [
+     "A. my ring",
+     "B. near the door",
+     "C. and had to bend up",
+     "D. to look for it"
+    ],
+    "answer": "C. and had to bend up -> and had to bend down",
+    "explanation": "Bend down: cúi xuống."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "Don't forget (A) to write up (B) the number (C) before you close (D) the page.",
+    "options": [
+     "A. Don't forget",
+     "B. to write up",
+     "C. the number",
+     "D. before you close"
+    ],
+    "answer": "B. to write up -> to write down",
+    "explanation": "Write down: ghi lại thông tin."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 143,
+  "items": [
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "We have used ___ all the cooking oil, so I'll put it on the shopping list.",
+    "answer": "up",
+    "explanation": "Use up: dùng hết thứ gì."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "You've made great progress with your English this term. ___!",
+    "options": [
+     "A. Keep it up",
+     "B. Give it up",
+     "C. Use it up",
+     "D. Fix it up"
+    ],
+    "answer": "A. Keep it up",
+    "explanation": "Keep it up: tiếp tục duy trì việc đang làm tốt."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "The group is ___ people from six different schools.",
+    "options": [
+     "A. set up of",
+     "B. made up of",
+     "C. taken up of",
+     "D. brought up of"
+    ],
+    "answer": "B. made up of",
+    "explanation": "Be made up of: được tạo thành từ các thành phần hoặc người."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Let's ___ a time next week to look at the house plans.",
+    "options": [
+     "A. show up",
+     "B. fix up",
+     "C. tidy up",
+     "D. give up"
+    ],
+    "answer": "B. fix up",
+    "explanation": "Fix up a time: sắp xếp hoặc hẹn một thời gian."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "Practising for the school show (A) has been taking in (B) almost all of my (C) free time (D) this month.",
+    "options": [
+     "A. Practising for the school show",
+     "B. has been taking in",
+     "C. almost all of my",
+     "D. this month"
+    ],
+    "answer": "B. has been taking in -> has been taking up",
+    "explanation": "Take up time: chiếm thời gian."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "My sister wants to set ___ an online shop selling cups made by hand.",
+    "answer": "up",
+    "explanation": "Set up: thành lập hoặc bắt đầu một cửa hàng, công ty."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "I grew ___ in a quiet town by the sea where everyone knew each other.",
+    "answer": "up",
+    "explanation": "Grow up: lớn lên."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "I'm thinking of taking ___ painting as a relaxing activity at the weekend.",
+    "answer": "up",
+    "explanation": "Take up: bắt đầu học hoặc làm một hoạt động mới."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "The word game on the last page was so hard that I finally ___ and checked the answers.",
+    "options": [
+     "A. gave up",
+     "B. used up",
+     "C. cleaned up",
+     "D. brought up"
+    ],
+    "answer": "A. gave up",
+    "explanation": "Give up: từ bỏ, không tiếp tục cố gắng."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "Can we ___ a time to meet on Thursday morning and sign the paper?",
+    "options": [
+     "A. fix up",
+     "B. make up",
+     "C. use up",
+     "D. end up"
+    ],
+    "answer": "A. fix up",
+    "explanation": "Fix up an appointment/time: sắp xếp một cuộc hẹn hoặc thời gian."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The new town hospital (A) is made up (B) from three main buildings (C) and a car park (D) under the ground.",
+    "options": [
+     "A. is made up",
+     "B. from three main buildings",
+     "C. and a car park",
+     "D. under the ground"
+    ],
+    "answer": "B. from three main buildings -> of three main buildings",
+    "explanation": "Be made up of: được tạo thành từ."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "Someone has (A) used out (B) all the printer paper, (C) so I can't print (D) the tickets.",
+    "options": [
+     "A. Someone has",
+     "B. used out",
+     "C. all the printer paper",
+     "D. so I can't print"
+    ],
+    "answer": "B. used out -> used up",
+    "explanation": "Use up: dùng hết thứ gì."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "You are doing (A) very well with your music practice—(B) keep up it (C) and you'll be ready (D) soon.",
+    "options": [
+     "A. very well with your music practice",
+     "B. keep up it",
+     "C. and you'll be ready",
+     "D. soon"
+    ],
+    "answer": "B. keep up it -> keep it up",
+    "explanation": "Với đại từ tân ngữ, keep up phải đặt đại từ ở giữa."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "Answering simple messages (A) every morning (B) takes over (C) nearly two hours (D) of my day.",
+    "options": [
+     "A. Answering simple messages",
+     "B. every morning",
+     "C. takes over",
+     "D. nearly two hours"
+    ],
+    "answer": "C. takes over -> takes up",
+    "explanation": "Take up time: chiếm thời gian."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 144,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "He is saving ______ to buy a good used motorbike for his daily travel.",
+    "answer": "up",
+    "explanation": "Save up nghĩa là tiết kiệm tiền dần dần để mua thứ gì đó."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "I always mix ______ the two twin brothers because they wear the same glasses.",
+    "answer": "up",
+    "explanation": "Mix up nghĩa là nhầm lẫn người hoặc vật này với người hoặc vật khác."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "She tore ______ the letter and threw the pieces into the bin.",
+    "answer": "up",
+    "explanation": "Tear up nghĩa là xé một thứ thành nhiều mảnh."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "Let's buy some flowers to ___ Grandma ___ while she gets better in hospital.",
+    "options": [
+     "A. clean ... up",
+     "B. make ... happy",
+     "C. do ... up",
+     "D. break ... up"
+    ],
+    "answer": "B. make ... happy",
+    "explanation": "Make someone happy nghĩa là làm ai đó vui; dùng cụm này thay cho cheer someone up."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "After five years together, the couple chose to ___ and live apart.",
+    "options": [
+     "A. hold up",
+     "B. tear up",
+     "C. break up",
+     "D. put up"
+    ],
+    "answer": "C. break up",
+    "explanation": "Break up nghĩa là chia tay trong một mối quan hệ."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "I don't want (A) to put up (B) in this bad behaviour (C) from the new (D) team leader.",
+    "options": [
+     "A. to put up",
+     "B. in this bad behaviour",
+     "C. from the new",
+     "D. team leader"
+    ],
+    "answer": "B. in this bad behaviour -> with this bad behaviour",
+    "explanation": "Put up with nghĩa là chịu đựng, đi với giới từ with."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "If you don't (A) do in your shoes (B) before running, (C) you are going to fall (D) on the road.",
+    "options": [
+     "A. do in your shoes",
+     "B. before running",
+     "C. you are going to fall",
+     "D. on the road"
+    ],
+    "answer": "A. do in your shoes -> do up your shoes",
+    "explanation": "Do up nghĩa là buộc hoặc cài chặt giày."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "Nobody (A) in the sales team (B) could come up for (C) a good name (D) for the summer sale.",
+    "options": [
+     "A. in the sales team",
+     "B. could come up for",
+     "C. a good name",
+     "D. for the summer sale"
+    ],
+    "answer": "B. could come up for -> could come up with",
+    "explanation": "Come up with nghĩa là nghĩ ra một ý tưởng hoặc tên gọi."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "I don't know how you put ______ with the traffic noise outside your bedroom window.",
+    "answer": "up",
+    "explanation": "Put up with nghĩa là chịu đựng điều gì khó chịu."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "We were held ______ in a very bad traffic jam for forty minutes.",
+    "answer": "up",
+    "explanation": "Hold up nghĩa là làm chậm trễ hoặc khiến ai phải chờ."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "They bought an old house in the country and spent a year doing it ______.",
+    "answer": "up",
+    "explanation": "Do up nghĩa là sửa sang hoặc trang trí lại nhà cửa."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "It was very cold this morning, so I zipped ______ my coat up to my chin.",
+    "answer": "up",
+    "explanation": "Zip up nghĩa là kéo khóa áo lên."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Nobody wanted to bring ______ the difficult topic of money during lunch.",
+    "answer": "up",
+    "explanation": "Bring up nghĩa là đề cập hoặc bắt đầu nói về một chủ đề."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "The sky was dark early in the morning, but it cleared ______ before the party in the garden.",
+    "answer": "up",
+    "explanation": "Clear up nghĩa là trời quang đãng hơn, hết mây hoặc mưa."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "Our team needs to ___ a new way to put glass bottles in boxes.",
+    "options": [
+     "A. come up with",
+     "B. put up with",
+     "C. catch up with",
+     "D. make up with"
+    ],
+    "answer": "A. come up with",
+    "explanation": "Come up with nghĩa là nghĩ ra một cách hoặc ý tưởng mới."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "The workers ___ the old factory building with strong tools early in the morning.",
+    "options": [
+     "A. tore up",
+     "B. blew up",
+     "C. mixed up",
+     "D. made up"
+    ],
+    "answer": "B. blew up",
+    "explanation": "Blow up nghĩa là làm nổ hoặc phá hủy bằng một vụ nổ."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "She was sad after failing her driving test, so we took her out for ice cream to ___.",
+    "options": [
+     "A. make her happy",
+     "B. mix her up",
+     "C. bring her up",
+     "D. hold her up"
+    ],
+    "answer": "A. make her happy",
+    "explanation": "Make someone happy nghĩa là làm ai đó vui lên."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Remember to ___ the air bed before your friends arrive for the night.",
+    "options": [
+     "A. blow up",
+     "B. tear up",
+     "C. save up",
+     "D. break up"
+    ],
+    "answer": "A. blow up",
+    "explanation": "Blow up nghĩa là bơm căng một vật bằng không khí."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "The woman (A) at the hotel (B) got mixed out (C) with our dates (D) and gave us the wrong key.",
+    "options": [
+     "A. at the hotel",
+     "B. got mixed out",
+     "C. with our dates",
+     "D. and gave us the wrong key"
+    ],
+    "answer": "B. got mixed out -> got mixed up",
+    "explanation": "Get mixed up nghĩa là bị nhầm lẫn."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "After reading (A) the bad email, (B) he printed it out (C) and tore up it (D) into small pieces.",
+    "options": [
+     "A. the bad email",
+     "B. he printed it out",
+     "C. and tore up it",
+     "D. into small pieces"
+    ],
+    "answer": "C. and tore up it -> and tore it up",
+    "explanation": "Với đại từ it, phải đặt đại từ ở giữa động từ và tiểu từ: tear it up."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "Don't worry (A) about the grey clouds—(B) the weather report says (C) it will clear out (D) soon.",
+    "options": [
+     "A. about the grey clouds",
+     "B. the weather report says",
+     "C. it will clear out",
+     "D. soon"
+    ],
+    "answer": "C. it will clear out -> it will clear up",
+    "explanation": "Clear up dùng để nói thời tiết trở nên quang đãng."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "That story (A) about a lost bag (B) sounds silly (C) and I think he (D) made up it.",
+    "options": [
+     "A. about a lost bag",
+     "B. sounds silly",
+     "C. and I think he",
+     "D. made up it"
+    ],
+    "answer": "D. made up it -> made it up",
+    "explanation": "Make up nghĩa là bịa ra. Khi tân ngữ là đại từ it, đặt it giữa make và up."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "They chose (A) to break up (B) to each other (C) after they found they wanted (D) different things in life.",
+    "options": [
+     "A. to break up",
+     "B. to each other",
+     "C. after they found they wanted",
+     "D. different things in life"
+    ],
+    "answer": "B. to each other -> with each other",
+    "explanation": "Break up with someone nghĩa là chia tay với ai đó."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 145,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "Please put your toys ______ in the box before you go to bed.",
+    "answer": "away",
+    "explanation": "Put away nghĩa là cất đồ vật về đúng chỗ."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Don't throw those glass jars ______; we can use them again to keep food.",
+    "answer": "away",
+    "explanation": "Throw away nghĩa là vứt bỏ thứ gì đó."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "I waved to the woman across the street, and she smiled ______ warmly.",
+    "answer": "back",
+    "explanation": "Smile back nghĩa là mỉm cười đáp lại."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "The sign told people to ___ from the high rocks.",
+    "options": [
+     "A. get back",
+     "B. keep away",
+     "C. look back",
+     "D. go back"
+    ],
+    "answer": "B. keep away",
+    "explanation": "Keep away from nghĩa là tránh xa một nơi hoặc vật nào đó."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "I don't have the numbers now, but I'll ___ you this afternoon.",
+    "options": [
+     "A. get away with",
+     "B. look back on",
+     "C. get back to",
+     "D. pay back to"
+    ],
+    "answer": "C. get back to",
+    "explanation": "Get back to someone nghĩa là liên lạc hoặc trả lời ai đó sau."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "Whenever (A) I look back at (B) my summers as a child (C) in the country, (D) I still feel happy.",
+    "options": [
+     "A. Whenever",
+     "B. I look back at",
+     "C. my summers as a child",
+     "D. I still feel happy"
+    ],
+    "answer": "B. I look back at -> I look back on",
+    "explanation": "Look back on nghĩa là nhớ lại hoặc nhìn lại một khoảng thời gian trong quá khứ."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "The cat was scared by the bright light and ran ______ into a small street.",
+    "answer": "away",
+    "explanation": "Run away nghĩa là chạy trốn hoặc chạy đi xa."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "We gave ______ our children's old winter coats to people who needed them.",
+    "answer": "away",
+    "explanation": "Give away nghĩa là tặng thứ gì đó miễn phí cho người khác."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Please put that knife ______ so the small child can't reach it.",
+    "answer": "away",
+    "explanation": "Put away nghĩa là cất một vật đi để nó không còn ở ngoài."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "She didn't want to see the bad part of the film, so she ___ from the screen.",
+    "options": [
+     "A. looked away",
+     "B. looked back",
+     "C. got away",
+     "D. threw away"
+    ],
+    "answer": "A. looked away",
+    "explanation": "Look away nghĩa là quay mặt hoặc nhìn sang hướng khác."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "The two men got into a car and managed to ___ before the police came.",
+    "options": [
+     "A. get away",
+     "B. get back",
+     "C. keep away",
+     "D. go back"
+    ],
+    "answer": "A. get away",
+    "explanation": "Get away nghĩa là trốn thoát hoặc rời khỏi nơi nào đó."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "The police told the people to ___ from the wall during the show.",
+    "options": [
+     "A. keep away",
+     "B. put away",
+     "C. get back",
+     "D. look back"
+    ],
+    "answer": "A. keep away",
+    "explanation": "Keep away from nghĩa là giữ khoảng cách hoặc tránh xa."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "When I waved (A) from the train window, (B) my little nephew (C) waved away (D) from the platform.",
+    "options": [
+     "A. from the train window",
+     "B. my little nephew",
+     "C. waved away",
+     "D. from the platform"
+    ],
+    "answer": "C. waved away -> waved back",
+    "explanation": "Wave back nghĩa là vẫy tay đáp lại lời chào."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "I will ask (A) our team (B) to get back for you (C) as soon as your bag (D) is found.",
+    "options": [
+     "A. I will ask",
+     "B. our team",
+     "C. to get back for you",
+     "D. as soon as your bag"
+    ],
+    "answer": "C. to get back for you -> to get back to you",
+    "explanation": "Get back to someone nghĩa là liên lạc lại hoặc trả lời ai đó."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "It's hard to believe (A) that the man (B) got away (C) by taking (D) things from the shop.",
+    "options": [
+     "A. It's hard to believe",
+     "B. that the man",
+     "C. got away",
+     "D. by taking"
+    ],
+    "answer": "D. by taking -> with taking",
+    "explanation": "Get away with nghĩa là làm điều sai trái mà không bị phạt."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "After the meeting (A) ended, (B) she put back (C) all the papers (D) into the box.",
+    "options": [
+     "A. After the meeting",
+     "B. ended",
+     "C. she put back",
+     "D. all the papers"
+    ],
+    "answer": "C. she put back -> she put away",
+    "explanation": "Put away nghĩa là cất đồ vật vào đúng chỗ."
+   }
+  ]
+ }
+]

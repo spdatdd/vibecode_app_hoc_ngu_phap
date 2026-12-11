@@ -1,0 +1,114 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "If I _____ (be) taller, I could reach the top shelf without help.",
+  "answer": "were",
+  "explanation": "Trong câu giả định, If I were ... dùng để nói về điều không có thật ở hiện tại."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "I wish my journey to work _____ so tiring every day.",
+  "options": [
+   "A. isn't",
+   "B. wouldn't be",
+   "C. weren't",
+   "D. won't be"
+  ],
+  "answer": "C. weren't",
+  "explanation": "Wish + quá khứ đơn diễn tả mong muốn khác với thực tế hiện tại."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "If I _____ you, I would say sorry before the meeting starts.",
+  "options": [
+   "A. am",
+   "B. would be",
+   "C. were",
+   "D. have been"
+  ],
+  "answer": "C. were",
+  "explanation": "Cấu trúc lời khuyên giả định là If I were you, I would + động từ nguyên mẫu."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "He wishes (A) he knows (B) more about making pictures so he could (C) build his own website (D).",
+  "options": [
+   "A. He wishes",
+   "B. he knows",
+   "C. so he could",
+   "D. build his own website"
+  ],
+  "answer": "B. he knows -> he knew",
+  "explanation": "Wish + quá khứ đơn diễn tả mong muốn khác với thực tế hiện tại."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Minh wishes he ________ (can / swim) well enough to join the local boat club.",
+  "answer": "could swim",
+  "explanation": "Wish + could + động từ nguyên mẫu diễn tả mong muốn có khả năng làm gì."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "If she ________ (know) how to drive, she could rent a car.",
+  "answer": "knew",
+  "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "If I ________ you, I would save all those photos before cleaning the hard drive.",
+  "options": [
+   "A. am",
+   "B. were",
+   "C. would be",
+   "D. had been"
+  ],
+  "answer": "B. were",
+  "explanation": "If I were you dùng để đưa ra lời khuyên giả định."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "I wish we ________ to get up at 5:30 every morning.",
+  "options": [
+   "A. don't have",
+   "B. didn't have",
+   "C. haven't",
+   "D. wouldn't have"
+  ],
+  "answer": "B. didn't have",
+  "explanation": "Wish + quá khứ đơn diễn tả mong muốn một tình trạng hiện tại thay đổi."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "If I (A) am taller, (B) I wouldn't need (C) a chair (D) to reach the top shelf.",
+  "options": [
+   "A. am taller",
+   "B. I wouldn't need",
+   "C. a chair",
+   "D. to reach the top shelf"
+  ],
+  "answer": "A. am taller -> were taller",
+  "explanation": "Câu điều kiện loại 2 dùng were trong mệnh đề if để diễn tả giả định."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I wish (A) I would have (B) a balcony where (C) I could grow flowers (D).",
+  "options": [
+   "A. I wish",
+   "B. I would have",
+   "C. a balcony where",
+   "D. I could grow flowers"
+  ],
+  "answer": "B. I would have -> I had",
+  "explanation": "Wish + quá khứ đơn diễn tả mong muốn có điều gì đó ở hiện tại."
+ }
+]

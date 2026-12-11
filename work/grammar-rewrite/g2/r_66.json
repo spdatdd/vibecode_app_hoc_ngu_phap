@@ -1,0 +1,240 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I'm sorry ______ (disturb) you so late, but our front door key is stuck in the lock.",
+  "answer": "to disturb",
+  "explanation": "Be sorry + to V: lấy làm tiếc khi phải làm hoặc nói điều gì."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Have you ever been interested in ______ (learn) how to fix old watches?",
+  "answer": "learning",
+  "explanation": "Be interested in + V-ing: quan tâm đến việc gì."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "I was very ______ to hear that our local library will stay open on Sundays.",
+  "options": [
+   "A. interested",
+   "B. interested in",
+   "C. interesting",
+   "D. interest"
+  ],
+  "answer": "A. interested",
+  "explanation": "Interested diễn tả cảm xúc của người; theo sau có thể là to V."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Tom is afraid ______ the manager for a day off because the team has too much work.",
+  "options": [
+   "A. asking",
+   "B. of ask",
+   "C. to ask",
+   "D. for asking"
+  ],
+  "answer": "C. to ask",
+  "explanation": "Be afraid to + V: sợ hoặc ngại làm một việc."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Please don't be angry; I'm really sorry ______ your cup.",
+  "options": [
+   "A. to break",
+   "B. for breaking",
+   "C. of breaking",
+   "D. breaking"
+  ],
+  "answer": "B. for breaking",
+  "explanation": "Be sorry for + V-ing: xin lỗi vì đã làm việc gì."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Our club plans ______ a book sale at the town hall next month.",
+  "options": [
+   "A. to hold",
+   "B. holding",
+   "C. of holding",
+   "D. hold"
+  ],
+  "answer": "A. to hold",
+  "explanation": "Plan + to V: dự định làm việc gì."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Nobody wanted to swim near the rocks because they were afraid of ______ (get) hurt by sea animals.",
+  "answer": "getting",
+  "explanation": "Be afraid of + V-ing: sợ một việc có thể xảy ra."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The little child was afraid ______ (walk) onto the glass floor at the top of the tower.",
+  "answer": "to walk",
+  "explanation": "Be afraid to + V: sợ hoặc ngại thực hiện một hành động."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "My cousin has always been interested in ______ (collect) old stamps from Asia.",
+  "answer": "collecting",
+  "explanation": "Be interested in + V-ing: quan tâm hoặc thích tìm hiểu việc gì."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "I was really surprised ______ (hear) that the quiet man next door used to fly planes.",
+  "answer": "to hear",
+  "explanation": "Be surprised + to V: ngạc nhiên khi nghe hoặc thấy điều gì."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The delivery man said he was sorry for ______ (leave) the box in the rain.",
+  "answer": "leaving",
+  "explanation": "Be sorry for + V-ing: xin lỗi vì đã làm việc gì."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The people finally managed ______ (reach) the small house on the mountain before the storm came.",
+  "answer": "to reach",
+  "explanation": "Manage + to V: xoay xở hoặc thành công làm việc gì."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "We were very ______ to hear that the city wanted to keep the old music hall.",
+  "options": [
+   "A. interesting",
+   "B. interested",
+   "C. interest",
+   "D. interested in"
+  ],
+  "answer": "B. interested",
+  "explanation": "Interested diễn tả cảm xúc của người; theo sau có thể là to V."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Kevin spoke quietly at home because he was afraid ______ the baby.",
+  "options": [
+   "A. to wake",
+   "B. of waking",
+   "C. waking",
+   "D. for waking"
+  ],
+  "answer": "B. of waking",
+  "explanation": "Be afraid of + V-ing: sợ gây ra một việc hoặc kết quả nào đó."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "I'm sorry ______ you waiting outside in the cold; my phone was on silent.",
+  "options": [
+   "A. to keep",
+   "B. for keeping",
+   "C. of keeping",
+   "D. keep"
+  ],
+  "answer": "B. for keeping",
+  "explanation": "Be sorry for + V-ing: xin lỗi vì đã làm việc gì."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Are you interested ______ how people make these hats in this village?",
+  "options": [
+   "A. to learn",
+   "B. in learning",
+   "C. for learning",
+   "D. on learning"
+  ],
+  "answer": "B. in learning",
+  "explanation": "Be interested in + V-ing: quan tâm đến việc gì."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Our local group hopes ______ twenty new trees along the main road this spring.",
+  "options": [
+   "A. planting",
+   "B. in planting",
+   "C. to plant",
+   "D. plant"
+  ],
+  "answer": "C. to plant",
+  "explanation": "Hope + to V: hy vọng làm việc gì."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "I was (A) very interested (B) in seeing (C) that my old friend won (D) the first prize in a photo contest.",
+  "options": [
+   "A. very interested",
+   "B. in seeing",
+   "C. that my old friend won",
+   "D. the first prize in a photo contest"
+  ],
+  "answer": "B. in seeing -> to see",
+  "explanation": "Interested + to V diễn tả cảm xúc khi biết hoặc thấy điều gì."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Although (A) she had looked at (B) the map carefully, she (C) failed finding (D) the small street.",
+  "options": [
+   "A. she had looked at",
+   "B. the map carefully, she",
+   "C. failed finding",
+   "D. the small street"
+  ],
+  "answer": "C. failed finding -> failed to find",
+  "explanation": "Fail + to V: không thể hoặc không thành công làm việc gì."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "My younger brother (A) is thinking (B) to apply for (C) a summer job (D) at the park.",
+  "options": [
+   "A. is thinking",
+   "B. to apply for",
+   "C. a summer job",
+   "D. at the park"
+  ],
+  "answer": "B. to apply for -> of applying for",
+  "explanation": "Think of + V-ing: nghĩ đến hoặc cân nhắc làm việc gì."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "He didn't want (A) of signing (B) the paper (C) until he checked (D) the screen.",
+  "options": [
+   "A. of signing",
+   "B. the paper",
+   "C. until he checked",
+   "D. the screen"
+  ],
+  "answer": "A. of signing -> to sign",
+  "explanation": "Want + to V: muốn làm việc gì."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "She is (A) very interested (B) to learn (C) how to make pots, so she signed up (D) for a weekend class.",
+  "options": [
+   "A. She is",
+   "B. very interested",
+   "C. to learn",
+   "D. how to make pots"
+  ],
+  "answer": "C. to learn -> in learning",
+  "explanation": "Be interested in + V-ing: quan tâm hoặc thích tìm hiểu việc gì."
+ }
+]

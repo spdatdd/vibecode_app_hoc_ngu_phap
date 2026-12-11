@@ -1,0 +1,791 @@
+```
+{
+  "68": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "______ (do) all her housework, Linh sat down with a cup of tea.",
+      "answer": "Having done",
+      "explanation": "Dùng Having + V3 để diễn tả hành động đã hoàn thành trước hành động chính."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "______ (not / want) to wake the people sharing his room, he walked quietly into the kitchen.",
+      "answer": "Not wanting",
+      "explanation": "Dùng Not + V-ing để diễn tả lý do hoặc hoàn cảnh."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Sarah burned her thumb ______ (take) the hot tray out of the oven.",
+      "answer": "taking",
+      "explanation": "Dùng V-ing để diễn tả hai hành động xảy ra cùng lúc."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "______ a bit dizzy from the heat, the runner began to walk slowly.",
+      "options": [
+        "A. Felt",
+        "B. Feel",
+        "C. Feeling",
+        "D. To feel"
+      ],
+      "answer": "C. Feeling",
+      "explanation": "Dùng V-ing ở đầu câu để diễn tả trạng thái của người thực hiện hành động chính."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "The child stood by the shop window ______ at the cakes.",
+      "options": [
+        "A. stared",
+        "B. staring",
+        "C. to stare",
+        "D. stare"
+      ],
+      "answer": "B. staring",
+      "explanation": "Dùng V-ing để diễn tả hành động đang xảy ra cùng lúc với stood."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "______ in a small town near the sea, Maya has always loved watching boats.",
+      "options": [
+        "A. Having grown up",
+        "B. Growing up",
+        "C. Grown up",
+        "D. To grow up"
+      ],
+      "answer": "A. Having grown up",
+      "explanation": "Dùng Having + V3 để nhấn mạnh việc lớn lên đã xảy ra trước hiện tại."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Having (A) pack all the (B) bags into the car, (C) they set off (D) before sunrise.",
+      "options": [
+        "A. Having",
+        "B. pack",
+        "C. into the car",
+        "D. before sunrise"
+      ],
+      "answer": "B. pack -> packed",
+      "explanation": "Sau Having cần dùng quá khứ phân từ (V3)."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "______ (check) all the doors and windows, Nam locked the main gate.",
+      "answer": "Having checked",
+      "explanation": "Dùng Having + V3 vì việc kiểm tra hoàn thành trước khi khóa cổng."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "______ (not / have) enough money with him, David paid for the food by bank transfer.",
+      "answer": "Not having",
+      "explanation": "Dùng Not + V-ing để nêu lý do cho hành động chính."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Minh hurt his ankle ______ (run) down the wet steps.",
+      "answer": "running",
+      "explanation": "Dùng V-ing để diễn tả hành động xảy ra cùng lúc với hành động chính."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "______ (live) in Hoi An for ten years, Linh knows every quiet street in the old town.",
+      "answer": "Having lived",
+      "explanation": "Dùng Having + V3 để diễn tả việc sống ở đó đã kéo dài trước hiện tại."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "The children sat by the fire ______ (eat) food and telling stories.",
+      "answer": "eating",
+      "explanation": "Dùng V-ing để diễn tả hành động đang diễn ra cùng lúc với sat."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "______ (realize) that the bus had already left, we chose to take a taxi.",
+      "answer": "Realizing",
+      "explanation": "Dùng V-ing ở đầu câu để nêu lý do cho hành động chính."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "______ (not / want) to miss the sunrise, they left their place at 4 a.m.",
+      "answer": "Not wanting",
+      "explanation": "Dùng Not + V-ing để diễn tả lý do."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "______ her homework early, Mia went outside to play with her friends.",
+      "options": [
+        "A. Done",
+        "B. Having done",
+        "C. To do",
+        "D. Being do"
+      ],
+      "answer": "B. Having done",
+      "explanation": "Dùng Having + V3 để diễn tả bài tập đã được làm xong trước khi Mia ra ngoài."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "______ what the road sign meant, the visitors asked a man for help.",
+      "options": [
+        "A. Didn't know",
+        "B. Not to know",
+        "C. Not knowing",
+        "D. Knowing not"
+      ],
+      "answer": "C. Not knowing",
+      "explanation": "Dùng Not + V-ing ở đầu câu để nêu lý do."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "The child lay on the grass ______ at the clouds.",
+      "options": [
+        "A. gazed",
+        "B. to gaze",
+        "C. gazing",
+        "D. was gazing"
+      ],
+      "answer": "C. gazing",
+      "explanation": "Dùng V-ing để diễn tả hành động đang xảy ra cùng lúc với lay."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "______ all his money on a new shop, Tuan worked hard to get more customers.",
+      "options": [
+        "A. Having spent",
+        "B. Spent",
+        "C. To spend",
+        "D. Spending have"
+      ],
+      "answer": "A. Having spent",
+      "explanation": "Dùng Having + V3 để diễn tả việc tiêu hết tiền xảy ra trước hành động chính."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Be careful ______ across that narrow wooden bridge over the water.",
+      "options": [
+        "A. walked",
+        "B. walking",
+        "C. to walk",
+        "D. walk"
+      ],
+      "answer": "B. walking",
+      "explanation": "Sau Be careful có thể dùng V-ing để nhắc ai cẩn thận khi làm việc gì."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "Do not knowing (A) the man's (B) email address, I sent (C) my job letter to the (D) main office.",
+      "options": [
+        "A. Do not knowing",
+        "B. email address, I sent",
+        "C. my job letter to the",
+        "D. main office"
+      ],
+      "answer": "A. Do not knowing -> Not knowing",
+      "explanation": "Dùng Not + V-ing ở đầu câu, không dùng Do not trước V-ing."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "She (A) cut her finger (B) while chopped (C) fresh food (D) for dinner.",
+      "options": [
+        "A. cut her finger",
+        "B. while chopped",
+        "C. fresh food",
+        "D. for dinner"
+      ],
+      "answer": "B. while chopped -> while chopping",
+      "explanation": "Sau while, dùng V-ing khi hai hành động xảy ra cùng lúc và cùng chủ ngữ."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Felt (A) hungry after (B) the long walk, (C) we stopped at a small shop (D) to buy some food.",
+      "options": [
+        "A. Felt",
+        "B. the long walk",
+        "C. we stopped at a small shop",
+        "D. to buy some food"
+      ],
+      "answer": "A. Felt -> Feeling",
+      "explanation": "Dùng V-ing ở đầu câu để diễn tả trạng thái của chủ ngữ we."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "The children (A) stood near the door (B) waited for (C) the school bus (D) to arrive.",
+      "options": [
+        "A. stood near the door",
+        "B. waited for",
+        "C. the school bus",
+        "D. to arrive"
+      ],
+      "answer": "B. waited for -> waiting for",
+      "explanation": "Dùng V-ing để nối hai hành động xảy ra cùng lúc với cùng chủ ngữ."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Not wanted (A) to wake (B) the sleeping child, (C) she closed the bedroom door (D) very slowly.",
+      "options": [
+        "A. Not wanted",
+        "B. the sleeping child",
+        "C. she closed the bedroom door",
+        "D. very slowly"
+      ],
+      "answer": "A. Not wanted -> Not wanting",
+      "explanation": "Dùng Not + V-ing để diễn tả lý do hoặc mong muốn của chủ ngữ."
+    }
+  ],
+  "69": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Only a ______ (few / little) people came early to put out the chairs.",
+      "answer": "few",
+      "explanation": "Few đi với danh từ đếm được số nhiều, mang nghĩa là rất ít."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "I'm going to the shop because we need ______ fresh milk and ______ oranges.",
+      "options": [
+        "A. a / some",
+        "B. some / some",
+        "C. many / much",
+        "D. a / an"
+      ],
+      "answer": "B. some / some",
+      "explanation": "Some dùng được với danh từ không đếm được và danh từ đếm được số nhiều trong câu khẳng định."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "How ______ bottles of water should we buy for tonight's meal?",
+      "options": [
+        "A. much",
+        "B. little",
+        "C. many",
+        "D. any"
+      ],
+      "answer": "C. many",
+      "explanation": "Many dùng với danh từ đếm được số nhiều như bottles."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Could we have two ______ of bread, please?",
+      "options": [
+        "A. slices",
+        "B. slice",
+        "C. breads",
+        "D. piece"
+      ],
+      "answer": "A. slices",
+      "explanation": "Sau số two cần danh từ đếm được số nhiều: two slices."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "She has ______ time for people who come late without a message.",
+      "options": [
+        "A. few",
+        "B. a few",
+        "C. little",
+        "D. many"
+      ],
+      "answer": "C. little",
+      "explanation": "Little dùng với danh từ không đếm được time."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Do you (A) have a butter (B) in the fridge (C) that I can use (D) for breakfast?",
+      "options": [
+        "A. Do you",
+        "B. a butter",
+        "C. in the fridge",
+        "D. for breakfast"
+      ],
+      "answer": "B. a butter -> any butter",
+      "explanation": "Butter là danh từ không đếm được nên không dùng a trước danh từ này."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Could you pick up a ______ (loaf / slice / bowl) of bread from the shop on your way home?",
+      "answer": "loaf",
+      "explanation": "Loaf là đơn vị dùng để đếm bánh mì: a loaf of bread."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "We don't have ______ (much / many) cooking oil left, so let's add it to the list.",
+      "answer": "much",
+      "explanation": "Much dùng với danh từ không đếm được oil."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Only a ______ (few / little) people knew about the small lake behind the trees.",
+      "answer": "few",
+      "explanation": "Few dùng với danh từ đếm được số nhiều people."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Are there ______ (any / a) clean towels in the bathroom?",
+      "answer": "any",
+      "explanation": "Any thường được dùng trong câu hỏi với danh từ đếm được số nhiều."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "How ______ small spoons of sugar should I put in the tea?",
+      "options": [
+        "A. much",
+        "B. many",
+        "C. little",
+        "D. a lot"
+      ],
+      "answer": "B. many",
+      "explanation": "Many dùng với danh từ đếm được số nhiều spoons."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "There is very ______ snow on the ground, so we cannot play outside.",
+      "options": [
+        "A. few",
+        "B. many",
+        "C. little",
+        "D. a few"
+      ],
+      "answer": "C. little",
+      "explanation": "Little dùng với danh từ không đếm được snow."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Could you bring me two ______ of water from the kitchen?",
+      "options": [
+        "A. loaves",
+        "B. glasses",
+        "C. bars",
+        "D. slices"
+      ],
+      "answer": "B. glasses",
+      "explanation": "Glass là đơn vị đếm đồ uống: two glasses of water."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "We didn't (A) buy many rice (B) today because (C) there is still a bag (D) at home.",
+      "options": [
+        "A. buy many rice",
+        "B. today because",
+        "C. there is still a bag",
+        "D. at home"
+      ],
+      "answer": "A. buy many rice -> buy much rice",
+      "explanation": "Rice là danh từ không đếm được nên dùng much, không dùng many."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "She doesn't (A) drink many (B) milk, even though (C) she likes eating (D) cheese.",
+      "options": [
+        "A. doesn't drink",
+        "B. many",
+        "C. she likes eating",
+        "D. cheese"
+      ],
+      "answer": "B. many -> much",
+      "explanation": "Milk là danh từ không đếm được nên dùng much."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "He never (A) goes to (B) work without (C) wallet and (D) his phone.",
+      "options": [
+        "A. goes to",
+        "B. work without",
+        "C. wallet and",
+        "D. his phone"
+      ],
+      "answer": "C. wallet and -> a wallet and",
+      "explanation": "Wallet là danh từ đếm được số ít nên cần có mạo từ a."
+    }
+  ],
+  "70": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "The weather report ______ (be) right this week; it rained at the time they said.",
+      "answer": "was",
+      "explanation": "Chủ ngữ The weather report là số ít và câu nói về sự việc đã xảy ra trong quá khứ."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "You can find ______ about bus times and ticket prices on the website.",
+      "options": [
+        "A. many informations",
+        "B. an information",
+        "C. some information",
+        "D. a lot of informations"
+      ],
+      "answer": "C. some information",
+      "explanation": "Information là danh từ không đếm được, không thêm -s và không dùng a/an."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "The storm caused ______ to the roofs of several old houses near the sea.",
+      "options": [
+        "A. many damages",
+        "B. a lot of damage",
+        "C. a damage",
+        "D. several damages"
+      ],
+      "answer": "B. a lot of damage",
+      "explanation": "Damage mang nghĩa thiệt hại nói chung là danh từ không đếm được."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "We are looking for a ______ near the school because we don't have a car.",
+      "options": [
+        "A. cheap accommodation",
+        "B. cheap accommodations",
+        "C. place to stay",
+        "D. an accommodation"
+      ],
+      "answer": "C. place to stay",
+      "explanation": "Accommodation thường là danh từ không đếm được; place to stay là cách nói tự nhiên để chỉ chỗ ở."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "My teacher gave me some useful ______ (advice) before my first job interview.",
+      "answer": "advice",
+      "explanation": "Advice là danh từ không đếm được nên không thêm -s."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "I dropped a glass bowl on the floor, and there was broken ______ (glass) everywhere.",
+      "answer": "glass",
+      "explanation": "Glass chỉ chất liệu là danh từ không đếm được."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "All the old wooden furniture in that room ______ (look) nice.",
+      "answer": "looks",
+      "explanation": "Furniture là danh từ không đếm được nên dùng động từ số ít."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Have you got ______ (a / any) paper? I need to write down this phone number.",
+      "answer": "any",
+      "explanation": "Paper mang nghĩa giấy là danh từ không đếm được, thường dùng any trong câu hỏi."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "When I opened the door, I noticed ______ lying on the floor.",
+      "options": [
+        "A. a paper",
+        "B. paper",
+        "C. some papers",
+        "D. the papers"
+      ],
+      "answer": "A. a paper",
+      "explanation": "A paper có thể chỉ một tờ giấy hoặc một tài liệu cụ thể."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Helping at the animal center was ______; I learned a lot about animals.",
+      "options": [
+        "A. great experience",
+        "B. a great experience",
+        "C. many experiences",
+        "D. some experience"
+      ],
+      "answer": "B. a great experience",
+      "explanation": "Experience mang nghĩa một trải nghiệm cụ thể là danh từ đếm được số ít, cần mạo từ a."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "The heavy rain caused ______ to the road in the park.",
+      "options": [
+        "A. many damages",
+        "B. a damage",
+        "C. a lot of damage",
+        "D. several damages"
+      ],
+      "answer": "C. a lot of damage",
+      "explanation": "Damage là danh từ không đếm được khi nói về thiệt hại nói chung."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The woman at the desk (A) gave us (B) a useful information (C) about bus times (D) and places to visit.",
+      "options": [
+        "A. gave us",
+        "B. a useful information",
+        "C. about bus times",
+        "D. and places to visit"
+      ],
+      "answer": "B. a useful information -> some useful information",
+      "explanation": "Information là danh từ không đếm được nên không dùng a trước nó."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The news (A) about the school (B) winners were (C) shared during (D) the morning meeting.",
+      "options": [
+        "A. about the school",
+        "B. winners were",
+        "C. shared during",
+        "D. the morning meeting"
+      ],
+      "answer": "B. winners were -> winners was",
+      "explanation": "News là danh từ không đếm được và luôn dùng động từ số ít."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Because of (A) the new road, (B) the traffic in this area (C) have become much lighter (D) this year.",
+      "options": [
+        "A. the new road",
+        "B. the traffic in this area",
+        "C. have become much lighter",
+        "D. this year"
+      ],
+      "answer": "C. have become much lighter -> has become much lighter",
+      "explanation": "Traffic là danh từ không đếm được nên dùng động từ số ít has."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "I'm looking for (A) a part-time work (B) at a small shop (C) to save money (D) for a new bike.",
+      "options": [
+        "A. a part-time work",
+        "B. at a small shop",
+        "C. to save money",
+        "D. for a new bike"
+      ],
+      "answer": "A. a part-time work -> a part-time job",
+      "explanation": "Work là danh từ không đếm được; khi nói về một công việc cụ thể, dùng job."
+    }
+  ],
+  "71": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "My older sister works as ______ (a / an / -) interpreter for a law firm.",
+      "answer": "an",
+      "explanation": "Interpreter bắt đầu bằng nguyên âm nên dùng mạo từ an."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Our next-door friend's dog has ______ (a / some / -) long white tail and small ears.",
+      "answer": "a",
+      "explanation": "Tail là danh từ đếm được số ít, bắt đầu bằng phụ âm nên dùng a."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "______ plants grow well in the sun, while other plants need a cool place.",
+      "options": [
+        "A. A",
+        "B. Some",
+        "C. An",
+        "D. Every"
+      ],
+      "answer": "B. Some",
+      "explanation": "Some dùng trước danh từ đếm được số nhiều trong câu khẳng định."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Those (A) are some (B) really nice (C) chairs (D) in this room.",
+      "options": [
+        "A. Those",
+        "B. are some",
+        "C. really nice",
+        "D. chairs"
+      ],
+      "answer": "B. are some -> are",
+      "explanation": "Some không cần thiết trong câu này vì Those đã chỉ rõ những chiếc ghế."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Our new friend has ______ (a / an / -) friendly smile and a warm voice.",
+      "answer": "a",
+      "explanation": "Smile là danh từ đếm được số ít, bắt đầu bằng phụ âm nên dùng a."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Would you like ______ (a / some / -) fresh apples from our garden?",
+      "answer": "some",
+      "explanation": "Some dùng trong lời mời với danh từ đếm được số nhiều."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Excuse me, could you lend me ______? I need to cut this paper.",
+      "options": [
+        "A. a glove",
+        "B. a gloves",
+        "C. some gloves",
+        "D. glove"
+      ],
+      "answer": "C. some gloves",
+      "explanation": "Gloves là danh từ luôn dùng ở dạng số nhiều; some đứng trước danh từ số nhiều."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "My little sister is afraid of ______, even tiny ones in the garden.",
+      "options": [
+        "A. a spider",
+        "B. some spiders",
+        "C. spiders",
+        "D. spider"
+      ],
+      "answer": "C. spiders",
+      "explanation": "Dùng danh từ số nhiều không có mạo từ khi nói chung về một loài."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "What ______! I didn't expect to see you at the bus station.",
+      "options": [
+        "A. nice day",
+        "B. a nice day",
+        "C. some nice day",
+        "D. the nice day"
+      ],
+      "answer": "B. a nice day",
+      "explanation": "Cấu trúc cảm thán What + a/an + tính từ + danh từ đếm được số ít."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "______ students like studying early in the morning, while others study at night.",
+      "options": [
+        "A. A",
+        "B. An",
+        "C. Some",
+        "D. The some"
+      ],
+      "answer": "C. Some",
+      "explanation": "Some đứng trước danh từ đếm được số nhiều trong câu khẳng định."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "You shouldn't ride a motorbike on a busy road without ______.",
+      "options": [
+        "A. hat",
+        "B. a hat",
+        "C. some hat",
+        "D. hats"
+      ],
+      "answer": "B. a hat",
+      "explanation": "Hat là danh từ đếm được số ít nên cần mạo từ a."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "The main animal in the cartoon is a happy fox with ______.",
+      "options": [
+        "A. long tail",
+        "B. a long tail",
+        "C. some long tail",
+        "D. the long tail"
+      ],
+      "answer": "B. a long tail",
+      "explanation": "Tail là danh từ đếm được số ít nên cần mạo từ a."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "My brother (A) wants to become (B) doctor (C) after he leaves (D) school.",
+      "options": [
+        "A. wants to become",
+        "B. doctor",
+        "C. after he leaves",
+        "D. school"
+      ],
+      "answer": "B. doctor -> a doctor",
+      "explanation": "Doctor là danh từ đếm được số ít nên cần mạo từ a."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Those (A) are some (B) very nice (C) shoes (D) for walking.",
+      "options": [
+        "A. are some",
+        "B. very nice",
+        "C. shoes",
+        "D. for walking"
+      ],
+      "answer": "A. are some -> are",
+      "explanation": "Some không cần thiết sau Those trong câu này."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Have you (A) ever seen (B) elephant (C) standing next to (D) a big tree?",
+      "options": [
+        "A. ever seen",
+        "B. elephant",
+        "C. standing next to",
+        "D. a big tree"
+      ],
+      "answer": "B. elephant -> an elephant",
+      "explanation": "Elephant bắt đầu bằng nguyên âm nên cần dùng an trước danh từ số ít."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "We picked (A) a nice (B) flower (C) and some (D) fresh apple on the way home.",
+      "options": [
+        "A. a nice",
+        "B. flower",
+        "C. and some",
+        "D. fresh apple on the way home"
+      ],
+      "answer": "D. fresh apple on the way home -> fresh apples on the way home",
+      "explanation": "Some đi với danh từ đếm được số nhiều nên apple phải đổi thành apples."
+    }
+  ]
+}
+```

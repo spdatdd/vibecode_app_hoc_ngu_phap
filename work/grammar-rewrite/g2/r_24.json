@@ -1,0 +1,246 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "By next July, Linh ________ (complete) all six parts of her course.",
+  "answer": "will have completed / 'll have completed",
+  "explanation": "Dùng tương lai hoàn thành để diễn tả việc sẽ hoàn tất trước một thời điểm trong tương lai."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Next term, Mr. Le ________ (teach) two basic classes about language.",
+  "answer": "will be teaching / 'll be teaching",
+  "explanation": "Dùng tương lai tiếp diễn cho hoạt động sẽ đang diễn ra vào một thời điểm trong tương lai."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "By the time everyone arrives at 7 p.m., we ________ everything for the party.",
+  "options": [
+   "A. will be putting up",
+   "B. will have put up",
+   "C. are putting up",
+   "D. put up"
+  ],
+  "answer": "B. will have put up",
+  "explanation": "Tương lai hoàn thành diễn tả việc sẽ hoàn tất trước khi mọi người đến."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "At 3 p.m. tomorrow, the workers (A) will be (B) test the new lights (C) on the roof (D) of the building.",
+  "options": [
+   "A. will be",
+   "B. test",
+   "C. on the roof",
+   "D. of the building"
+  ],
+  "answer": "B. test -> testing",
+  "explanation": "Sau will be cần dùng động từ thêm -ing để tạo thì tương lai tiếp diễn."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "By the end of (A) this year, our group (B) will be planted (C) more than five thousand trees (D) near the sea.",
+  "options": [
+   "A. this year",
+   "B. will be planted",
+   "C. more than",
+   "D. near the sea"
+  ],
+  "answer": "B. will be planted -> will have planted",
+  "explanation": "Cần dùng tương lai hoàn thành để nói về số cây sẽ được trồng xong trước cuối năm."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "At 10 a.m. tomorrow, our class ______ (visit) the new museum.",
+  "answer": "will be visiting / 'll be visiting",
+  "explanation": "Dùng tương lai tiếp diễn cho hoạt động sẽ đang diễn ra lúc 10 giờ ngày mai."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "By the time you return from Tokyo, the flowers in the park ______ (go) away.",
+  "answer": "will have gone / 'll have gone",
+  "explanation": "Dùng tương lai hoàn thành để diễn tả việc sẽ xảy ra xong trước khi bạn trở về."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Don't come by at 1:30 p.m.—the baby ______ (sleep) and the house has to stay quiet.",
+  "answer": "will be sleeping / 'll be sleeping",
+  "explanation": "Dùng tương lai tiếp diễn để nói về hoạt động sẽ đang diễn ra tại một thời điểm trong tương lai."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The workers promise they ______ (put) new tiles in the bathroom before Friday evening.",
+  "answer": "will have put / 'll have put",
+  "explanation": "Dùng tương lai hoàn thành vì việc lắp gạch sẽ hoàn tất trước tối thứ Sáu."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "If you need anything from the shop, tell me—I ______ (go) right past it on my way to the gym.",
+  "answer": "will be going / 'll be going",
+  "explanation": "Dùng tương lai tiếp diễn để nói về hoạt động sẽ diễn ra trên đường đến phòng tập."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "This time next week, we ______ through the caves in Phong Nha.",
+  "options": [
+   "A. will walk",
+   "B. will be walking",
+   "C. will have walked",
+   "D. are walk"
+  ],
+  "answer": "B. will be walking",
+  "explanation": "This time next week chỉ một thời điểm cụ thể trong tương lai, nên dùng tương lai tiếp diễn."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "By 5 p.m. today, the people ______ more than two hundred lunch boxes to the hospital.",
+  "options": [
+   "A. will be taking",
+   "B. are taking",
+   "C. will have taken",
+   "D. take"
+  ],
+  "answer": "C. will have taken",
+  "explanation": "By 5 p.m. today là dấu hiệu của thì tương lai hoàn thành."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "______ you ______ to the town market later? Could you buy some fruit?",
+  "options": [
+   "A. Will / be going",
+   "B. Will / have gone",
+   "C. Are / go",
+   "D. Do / be going"
+  ],
+  "answer": "A. Will / be going",
+  "explanation": "Will you be going...? dùng để hỏi lịch trình hoặc dự định của ai đó trong tương lai."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "I'm afraid the bakery ______ all its bread by the time we get there at 4 p.m.",
+  "options": [
+   "A. will be selling",
+   "B. sells",
+   "C. is selling",
+   "D. will have sold"
+  ],
+  "answer": "D. will have sold",
+  "explanation": "By the time we get there diễn tả một việc sẽ hoàn tất trước khi chúng ta đến."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Tomorrow afternoon at three, Dr. Hoa ______ a talk in the main hall.",
+  "options": [
+   "A. will have given",
+   "B. will be giving",
+   "C. gives",
+   "D. has given"
+  ],
+  "answer": "B. will be giving",
+  "explanation": "At three tomorrow afternoon chỉ thời điểm một hoạt động sẽ đang diễn ra."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Hopefully, the rain ______ by the time the music show begins at 7:30.",
+  "options": [
+   "A. will have stopped",
+   "B. will be stopping",
+   "C. stops",
+   "D. is stopping"
+  ],
+  "answer": "A. will have stopped",
+  "explanation": "By the time chỉ việc cơn mưa sẽ kết thúc trước khi buổi biểu diễn bắt đầu."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "At 9 a.m. next Monday, the new workers (A) will be (B) attend a short meeting (C) on the third floor (D) of the building.",
+  "options": [
+   "A. will be",
+   "B. attend a short meeting",
+   "C. on the third floor",
+   "D. of the building"
+  ],
+  "answer": "B. attend a short meeting -> attending a short meeting",
+  "explanation": "Sau will be cần dùng động từ thêm -ing để tạo thì tương lai tiếp diễn."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "By the end of this month, I (A) will have (B) wrote every single page (C) of my final paper (D) in English.",
+  "options": [
+   "A. will have",
+   "B. wrote every single page",
+   "C. of my final paper",
+   "D. in English"
+  ],
+  "answer": "B. wrote every single page -> written every single page",
+  "explanation": "Sau will have phải dùng quá khứ phân từ của write là written."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Don't call me at 12 o'clock; I (A) will have (B) having lunch with (C) the teacher (D) at the school.",
+  "options": [
+   "A. will have",
+   "B. having lunch with",
+   "C. the teacher",
+   "D. at the school"
+  ],
+  "answer": "A. will have -> will be",
+  "explanation": "Cấu trúc tương lai tiếp diễn là will be + V-ing."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "By the time the team (A) reaches the house, the people (B) will have (C) wait in the cold (D) for six hours.",
+  "options": [
+   "A. reaches the house",
+   "B. will have",
+   "C. wait in the cold",
+   "D. for six hours"
+  ],
+  "answer": "C. wait in the cold -> been waiting in the cold",
+  "explanation": "Dùng tương lai hoàn thành tiếp diễn will have been + V-ing để nhấn mạnh khoảng thời gian của hoạt động."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "This time tomorrow, my parents (A) will be (B) sat on the chairs (C) drinking hot tea (D) in Da Lat.",
+  "options": [
+   "A. will be",
+   "B. sat on the chairs",
+   "C. drinking hot tea",
+   "D. in Da Lat"
+  ],
+  "answer": "B. sat on the chairs -> sitting on the chairs",
+  "explanation": "Sau will be cần dùng V-ing; sit chuyển thành sitting."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "The man (A) will be (B) delivered all the boxes (C) before the office closes (D) at 5 p.m.",
+  "options": [
+   "A. will be",
+   "B. delivered all the boxes",
+   "C. before the office closes",
+   "D. at 5 p.m."
+  ],
+  "answer": "A. will be -> will have",
+  "explanation": "Dùng will have + quá khứ phân từ để diễn tả việc giao hàng sẽ hoàn tất trước 5 giờ."
+ }
+]

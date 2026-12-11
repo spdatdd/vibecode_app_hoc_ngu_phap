@@ -1,0 +1,411 @@
+{
+ "130": [
+  {
+   "id": 17,
+   "type": "fill_in_blank",
+   "question": "Điền giới từ thích hợp: Everyone in the room was surprised ___ how quickly the child finished the game.",
+   "answer": "at",
+   "explanation": "Dùng surprised at để diễn tả sự ngạc nhiên về điều gì."
+  },
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "Chọn đáp án đúng: 'The teachers were very impressed ___ the young child's English.'",
+   "options": [
+    "A. about",
+    "B. for",
+    "C. by",
+    "D. to"
+   ],
+   "answer": "C. by",
+   "explanation": "Dùng impressed by để diễn tả sự ấn tượng trước ai hoặc điều gì."
+  }
+ ],
+ "131": [
+  {
+   "id": 5,
+   "type": "multiple_choice",
+   "question": "That was so ___ him to bring my bag on the morning of the trip.",
+   "options": [
+    "A. kind of",
+    "B. kind for",
+    "C. kind with",
+    "D. kind to"
+   ],
+   "answer": "A. kind of",
+   "explanation": "Dùng kind of + người: tính từ chỉ tính cách đi với of."
+  },
+  {
+   "id": 14,
+   "type": "fill_in_blank",
+   "question": "Điền giới từ thích hợp: The town's money mainly comes ___ shops and small businesses.",
+   "answer": "from",
+   "explanation": "Dùng come from để nói về nguồn gốc."
+  }
+ ],
+ "132": [
+  {
+   "id": 5,
+   "type": "multiple_choice",
+   "question": "Why are those children laughing ___ the old man's big shoes?",
+   "options": [
+    "A. to",
+    "B. for",
+    "C. at",
+    "D. with"
+   ],
+   "answer": "C. at",
+   "explanation": "Dùng laugh at để diễn tả việc cười ai hoặc điều gì."
+  },
+  {
+   "id": 15,
+   "type": "fill_in_blank",
+   "question": "Điền giới từ thích hợp (to / at / -): The child caught the ball and threw it ___ a friend near the school.",
+   "answer": "to",
+   "explanation": "Dùng throw something to someone để diễn tả ném vật về phía ai."
+  },
+  {
+   "id": 24,
+   "type": "find_error",
+   "question": "The man (A) explained us (B) the child's coat (C) very well (D) at the police station.",
+   "options": [
+    "A. explained us",
+    "B. the child's coat",
+    "C. very well",
+    "D. at the police station"
+   ],
+   "answer": "A. explained us -> explained to us",
+   "explanation": "Dùng explain something to someone, không dùng explain someone something."
+  }
+ ],
+ "134": [
+  {
+   "id": 3,
+   "type": "fill_in_blank",
+   "question": "The child stopped and complained ___ a bad pain in his leg.",
+   "answer": "of",
+   "explanation": "Dùng complain of để nói về việc than phiền về một triệu chứng hoặc cơn đau."
+  }
+ ],
+ "135": [
+  {
+   "id": 7,
+   "type": "multiple_choice",
+   "question": "I'm still angry with him ___ telling lies about my family.",
+   "options": [
+    "A. of",
+    "B. on",
+    "C. for",
+    "D. from"
+   ],
+   "answer": "C. for",
+   "explanation": "Dùng angry with someone for + V-ing để nói giận ai vì việc gì."
+  },
+  {
+   "id": 13,
+   "type": "fill_in_blank",
+   "question": "The teacher praised the young child ___ getting two answers right in the test.",
+   "answer": "for",
+   "explanation": "Dùng praise someone for + V-ing để khen ai về việc gì."
+  },
+  {
+   "id": 18,
+   "type": "multiple_choice",
+   "question": "It's not fair to ___ the whole delay on one person when many people made mistakes.",
+   "options": [
+    "A. accuse",
+    "B. blame",
+    "C. suspect",
+    "D. thank"
+   ],
+   "answer": "B. blame",
+   "explanation": "Dùng blame something on someone để đổ lỗi cho ai về điều gì."
+  },
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "Many small birds ___ fruit and nuts during the cold winter months.",
+   "options": [
+    "A. live on",
+    "B. live from",
+    "C. live for",
+    "D. live of"
+   ],
+   "answer": "A. live on",
+   "explanation": "Dùng live on để nói về thức ăn mà động vật hoặc con người sống nhờ."
+  },
+  {
+   "id": 27,
+   "type": "find_error",
+   "question": "Thick curtains (A) can protect (B) the table and chairs (C) of (D) strong sun.",
+   "options": [
+    "A. can protect",
+    "B. the table and chairs",
+    "C. of",
+    "D. strong sun"
+   ],
+   "answer": "C. of -> from",
+   "explanation": "Dùng protect someone or something from something để nói về việc bảo vệ khỏi tác động xấu."
+  }
+ ],
+ "136": [
+  {
+   "id": 2,
+   "type": "fill_in_blank",
+   "question": "My grandfather insists ___ walking three miles every morning, rain or snow.",
+   "answer": "on",
+   "explanation": "Insist on + V-ing: khăng khăng làm việc gì."
+  },
+  {
+   "id": 7,
+   "type": "multiple_choice",
+   "question": "Do you ___ the things people say they saw at night, or do you think they are just stories?",
+   "options": [
+    "A. believe",
+    "B. believe in",
+    "C. believe on",
+    "D. believe to"
+   ],
+   "answer": "B. believe in",
+   "explanation": "Believe in + danh từ: tin vào sự tồn tại của ai hoặc điều gì."
+  },
+  {
+   "id": 14,
+   "type": "fill_in_blank",
+   "question": "Điền giới từ thích hợp: The centre provided all the families who had lost their homes ___ warm blankets and hot meals.",
+   "answer": "with",
+   "explanation": "Provide someone with something: cung cấp cho ai thứ gì."
+  }
+ ],
+ "137": [
+  {
+   "id": 28,
+   "type": "find_error",
+   "question": "She is (A) very happy (B) and looking forward (C) to meet (D) her friend at the airport.",
+   "options": [
+    "A. very happy",
+    "B. and looking forward",
+    "C. to meet",
+    "D. her friend at the airport"
+   ],
+   "answer": "C. to meet -> to meeting",
+   "explanation": "Look forward to + V-ing: sau to dùng dạng V-ing (meeting)."
+  }
+ ],
+ "138": [
+  {
+   "id": 6,
+   "type": "multiple_choice",
+   "question": "He said he had a headache to ___ helping his brother clean the room.",
+   "options": [
+    "A. drop out of",
+    "B. get out of",
+    "C. cross out",
+    "D. check out of"
+   ],
+   "answer": "B. get out of",
+   "explanation": "Get out of doing something: tìm cách tránh làm việc gì."
+  },
+  {
+   "id": 12,
+   "type": "fill_in_blank",
+   "question": "Before the printer will work, make sure you plug it ___.",
+   "answer": "in",
+   "explanation": "Plug in: cắm điện hoặc kết nối dây điện."
+  },
+  {
+   "id": 18,
+   "type": "multiple_choice",
+   "question": "When the people who rent our house ___ at the end of the month, we will clean the living room again.",
+   "options": [
+    "A. move out",
+    "B. move in",
+    "C. check in",
+    "D. plug in"
+   ],
+   "answer": "A. move out",
+   "explanation": "Move out: chuyển ra khỏi nhà."
+  }
+ ],
+ "139": [
+  {
+   "id": 25,
+   "type": "find_error",
+   "question": "We couldn't (A) make the cake (B) because we (C) ran out (D) brown sugar.",
+   "options": [
+    "A. make the cake",
+    "B. because we",
+    "C. ran out",
+    "D. brown sugar"
+   ],
+   "answer": "C. ran out -> ran out of",
+   "explanation": "Run out of something: dùng hết thứ gì."
+  }
+ ],
+ "140": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "Because the main speaker was ill, we had to ___ the talk until next Friday.",
+   "options": [
+    "A. call off",
+    "B. put off",
+    "C. set off",
+    "D. take off"
+   ],
+   "answer": "B. put off",
+   "explanation": "Put off: hoãn một việc sang thời gian khác."
+  }
+ ],
+ "141": [
+  {
+   "id": 6,
+   "type": "multiple_choice",
+   "question": "There are only two toys left on the floor, so let's ___ them ___ before lunch.",
+   "options": [
+    "A. pick ... up",
+    "B. carry ... on",
+    "C. show ... off",
+    "D. turn ... down"
+   ],
+   "answer": "A. pick ... up",
+   "explanation": "Pick something up: nhặt thứ gì lên."
+  },
+  {
+   "id": 12,
+   "type": "fill_in_blank",
+   "question": "The teacher told the two children ___ for throwing a ball at the school window.",
+   "answer": "off",
+   "explanation": "Tell someone off: mắng ai vì làm điều sai."
+  },
+  {
+   "id": 15,
+   "type": "fill_in_blank",
+   "question": "There is only one piece of cake left—would you like to eat it ___?",
+   "answer": "up",
+   "explanation": "Eat something up: ăn hết phần còn lại."
+  },
+  {
+   "id": 21,
+   "type": "multiple_choice",
+   "question": "He only bought that new car to ___ in front of his old school friends.",
+   "options": [
+    "A. go off",
+    "B. take off",
+    "C. show off",
+    "D. carry on"
+   ],
+   "answer": "C. show off",
+   "explanation": "Show off: khoe khoang để gây chú ý."
+  },
+  {
+   "id": 26,
+   "type": "find_error",
+   "question": "The angry man (A) told off to the child (B) for dropping (C) a pile of food boxes (D) in the shop.",
+   "options": [
+    "A. told off to the child",
+    "B. for dropping",
+    "C. a pile of food boxes",
+    "D. in the shop"
+   ],
+   "answer": "A. told off to the child -> told the child off",
+   "explanation": "Tell someone off: tell + người + off, không dùng to."
+  }
+ ],
+ "142": [
+  {
+   "id": 9,
+   "type": "find_error",
+   "question": "Now that the show is over, (A) the people who work there (B) are going to (C) put down all the pictures (D) in the room.",
+   "options": [
+    "A. the people who work there",
+    "B. are going to",
+    "C. put down all the pictures",
+    "D. in the room"
+   ],
+   "answer": "C. put down all the pictures -> take down all the pictures",
+   "explanation": "Take down: tháo hoặc gỡ thứ gì đang được treo lên."
+  },
+  {
+   "id": 12,
+   "type": "fill_in_blank",
+   "question": "The town leaders wanted to take ___ the unsafe old cinema and build a new place for local people.",
+   "answer": "down",
+   "explanation": "Take down: phá bỏ một tòa nhà hoặc công trình."
+  },
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "She was offered a new job in another office, but she ___ because of her family.",
+   "options": [
+    "A. turned it down",
+    "B. let it down",
+    "C. closed it down",
+    "D. put it down"
+   ],
+   "answer": "A. turned it down",
+   "explanation": "Turn something down: từ chối một lời đề nghị."
+  },
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "The small factory had to ___ after it lost its two biggest orders.",
+   "options": [
+    "A. slow down",
+    "B. close down",
+    "C. write down",
+    "D. bend down"
+   ],
+   "answer": "B. close down",
+   "explanation": "Close down: đóng cửa hoặc ngừng hoạt động."
+  }
+ ],
+ "144": [
+  {
+   "id": 16,
+   "type": "fill_in_blank",
+   "question": "Nobody wanted to bring ______ the difficult topic of money during lunch.",
+   "answer": "up",
+   "explanation": "Bring up nghĩa là đề cập hoặc bắt đầu nói về một chủ đề."
+  },
+  {
+   "id": 26,
+   "type": "find_error",
+   "question": "The woman (A) at the hotel (B) got mixed out (C) with our dates (D) and gave us the wrong key.",
+   "options": [
+    "A. at the hotel",
+    "B. got mixed out",
+    "C. with our dates",
+    "D. and gave us the wrong key"
+   ],
+   "answer": "B. got mixed out -> got mixed up",
+   "explanation": "Get mixed up nghĩa là bị nhầm lẫn."
+  },
+  {
+   "id": 29,
+   "type": "find_error",
+   "question": "That story (A) about a lost bag (B) sounds silly (C) and I think he (D) made up it.",
+   "options": [
+    "A. about a lost bag",
+    "B. sounds silly",
+    "C. and I think he",
+    "D. made up it"
+   ],
+   "answer": "D. made up it -> made it up",
+   "explanation": "Make up nghĩa là bịa ra. Khi tân ngữ là đại từ it, đặt it giữa make và up."
+  },
+  {
+   "id": 8,
+   "type": "find_error",
+   "question": "I don't want (A) to put up (B) in this bad behaviour (C) from the new (D) team leader.",
+   "options": [
+    "A. to put up",
+    "B. in this bad behaviour",
+    "C. from the new",
+    "D. team leader"
+   ],
+   "answer": "B. in this bad behaviour -> with this bad behaviour",
+   "explanation": "Put up with nghĩa là chịu đựng, đi với giới từ with."
+  }
+ ]
+}

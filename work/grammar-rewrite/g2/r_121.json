@@ -1,0 +1,101 @@
+[
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Our town (A) has a big party (B) in (C) every October (D) to enjoy the cool weather.",
+  "options": [
+   "A. has a big party",
+   "B. in",
+   "C. every October",
+   "D. to enjoy the cool weather"
+  ],
+  "answer": "B. in -> (bỏ 'in')",
+  "explanation": "Không dùng giới từ trước 'every October' khi nói về thời gian lặp lại."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền 'at', 'on' hoặc 'in': The school club meets ___ 12 o'clock at night when everyone is free.",
+  "answer": "at",
+  "explanation": "Dùng 'at' trước giờ cụ thể."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền 'at', 'on' hoặc 'in': Small cars became much more popular ___ the 2020s.",
+  "answer": "in",
+  "explanation": "Dùng 'in' trước các khoảng thời gian dài như thập kỷ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Điền 'at', 'on' hoặc 'in': Heavy rain often makes roads busy ___ the morning in the summer.",
+  "answer": "in",
+  "explanation": "Dùng 'in' trước các buổi trong ngày như 'in the morning'."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'We usually have a small meal ___ 12 o'clock before going back to work.'",
+  "options": [
+   "A. in",
+   "B. at",
+   "C. on",
+   "D. by"
+  ],
+  "answer": "B. at",
+  "explanation": "Dùng 'at' trước một giờ cụ thể."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+  "options": [
+   "A. Let's meet at this Friday afternoon.",
+   "B. Let's meet on this Friday afternoon.",
+   "C. Let's meet this Friday afternoon.",
+   "D. Let's meet in this Friday afternoon."
+  ],
+  "answer": "C. Let's meet this Friday afternoon.",
+  "explanation": "Không dùng giới từ trước các cụm thời gian có 'this', 'next', 'last'."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'She managed to do all her homework ___ four days.'",
+  "options": [
+   "A. at",
+   "B. on",
+   "C. in",
+   "D. during"
+  ],
+  "answer": "C. in",
+  "explanation": "Dùng 'in' để nói một việc được hoàn thành trong khoảng thời gian bao lâu."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The library (A) stays open (B) until 10 p.m. (C) in (D) Monday to Friday.",
+  "options": [
+   "A. stays",
+   "B. until",
+   "C. in",
+   "D. Monday to Friday"
+  ],
+  "answer": "C. in -> on",
+  "explanation": "Dùng 'on' trước các ngày trong tuần."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Did you (A) get any messages (B) from your teacher (C) at (D) Thursday morning?",
+  "options": [
+   "A. get",
+   "B. from",
+   "C. at",
+   "D. Thursday morning"
+  ],
+  "answer": "C. at -> on",
+  "explanation": "Dùng 'on' trước ngày cụ thể hoặc buổi sáng của một ngày cụ thể."
+ }
+]

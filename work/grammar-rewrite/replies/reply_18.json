@@ -1,0 +1,798 @@
+```
+{
+  "76": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Who invented ______ (printing press / the printing press) many years ago?",
+      "answer": "the printing press",
+      "explanation": "Dùng “the” trước tên một phát minh khi nói về phát minh đó nói chung."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "This group gives free job training to ______ (unemployed / the unemployed) in small towns.",
+      "answer": "the unemployed",
+      "explanation": "“The unemployed” chỉ một nhóm người thất nghiệp."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "______ in this town are known for being kind to guests.",
+      "options": [
+        "A. The Thai",
+        "B. Thais",
+        "C. The Thais people",
+        "D. Thai"
+      ],
+      "answer": "B. Thais",
+      "explanation": "Tên một dân tộc ở dạng số nhiều có thể dùng để chỉ người thuộc dân tộc đó."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "(A) The young often (B) uses (C) new phones much faster than (D) older people.",
+      "options": [
+        "A. The young",
+        "B. uses",
+        "C. new phones",
+        "D. older people"
+      ],
+      "answer": "B. uses -> use",
+      "explanation": "“The young” chỉ một nhóm người nên động từ chia ở dạng số nhiều."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "During the storm, (A) the old man needed help, and (B) the disable people (C) were taken to a safe place (D) first.",
+      "options": [
+        "A. the old man",
+        "B. the disable people",
+        "C. were taken to a safe place",
+        "D. first"
+      ],
+      "answer": "B. the disable people -> the disabled",
+      "explanation": "“The disabled” chỉ một nhóm người khuyết tật; không thêm danh từ “people” sau tính từ này."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "______ (The bamboo / Bamboo) grows fast and is food for some animals.",
+      "answer": "Bamboo",
+      "explanation": "Tên cây nói chung dùng không có mạo từ."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Has ______ (the smartphone / smartphone) changed the way young people talk to their friends?",
+      "answer": "the smartphone",
+      "explanation": "Dùng “the” trước tên một loại phát minh khi nói về nó nói chung."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "People gave hot meals to ______ (the homeless / homeless) near the train station.",
+      "answer": "the homeless",
+      "explanation": "“The homeless” chỉ một nhóm người không có nhà ở."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "In the film, ______ (the blue whale / a blue whale) is the largest animal in the world.",
+      "answer": "the blue whale",
+      "explanation": "Dùng “the” với một loài động vật khi đại diện cho cả loài."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "For a long time, ______ (man / the man) has used rivers for drinking water and growing food.",
+      "answer": "man",
+      "explanation": "“Man” không có mạo từ được dùng để chỉ con người nói chung."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "______ (The yen / Yen) fell slightly after the bank made an announcement.",
+      "answer": "The yen",
+      "explanation": "Dùng “the” trước tên đơn vị tiền tệ."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "______ are known for making very good watches.",
+      "options": [
+        "A. The Swiss",
+        "B. A Swiss",
+        "C. Swisses",
+        "D. The Swisses"
+      ],
+      "answer": "A. The Swiss",
+      "explanation": "“The Swiss” chỉ người Thụy Sĩ nói chung."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Before people had ______, sailors used the stars to find their way at night.",
+      "options": [
+        "A. compass",
+        "B. the compass",
+        "C. a compasses",
+        "D. compasses the"
+      ],
+      "answer": "B. the compass",
+      "explanation": "Dùng “the” trước tên một phát minh khi nói về nó nói chung."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "The town centre gives free swimming lessons to ______ every Tuesday morning.",
+      "options": [
+        "A. elderly",
+        "B. the elderlies",
+        "C. the elderly",
+        "D. an elderly"
+      ],
+      "answer": "C. the elderly",
+      "explanation": "“The elderly” chỉ một nhóm người cao tuổi."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "______ is a bird that comes out at night and looks for food in fields.",
+      "options": [
+        "A. Bird",
+        "B. The bird",
+        "C. Birds is",
+        "D. A birds"
+      ],
+      "answer": "B. The bird",
+      "explanation": "Dùng “the” với tên một loài động vật khi đại diện cho cả loài."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "______ often have trouble finding a home in big cities.",
+      "options": [
+        "A. The unemployed is",
+        "B. Unemployed",
+        "C. An unemployed",
+        "D. The unemployed"
+      ],
+      "answer": "D. The unemployed",
+      "explanation": "“The unemployed” chỉ những người không có việc làm và đi với động từ số nhiều."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "(A) The injured was (B) taken to (C) the nearest hospital immediately after (D) the bus accident.",
+      "options": [
+        "A. The injured was",
+        "B. taken to",
+        "C. the nearest hospital",
+        "D. the bus accident"
+      ],
+      "answer": "A. The injured was -> The injured were",
+      "explanation": "“The injured” chỉ những người bị thương nên dùng động từ số nhiều."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "(A) The Japanese is (B) known for their (C) good manners and care for (D) small things.",
+      "options": [
+        "A. The Japanese is",
+        "B. known for their",
+        "C. good manners and",
+        "D. small things"
+      ],
+      "answer": "A. The Japanese is -> The Japanese are",
+      "explanation": "“The Japanese” chỉ người Nhật nói chung nên dùng động từ số nhiều."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "According to (A) the book, (B) car changed (C) how people made things in (D) the past.",
+      "options": [
+        "A. the book",
+        "B. car changed",
+        "C. how people made things in",
+        "D. the past"
+      ],
+      "answer": "B. car changed -> the car changed",
+      "explanation": "Danh từ số ít “car” cần có mạo từ “the” trong câu này."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "The group (A) gets money (B) every winter to help (C) the blinds and people with (D) hearing problems.",
+      "options": [
+        "A. gets money",
+        "B. every winter",
+        "C. the blinds",
+        "D. hearing problems"
+      ],
+      "answer": "C. the blinds -> the blind",
+      "explanation": "“The blind” chỉ một nhóm người khiếm thị; không thêm “s” vào tính từ."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "(A) The tiger is (B) faster than any other animal on land, whereas (C) the man can only run at a small part of (D) that speed.",
+      "options": [
+        "A. The tiger is",
+        "B. faster than",
+        "C. the man",
+        "D. that speed"
+      ],
+      "answer": "C. the man -> man",
+      "explanation": "“Man” không có mạo từ được dùng để chỉ con người nói chung."
+    }
+  ],
+  "77": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Ships save time by going through ______ (Panama Canal / the Panama Canal).",
+      "answer": "the Panama Canal",
+      "explanation": "Tên kênh đào thường có mạo từ “the”."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "______ met the visitors at the airport this morning.",
+      "options": [
+        "A. The President Morales",
+        "B. President Morales",
+        "C. A President Morales",
+        "D. President the Morales"
+      ],
+      "answer": "B. President Morales",
+      "explanation": "Không dùng mạo từ trước chức danh khi chức danh đứng trước tên riêng."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Our hotel is high in ______ near the Swiss border.",
+      "options": [
+        "A. Alps",
+        "B. the Alps",
+        "C. an Alps",
+        "D. Mount Alps"
+      ],
+      "answer": "B. the Alps",
+      "explanation": "Tên dãy núi thường có mạo từ “the”."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "The town is in ______ of the country, about two hours from the sea.",
+      "options": [
+        "A. east",
+        "B. the east",
+        "C. eastern",
+        "D. the eastern"
+      ],
+      "answer": "B. the east",
+      "explanation": "Dùng “the” trước danh từ chỉ phương hướng."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "My aunt moved to (A) Czech Republic after (B) she finished school in (C) a big city (D) last year.",
+      "options": [
+        "A. Czech Republic",
+        "B. she finished school",
+        "C. a big city",
+        "D. last year"
+      ],
+      "answer": "A. Czech Republic -> the Czech Republic",
+      "explanation": "Tên nước “the Czech Republic” cần có mạo từ “the”."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "We spent two weeks travelling around ______ (Peru / the Peru) and walking in the mountains.",
+      "answer": "Peru",
+      "explanation": "Tên quốc gia “Peru” không dùng mạo từ."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "People once crossed ______ (Sahara / the Sahara) with animals carrying salt and food.",
+      "answer": "the Sahara",
+      "explanation": "Tên sa mạc thường có mạo từ “the”."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "______ (Dr Patel / The Dr Patel) will be the new head of the hospital.",
+      "answer": "Dr Patel",
+      "explanation": "Không dùng “the” trước danh xưng đứng trước tên riêng."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "My brother plans to study science in ______ (Netherlands / the Netherlands) next year.",
+      "answer": "the Netherlands",
+      "explanation": "Tên nước “the Netherlands” luôn có mạo từ “the”."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "______ is between England and northern France.",
+      "options": [
+        "A. English Channel",
+        "B. An English Channel",
+        "C. The English Channel",
+        "D. Channel English"
+      ],
+      "answer": "C. The English Channel",
+      "explanation": "Tên biển hoặc eo biển thường có mạo từ “the”."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Heavy rain in ______ caused water to cover some roads in small towns.",
+      "options": [
+        "A. southern Spain",
+        "B. the southern Spain",
+        "C. south Spain",
+        "D. a southern Spain"
+      ],
+      "answer": "A. southern Spain",
+      "explanation": "Không dùng “the” trước tên khu vực khi có tính từ chỉ phương hướng đứng trước."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "Next summer, (A) my cousin is going through (B) the South America to visit (C) some old places in (D) Peru.",
+      "options": [
+        "A. my cousin is going through",
+        "B. the South America",
+        "C. some old places in",
+        "D. Peru"
+      ],
+      "answer": "B. the South America -> South America",
+      "explanation": "Tên châu lục “South America” không dùng mạo từ."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "(A) Rocky Mountains are very long and go (B) across many miles of land in (C) western Canada and (D) the United States.",
+      "options": [
+        "A. Rocky Mountains",
+        "B. across many miles of land",
+        "C. western Canada and",
+        "D. the United States"
+      ],
+      "answer": "A. Rocky Mountains -> The Rocky Mountains",
+      "explanation": "Tên dãy núi có dạng số nhiều thường dùng mạo từ “the”."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "During the boat trip, we swam in (A) Red Sea and saw (B) many fish near (C) the coast of (D) Egypt.",
+      "options": [
+        "A. Red Sea",
+        "B. many fish",
+        "C. the coast of",
+        "D. Egypt"
+      ],
+      "answer": "A. Red Sea -> the Red Sea",
+      "explanation": "Tên biển thường có mạo từ “the”."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "My sister is (A) studying in (B) United Arab Emirates after (C) she finished school in (D) June.",
+      "options": [
+        "A. studying in",
+        "B. United Arab Emirates",
+        "C. she finished school in",
+        "D. June"
+      ],
+      "answer": "B. United Arab Emirates -> the United Arab Emirates",
+      "explanation": "Tên nước “the United Arab Emirates” cần có mạo từ “the”."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "(A) The Captain Miller told (B) the men to check (C) all the boats before leaving (D) the port.",
+      "options": [
+        "A. The Captain Miller",
+        "B. the men to check",
+        "C. all the boats before leaving",
+        "D. the port"
+      ],
+      "answer": "A. The Captain Miller -> Captain Miller",
+      "explanation": "Không dùng “the” trước chức danh khi chức danh đứng trước tên riêng."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "We rented (A) a small house in (B) the Crete for two weeks and (C) saw many nice (D) places.",
+      "options": [
+        "A. a small house in",
+        "B. the Crete",
+        "C. saw many nice",
+        "D. places"
+      ],
+      "answer": "B. the Crete -> Crete",
+      "explanation": "Tên đảo “Crete” không dùng mạo từ."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Water from (A) the Lake Michigan goes to (B) many people in (C) Chicago and other (D) towns.",
+      "options": [
+        "A. the Lake Michigan",
+        "B. many people in",
+        "C. Chicago and other",
+        "D. towns"
+      ],
+      "answer": "A. the Lake Michigan -> Lake Michigan",
+      "explanation": "Tên hồ đứng sau từ “Lake” không dùng mạo từ “the”."
+    }
+  ],
+  "78": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "My brother-in-law works for ______ (Toyota / the Toyota) at its car factory.",
+      "answer": "Toyota",
+      "explanation": "Tên công ty thường không dùng mạo từ."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Our house is on ______ (Oxford Street / the Oxford Street), right above a bookshop.",
+      "answer": "Oxford Street",
+      "explanation": "Tên đường thường không dùng mạo từ."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Did you watch the film on ______ last night?",
+      "options": [
+        "A. BBC",
+        "B. the BBC",
+        "C. a BBC",
+        "D. BBC's"
+      ],
+      "answer": "B. the BBC",
+      "explanation": "Tên đài phát thanh hoặc truyền hình “the BBC” có mạo từ “the”."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "We spent the afternoon looking at old things at ______ (British Museum / the British Museum).",
+      "answer": "the British Museum",
+      "explanation": "Tên bảo tàng này dùng mạo từ “the”."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "I usually read ______ (Guardian / the Guardian) on my phone after work.",
+      "answer": "the Guardian",
+      "explanation": "Tên một số tờ báo có mạo từ “the”."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "There is a small Italian bakery on ______ (Baker Street / the Baker Street) near the corner.",
+      "answer": "Baker Street",
+      "explanation": "Tên đường thường không dùng mạo từ."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "We booked a room at ______ (Marriott Hotel / the Marriott Hotel) for our meeting.",
+      "answer": "the Marriott Hotel",
+      "explanation": "Tên khách sạn có từ “Hotel” thường dùng mạo từ “the” trong cách gọi này."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "A. Let's meet near the Times Square at seven.",
+        "B. He flew into the Heathrow Airport last night.",
+        "C. We walked past Buckingham Palace on our way to the park.",
+        "D. She bought a new bag at the Macy's."
+      ],
+      "answer": "C. We walked past Buckingham Palace on our way to the park.",
+      "explanation": "Tên cung điện đứng riêng thường không có mạo từ; các câu còn lại dùng mạo từ không đúng."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "The wedding will take place at ______ on Sunday afternoon.",
+      "options": [
+        "A. the St Paul's Cathedral",
+        "B. St Paul's Cathedral",
+        "C. a St Paul's Cathedral",
+        "D. Cathedral of St Paul's"
+      ],
+      "answer": "B. St Paul's Cathedral",
+      "explanation": "Tên nhà thờ này không dùng mạo từ."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Members of ______ voted to make new rules for all member countries.",
+      "options": [
+        "A. European Parliament",
+        "B. the European Parliament",
+        "C. a European Parliament",
+        "D. Parliament European"
+      ],
+      "answer": "B. the European Parliament",
+      "explanation": "Tên cơ quan này dùng mạo từ “the”."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "We went for a walk in ______ before having breakfast.",
+      "options": [
+        "A. the Hyde Park",
+        "B. a Hyde Park",
+        "C. Hyde Park",
+        "D. Park Hyde"
+      ],
+      "answer": "C. Hyde Park",
+      "explanation": "Tên công viên Hyde Park không dùng mạo từ."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "My father has used ______ for more than twenty years.",
+      "options": [
+        "A. the Barclays",
+        "B. a Barclays",
+        "C. Barclays",
+        "D. Barclay's the"
+      ],
+      "answer": "C. Barclays",
+      "explanation": "Tên ngân hàng Barclays không dùng mạo từ."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Every morning, people wait outside (A) the McDonald's near (B) Union Street to get (C) a cup of (D) coffee.",
+      "options": [
+        "A. the McDonald's",
+        "B. Union Street to get",
+        "C. a cup of",
+        "D. coffee"
+      ],
+      "answer": "A. the McDonald's -> McDonald's",
+      "explanation": "Tên nhà hàng McDonald's không dùng mạo từ."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "During our trip to the city, we took (A) a tour of (B) White House and visited (C) the Lincoln Memorial (D) nearby.",
+      "options": [
+        "A. a tour of",
+        "B. White House",
+        "C. the Lincoln Memorial",
+        "D. nearby"
+      ],
+      "answer": "B. White House -> the White House",
+      "explanation": "Tên Nhà Trắng cần có mạo từ “the”."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "The show is at (A) Royal Academy of Arts on (B) Piccadilly until (C) the end of (D) November.",
+      "options": [
+        "A. Royal Academy of Arts",
+        "B. Piccadilly until",
+        "C. the end of",
+        "D. November"
+      ],
+      "answer": "A. Royal Academy of Arts -> the Royal Academy of Arts",
+      "explanation": "Tên tổ chức này cần có mạo từ “the”."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "He read a story in (A) New York Times about (B) old bridges in (C) a big city in (D) Europe.",
+      "options": [
+        "A. New York Times",
+        "B. old bridges in",
+        "C. a big city in",
+        "D. Europe"
+      ],
+      "answer": "A. New York Times -> the New York Times",
+      "explanation": "Tên tờ báo “the New York Times” cần có mạo từ “the”."
+    }
+  ],
+  "79": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "The news about the new road ______ (was / were) good for people in the town.",
+      "answer": "was",
+      "explanation": "“News” có hình thức số nhiều nhưng là danh từ không đếm được, nên dùng động từ số ít."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "These scissors ______ (is / are) not sharp enough to cut this paper.",
+      "answer": "are",
+      "explanation": "“Scissors” là danh từ luôn có hình thức số nhiều nên dùng “are”."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "I need to buy ______ before we go on our trip.",
+      "options": [
+        "A. a new binocular",
+        "B. a pair of binoculars",
+        "C. new binocular",
+        "D. one binoculars"
+      ],
+      "answer": "B. a pair of binoculars",
+      "explanation": "“Binoculars” là danh từ có hình thức số nhiều, dùng “a pair of” để chỉ một chiếc."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "The police ______ looking into how the fire started in the shop.",
+      "options": [
+        "A. is",
+        "B. are",
+        "C. has",
+        "D. was"
+      ],
+      "answer": "B. are",
+      "explanation": "“Police” là danh từ tập hợp luôn đi với động từ số nhiều."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "______ the subject I liked most when I was at school.",
+      "options": [
+        "A. Physics were",
+        "B. Physic was",
+        "C. Physics was",
+        "D. The physics were"
+      ],
+      "answer": "C. Physics was",
+      "explanation": "Tên môn học “Physics” có đuôi -s nhưng dùng động từ số ít."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Forty thousand pounds (A) were spent on (B) buying a new house (C) in the town (D) last year.",
+      "options": [
+        "A. were spent",
+        "B. buying a new house",
+        "C. in the town",
+        "D. last year"
+      ],
+      "answer": "A. were spent -> was spent",
+      "explanation": "Một số tiền được xem là một tổng thể nên dùng động từ số ít."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Physics ______ (is / are) a subject I like because I enjoy learning about nature.",
+      "answer": "is",
+      "explanation": "Tên môn học “Physics” dùng động từ số ít."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Fifty kilometres ______ (is / are) too far to walk in this hot weather.",
+      "answer": "is",
+      "explanation": "Khoảng cách được xem là một tổng thể nên dùng động từ số ít."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "A new ______ (series / serieses) of films about life in the sea starts tonight.",
+      "answer": "series",
+      "explanation": "“Series” có cùng hình thức ở số ít và số nhiều; sau “a new” dùng dạng số ít."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Can you lend me ______ (a / a pair of) trousers? Mine got wet in the rain.",
+      "answer": "a pair of",
+      "explanation": "“Trousers” là danh từ luôn có hình thức số nhiều nên dùng “a pair of”."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "A. The news were good for the people in town.",
+        "B. Gymnastics require a lot of practice.",
+        "C. Several animals live in this park.",
+        "D. I need to buy a new pyjamas for winter."
+      ],
+      "answer": "C. Several animals live in this park.",
+      "explanation": "“Animals” là danh từ số nhiều và đi với động từ “live”; các câu còn lại sai về sự hòa hợp chủ ngữ - động từ hoặc cách dùng danh từ."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "The group ______ unable to choose a day for the concert, so they changed the date.",
+      "options": [
+        "A. were",
+        "B. is",
+        "C. was",
+        "D. has"
+      ],
+      "answer": "A. were",
+      "explanation": "Trong cách dùng Anh-Anh, danh từ tập hợp có thể đi với động từ số nhiều khi nhấn mạnh các thành viên."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Cycling is ______ of transport that is good for the environment.",
+      "options": [
+        "A. a mean",
+        "B. a means",
+        "C. means",
+        "D. one mean"
+      ],
+      "answer": "B. a means",
+      "explanation": "“Means” có nghĩa là phương tiện hoặc cách thức; dùng “a means” ở dạng số ít."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Although (A) politics are not (B) a subject everyone likes, (C) it affects our (D) daily lives.",
+      "options": [
+        "A. politics are",
+        "B. a subject everyone likes",
+        "C. it affects our",
+        "D. daily lives"
+      ],
+      "answer": "A. politics are -> politics is",
+      "explanation": "“Politics” khi chỉ môn học hoặc lĩnh vực chính trị thường dùng động từ số ít."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Two million dollars (A) are a lot (B) of money to spend on (C) one new (D) house.",
+      "options": [
+        "A. are a lot",
+        "B. of money to spend on",
+        "C. one new",
+        "D. house"
+      ],
+      "answer": "A. are a lot -> is a lot",
+      "explanation": "Một số tiền được xem là một tổng thể nên dùng động từ số ít."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "These (A) binoculars is very (B) good; you can (C) see things far away on (D) that hill.",
+      "options": [
+        "A. binoculars is",
+        "B. good; you can",
+        "C. see things far away on",
+        "D. that hill"
+      ],
+      "answer": "A. binoculars is -> binoculars are",
+      "explanation": "“Binoculars” là danh từ luôn có hình thức số nhiều nên dùng “are”."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "(A) Athletics has always been (B) popular at our school, with (C) many students taking part in (D) sports.",
+      "options": [
+        "A. Athletics has",
+        "B. popular at our school, with",
+        "C. many students taking part in",
+        "D. sports"
+      ],
+      "answer": "A. Athletics has -> Athletics have",
+      "explanation": "“Athletics” chỉ các môn điền kinh và dùng động từ số nhiều."
+    }
+  ]
+}
+```

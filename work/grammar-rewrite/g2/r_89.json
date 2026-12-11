@@ -1,0 +1,108 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "I looked at two chairs in the shop, but ______ (neither / none) of them was right for our room.",
+  "answer": "neither",
+  "explanation": "Neither dùng để nói không có cái nào trong hai cái."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I didn't like ______ of the two pictures on the wall.",
+  "options": [
+   "A. neither",
+   "B. either",
+   "C. both",
+   "D. none"
+  ],
+  "answer": "B. either",
+  "explanation": "Either dùng trong câu phủ định để nói không thích cái nào trong hai cái."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I invited two friends to lunch, (A) but (B) neither them could come because of (C) a very (D) busy day.",
+  "options": [
+   "A. but",
+   "B. neither them",
+   "C. a very",
+   "D. busy day"
+  ],
+  "answer": "B. neither them -> neither of them",
+  "explanation": "Cấu trúc đúng là neither of them khi nói không ai trong hai người."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "(A) Either shops near the park (B) sell fresh food, (C) so we don't need to walk (D) any further.",
+  "options": [
+   "A. Either shops",
+   "B. sell fresh food",
+   "C. so we don't need to walk",
+   "D. any further"
+  ],
+  "answer": "A. Either shops -> Both shops",
+  "explanation": "Both dùng với danh từ số nhiều khi nói cả hai cửa hàng."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "There are two ways to get to the station, and ______ (both / either) of them take about twenty minutes.",
+  "answer": "both",
+  "explanation": "Both of them dùng để nói cả hai cách đều có đặc điểm giống nhau."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "I don't know ______ (either / neither) of the two men in this class.",
+  "answer": "either",
+  "explanation": "Câu phủ định dùng either, không dùng neither."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "There were five phones in the shop, and ______ (none / neither) of them was new.",
+  "answer": "none",
+  "explanation": "None dùng với nhóm có từ ba người hoặc vật trở lên."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "(A) The both brothers studied (B) English at school and (C) now have their own (D) small shop.",
+  "options": [
+   "A. The both brothers",
+   "B. English at school and",
+   "C. now have their own",
+   "D. small shop"
+  ],
+  "answer": "A. The both brothers -> Both brothers / Both of the brothers",
+  "explanation": "Both đứng trước danh từ không cần the; hoặc dùng Both of the + danh từ."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "There are (A) trees on (B) either sides of the road leading (C) to the old (D) house.",
+  "options": [
+   "A. trees on",
+   "B. either sides",
+   "C. to the old",
+   "D. house"
+  ],
+  "answer": "B. either sides -> both sides / either side",
+  "explanation": "Either đi với danh từ số ít; Both đi với danh từ số nhiều."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "All four phones were old, (A) but (B) neither of them had (C) enough space for (D) my pictures.",
+  "options": [
+   "A. but",
+   "B. neither of them",
+   "C. enough space for",
+   "D. my pictures"
+  ],
+  "answer": "B. neither of them -> none of them",
+  "explanation": "Có bốn cái nên dùng none of, không dùng neither of."
+ }
+]

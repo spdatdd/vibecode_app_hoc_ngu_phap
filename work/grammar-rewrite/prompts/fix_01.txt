@@ -1,0 +1,14 @@
+Bạn là giáo viên tiếng Anh. Viết lại các câu bài tập ngữ pháp dưới đây (sách Grammar 2) để học sinh chỉ gặp từ vựng đơn giản. Mỗi câu có trường "bad" = các từ KHÔNG được dùng.
+
+Quy tắc:
+1. Bỏ hết các từ trong "bad" và mọi dạng biến đổi của chúng; thay bằng từ thông dụng trình độ A2, sửa ít nhất có thể. Không thêm từ hiếm, chuyên ngành hay tên riêng mới.
+2. Giữ nguyên "id", "type" và điểm ngữ pháp đang kiểm tra. Nếu từ cấm chính là từ đang được kiểm tra thì đổi sang từ khác theo cùng quy tắc ngữ pháp (vd contain -> have, understand -> know).
+3. multiple_choice: "answer" phải giống y hệt một phần tử trong "options".
+4. find_error: câu PHẢI còn đúng một lỗi sai cần tìm; giữ 4 nhãn (A) (B) (C) (D); option "A. xxx" phải đúng là phần chữ đứng ngay sau nhãn (A) trong câu (tương tự B, C, D), mỗi option là một cụm từ thật; "answer" dạng "B. sai -> đúng".
+5. fill_in_blank: giữ chỗ trống "______" và gợi ý trong ngoặc; nhiều chỗ trống thì đáp án cách nhau bằng " / ".
+6. Thêm trường "explanation": giải thích bằng tiếng Việt, ngắn gọn, khớp với câu mới. Bỏ trường "bad".
+7. Chỉ trả lời bằng khối code json, không viết gì thêm.
+
+Đây là các câu đã viết lại nhưng còn lỗi (trường "problem"; "bad words" = từ không được dùng, "find_error has no error" = câu tìm lỗi không còn lỗi sai). Sửa từng câu theo quy tắc trên, bỏ trường "problem". Trả về MỘT khối code json dạng {"unit":[câu,...]} giống cấu trúc đầu vào.
+
+{"24":[{"id":2,"type":"fill_in_blank","question":"By next July, Linh ________ (complete) all six parts of her course.","answer":"will have completed / 'll have completed","explanation":"Dùng tương lai hoàn thành để diễn tả việc sẽ hoàn tất trước một thời điểm trong tương lai.","problem":"bad words: completed"}],"79":[{"id":4,"type":"multiple_choice","question":"I need to buy ______ before we go on our trip.","options":["A. a new trousers","B. a pair of trousers","C. new trouser","D. one trousers"],"answer":"B. a pair of trousers","explanation":"Trousers chỉ có dạng số nhiều; dùng a pair of trousers để chỉ một cái.","problem":"bad words: trouser"}],"100":[{"id":7,"type":"multiple_choice","question":"Why does the machine keep making such a _______ sound?","options":["A. loudly","B. unusual","C. loudness","D. louder"],"answer":"B. unusual","explanation":"Trước danh từ sound cần tính từ.","problem":"bad words: loudness"},{"id":23,"type":"multiple_choice","question":"The weather changed _______ just as we reached the top of the hill.","options":["A. sudden","B. suddenly","C. suddenness","D. more sudden"],"answer":"B. suddenly","explanation":"Bổ nghĩa cho động từ changed cần trạng từ.","problem":"bad words: suddenness"}]}

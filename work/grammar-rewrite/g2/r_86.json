@@ -1,0 +1,200 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "They looked in the whole house, but they didn't find ______ (nothing / anything) good.",
+  "answer": "anything",
+  "explanation": "Dùng anything trong câu phủ định."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I asked all the people near my home about the dog, but ______ had seen it.",
+  "options": [
+   "A. none of them",
+   "B. no of them",
+   "C. nobody of them",
+   "D. any of them"
+  ],
+  "answer": "A. none of them",
+  "explanation": "Dùng none of them để nói không ai trong nhóm đã nêu."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "What was the news? — ______, it was moved to Friday.",
+  "options": [
+   "A. Anything",
+   "B. None",
+   "C. Nothing",
+   "D. No"
+  ],
+  "answer": "C. Nothing",
+  "explanation": "Dùng Nothing để nói không có việc gì đáng kể xảy ra."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "This app is very easy to use; ______ can learn how to use it in ten minutes.",
+  "options": [
+   "A. nobody",
+   "B. anybody",
+   "C. no-one",
+   "D. none"
+  ],
+  "answer": "B. anybody",
+  "explanation": "Dùng anybody trong câu khẳng định với nghĩa bất kỳ ai."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "I haven't told (A) nobody about my (B) new job yet because I want to (C) tell my family (D) at dinner.",
+  "options": [
+   "A. nobody",
+   "B. new job",
+   "C. tell my family",
+   "D. at dinner"
+  ],
+  "answer": "A. nobody -> anybody",
+  "explanation": "Trong câu đã có haven't, dùng anybody thay cho nobody để tránh phủ định kép."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "No-one in the class (A) have received (B) the new plan for (C) next week's English (D) lessons.",
+  "options": [
+   "A. have received",
+   "B. the new plan",
+   "C. next week's English",
+   "D. lessons"
+  ],
+  "answer": "A. have received -> has received",
+  "explanation": "No-one là chủ ngữ số ít nên động từ phải chia ở dạng số ít."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "There was ______ (no / none) bus service after dark, so we took a taxi.",
+  "answer": "no",
+  "explanation": "Dùng no trực tiếp trước danh từ."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "How many mistakes did you make in the test? — ______ (No / None); it was completely correct.",
+  "answer": "None",
+  "explanation": "None đứng một mình làm câu trả lời."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "I knocked twice, but ______ (nobody / anybody) answered.",
+  "answer": "nobody",
+  "explanation": "Dùng nobody làm chủ ngữ trong câu khẳng định mang nghĩa phủ định."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The rules are so clear that ______ (nobody / anybody) can follow them without help.",
+  "answer": "anybody",
+  "explanation": "Dùng anybody trong câu khẳng định để chỉ bất kỳ ai."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "None of the ______ (child / children) knew that the party was for them.",
+  "answer": "children",
+  "explanation": "Sau None of the cần danh từ số nhiều khi nói về một nhóm người."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "There was ______ to park near the town hall, so we had to take a bus.",
+  "options": [
+   "A. anywhere",
+   "B. nowhere",
+   "C. no",
+   "D. none"
+  ],
+  "answer": "B. nowhere",
+  "explanation": "Dùng nowhere để chỉ không có nơi nào."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "______ of the information on that old page is correct now.",
+  "options": [
+   "A. No",
+   "B. None",
+   "C. Nothing",
+   "D. Nobody"
+  ],
+  "answer": "B. None",
+  "explanation": "Dùng None of trước cụm danh từ có the; information là danh từ không đếm được."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The police looked in (A) the park all morning, (B) but they didn't find (C) nothing strange (D) there.",
+  "options": [
+   "A. the park all morning",
+   "B. but they didn't find",
+   "C. nothing strange",
+   "D. there"
+  ],
+  "answer": "C. nothing strange -> anything strange",
+  "explanation": "Trong câu đã có didn't, dùng anything thay cho nothing để tránh phủ định kép."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "When the fire alarm rang, (A) nobody didn't know (B) if it was (C) a real fire or (D) just a test.",
+  "options": [
+   "A. nobody didn't know",
+   "B. if it was",
+   "C. a real fire or",
+   "D. just a test"
+  ],
+  "answer": "A. nobody didn't know -> nobody knew",
+  "explanation": "Nobody đã mang nghĩa phủ định nên không dùng thêm didn't."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "(A) No of the people (B) had worked before (C) in a big (D) shop.",
+  "options": [
+   "A. No of the people",
+   "B. had worked before",
+   "C. in a big",
+   "D. shop"
+  ],
+  "answer": "A. No of the people -> None of the people",
+  "explanation": "Dùng None of the trước danh từ số nhiều để chỉ không ai trong nhóm."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "We haven't seen (A) nobody from our (B) old school class (C) since we left school (D) five years ago.",
+  "options": [
+   "A. nobody from our",
+   "B. old school class",
+   "C. since we left school",
+   "D. five years ago"
+  ],
+  "answer": "A. nobody from our -> anybody from our",
+  "explanation": "Trong câu đã có haven't, dùng anybody thay cho nobody để tránh phủ định kép."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "She was so sad that (A) she did not want to go (B) nowhere with her friends (C) on Saturday (D) evening.",
+  "options": [
+   "A. she did not want to go",
+   "B. nowhere with her friends",
+   "C. on Saturday",
+   "D. evening"
+  ],
+  "answer": "B. nowhere with her friends -> anywhere with her friends",
+  "explanation": "Trong câu đã có did not, dùng anywhere thay cho nowhere để tránh phủ định kép."
+ }
+]

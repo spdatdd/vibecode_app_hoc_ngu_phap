@@ -1,0 +1,692 @@
+```
+{
+  "88": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Did you manage to read ______ (all / all of) the book before dinner?",
+      "answer": "all of",
+      "explanation": "Dùng all of trước danh từ có từ hạn định the."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "______ (Some / Some of) the pictures we took on the trip looked very dark.",
+      "answer": "Some of",
+      "explanation": "Dùng Some of trước the và danh từ số nhiều."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "______ these old books can be given to the children at school.",
+      "options": [
+        "A. Many",
+        "B. Many of",
+        "C. Most",
+        "D. Few"
+      ],
+      "answer": "B. Many of",
+      "explanation": "Many of đứng trước these và danh từ số nhiều."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "______ students in this class come from small towns.",
+      "options": [
+        "A. A few of",
+        "B. A few",
+        "C. None of",
+        "D. Most of"
+      ],
+      "answer": "B. A few",
+      "explanation": "A few đứng trực tiếp trước danh từ số nhiều không có từ hạn định."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "(A) Most of birds fly south (B) during the cold months (C) to find warmer places and (D) food.",
+      "options": [
+        "A. Most of birds",
+        "B. during the cold months",
+        "C. to find warmer places",
+        "D. food"
+      ],
+      "answer": "A. Most of birds -> Most birds",
+      "explanation": "Most đứng trực tiếp trước danh từ số nhiều khi không có từ hạn định. Không dùng Most of birds."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "I bought a big cake, and my younger brother ate (A) half it before (B) I even had time to (C) put it in (D) the fridge.",
+      "options": [
+        "A. half it",
+        "B. I even had time",
+        "C. put it in",
+        "D. the fridge"
+      ],
+      "answer": "A. half it -> half of it",
+      "explanation": "Khi half đứng trước đại từ it, cần dùng cấu trúc half of it."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "We watched the first show, and ______ (most / most of) us thought it was very funny.",
+      "answer": "most of",
+      "explanation": "Most of đứng trước đại từ us."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "______ (Some / Some of) these bananas are too soft, so let's eat them today.",
+      "answer": "Some of",
+      "explanation": "Some of đứng trước these và danh từ số nhiều."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "______ (Many / Many of) visitors come to this town in the spring.",
+      "answer": "Many",
+      "explanation": "Many đứng trực tiếp trước danh từ số nhiều visitors."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "We bought twelve cakes, and the children ate ______ before lunch.",
+      "options": [
+        "A. all them",
+        "B. all of them",
+        "C. every of them",
+        "D. most them"
+      ],
+      "answer": "B. all of them",
+      "explanation": "All of them là cấu trúc đúng khi all đứng trước đại từ them."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "______ the money from the school event will go to help poor children.",
+      "options": [
+        "A. All",
+        "B. All of",
+        "C. Both A and B are correct",
+        "D. Every of"
+      ],
+      "answer": "C. Both A and B are correct",
+      "explanation": "Cả All the money và All of the money đều đúng."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "(A) Most of students at this school (B) go to school by bus or (C) bike every (D) morning.",
+      "options": [
+        "A. Most of students",
+        "B. go to school by bus or",
+        "C. bike every",
+        "D. morning"
+      ],
+      "answer": "A. Most of students -> Most students",
+      "explanation": "Không dùng of khi Most đứng trước danh từ số nhiều không có từ hạn định."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "We tried (A) some new foods, and (B) most of were (C) very good for (D) my taste.",
+      "options": [
+        "A. some new foods",
+        "B. most of",
+        "C. very good for",
+        "D. my taste"
+      ],
+      "answer": "B. most of -> most / most of them",
+      "explanation": "Most đứng một mình khi không có danh từ theo sau; nếu dùng of thì cần có them."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "(A) Half of towns in this area (B) have new (C) street lights (D) at night.",
+      "options": [
+        "A. Half of towns",
+        "B. have new",
+        "C. street lights",
+        "D. at night"
+      ],
+      "answer": "A. Half of towns -> Half of the towns",
+      "explanation": "Half of đứng trước danh từ số nhiều cần có từ hạn định như the."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "(A) Many these old houses (B) were painted after (C) the big storm ten years (D) ago.",
+      "options": [
+        "A. Many these old houses",
+        "B. were painted after",
+        "C. the big storm ten years",
+        "D. ago"
+      ],
+      "answer": "A. Many these old houses -> Many of these old houses",
+      "explanation": "Dùng Many of trước these và danh từ số nhiều."
+    }
+  ],
+  "89": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "I looked at two chairs in the shop, but ______ (neither / none) of them was right for our room.",
+      "answer": "neither",
+      "explanation": "Neither dùng để nói không có cái nào trong hai cái."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "I didn't like ______ of the two pictures on the wall.",
+      "options": [
+        "A. neither",
+        "B. either",
+        "C. both",
+        "D. none"
+      ],
+      "answer": "B. either",
+      "explanation": "Either dùng trong câu phủ định để nói không thích cái nào trong hai cái."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "I invited two friends to lunch, (A) but (B) neither them could come because of (C) a very (D) busy day.",
+      "options": [
+        "A. but",
+        "B. neither them",
+        "C. a very",
+        "D. busy day"
+      ],
+      "answer": "B. neither them -> neither of them",
+      "explanation": "Cấu trúc đúng là neither of them khi nói không ai trong hai người."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "(A) Either shops near the park (B) sell fresh food, (C) so we don't need to walk (D) any further.",
+      "options": [
+        "A. Either shops",
+        "B. sell fresh food",
+        "C. so we don't need to walk",
+        "D. any further"
+      ],
+      "answer": "A. Either shops -> Both shops",
+      "explanation": "Both dùng với danh từ số nhiều khi nói cả hai cửa hàng."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "There are two ways to get to the station, and ______ (both / either) of them take about twenty minutes.",
+      "answer": "both",
+      "explanation": "Both of them dùng để nói cả hai cách đều có đặc điểm giống nhau."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "I don't know ______ (either / neither) of the two boys in this class.",
+      "answer": "either",
+      "explanation": "Either dùng trong câu phủ định với nghĩa không biết ai trong hai người."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "There were five phones in the shop, and ______ (none / neither) of them was new.",
+      "answer": "none",
+      "explanation": "None dùng với nhóm có từ ba người hoặc vật trở lên."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "(A) The both brothers studied (B) English at school and (C) now have their own (D) small shop.",
+      "options": [
+        "A. The both brothers",
+        "B. English at school and",
+        "C. now have their own",
+        "D. small shop"
+      ],
+      "answer": "A. The both brothers -> Both brothers / Both of the brothers",
+      "explanation": "Both đứng trước danh từ không cần the; hoặc dùng Both of the + danh từ."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "There are (A) trees on (B) either sides of the road leading (C) to the old (D) house.",
+      "options": [
+        "A. trees on",
+        "B. either sides",
+        "C. to the old",
+        "D. house"
+      ],
+      "answer": "B. either sides -> both sides / either side",
+      "explanation": "Either đi với danh từ số ít; Both đi với danh từ số nhiều."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "All four phones were cheap, (A) but (B) neither of them had (C) enough space for (D) my pictures.",
+      "options": [
+        "A. but",
+        "B. neither of them",
+        "C. enough space for",
+        "D. my pictures"
+      ],
+      "answer": "B. neither of them -> none of them",
+      "explanation": "None dùng cho nhóm có bốn đồ vật; neither chỉ dùng cho hai."
+    }
+  ],
+  "90": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "______ (All / Everybody) in the office was happy to hear about the free day off.",
+      "answer": "Everybody",
+      "explanation": "Everybody là đại từ chỉ tất cả mọi người và đi với động từ số ít."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "I've been waiting for your package ______ (all / every) morning; did it arrive?",
+      "answer": "all",
+      "explanation": "All đi với danh từ chỉ khoảng thời gian morning."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "She has lived in this small town ______.",
+      "options": [
+        "A. whole her life",
+        "B. her whole life",
+        "C. all her the life",
+        "D. every her life"
+      ],
+      "answer": "B. her whole life",
+      "explanation": "Cấu trúc đúng là tính từ sở hữu + whole + danh từ."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "We check our phones ______ to make sure they work well.",
+      "options": [
+        "A. all six months",
+        "B. whole six months",
+        "C. every six months",
+        "D. six every months"
+      ],
+      "answer": "C. every six months",
+      "explanation": "Every + khoảng thời gian số nhiều diễn tả việc lặp lại theo chu kỳ."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "______ in the room has been cleaned and put back in its place.",
+      "options": [
+        "A. All",
+        "B. Everything",
+        "C. Whole",
+        "D. Every"
+      ],
+      "answer": "B. Everything",
+      "explanation": "Everything là đại từ chỉ tất cả mọi thứ và đi với động từ số ít."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Did you manage to read (A) the whole news in the (B) book before (C) your mother (D) came home?",
+      "options": [
+        "A. the whole news",
+        "B. book",
+        "C. your mother",
+        "D. came home"
+      ],
+      "answer": "A. the whole news -> all the news",
+      "explanation": "News là danh từ không đếm được nên không dùng whole trực tiếp trước nó. Dùng all the news."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "______ (All / Everything) in the old room was covered in a lot of dirt.",
+      "answer": "Everything",
+      "explanation": "Everything dùng để chỉ tất cả mọi thứ và làm chủ ngữ số ít."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "My grandparents spent ______ (all / the whole) afternoon in the garden.",
+      "answer": "the whole",
+      "explanation": "Cấu trúc the whole + danh từ số ít chỉ toàn bộ khoảng thời gian."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "We worked ______ (all / every) day on our school project so it would be ready for Monday.",
+      "answer": "all",
+      "explanation": "All đi với danh từ chỉ thời gian day trong cấu trúc all day."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "She read ______ in one weekend because it was very interesting.",
+      "options": [
+        "A. whole the book",
+        "B. the whole book",
+        "C. all book",
+        "D. every the book"
+      ],
+      "answer": "B. the whole book",
+      "explanation": "Cấu trúc the whole + danh từ số ít mang nghĩa toàn bộ cuốn sách."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "______ in the room was happy before the school show began.",
+      "options": [
+        "A. All",
+        "B. Everyone",
+        "C. Every",
+        "D. Whole"
+      ],
+      "answer": "B. Everyone",
+      "explanation": "Everyone là đại từ chỉ tất cả mọi người và đi với động từ số ít."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "I've told you ______ I know about the trip; I don't know anything else.",
+      "options": [
+        "A. everything",
+        "B. whole",
+        "C. every",
+        "D. all the"
+      ],
+      "answer": "A. everything",
+      "explanation": "Everything có thể đứng một mình làm tân ngữ, chỉ tất cả mọi thứ."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "______ in the town helped build a new bridge after the big storm.",
+      "options": [
+        "A. All",
+        "B. Everybody",
+        "C. Whole",
+        "D. Every"
+      ],
+      "answer": "B. Everybody",
+      "explanation": "Everybody là đại từ chỉ tất cả mọi người, không cần danh từ theo sau."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "He spent (A) whole the morning (B) cleaning his room and putting (C) his old books (D) away.",
+      "options": [
+        "A. whole the morning",
+        "B. cleaning his room",
+        "C. his old books",
+        "D. away"
+      ],
+      "answer": "A. whole the morning -> the whole morning",
+      "explanation": "The phải đứng trước whole trong cấu trúc the whole + danh từ."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "(A) All in the room (B) clapped happily when (C) the man (D) finished.",
+      "options": [
+        "A. All in the room",
+        "B. clapped happily when",
+        "C. the man",
+        "D. finished"
+      ],
+      "answer": "A. All in the room -> Everyone / Everybody in the room",
+      "explanation": "Khi chỉ tất cả mọi người, dùng Everyone hoặc Everybody làm chủ ngữ."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The family lost (A) their whole bags (B) when their plane (C) went to another city (D) yesterday.",
+      "options": [
+        "A. their whole bags",
+        "B. when their plane",
+        "C. went to another city",
+        "D. yesterday"
+      ],
+      "answer": "A. their whole bags -> all their bags",
+      "explanation": "Whole thường đi với danh từ số ít; dùng all trước tính từ sở hữu và danh từ số nhiều."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "It rained heavily (A) all the night, (B) so the road (C) was very wet (D) this morning.",
+      "options": [
+        "A. all the night",
+        "B. so the road",
+        "C. was very wet",
+        "D. this morning"
+      ],
+      "answer": "A. all the night -> all night / the whole night",
+      "explanation": "Không dùng the trong cấu trúc all night; có thể dùng the whole night."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Everyone who came to (A) the class (B) were asked to fill out (C) a short paper (D) about the lesson.",
+      "options": [
+        "A. the class",
+        "B. were asked to fill out",
+        "C. a short paper",
+        "D. about the lesson"
+      ],
+      "answer": "B. were asked to fill out -> was asked to fill out",
+      "explanation": "Everyone là chủ ngữ số ít nên động từ phải chia ở dạng số ít: was asked."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "We check the water (A) in the pool (B) all two hours to (C) make sure it is (D) clean for everyone.",
+      "options": [
+        "A. in the pool",
+        "B. all two hours",
+        "C. make sure it is",
+        "D. clean for everyone"
+      ],
+      "answer": "B. all two hours -> every two hours",
+      "explanation": "Dùng every two hours để diễn tả hành động lặp lại sau mỗi hai giờ."
+    }
+  ],
+  "91": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "The twins were _______ given a desk of their own so they could study quietly.",
+      "answer": "each",
+      "explanation": "Each có thể đứng sau chủ ngữ số nhiều để nhấn mạnh từng người."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "We checked five phones in the shop, and _______ one of them had a different set of keys.",
+      "answer": "every",
+      "explanation": "Every đứng trước danh từ số ít one để chỉ từng cái trong một nhóm."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "_______ in the room must wear glasses to protect their eyes.",
+      "options": [
+        "A. Every one",
+        "B. Each of",
+        "C. Everyone",
+        "D. Every"
+      ],
+      "answer": "C. Everyone",
+      "explanation": "Everyone đứng một mình để chỉ tất cả mọi người; không dùng Every trực tiếp một mình."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "_______ the students got a small gift from their teacher yesterday.",
+      "options": [
+        "A. Every of",
+        "B. Each",
+        "C. Each of",
+        "D. Every one"
+      ],
+      "answer": "C. Each of",
+      "explanation": "Each of đứng trước the + danh từ số nhiều."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "She bought (A) three story books last week (B) and read (C) everyone of them (D) over the weekend.",
+      "options": [
+        "A. three story books",
+        "B. and read",
+        "C. everyone of them",
+        "D. over the weekend"
+      ],
+      "answer": "C. everyone of them -> every one of them",
+      "explanation": "Every one of them chỉ từng vật trong một nhóm. Everyone dùng để chỉ người."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "There is a light in _______ corner of the garden.",
+      "answer": "each",
+      "explanation": "Each đứng trước danh từ số ít corner để chỉ từng góc."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "The teacher spoke to _______ student before the class ended.",
+      "answer": "each",
+      "explanation": "Each đứng trước danh từ số ít student để chỉ từng học sinh."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "The people next door water their plants _______ morning at six o'clock.",
+      "answer": "every",
+      "explanation": "Every đứng trước danh từ số ít morning để diễn tả việc xảy ra mỗi ngày."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "_______ of the twelve lessons ends with a short test.",
+      "answer": "Each",
+      "explanation": "Each of đứng trước the + danh từ số nhiều và nhấn mạnh từng phần tử."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "The bus leaves from the station _______ fifteen minutes.",
+      "answer": "every",
+      "explanation": "Every fifteen minutes diễn tả hành động xảy ra sau mỗi mười lăm phút."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "_______ in the room stood up when the teacher came in.",
+      "options": [
+        "A. Every",
+        "B. Each of",
+        "C. Everyone",
+        "D. Every one"
+      ],
+      "answer": "C. Everyone",
+      "explanation": "Everyone là đại từ chỉ tất cả mọi người, có thể đứng một mình làm chủ ngữ."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "These cups cost eight euros _______ at the shop.",
+      "options": [
+        "A. every",
+        "B. each",
+        "C. everyone",
+        "D. all"
+      ],
+      "answer": "B. each",
+      "explanation": "Each đứng sau danh từ số nhiều để chỉ giá của từng chiếc."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "The two boys _______ received a new book from their teacher.",
+      "options": [
+        "A. every",
+        "B. everyone",
+        "C. each",
+        "D. every one"
+      ],
+      "answer": "C. each",
+      "explanation": "Each đứng sau chủ ngữ số nhiều để nhấn mạnh từng người."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Almost _______ in our school has a school bag.",
+      "options": [
+        "A. every",
+        "B. each",
+        "C. everyone",
+        "D. every one"
+      ],
+      "answer": "C. everyone",
+      "explanation": "Everyone đứng một mình sau almost để chỉ gần như tất cả mọi người."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Every of (A) the children (B) got (C) a small gift (D) at the party.",
+      "options": [
+        "A. Every of",
+        "B. got",
+        "C. a small gift",
+        "D. at the party"
+      ],
+      "answer": "A. Every of -> Every one of / Each of",
+      "explanation": "Không dùng Every of. Dùng Every one of hoặc Each of trước the + danh từ số nhiều."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The boy (A) checked his bag (B) carefully and held (C) a ball in (D) every hand.",
+      "options": [
+        "A. checked his bag",
+        "B. carefully and held",
+        "C. a ball in",
+        "D. every hand"
+      ],
+      "answer": "D. every hand -> each hand",
+      "explanation": "Each hand dùng để chỉ từng bàn tay trong hai bàn tay."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "We baked (A) two dozen (B) small cakes and (C) ate everyone of them (D) after dinner.",
+      "options": [
+        "A. two dozen",
+        "B. small cakes",
+        "C. ate everyone of them",
+        "D. after dinner"
+      ],
+      "answer": "C. ate everyone of them -> ate every one of them",
+      "explanation": "Every one of them dùng để chỉ từng chiếc bánh. Everyone chỉ người."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "The hotel workers (A) cleaned (B) the rooms (C) each days (D) before lunch.",
+      "options": [
+        "A. cleaned",
+        "B. the rooms",
+        "C. each days",
+        "D. before lunch"
+      ],
+      "answer": "C. each days -> every day",
+      "explanation": "Every day đi với danh từ số ít day để chỉ mỗi ngày. Each cũng phải đi với danh từ số ít."
+    }
+  ]
+}
+```

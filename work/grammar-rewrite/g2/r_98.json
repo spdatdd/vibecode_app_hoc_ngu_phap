@@ -1,0 +1,266 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "We were _______ (sad) when the school trip was cancelled because of the rain.",
+  "answer": "sad",
+  "explanation": "Dùng tính từ sad để diễn tả cảm xúc của người."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "The children looked _______ (interest) in the new card game.",
+  "answer": "interested",
+  "explanation": "Dùng interested để diễn tả cảm xúc của người."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The film was very _______, so many people left early.",
+  "options": [
+   "A. bored",
+   "B. boring",
+   "C. boringly",
+   "D. boredom"
+  ],
+  "answer": "B. boring",
+  "explanation": "Tính từ -ing miêu tả vật gây ra cảm giác."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I'm really _______ about starting my new job at the shop next Monday.",
+  "options": [
+   "A. worrying",
+   "B. worried",
+   "C. worry",
+   "D. worrier"
+  ],
+  "answer": "B. worried",
+  "explanation": "Tính từ -ed miêu tả cảm giác của người."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "It's _______ to listen to people talk loudly on their phones on a quiet bus.",
+  "options": [
+   "A. tired",
+   "B. tiring",
+   "C. tire",
+   "D. tiringly"
+  ],
+  "answer": "B. tiring",
+  "explanation": "Tính từ -ing miêu tả việc gây ra cảm giác."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The children got _______ because they walked all day.",
+  "options": [
+   "A. tiring",
+   "B. tired",
+   "C. tire",
+   "D. tiredly"
+  ],
+  "answer": "B. tired",
+  "explanation": "Tính từ -ed miêu tả cảm giác của người."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "My younger brother (A) is very interesting (B) in music (C) and spends hours (D) listening to songs.",
+  "options": [
+   "A. is very interesting",
+   "B. in music",
+   "C. spends hours",
+   "D. listening to songs"
+  ],
+  "answer": "A. is very interesting -> is very interested",
+  "explanation": "Dùng interested để diễn tả sở thích của người."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "The end of (A) the film (B) was truly amazed, (C) making everyone (D) happy.",
+  "options": [
+   "A. the film",
+   "B. was truly amazed",
+   "C. making everyone",
+   "D. happy"
+  ],
+  "answer": "B. was truly amazed -> was truly amazing",
+  "explanation": "Dùng amazing để miêu tả sự việc gây ngạc nhiên."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "She felt (A) very embarrassing (B) when she saw (C) her friend (D) at the shop.",
+  "options": [
+   "A. very embarrassing",
+   "B. when she saw",
+   "C. her friend",
+   "D. at the shop"
+  ],
+  "answer": "A. very embarrassing -> very embarrassed",
+  "explanation": "Dùng embarrassed để diễn tả cảm xúc xấu hổ của người."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The film about life under the sea was very _______ (interest).",
+  "answer": "interesting",
+  "explanation": "Dùng interesting để miêu tả sự vật gây hứng thú."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "My family looked _______ (tire) after walking for three hours.",
+  "answer": "tired",
+  "explanation": "Dùng tired để diễn tả cảm giác mệt mỏi của người."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "It can be quite _______ (worry) when your phone stops working on a long trip.",
+  "answer": "worrying",
+  "explanation": "Miêu tả việc gây ra cảm giác nên dùng -ing."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "She seemed really _______ (shock) to see her friend at the bus station.",
+  "answer": "shocked",
+  "explanation": "Miêu tả cảm giác của người nên dùng -ed."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "The words in the book were so _______ (bore) that we stopped reading.",
+  "answer": "boring",
+  "explanation": "Miêu tả vật gây ra cảm giác nên dùng -ing."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Hearing everyone say good things made the young singer feel very _______ (please).",
+  "answer": "pleased",
+  "explanation": "Dùng pleased để diễn tả cảm xúc vui và hài lòng của người."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The sudden power cut during the TV show was _______ for the man on TV.",
+  "options": [
+   "A. frightened",
+   "B. frightening",
+   "C. frighten",
+   "D. frightens"
+  ],
+  "answer": "B. frightening",
+  "explanation": "Tính từ -ing miêu tả sự việc gây ra cảm giác."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "We were _______ by how quickly the police came to help us.",
+  "options": [
+   "A. shocking",
+   "B. shocked",
+   "C. shock",
+   "D. shocks"
+  ],
+  "answer": "B. shocked",
+  "explanation": "Tính từ -ed miêu tả cảm giác của người."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Travelling two hours each way in a busy car is _______.",
+  "options": [
+   "A. tired",
+   "B. tiring",
+   "C. tire",
+   "D. tiredly"
+  ],
+  "answer": "B. tiring",
+  "explanation": "Tính từ -ing miêu tả việc gây ra cảm giác."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "That was one of the most _______ stories I have ever read.",
+  "options": [
+   "A. interested",
+   "B. interesting",
+   "C. interest",
+   "D. interestingly"
+  ],
+  "answer": "B. interesting",
+  "explanation": "Dùng interesting để miêu tả câu chuyện gây hứng thú."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Many people felt _______ when the school stopped the summer party.",
+  "options": [
+   "A. worrying",
+   "B. worried",
+   "C. worry",
+   "D. worrier"
+  ],
+  "answer": "B. worried",
+  "explanation": "Tính từ -ed miêu tả cảm giác của người."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "The long walk (A) in the park (B) was so exhausted (C) that we sat down (D) for an hour.",
+  "options": [
+   "A. in the park",
+   "B. was so exhausted",
+   "C. that we sat down",
+   "D. for an hour"
+  ],
+  "answer": "B. was so exhausted -> was so exhausting",
+  "explanation": "Dùng exhausting để miêu tả hoạt động gây mệt mỏi."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "His loud (A) talking during (B) the class was (C) very annoyed (D) to everyone.",
+  "options": [
+   "A. loud talking during",
+   "B. the class was",
+   "C. very annoyed",
+   "D. to everyone"
+  ],
+  "answer": "C. very annoyed -> very annoying",
+  "explanation": "Dùng annoying để miêu tả hành động gây khó chịu."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "It's always (A) discouraged to get (B) a bad email (C) after waiting (D) for many days.",
+  "options": [
+   "A. discouraged to get",
+   "B. a bad email",
+   "C. after waiting",
+   "D. for many days"
+  ],
+  "answer": "A. discouraged to get -> discouraging to get",
+  "explanation": "Dùng discouraging để miêu tả sự việc gây thất vọng."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The people (A) looked very (B) fascinating by (C) the man playing (D) music.",
+  "options": [
+   "A. looked very",
+   "B. fascinating by",
+   "C. the man playing",
+   "D. music"
+  ],
+  "answer": "B. fascinating by -> fascinated by",
+  "explanation": "Cảm giác của người dùng -ed: fascinated by."
+ }
+]

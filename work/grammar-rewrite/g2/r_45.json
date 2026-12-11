@@ -1,0 +1,239 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "The company is expected _____ (tell) its yearly income next Tuesday.",
+  "answer": "to tell",
+  "explanation": "Be expected + to-infinitive diễn tả điều được mong đợi hoặc dự đoán."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The old boat is believed _____ (sink) during a big storm in 1750.",
+  "answer": "to have sunk",
+  "explanation": "To have + quá khứ phân từ diễn tả hành động xảy ra trước thời điểm được nói đến."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "You're not _____ (suppose) to use your phone inside the test room.",
+  "answer": "supposed",
+  "explanation": "Be supposed to + động từ nguyên mẫu diễn tả điều được yêu cầu hoặc mong đợi."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "It _____ that the new road will make travel time shorter.",
+  "options": [
+   "A. expects",
+   "B. is expecting",
+   "C. is expected",
+   "D. expected"
+  ],
+  "answer": "C. is expected",
+  "explanation": "Cấu trúc It is expected that... dùng để nói điều được dự đoán."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The people are thought _____ in the forest since yesterday afternoon.",
+  "options": [
+   "A. to walk",
+   "B. to be walking",
+   "C. walking",
+   "D. walked"
+  ],
+  "answer": "B. to be walking",
+  "explanation": "Be thought + to be + V-ing diễn tả hành động được cho là đang diễn ra."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Where is David? He _____ to pick up the people from the airport an hour ago.",
+  "options": [
+   "A. is supposed",
+   "B. was supposed",
+   "C. is said",
+   "D. supposed"
+  ],
+  "answer": "B. was supposed",
+  "explanation": "Was supposed to diễn tả việc ai đó đáng lẽ phải làm trong quá khứ."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "That film is _____ to be very sad, so bring some tissues.",
+  "options": [
+   "A. supposed",
+   "B. supposing",
+   "C. said",
+   "D. expecting"
+  ],
+  "answer": "A. supposed",
+  "explanation": "Be supposed to be dùng để nói điều được cho là đúng hoặc có khả năng xảy ra."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "People (A) are not suppose (B) to leave their bags (C) at the bus station (D).",
+  "options": [
+   "A. People",
+   "B. are not suppose",
+   "C. their bags",
+   "D. at the bus station"
+  ],
+  "answer": "B. are not suppose -> are not supposed",
+  "explanation": "Sau are not trong cấu trúc be supposed to cần dùng supposed."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The stolen things (A) are reported to have smuggle (B) out of the country (C) last month (D).",
+  "options": [
+   "A. The stolen things",
+   "B. to have smuggle",
+   "C. out of the country",
+   "D. last month"
+  ],
+  "answer": "B. to have smuggle -> to have been smuggled",
+  "explanation": "Sự việc ở dạng bị động trong quá khứ dùng to have been + quá khứ phân từ."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "It ________ (say) that this old tree is over five hundred years old.",
+  "answer": "is said",
+  "explanation": "Cấu trúc It is said that... có nghĩa là người ta nói rằng..."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The missing man is believed ________ (stay) in a small house right now.",
+  "answer": "to be staying",
+  "explanation": "To be + V-ing diễn tả hành động được cho là đang diễn ra."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Where is Minh? He ________ (suppose) to meet us at the bus stop twenty minutes ago!",
+  "answer": "was supposed",
+  "explanation": "Was supposed to diễn tả việc đáng lẽ phải xảy ra trong quá khứ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "It is ________ that the museum will open again next spring.",
+  "options": [
+   "A. expecting",
+   "B. expected",
+   "C. expect",
+   "D. to expect"
+  ],
+  "answer": "B. expected",
+  "explanation": "Sau It is cần tính từ phân từ expected trong cấu trúc bị động này."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "The old castle is thought ________ by a rich man many years ago.",
+  "options": [
+   "A. to build",
+   "B. to be built",
+   "C. to have been built",
+   "D. having been built"
+  ],
+  "answer": "C. to have been built",
+  "explanation": "To have been + quá khứ phân từ diễn tả hành động bị động đã xảy ra trong quá khứ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "People are not ________ to take photos with a flash in this room.",
+  "options": [
+   "A. suppose",
+   "B. supposed",
+   "C. supposing",
+   "D. to suppose"
+  ],
+  "answer": "B. supposed",
+  "explanation": "Be supposed to diễn tả quy định hoặc điều mọi người cần làm."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The man is believed ________ the country using a false passport last week.",
+  "options": [
+   "A. to leave",
+   "B. to have left",
+   "C. leaving",
+   "D. left"
+  ],
+  "answer": "B. to have left",
+  "explanation": "To have + quá khứ phân từ diễn tả hành động đã xảy ra trước hiện tại."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "I ________ to call my doctor this morning, but I completely forgot.",
+  "options": [
+   "A. am supposed",
+   "B. was supposed",
+   "C. suppose",
+   "D. had supposed"
+  ],
+  "answer": "B. was supposed",
+  "explanation": "Was supposed to diễn tả việc đáng lẽ phải làm trong quá khứ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The new phone (A) is said that (B) it will have (C) a screen that can fold (D).",
+  "options": [
+   "A. The new phone",
+   "B. is said that",
+   "C. it will have",
+   "D. a screen that can fold"
+  ],
+  "answer": "B. is said that -> is said to",
+  "explanation": "Với chủ ngữ là người hoặc vật, dùng be said + to-infinitive."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The old coins (A) are thought to have discover (B) by a farmer (C) in 1960 (D).",
+  "options": [
+   "A. The old coins",
+   "B. to have discover",
+   "C. by a farmer",
+   "D. in 1960"
+  ],
+  "answer": "B. to have discover -> to have been discovered",
+  "explanation": "Câu bị động hoàn thành dùng to have been + quá khứ phân từ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "He (A) was supposed (B) sending me (C) the paper before lunch (D).",
+  "options": [
+   "A. He",
+   "B. was supposed",
+   "C. sending me",
+   "D. the paper before lunch"
+  ],
+  "answer": "C. sending me -> to send me",
+  "explanation": "Sau be supposed dùng to + động từ nguyên mẫu."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "It is (A) believe (B) that over two hundred people (C) came to clean the beach (D).",
+  "options": [
+   "A. It is",
+   "B. believe",
+   "C. that over two hundred people",
+   "D. came to clean the beach"
+  ],
+  "answer": "B. believe -> believed",
+  "explanation": "Cấu trúc đúng là It is believed that... để diễn tả điều được cho là đúng."
+ }
+]

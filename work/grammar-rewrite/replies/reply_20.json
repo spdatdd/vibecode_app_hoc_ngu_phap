@@ -1,0 +1,648 @@
+```
+{
+  "84": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "______ (There / It) is a shop across the street, and it stays open until late.",
+      "answer": "There",
+      "explanation": "Dùng There is để giới thiệu sự tồn tại của một người hoặc vật."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "How far is ______ (there / it) from your apartment to the nearest bus stop?",
+      "answer": "it",
+      "explanation": "Dùng It để hỏi khoảng cách giữa hai địa điểm."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "If the bus is late, ______ many people at the bus stop.",
+      "options": [
+        "A. it is likely to be",
+        "B. there is likely to be",
+        "C. there are likely to be",
+        "D. it will have"
+      ],
+      "answer": "C. there are likely to be",
+      "explanation": "Dùng There are likely to be trước danh từ số nhiều để nói điều có khả năng xảy ra."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "We wanted to play outside, but ______ calm and there wasn't any wind at all.",
+      "options": [
+        "A. there was",
+        "B. it was",
+        "C. they were",
+        "D. it had"
+      ],
+      "answer": "B. it was",
+      "explanation": "Dùng It was để miêu tả thời tiết."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "(A) There is very hard (B) to find a cheap place to park (C) near the big shop (D) on Sundays.",
+      "options": [
+        "A. There is",
+        "B. to find a cheap place to park",
+        "C. near the big shop",
+        "D. on Sundays"
+      ],
+      "answer": "A. There is -> It is",
+      "explanation": "Dùng It is trước tính từ để nhận xét một việc gì đó."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Twenty years ago, (A) it used to be (B) a big field where (C) that new school (D) now stands.",
+      "options": [
+        "A. it used to be",
+        "B. a big field",
+        "C. that new school",
+        "D. now stands"
+      ],
+      "answer": "A. it used to be -> there used to be",
+      "explanation": "Dùng There used to be để nói rằng một thứ từng tồn tại trong quá khứ."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "I heard a loud noise in the kitchen; (A) there must have been (B) a cat, because (C) there broke (D) a cup on the table.",
+      "options": [
+        "A. there must have been",
+        "B. a cat",
+        "C. there broke",
+        "D. a cup on the table"
+      ],
+      "answer": "C. there broke -> it broke",
+      "explanation": "Dùng It làm chủ ngữ khi nói một vật bị vỡ."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Look, someone dropped a bag on the road! — Let's pick it up; ______ (there / it) might have an ID card inside.",
+      "answer": "it",
+      "explanation": "Dùng It để thay thế cho danh từ số ít đã được nhắc đến."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Don't worry about the test; ______ plenty of time to study before dinner.",
+      "options": [
+        "A. it will be",
+        "B. there will be",
+        "C. there are",
+        "D. it is"
+      ],
+      "answer": "B. there will be",
+      "explanation": "Dùng There will be để nói về sự tồn tại của điều gì đó trong tương lai."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "______ strange that nobody saw the wrong word on the first page.",
+      "options": [
+        "A. There was",
+        "B. There is",
+        "C. It was",
+        "D. It has"
+      ],
+      "answer": "C. It was",
+      "explanation": "Dùng It was + tính từ + that để nhận xét một sự việc."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "If you leave your bike outside without a lock, ______ taken one day.",
+      "options": [
+        "A. there is sure to be",
+        "B. it is sure to be",
+        "C. there is likely to",
+        "D. it is supposed to have"
+      ],
+      "answer": "B. it is sure to be",
+      "explanation": "Dùng It is sure to be khi dự đoán một việc chắc chắn có thể xảy ra với chủ ngữ đã xác định."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "(A) There was (B) very cold yesterday evening, so we (C) stayed at home and (D) watched a film.",
+      "options": [
+        "A. There was",
+        "B. very cold",
+        "C. stayed at home and",
+        "D. watched a film"
+      ],
+      "answer": "A. There was -> It was",
+      "explanation": "Dùng It was để miêu tả thời tiết."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "(A) There is impossible (B) to do this hard job (C) in less than (D) two hours.",
+      "options": [
+        "A. There is",
+        "B. to do this hard job",
+        "C. in less than",
+        "D. two hours"
+      ],
+      "answer": "A. There is -> It is",
+      "explanation": "Dùng It is + tính từ + to-infinitive để nhận xét một hành động."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "There (A) is supposed to (B) being a bus (C) to the airport every (D) ten minutes.",
+      "options": [
+        "A. is supposed to",
+        "B. being a bus",
+        "C. to the airport every",
+        "D. ten minutes"
+      ],
+      "answer": "B. being a bus -> be a bus",
+      "explanation": "Sau be supposed to dùng động từ nguyên mẫu."
+    }
+  ],
+  "85": [
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "If you have ______ questions about the test, please ask your teacher.",
+      "options": [
+        "A. some",
+        "B. any",
+        "C. no",
+        "D. anything"
+      ],
+      "answer": "B. any",
+      "explanation": "Dùng any trong câu điều kiện khi nói về một số lượng không xác định."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "He did not accept ______ help from his friends even though the job was big.",
+      "options": [
+        "A. some",
+        "B. any",
+        "C. no",
+        "D. many"
+      ],
+      "answer": "B. any",
+      "explanation": "Dùng any trong câu phủ định trước danh từ không đếm được."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "I tried to get (A) some money from the bank machine, (B) but it didn't have (C) some cash (D) left inside.",
+      "options": [
+        "A. some money",
+        "B. but it didn't have",
+        "C. some cash",
+        "D. left inside"
+      ],
+      "answer": "C. some cash -> any cash",
+      "explanation": "Dùng any thay cho some trong câu phủ định."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "She did the work without ______ (some / any) help from her classmates.",
+      "answer": "any",
+      "explanation": "Dùng any trong câu có ý phủ định với without."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "I didn't buy ______ (something / anything) at the night market because everything cost too much.",
+      "answer": "anything",
+      "explanation": "Dùng anything trong câu phủ định."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "If anyone wants to join the school team, ______ should sign up before Friday.",
+      "options": [
+        "A. he",
+        "B. they",
+        "C. we",
+        "D. it"
+      ],
+      "answer": "B. they",
+      "explanation": "Có thể dùng they để thay cho anyone khi không xác định giới tính."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "What kind of music do you want to listen to? — Oh, ______; I like all kinds.",
+      "options": [
+        "A. something",
+        "B. anything",
+        "C. nothing",
+        "D. some"
+      ],
+      "answer": "B. anything",
+      "explanation": "Dùng anything trong câu trả lời mang nghĩa lựa chọn nào cũng được."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Could you lend me ______ envelopes? I need to send these cards.",
+      "options": [
+        "A. any",
+        "B. some",
+        "C. anything",
+        "D. something"
+      ],
+      "answer": "B. some",
+      "explanation": "Dùng some trong lời đề nghị hoặc yêu cầu."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Did you notice (A) something unusual when you (B) walked past (C) the old house (D) last night?",
+      "options": [
+        "A. something unusual",
+        "B. walked past",
+        "C. the old house",
+        "D. last night"
+      ],
+      "answer": "A. something unusual -> anything unusual",
+      "explanation": "Dùng anything trong câu hỏi thông thường."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "The man (A) did not give us (B) some information about (C) the other people's (D) rooms.",
+      "options": [
+        "A. did not give us",
+        "B. some information",
+        "C. the other people's",
+        "D. rooms"
+      ],
+      "answer": "B. some information -> any information",
+      "explanation": "Dùng any trước danh từ không đếm được trong câu phủ định."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "If (A) somebody forgets (B) his name, (C) they can write (D) it on a card.",
+      "options": [
+        "A. somebody forgets",
+        "B. his name",
+        "C. they can write",
+        "D. it on a card"
+      ],
+      "answer": "B. his name -> their name",
+      "explanation": "Dùng tính từ sở hữu their để phù hợp với đại từ they."
+    }
+  ],
+  "86": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "They looked in the whole house, but they didn't find ______ (nothing / anything) good.",
+      "answer": "anything",
+      "explanation": "Dùng anything trong câu phủ định."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "I asked all the people near my home about the dog, but ______ had seen it.",
+      "options": [
+        "A. none of them",
+        "B. no of them",
+        "C. nobody of them",
+        "D. any of them"
+      ],
+      "answer": "A. none of them",
+      "explanation": "Dùng none of them để nói không ai trong nhóm đã nêu."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "What was the news? — ______, it was moved to Friday.",
+      "options": [
+        "A. Anything",
+        "B. None",
+        "C. Nothing",
+        "D. No"
+      ],
+      "answer": "C. Nothing",
+      "explanation": "Dùng Nothing để nói không có việc gì đáng kể xảy ra."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "This app is very easy to use; ______ can learn how to use it in ten minutes.",
+      "options": [
+        "A. nobody",
+        "B. anybody",
+        "C. no-one",
+        "D. none"
+      ],
+      "answer": "B. anybody",
+      "explanation": "Dùng anybody trong câu khẳng định với nghĩa bất kỳ ai."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "I haven't told (A) nobody about my (B) new job yet because I want to (C) tell my family (D) at dinner.",
+      "options": [
+        "A. nobody",
+        "B. new job",
+        "C. tell my family",
+        "D. at dinner"
+      ],
+      "answer": "A. nobody -> anybody",
+      "explanation": "Trong câu đã có haven't, dùng anybody thay cho nobody để tránh phủ định kép."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "No-one in the class (A) have received (B) the new plan for (C) next week's English (D) lessons.",
+      "options": [
+        "A. have received",
+        "B. the new plan",
+        "C. next week's English",
+        "D. lessons"
+      ],
+      "answer": "A. have received -> has received",
+      "explanation": "No-one là chủ ngữ số ít nên động từ phải chia ở dạng số ít."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "There was ______ (no / none) bus service after dark, so we took a taxi.",
+      "answer": "no",
+      "explanation": "Dùng no trực tiếp trước danh từ."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "How many errors did you find in the test? — ______ (No / None); it was completely correct.",
+      "answer": "None",
+      "explanation": "Dùng None để trả lời câu hỏi về số lượng bằng không."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "I knocked twice, but ______ (nobody / anybody) answered.",
+      "answer": "nobody",
+      "explanation": "Dùng nobody làm chủ ngữ trong câu khẳng định mang nghĩa phủ định."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "The rules are so clear that ______ (nobody / anybody) can follow them without help.",
+      "answer": "anybody",
+      "explanation": "Dùng anybody trong câu khẳng định để chỉ bất kỳ ai."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "None of the ______ (child / children) knew that the party was for them.",
+      "answer": "children",
+      "explanation": "Sau None of the cần danh từ số nhiều khi nói về một nhóm người."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "There was ______ to park near the town hall, so we had to take a bus.",
+      "options": [
+        "A. anywhere",
+        "B. nowhere",
+        "C. no",
+        "D. none"
+      ],
+      "answer": "B. nowhere",
+      "explanation": "Dùng nowhere để chỉ không có nơi nào."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "______ of the information on that old page is correct now.",
+      "options": [
+        "A. No",
+        "B. None",
+        "C. Nothing",
+        "D. Nobody"
+      ],
+      "answer": "B. None",
+      "explanation": "Dùng None of trước cụm danh từ có the; information là danh từ không đếm được."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The police looked in (A) the park all morning, (B) but they didn't find (C) nothing strange (D) there.",
+      "options": [
+        "A. the park all morning",
+        "B. but they didn't find",
+        "C. nothing strange",
+        "D. there"
+      ],
+      "answer": "C. nothing strange -> anything strange",
+      "explanation": "Trong câu đã có didn't, dùng anything thay cho nothing để tránh phủ định kép."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "When the fire alarm rang, (A) nobody didn't know (B) if it was (C) a real fire or (D) just a test.",
+      "options": [
+        "A. nobody didn't know",
+        "B. if it was",
+        "C. a real fire or",
+        "D. just a test"
+      ],
+      "answer": "A. nobody didn't know -> nobody knew",
+      "explanation": "Nobody đã mang nghĩa phủ định nên không dùng thêm didn't."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "(A) No of the people (B) had worked before (C) in a big (D) shop.",
+      "options": [
+        "A. No of the people",
+        "B. had worked before",
+        "C. in a big",
+        "D. shop"
+      ],
+      "answer": "A. No of the people -> None of the people",
+      "explanation": "Dùng None of the trước danh từ số nhiều để chỉ không ai trong nhóm."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "We haven't seen (A) nobody from our (B) old school class (C) since we left school (D) five years ago.",
+      "options": [
+        "A. nobody from our",
+        "B. old school class",
+        "C. since we left school",
+        "D. five years ago"
+      ],
+      "answer": "A. nobody from our -> anybody from our",
+      "explanation": "Trong câu đã có haven't, dùng anybody thay cho nobody để tránh phủ định kép."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "She was so sad that (A) she did not want to go (B) nowhere with her friends (C) on Saturday (D) evening.",
+      "options": [
+        "A. she did not want to go",
+        "B. nowhere with her friends",
+        "C. on Saturday",
+        "D. evening"
+      ],
+      "answer": "B. nowhere with her friends -> anywhere with her friends",
+      "explanation": "Trong câu đã có did not, dùng anywhere thay cho nowhere để tránh phủ định kép."
+    }
+  ],
+  "87": [
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "______ people came to the talk because of the heavy rain.",
+      "options": [
+        "A. very few",
+        "B. a few",
+        "C. very little",
+        "D. a little"
+      ],
+      "answer": "A. very few",
+      "explanation": "Dùng very few trước danh từ đếm được số nhiều để chỉ số lượng rất ít."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Only ______ students in our class know how to swim.",
+      "options": [
+        "A. few",
+        "B. a few",
+        "C. a little",
+        "D. little"
+      ],
+      "answer": "B. a few",
+      "explanation": "Dùng a few trước danh từ đếm được số nhiều để chỉ một vài người."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Which sentence sounds most natural in spoken English?",
+      "options": [
+        "A. We drank much water after a long walk.",
+        "B. We drank a lot of water after a long walk.",
+        "C. We drank many water after a long walk.",
+        "D. We drank a few water after a long walk."
+      ],
+      "answer": "B. We drank a lot of water after a long walk.",
+      "explanation": "A lot of thường được dùng trong câu khẳng định trước danh từ không đếm được."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "I have (A) only little time left for people who (B) come late without (C) sending a short (D) message.",
+      "options": [
+        "A. only little",
+        "B. come late",
+        "C. sending a short",
+        "D. message"
+      ],
+      "answer": "A. only little -> only a little",
+      "explanation": "Dùng a little trước danh từ không đếm được để chỉ một lượng nhỏ."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "How (A) much letters do you usually (B) get from friends (C) during a normal (D) week?",
+      "options": [
+        "A. much letters",
+        "B. get from friends",
+        "C. during a normal",
+        "D. week"
+      ],
+      "answer": "A. much letters -> many letters",
+      "explanation": "Dùng many trước danh từ đếm được số nhiều."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "There's no need to go to the shop; we still have ______ rice and bread at home.",
+      "options": [
+        "A. many",
+        "B. a few",
+        "C. a lot of",
+        "D. much"
+      ],
+      "answer": "C. a lot of",
+      "explanation": "Dùng a lot of trước cả danh từ đếm được số nhiều và danh từ không đếm được."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "Only (A) few people were on (B) the bus after it (C) stopped at the (D) town center.",
+      "options": [
+        "A. few people",
+        "B. the bus after it",
+        "C. stopped at the",
+        "D. town center"
+      ],
+      "answer": "A. few people -> a few people",
+      "explanation": "Dùng a few trước danh từ đếm được số nhiều khi muốn nói có một vài người."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "She doesn't have (A) many time to do (B) her homework, (C) but she works (D) very fast.",
+      "options": [
+        "A. many time",
+        "B. her homework",
+        "C. but she works",
+        "D. very fast"
+      ],
+      "answer": "A. many time -> much time",
+      "explanation": "Dùng much trước danh từ không đếm được."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "We spent (A) much money on (B) a new kitchen last year, (C) and it looks (D) very nice.",
+      "options": [
+        "A. much money",
+        "B. a new kitchen last year",
+        "C. and it looks",
+        "D. very nice"
+      ],
+      "answer": "A. much money -> a lot of money",
+      "explanation": "Trong câu khẳng định thông thường, a lot of tự nhiên hơn much trước danh từ không đếm được."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Because there was no rain, there was (A) very few water in (B) the lake for (C) the plants in the (D) fields.",
+      "options": [
+        "A. very few water",
+        "B. the lake for",
+        "C. the plants in the",
+        "D. fields"
+      ],
+      "answer": "A. very few water -> very little water",
+      "explanation": "Dùng very little trước danh từ không đếm được."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "You don't need to bring (A) more food; there is (B) plenty food and drink (C) already packed in (D) the bag.",
+      "options": [
+        "A. more food",
+        "B. plenty food and drink",
+        "C. already packed in",
+        "D. the bag"
+      ],
+      "answer": "B. plenty food and drink -> plenty of food and drink",
+      "explanation": "Cấu trúc đúng là plenty of + danh từ."
+    }
+  ]
+}
+```

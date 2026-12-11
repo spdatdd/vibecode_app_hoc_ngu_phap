@@ -1,0 +1,174 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "We helped a man _______ bag had been taken near the park.",
+  "answer": "whose",
+  "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ bag."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "Do you know the small town _______ they made that film?",
+  "answer": "where",
+  "explanation": "Where thay thế cho nơi chốn, có nghĩa là ở nơi mà."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "That's the main reason _______ I asked you to check the numbers again.",
+  "answer": "why",
+  "explanation": "Why thay thế cho reason trong mệnh đề quan hệ chỉ lý do."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The man _______ dog makes noise all night finally put up a high fence.",
+  "options": [
+   "A. who's",
+   "B. whose",
+   "C. whom",
+   "D. which"
+  ],
+  "answer": "B. whose",
+  "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ dog."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The man with _______ we worked last year has moved to another city.",
+  "options": [
+   "A. who",
+   "B. that",
+   "C. whom",
+   "D. whose"
+  ],
+  "answer": "C. whom",
+  "explanation": "Whom dùng sau giới từ và thay thế cho người trong mệnh đề quan hệ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "I still remember the day _______ I got my first letter from the school.",
+  "options": [
+   "A. where",
+   "B. which",
+   "C. that",
+   "D. whom"
+  ],
+  "answer": "C. that",
+  "explanation": "That có thể thay thế cho when khi nói về thời gian trong mệnh đề quan hệ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The woman (A) who's bag (B) fell on the floor (C) picked it up (D) from her friend.",
+  "options": [
+   "A. who's",
+   "B. fell on the floor",
+   "C. picked it up",
+   "D. from her friend"
+  ],
+  "answer": "A. who's -> whose",
+  "explanation": "Whose chỉ sự sở hữu. Who's là dạng viết tắt của who is hoặc who has."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Nobody knows the reason _______ the plane went to a different airport.",
+  "answer": "why",
+  "explanation": "Why thay thế cho reason trong mệnh đề quan hệ chỉ lý do."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "The man to _______ I sent the new letter wrote back in ten minutes.",
+  "answer": "whom",
+  "explanation": "Whom dùng sau giới từ to khi thay thế cho người."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Is there a quiet place in the library _______ we can practise speaking?",
+  "answer": "where",
+  "explanation": "Where thay thế cho nơi chốn trong mệnh đề quan hệ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "The man with _______ I wrote the book has won a prize.",
+  "options": [
+   "A. who",
+   "B. that",
+   "C. whom",
+   "D. whose"
+  ],
+  "answer": "C. whom",
+  "explanation": "Whom dùng sau giới từ with khi thay thế cho người."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The woman (A) who's show (B) started yesterday (C) went across (D) the country.",
+  "options": [
+   "A. who's show",
+   "B. started yesterday",
+   "C. went across",
+   "D. the country"
+  ],
+  "answer": "A. who's show -> whose show",
+  "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ show."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The man (A) to who (B) I sent (C) my letter (D) called me back soon.",
+  "options": [
+   "A. to who",
+   "B. I sent",
+   "C. my letter",
+   "D. called me back soon"
+  ],
+  "answer": "A. to who -> to whom",
+  "explanation": "Sau giới từ to dùng whom khi thay thế cho người."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "This is the room (A) which the boys (B) made their (C) first school video (D) in 2019.",
+  "options": [
+   "A. which the boys",
+   "B. made their",
+   "C. first school video",
+   "D. in 2019"
+  ],
+  "answer": "A. which the boys -> where the boys / in which the boys",
+  "explanation": "Where thay thế cho nơi chốn. Không dùng which trực tiếp để chỉ nơi chốn trong cấu trúc này."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I still remember (A) the day (B) where I gave in (C) my last school paper (D) at school.",
+  "options": [
+   "A. the day",
+   "B. where I gave in",
+   "C. my last school paper",
+   "D. at school"
+  ],
+  "answer": "B. where I gave in -> when I gave in / that I gave in",
+  "explanation": "When hoặc that dùng để thay thế cho the day. Where chỉ nơi chốn."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "We spoke to (A) a man (B) whom car (C) had been stopped (D) by a big truck.",
+  "options": [
+   "A. a man",
+   "B. whom car",
+   "C. had been stopped",
+   "D. by a big truck"
+  ],
+  "answer": "B. whom car -> whose car",
+  "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ car. Whom không diễn tả sự sở hữu."
+ }
+]

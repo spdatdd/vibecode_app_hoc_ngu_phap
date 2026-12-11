@@ -1,0 +1,121 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "I wish the man next door _____ (stop) playing music late at night.",
+  "answer": "would stop",
+  "explanation": "Wish + would diễn tả mong muốn ai đó thay đổi một hành động gây khó chịu."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "I wish you _____ tapping your pen on the desk; I cannot study.",
+  "options": [
+   "A. didn't keep",
+   "B. wouldn't keep",
+   "C. don't keep",
+   "D. hadn't kept"
+  ],
+  "answer": "B. wouldn't keep",
+  "explanation": "Wish + would diễn tả mong muốn một hành động đang gây phiền dừng lại."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I _____ you all the best in your exams!",
+  "options": [
+   "A. hope",
+   "B. wish",
+   "C. want",
+   "D. expect"
+  ],
+  "answer": "B. wish",
+  "explanation": "Wish someone something là cấu trúc dùng để chúc ai điều gì."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "I wish (A) I would know (B) how to make (C) simple bread like you do (D).",
+  "options": [
+   "A. I wish",
+   "B. I would know",
+   "C. how to make",
+   "D. like you do"
+  ],
+  "answer": "B. I would know -> I knew",
+  "explanation": "Wish nói về điều trái với hiện tại dùng động từ ở quá khứ đơn."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "I ________ (wish / hope) the rain stops before our school party starts.",
+  "answer": "hope",
+  "explanation": "Hope dùng để nói về điều có thể xảy ra trong tương lai."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "It has been raining for four days; I wish the sun ________ (come) out!",
+  "answer": "would come",
+  "explanation": "Wish + would diễn tả mong muốn thời tiết hoặc tình hình thay đổi."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "She wishes she ________ (not / have) to work every other Saturday at the shop.",
+  "answer": "didn't have",
+  "explanation": "Wish nói về điều không có thật ở hiện tại dùng quá khứ đơn."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "I wish the people upstairs ________ dragging chairs across the floor late at night.",
+  "options": [
+   "A. stop",
+   "B. would stop",
+   "C. will stop",
+   "D. stopped to"
+  ],
+  "answer": "B. would stop",
+  "explanation": "Wish + would diễn tả mong muốn người khác dừng hành động gây khó chịu."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "He wishes he ________ fixed the roof before the big storm came.",
+  "options": [
+   "A. has",
+   "B. had",
+   "C. would",
+   "D. could"
+  ],
+  "answer": "B. had",
+  "explanation": "Wish nói về sự tiếc nuối trong quá khứ dùng had + quá khứ phân từ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "I wish my parents ________ let me have a dog, but pets are not allowed in our building.",
+  "options": [
+   "A. will",
+   "B. would",
+   "C. shall",
+   "D. can"
+  ],
+  "answer": "B. would",
+  "explanation": "Wish + would diễn tả mong muốn người khác thay đổi quyết định."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "I wish (A) I would be (B) taller so I could play (C) on the school basketball team (D).",
+  "options": [
+   "A. I wish",
+   "B. I would be",
+   "C. so I could play",
+   "D. school basketball team"
+  ],
+  "answer": "B. I would be -> I were",
+  "explanation": "Wish diễn tả điều trái với hiện tại dùng were với mọi chủ ngữ trong văn phong chuẩn."
+ }
+]

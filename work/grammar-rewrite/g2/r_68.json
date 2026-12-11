@@ -1,0 +1,254 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "______ (do) all her housework, Linh sat down with a cup of tea.",
+  "answer": "Having done",
+  "explanation": "Dùng Having + V3 để diễn tả hành động đã hoàn thành trước hành động chính."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "______ (not / want) to wake the people sharing his room, he walked quietly into the kitchen.",
+  "answer": "Not wanting",
+  "explanation": "Dùng Not + V-ing để diễn tả lý do hoặc hoàn cảnh."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Sarah burned her thumb ______ (take) the hot tray out of the oven.",
+  "answer": "taking",
+  "explanation": "Dùng V-ing để diễn tả hai hành động xảy ra cùng lúc."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "______ a bit dizzy from the heat, the runner began to walk slowly.",
+  "options": [
+   "A. Felt",
+   "B. Feel",
+   "C. Feeling",
+   "D. To feel"
+  ],
+  "answer": "C. Feeling",
+  "explanation": "Dùng V-ing ở đầu câu để diễn tả trạng thái của người thực hiện hành động chính."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "The child stood by the shop window ______ at the cakes.",
+  "options": [
+   "A. stared",
+   "B. staring",
+   "C. to stare",
+   "D. stare"
+  ],
+  "answer": "B. staring",
+  "explanation": "Dùng V-ing để diễn tả hành động đang xảy ra cùng lúc với stood."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "______ in a small town near the sea, Maya has always loved watching boats.",
+  "options": [
+   "A. Having grown up",
+   "B. Growing up",
+   "C. Grown up",
+   "D. To grow up"
+  ],
+  "answer": "A. Having grown up",
+  "explanation": "Dùng Having + V3 để nhấn mạnh việc lớn lên đã xảy ra trước hiện tại."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Having (A) pack all the (B) bags into the car, (C) they set off (D) before sunrise.",
+  "options": [
+   "A. Having",
+   "B. pack",
+   "C. into the car",
+   "D. before sunrise"
+  ],
+  "answer": "B. pack -> packed",
+  "explanation": "Sau Having cần dùng quá khứ phân từ (V3)."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "______ (check) all the doors and windows, Nam locked the main gate.",
+  "answer": "Having checked",
+  "explanation": "Dùng Having + V3 vì việc kiểm tra hoàn thành trước khi khóa cổng."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "______ (not / have) enough money with him, David paid for the food by bank transfer.",
+  "answer": "Not having",
+  "explanation": "Dùng Not + V-ing để nêu lý do cho hành động chính."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Minh hurt his ankle ______ (run) down the wet steps.",
+  "answer": "running",
+  "explanation": "Dùng V-ing để diễn tả hành động xảy ra cùng lúc với hành động chính."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "______ (live) in Hoi An for ten years, Linh knows every quiet street in the old town.",
+  "answer": "Having lived",
+  "explanation": "Dùng Having + V3 để diễn tả việc sống ở đó đã kéo dài trước hiện tại."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "The children sat by the fire ______ (eat) food and telling stories.",
+  "answer": "eating",
+  "explanation": "Dùng V-ing để diễn tả hành động đang diễn ra cùng lúc với sat."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "______ (realize) that the bus had already left, we chose to take a taxi.",
+  "answer": "Realizing",
+  "explanation": "Dùng V-ing ở đầu câu để nêu lý do cho hành động chính."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "______ (not / want) to miss the sunrise, they left their place at 4 a.m.",
+  "answer": "Not wanting",
+  "explanation": "Dùng Not + V-ing để diễn tả lý do."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "______ her homework early, Mia went outside to play with her friends.",
+  "options": [
+   "A. Done",
+   "B. Having done",
+   "C. To do",
+   "D. Being do"
+  ],
+  "answer": "B. Having done",
+  "explanation": "Dùng Having + V3 để diễn tả bài tập đã được làm xong trước khi Mia ra ngoài."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "______ what the road sign meant, the people asked a man for help.",
+  "options": [
+   "A. Didn't know",
+   "B. Not to know",
+   "C. Not knowing",
+   "D. Knowing not"
+  ],
+  "answer": "C. Not knowing",
+  "explanation": "Dùng Not + V-ing ở đầu câu để nêu lý do (không biết nên hỏi)."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "The child lay on the grass ______ at the clouds.",
+  "options": [
+   "A. gazed",
+   "B. to gaze",
+   "C. gazing",
+   "D. was gazing"
+  ],
+  "answer": "C. gazing",
+  "explanation": "Dùng V-ing để diễn tả hành động đang xảy ra cùng lúc với lay."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "______ all his money on a new shop, Tuan worked hard to get more customers.",
+  "options": [
+   "A. Having spent",
+   "B. Spent",
+   "C. To spend",
+   "D. Spending have"
+  ],
+  "answer": "A. Having spent",
+  "explanation": "Dùng Having + V3 để diễn tả việc tiêu hết tiền xảy ra trước hành động chính."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Be careful ______ across that narrow wooden bridge over the water.",
+  "options": [
+   "A. walked",
+   "B. walking",
+   "C. to walk",
+   "D. walk"
+  ],
+  "answer": "B. walking",
+  "explanation": "Sau Be careful có thể dùng V-ing để nhắc ai cẩn thận khi làm việc gì."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Do not knowing (A) the man's (B) email address, I sent (C) my job letter to the (D) main office.",
+  "options": [
+   "A. Do not knowing",
+   "B. email address, I sent",
+   "C. my job letter to the",
+   "D. main office"
+  ],
+  "answer": "A. Do not knowing -> Not knowing",
+  "explanation": "Dùng Not + V-ing ở đầu câu, không dùng Do not trước V-ing."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "She (A) cut her finger (B) while chopped (C) fresh food (D) for dinner.",
+  "options": [
+   "A. cut her finger",
+   "B. while chopped",
+   "C. fresh food",
+   "D. for dinner"
+  ],
+  "answer": "B. while chopped -> while chopping",
+  "explanation": "Sau while, dùng V-ing khi hai hành động xảy ra cùng lúc và cùng chủ ngữ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Felt (A) hungry after (B) the long walk, (C) we stopped at a small shop (D) to buy some food.",
+  "options": [
+   "A. Felt",
+   "B. the long walk",
+   "C. we stopped at a small shop",
+   "D. to buy some food"
+  ],
+  "answer": "A. Felt -> Feeling",
+  "explanation": "Dùng V-ing ở đầu câu để diễn tả trạng thái của chủ ngữ we."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The children (A) stood near the door (B) waited for (C) the school bus (D) to arrive.",
+  "options": [
+   "A. stood near the door",
+   "B. waited for",
+   "C. the school bus",
+   "D. to arrive"
+  ],
+  "answer": "B. waited for -> waiting for",
+  "explanation": "Dùng V-ing để nối hai hành động xảy ra cùng lúc với cùng chủ ngữ."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Not wanted (A) to wake (B) the sleeping child, (C) she closed the bedroom door (D) very slowly.",
+  "options": [
+   "A. Not wanted",
+   "B. the sleeping child",
+   "C. she closed the bedroom door",
+   "D. very slowly"
+  ],
+  "answer": "A. Not wanted -> Not wanting",
+  "explanation": "Dùng Not + V-ing để diễn tả lý do hoặc mong muốn của chủ ngữ."
+ }
+]

@@ -1,0 +1,147 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "He spilled coffee on my book ___ purpose just to make me angry.",
+  "answer": "on",
+  "explanation": "Cụm 'on purpose' có nghĩa là cố ý làm điều gì."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "The fast train travels ___ a speed of nearly 300 miles per hour.",
+  "answer": "at",
+  "explanation": "Dùng 'at a speed of' để nói về tốc độ."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Did you hear that talk with the space traveler ___ this morning?",
+  "options": [
+   "A. in the radio",
+   "B. at the radio",
+   "C. on the radio",
+   "D. with the radio"
+  ],
+  "answer": "C. on the radio",
+  "explanation": "Dùng 'on the radio' khi nói một chương trình được phát trên đài."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "No, thanks—I can't eat cake right now because I'm ___.",
+  "options": [
+   "A. in a diet",
+   "B. at a diet",
+   "C. on a diet",
+   "D. for a diet"
+  ],
+  "answer": "C. on a diet",
+  "explanation": "Cụm 'on a diet' có nghĩa là đang ăn kiêng."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Our friends have gone to Da Lat ___ a short holiday.",
+  "options": [
+   "A. for",
+   "B. at",
+   "C. in",
+   "D. with"
+  ],
+  "answer": "A. for",
+  "explanation": "Dùng 'for' trước một khoảng thời gian hoặc mục đích chuyến đi."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The men (A) put up their tents (B) in a height (C) of 4,200 metres before (D) the sun went down.",
+  "options": [
+   "A. put up their tents",
+   "B. in a height",
+   "C. of 4,200 metres",
+   "D. the sun went down"
+  ],
+  "answer": "B. in a height -> at a height",
+  "explanation": "Dùng 'at a height of' để nói về độ cao."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'on' hoặc 'at': Please fill out this form ___ black color only.",
+  "answer": "in",
+  "explanation": "Dùng 'in' trước tên màu hoặc cách viết bằng màu đó."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền 'in', 'on' hoặc 'at': Walking ___ the rain without a coat can easily make you catch a cold.",
+  "answer": "in",
+  "explanation": "Dùng 'in the rain' khi nói về việc đi dưới trời mưa."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'A man called the fire team immediately when the big building was ___.'",
+  "options": [
+   "A. in fire",
+   "B. at fire",
+   "C. on fire",
+   "D. by fire"
+  ],
+  "answer": "C. on fire",
+  "explanation": "Cụm 'on fire' có nghĩa là đang cháy."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Can you change this book ___ Japanese for me?'",
+  "options": [
+   "A. in",
+   "B. on",
+   "C. at",
+   "D. into"
+  ],
+  "answer": "D. into",
+  "explanation": "Dùng 'into' để diễn tả việc chuyển nội dung từ ngôn ngữ này sang ngôn ngữ khác."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The fast car (A) was going (B) in a speed (C) of over 100 miles per hour (D) on the long road.",
+  "options": [
+   "A. was going",
+   "B. in a speed",
+   "C. of over 100 miles per hour",
+   "D. on the long road"
+  ],
+  "answer": "B. in a speed -> at a speed",
+  "explanation": "Dùng 'at a speed of' khi nói về tốc độ di chuyển."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "My grandfather (A) enjoys sitting (B) on the sun (C) for twenty minutes (D) every morning.",
+  "options": [
+   "A. enjoys sitting",
+   "B. on the sun",
+   "C. for twenty minutes",
+   "D. every morning"
+  ],
+  "answer": "B. on the sun -> in the sun",
+  "explanation": "Dùng 'in the sun' để nói về việc ngồi dưới ánh nắng."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "You can (A) draw the picture (B) with pencil (C) first before you write over it (D) with a pen.",
+  "options": [
+   "A. draw the picture",
+   "B. with pencil",
+   "C. first before you write over it",
+   "D. with a pen"
+  ],
+  "answer": "B. with pencil -> in pencil",
+  "explanation": "Dùng 'in pencil' để nói viết hoặc vẽ bằng bút chì."
+ }
+]

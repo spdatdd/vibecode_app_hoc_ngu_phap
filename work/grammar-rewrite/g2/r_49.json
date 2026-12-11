@@ -1,0 +1,121 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Who _____ (leave) these marks on the floor?",
+  "answer": "left",
+  "explanation": "Dùng quá khứ đơn left để hỏi về việc đã xảy ra."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "_____ the new pictures at the city art room?",
+  "options": [
+   "A. Have you seen",
+   "B. Did you saw",
+   "C. You have seen",
+   "D. Have seen you"
+  ],
+  "answer": "A. Have you seen",
+  "explanation": "Câu hỏi hiện tại hoàn thành có dạng Have/Has + chủ ngữ + V3."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Who did break (A) the glass cup (B) on the kitchen table (C) this morning (D)?",
+  "options": [
+   "A. did break",
+   "B. the glass cup",
+   "C. on the kitchen table",
+   "D. this morning"
+  ],
+  "answer": "A. did break -> broke",
+  "explanation": "Who làm chủ ngữ nên dùng trực tiếp động từ quá khứ, không thêm did."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Where have gone (A) all the people (B) who were helping (C) at the front desk (D)?",
+  "options": [
+   "A. have gone",
+   "B. all the people",
+   "C. who were helping",
+   "D. at the front desk"
+  ],
+  "answer": "A. have gone -> have all the people gone",
+  "explanation": "Trong câu hỏi hiện tại hoàn thành, trợ động từ đứng trước chủ ngữ."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Who _____ (make) the poster for this year's music show?",
+  "answer": "made",
+  "explanation": "Dùng quá khứ đơn made để hỏi ai đã làm tấm áp phích."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "What _____ (take place) at the end of the film? I fell asleep ten minutes before it finished.",
+  "answer": "took place",
+  "explanation": "Dùng quá khứ đơn took place để hỏi sự việc đã xảy ra."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "How many people _____ (attend) the computer class yesterday afternoon?",
+  "answer": "attended",
+  "explanation": "Dùng quá khứ đơn attended vì có mốc thời gian yesterday afternoon."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "What did fall (A) from the old tree (B) at the corner (C) of the school yard (D)?",
+  "options": [
+   "A. did fall",
+   "B. from the old tree",
+   "C. at the corner",
+   "D. of the school yard"
+  ],
+  "answer": "A. did fall -> fell",
+  "explanation": "What làm chủ ngữ nên dùng trực tiếp động từ quá khứ fell."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Which student (A) did win (B) the school game (C) last Friday (D)?",
+  "options": [
+   "A. Which student",
+   "B. did win",
+   "C. the school game",
+   "D. last Friday"
+  ],
+  "answer": "B. did win -> won",
+  "explanation": "Which student làm chủ ngữ nên dùng trực tiếp động từ quá khứ won."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "When will arrive (A) the people (B) from the other school (C) in Busan (D)?",
+  "options": [
+   "A. When will arrive",
+   "B. the people",
+   "C. from the other school",
+   "D. in Busan"
+  ],
+  "answer": "A. When will arrive -> When will the people arrive",
+  "explanation": "Trong câu hỏi có will, chủ ngữ phải đứng giữa will và động từ nguyên mẫu."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "What (A) kind of phone (B) you use (C) to make your travel videos (D) look so good?",
+  "options": [
+   "A. kind of phone",
+   "B. you use",
+   "C. to make your travel videos",
+   "D. look so good"
+  ],
+  "answer": "B. you use -> do you use",
+  "explanation": "Câu hỏi hiện tại đơn với chủ ngữ you cần trợ động từ do."
+ }
+]

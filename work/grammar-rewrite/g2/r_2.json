@@ -1,0 +1,181 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Water ______ (boil) at 100 degrees Celsius.",
+  "answer": "boils",
+  "explanation": "Dùng hiện tại đơn để diễn tả một sự thật khoa học. Chủ ngữ Water không đếm được nên dùng boils."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "I ______ (promise) I won't tell anyone about your party.",
+  "answer": "promise",
+  "explanation": "Dùng hiện tại đơn với động từ promise để diễn tả lời hứa."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "What (A) do your sister (B) usually do after she (C) gets home from work (D) every day?",
+  "options": [
+   "A. do",
+   "B. usually do",
+   "C. gets home from work",
+   "D. every day"
+  ],
+  "answer": "A. do -> does",
+  "explanation": "Chủ ngữ your sister là ngôi thứ ba số ít nên câu hỏi hiện tại đơn dùng does."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The earth ______ (move) around the sun once every 365 days.",
+  "answer": "moves",
+  "explanation": "Dùng hiện tại đơn để diễn tả sự thật khoa học. The earth là chủ ngữ số ít nên động từ thêm -s."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "What time ______ the last bus ______ (leave) the airport?",
+  "answer": "does / leave",
+  "explanation": "Câu hỏi hiện tại đơn với chủ ngữ số ít dùng does + động từ nguyên mẫu."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "I ______ (say sorry) for the delay in sending you the new bill.",
+  "answer": "say sorry",
+  "explanation": "Dùng hiện tại đơn để diễn tả lời xin lỗi. Chủ ngữ I đi với động từ nguyên mẫu."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "How many languages ______ your teacher ______ (speak)?",
+  "answer": "does / speak",
+  "explanation": "Câu hỏi hiện tại đơn với chủ ngữ số ít dùng does + động từ nguyên mẫu."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Both of my parents ______ (teach) English at a local school.",
+  "answer": "teach",
+  "explanation": "Both of my parents là chủ ngữ số nhiều nên dùng động từ nguyên mẫu teach."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "In Vietnam, most post offices ______ at 7:30 a.m. from Monday to Friday.",
+  "options": [
+   "A. open",
+   "B. opens",
+   "C. are opening",
+   "D. opened"
+  ],
+  "answer": "A. open",
+  "explanation": "Dùng hiện tại đơn để diễn tả giờ mở cửa theo lịch thường xuyên."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "I ______ that you check the address again before sending the package.",
+  "options": [
+   "A. am advising",
+   "B. advises",
+   "C. advise",
+   "D. advised"
+  ],
+  "answer": "C. advise",
+  "explanation": "Advise diễn tả lời khuyên; dùng hiện tại đơn với chủ ngữ I."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Why ______ this printer always ______ out of paper so quickly?",
+  "options": [
+   "A. do / run",
+   "B. is / run",
+   "C. does / runs",
+   "D. does / run"
+  ],
+  "answer": "D. does / run",
+  "explanation": "Chủ ngữ this printer là số ít nên dùng does; sau does, động từ ở dạng nguyên mẫu."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The wind ______ the leaves around the garden.",
+  "options": [
+   "A. move",
+   "B. moves",
+   "C. moving",
+   "D. is move"
+  ],
+  "answer": "B. moves",
+  "explanation": "Diễn tả một sự thật chung ở hiện tại đơn; chủ ngữ số ít nên động từ thêm -s."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "My roommate ______ meat, but she eats fish and other food.",
+  "options": [
+   "A. don't eat",
+   "B. isn't eating",
+   "C. doesn't eat",
+   "D. doesn't eats"
+  ],
+  "answer": "C. doesn't eat",
+  "explanation": "Dùng doesn't + động từ nguyên mẫu để diễn tả thói quen hoặc sở thích của chủ ngữ số ít."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "We ______ with your idea to move the weekly meeting to Tuesday mornings.",
+  "options": [
+   "A. are agreeing",
+   "B. agrees",
+   "C. agree",
+   "D. agreed"
+  ],
+  "answer": "C. agree",
+  "explanation": "Agree thường dùng ở hiện tại đơn để diễn tả ý kiến hoặc sự đồng ý."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The bus to the town (A) depart (B) every hour (C) from 6 a.m. (D) until late at night.",
+  "options": [
+   "A. depart",
+   "B. every hour",
+   "C. from 6 a.m.",
+   "D. until late at night"
+  ],
+  "answer": "A. depart -> departs",
+  "explanation": "Chủ ngữ The bus là số ít và every hour diễn tả lịch trình thường xuyên nên dùng departs."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I (A) am needing (B) some help with (C) this job (D) today.",
+  "options": [
+   "A. am needing",
+   "B. some help with",
+   "C. this job",
+   "D. today"
+  ],
+  "answer": "A. am needing -> need",
+  "explanation": "Need thường dùng ở thì hiện tại đơn để diễn tả nhu cầu."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Rice (A) don't grow well (B) in places where (C) there is little rain (D) during the year.",
+  "options": [
+   "A. don't grow",
+   "B. in places",
+   "C. there is little rain",
+   "D. during the year"
+  ],
+  "answer": "A. don't grow -> doesn't grow",
+  "explanation": "Rice là danh từ không đếm được, được xem là chủ ngữ số ít nên dùng doesn't grow."
+ }
+]

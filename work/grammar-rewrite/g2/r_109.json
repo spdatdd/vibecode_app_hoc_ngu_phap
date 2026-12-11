@@ -1,0 +1,107 @@
+[
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Anna (A) likes (B) very much (C) hot food (D) from Thailand.",
+  "options": [
+   "A. Anna",
+   "B. likes",
+   "C. very much",
+   "D. hot food"
+  ],
+  "answer": "C. very much -> hot food from Thailand very much",
+  "explanation": "Khi bổ nghĩa cho động từ like, very much thường đứng sau phần nội dung được yêu thích."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "The man (A) brought (B) at noon (C) the big box (D) to my home.",
+  "options": [
+   "A. The man",
+   "B. brought",
+   "C. at noon",
+   "D. the big box"
+  ],
+  "answer": "C. at noon -> the big box to my home at noon",
+  "explanation": "Trật tự tự nhiên là động từ + tân ngữ + nơi chốn + thời gian."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "My friends (A) go (B) every summer (C) to a quiet place (D) by the sea.",
+  "options": [
+   "A. My friends",
+   "B. go",
+   "C. every summer",
+   "D. to a quiet place"
+  ],
+  "answer": "C. every summer -> to a quiet place by the sea every summer",
+  "explanation": "Trạng ngữ chỉ thời gian thường đứng cuối câu sau cụm chỉ nơi chốn."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Sắp xếp lại cụm từ trong ngoặc: Please leave ___ (by the front door / your shoes).",
+  "answer": "your shoes by the front door",
+  "explanation": "Trật tự đúng là động từ + tân ngữ + cụm chỉ nơi chốn."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Sắp xếp lại cụm từ trong ngoặc: She ___ (to the airport / her cousin / drove) in the morning.",
+  "answer": "drove her cousin to the airport",
+  "explanation": "Trật tự đúng là động từ + người + nơi đến."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn câu có trật tự từ tự nhiên nhất:",
+  "options": [
+   "A. Next Saturday, I'm going to a music class.",
+   "B. I'm going next Saturday to a music class.",
+   "C. I'm next Saturday going to a music class.",
+   "D. A music class I'm going to next Saturday."
+  ],
+  "answer": "A. Next Saturday, I'm going to a music class.",
+  "explanation": "Trạng ngữ thời gian có thể đứng đầu câu, trước chủ ngữ và động từ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "My aunt (A) visits (B) every weekend (C) her family (D) in Hue.",
+  "options": [
+   "A. My aunt",
+   "B. visits",
+   "C. every weekend",
+   "D. her family"
+  ],
+  "answer": "C. every weekend -> her family in Hue every weekend",
+  "explanation": "Trạng ngữ chỉ thời gian thường đứng cuối câu sau cụm chỉ nơi chốn."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Please (A) hang (B) in the hall (C) your wet clothes (D) to dry.",
+  "options": [
+   "A. Please",
+   "B. hang",
+   "C. in the hall",
+   "D. your wet clothes"
+  ],
+  "answer": "C. in the hall -> your wet clothes in the hall",
+  "explanation": "Trật tự tự nhiên là động từ + tân ngữ + cụm chỉ nơi chốn."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "She (A) plays (B) quite well (C) the guitar (D) at home.",
+  "options": [
+   "A. She",
+   "B. plays",
+   "C. quite well",
+   "D. the guitar"
+  ],
+  "answer": "C. quite well -> the guitar quite well",
+  "explanation": "Tân ngữ the guitar đứng sau động từ và trước trạng từ chỉ cách thức quite well."
+ }
+]

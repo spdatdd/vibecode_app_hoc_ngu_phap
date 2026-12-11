@@ -1,0 +1,179 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "People ______ (collect) over two hundred plastic bottles so far.",
+  "answer": "have collected",
+  "explanation": "People là chủ ngữ số nhiều; dùng have + quá khứ phân từ trong thì hiện tại hoàn thành."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Trang ______ three cups of tea today, and it's only 12 o'clock.",
+  "options": [
+   "A. drank",
+   "B. has drunk",
+   "C. drinks",
+   "D. is drinking"
+  ],
+  "answer": "B. has drunk",
+  "explanation": "Today là khoảng thời gian chưa kết thúc nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Everything is going well; we ______ any problems in the last few days.",
+  "options": [
+   "A. didn't have",
+   "B. haven't had",
+   "C. don't have",
+   "D. hadn't had"
+  ],
+  "answer": "B. haven't had",
+  "explanation": "In the last few days chỉ khoảng thời gian kéo dài đến hiện tại, dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "It's the first time my younger brother (A) flies (B) on a plane, so he (C) looks very (D) excited.",
+  "options": [
+   "A. flies",
+   "B. on a plane",
+   "C. looks very",
+   "D. excited"
+  ],
+  "answer": "A. flies -> has flown",
+  "explanation": "It's the first time đi với thì hiện tại hoàn thành."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "I (A) don't read any books (B) recently because I've been (C) too busy studying for (D) my exams.",
+  "options": [
+   "A. don't read",
+   "B. any books",
+   "C. too busy studying for",
+   "D. my exams"
+  ],
+  "answer": "A. don't read -> haven't read",
+  "explanation": "Recently diễn tả khoảng thời gian gần đây kéo dài đến hiện tại, dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Have you ever ______ (eat) rice cake?",
+  "answer": "eaten",
+  "explanation": "Ever thường dùng trong câu hỏi trải nghiệm; sau have dùng quá khứ phân từ eaten."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "It's the best speech I ______ (ever / hear).",
+  "answer": "have ever heard",
+  "explanation": "So sánh nhất kết hợp với trải nghiệm đến hiện tại thường dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "This is the first time our school team ______ the school prize.",
+  "options": [
+   "A. wins",
+   "B. won",
+   "C. is winning",
+   "D. has won"
+  ],
+  "answer": "D. has won",
+  "explanation": "This is the first time đi với thì hiện tại hoàn thành."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "We ______ three shows this month, and we plan to see one more on Sunday.",
+  "options": [
+   "A. visited",
+   "B. are visiting",
+   "C. have visited",
+   "D. visit"
+  ],
+  "answer": "C. have visited",
+  "explanation": "This month là khoảng thời gian chưa kết thúc nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "This is the first time (A) my grandfather (B) tastes (C) green tea ice cream, and he (D) loves it.",
+  "options": [
+   "A. my grandfather",
+   "B. tastes",
+   "C. green tea ice cream",
+   "D. loves it"
+  ],
+  "answer": "B. tastes -> has tasted",
+  "explanation": "This is the first time yêu cầu thì hiện tại hoàn thành."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Have you (A) ever (B) rode a horse (C) along a mountain path (D) before?",
+  "options": [
+   "A. ever",
+   "B. rode a horse",
+   "C. along a mountain path",
+   "D. before"
+  ],
+  "answer": "B. rode a horse -> ridden a horse",
+  "explanation": "Sau have dùng quá khứ phân từ; ride có dạng quá khứ phân từ là ridden."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Everything (A) goes well (B) so far this year, and (C) the students are (D) very active.",
+  "options": [
+   "A. goes well",
+   "B. so far this year",
+   "C. the students are",
+   "D. very active"
+  ],
+  "answer": "A. goes well -> has gone well",
+  "explanation": "So far diễn tả khoảng thời gian từ trước đến hiện tại, dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I (A) didn't drink (B) any fizzy drinks (C) today because I'm trying to cut down (D) on sugar.",
+  "options": [
+   "A. didn't drink",
+   "B. any fizzy drinks",
+   "C. today",
+   "D. on sugar"
+  ],
+  "answer": "A. didn't drink -> haven't drunk",
+  "explanation": "Today chưa kết thúc nên dùng hiện tại hoàn thành để nói về việc chưa uống."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "People (A) haven't had (B) any trouble with (C) their new roof (D) in the last few weeks ago.",
+  "options": [
+   "A. haven't had",
+   "B. any trouble with",
+   "C. their new roof",
+   "D. in the last few weeks ago"
+  ],
+  "answer": "D. in the last few weeks ago -> in the last few weeks",
+  "explanation": "In the last few weeks không đi với ago vì hai cách diễn đạt thời gian này không dùng cùng nhau."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "It's the fourth time (A) the delivery truck (B) is breaking down (C) on this high (D) mountain road.",
+  "options": [
+   "A. the delivery truck",
+   "B. is breaking down",
+   "C. on this high",
+   "D. mountain road"
+  ],
+  "answer": "B. is breaking down -> has broken down",
+  "explanation": "It's the fourth time đi với thì hiện tại hoàn thành."
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "What would you do if you _____ (find) a bag full of money on the street?",
+  "answer": "found",
+  "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "If you _____ the directions carefully, you probably wouldn't make that mistake.",
+  "options": [
+   "A. read",
+   "B. would read",
+   "C. reading",
+   "D. will read"
+  ],
+  "answer": "A. read",
+  "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "If they would offer (A) me the job, I would accept (B) it without (C) any fear (D).",
+  "options": [
+   "A. would offer",
+   "B. would accept",
+   "C. without",
+   "D. any fear"
+  ],
+  "answer": "A. would offer -> offered",
+  "explanation": "Trong câu điều kiện loại 2, mệnh đề if dùng quá khứ đơn, không dùng would."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "We might (A) arrive earlier if there wasn't (B) so many cars (C) on the main road today, wouldn't we (D)?",
+  "options": [
+   "A. might",
+   "B. wasn't",
+   "C. so many cars",
+   "D. wouldn't we"
+  ],
+  "answer": "D. wouldn't we -> mightn't we",
+  "explanation": "Câu hỏi đuôi phải dùng mightn't để phù hợp với might trong mệnh đề chính."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "If the shop ________ (be) still open, I'll buy some bread.",
+  "answer": "is",
+  "explanation": "Câu điều kiện loại 1 dùng hiện tại đơn trong mệnh đề if."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "If I ________ (own) a small boat, I would spend every weekend on the sea.",
+  "answer": "owned",
+  "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "She ________ (not / feel) so tired at work if she went to bed before 12 o'clock.",
+  "answer": "wouldn't feel",
+  "explanation": "Câu điều kiện loại 2 dùng would + động từ nguyên mẫu ở mệnh đề chính."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "If there ________ (be) no traffic lights on this busy road, there would be many car crashes every day.",
+  "answer": "were",
+  "explanation": "Câu điều kiện loại 2 dùng were với chủ ngữ there trong giả định."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "I ________ that costly watch even if I had plenty of money.",
+  "options": [
+   "A. won't buy",
+   "B. wouldn't buy",
+   "C. didn't buy",
+   "D. don't buy"
+  ],
+  "answer": "B. wouldn't buy",
+  "explanation": "Wouldn't + động từ nguyên mẫu diễn tả kết quả giả định trong câu điều kiện loại 2."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "If the museum ________ free entry on Sundays, more local families would visit.",
+  "options": [
+   "A. offers",
+   "B. offered",
+   "C. will offer",
+   "D. would offer"
+  ],
+  "answer": "B. offered",
+  "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "If I ________ speak three languages well, I would apply for that job.",
+  "options": [
+   "A. can",
+   "B. could",
+   "C. will",
+   "D. would"
+  ],
+  "answer": "B. could",
+  "explanation": "Could diễn tả khả năng giả định trong câu điều kiện loại 2."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "If you (A) will do (B) your work before 8 p.m., we (C) can watch a film (D) together.",
+  "options": [
+   "A. If you",
+   "B. will do",
+   "C. your work before 8 p.m.",
+   "D. can watch a film together"
+  ],
+  "answer": "B. will do -> do",
+  "explanation": "Câu điều kiện loại 1 dùng hiện tại đơn trong mệnh đề if."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "If my office (A) is nearer (B) to the river, I (C) would ride my bike to work (D) every day.",
+  "options": [
+   "A. If my office",
+   "B. is nearer",
+   "C. to the river, I",
+   "D. would ride my bike to work"
+  ],
+  "answer": "B. is nearer -> were nearer",
+  "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if; với giả định, có thể dùng were."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "They (A) could save (B) a lot of money if they (C) turn off (D) the air cooler at night.",
+  "options": [
+   "A. could save",
+   "B. a lot of money",
+   "C. turn off",
+   "D. the air cooler at night"
+  ],
+  "answer": "C. turn off -> turned off",
+  "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+ }
+]

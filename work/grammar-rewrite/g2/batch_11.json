@@ -1,0 +1,4495 @@
+[
+  {
+    "book": "grammar_2",
+    "unit_number": 121,
+    "title": "at/on/in (time)",
+    "focus": "Unit 121 hệ thống hóa cách dùng giới từ chỉ thời gian 'at' (giờ, thời điểm), 'on' (ngày, thứ) và 'in' (tháng, năm, mùa, buổi, khoảng thời gian tương lai), cùng các trường hợp không dùng giới từ. | Dùng '`at`' cho thời điểm trong ngày; dùng '`on`' cho các ngày và ngày tháng cụ thể; dùng '`in`' cho khoảng thời gian dài hơn như tháng, năm, thập kỷ, thế kỷ, mùa. => at + clock time | on + day/date | in + month/year/season/century | Các cụm cố định với '`at`': '`at the moment`', '`at present`', '`at this time`', '`at the same time`', '`at the weekend(s)`' (tiếng Anh-Mỹ có thể dùng '`on the weekend(s)`'), và '`at Christmas`' (nhưng dùng '`on Christmas Day`'). => at the moment / at the weekend / at Christmas ≠ on Christmas Day | Phân biệt '`at night`' (vào ban đêm nói chung) với '`in the night`' (trong một đêm cụ thể nào đó). => at night (nói chung) ≠ in the night (một đêm cụ thể) | Dùng '`in`' ",
+    "other_questions_in_unit": [
+      "Điền 'at', 'on' hoặc 'in': My sister's wedding is ___ 22 May.",
+      "Điền 'at', 'on' hoặc 'in': The bakery opens ___ 6:15 every morning.",
+      "Điền 'at', 'on' hoặc 'in': We are going on a camping trip ___ Tuesday afternoon.",
+      "Chọn đáp án đúng: 'The package should arrive ___ three days.'",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án đúng: 'It's dangerous to ride a bicycle without lights ___ night.'",
+      "Chọn đáp án đúng: 'She learned to play this piano piece ___ just two weeks.'",
+      "I usually (A) go jogging (B) in the park (C) in (D) Sunday mornings.",
+      "We exchanged (A) small gifts (B) at (C) Christmas Day (D) before lunch.",
+      "Điền 'at', 'on' hoặc 'in': Many families gather to watch fireworks ___ New Year's Eve.",
+      "Điền 'at', 'on', 'in' hoặc '-' (không điền): Are you planning to visit your grandparents ___ next weekend?",
+      "Điền 'at', 'on' hoặc 'in': Please wait here; the dentist will be ready to see you ___ ten minutes.",
+      "Điền 'at', 'on' hoặc 'in': I can't answer your call right now because I'm driving ___ the moment.",
+      "Chọn đáp án đúng: 'The museum was originally built ___ 1895.'",
+      "Chọn đáp án đúng: 'Our flight to Bangkok departs ___ 11:40 p.m. ___ Friday.'",
+      "Chọn đáp án đúng: 'They often go hiking in the mountains ___ autumn.'",
+      "We visited (A) our relatives (B) in Da Nang (C) on (D) last summer.",
+      "The first (A) Olympic Games (B) of the modern era (C) took place (D) on 1896.",
+      "Both speakers (A) started talking (B) in (C) the same time, (D) which confused the audience.",
+      "My brother (A) always drinks (B) a cup of green tea (C) on (D) 7 o'clock.",
+      "The concert (A) will begin (B) at (C) a quarter of an hour, (D) so please take your seats."
+    ],
+    "items": [
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Our neighborhood (A) holds a street festival (B) in (C) every October (D) to celebrate autumn.",
+        "options": [
+          "A. holds a street festival",
+          "B. in",
+          "C. every October",
+          "D. to celebrate autumn"
+        ],
+        "answer": "B. in -> (bỏ 'in')",
+        "explanation": "Không dùng giới từ 'in' trước 'every' ('every October').",
+        "out_of_scope": [
+          "neighborhood"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền 'at', 'on' hoặc 'in': The astronomy club meets ___ midnight when the sky is clearest.",
+        "answer": "at",
+        "explanation": "Dùng 'at' trước các thời điểm cụ thể trong ngày như 'at midnight', 'at noon', 'at sunrise'.",
+        "out_of_scope": [
+          "astronomy",
+          "midnight"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền 'at', 'on' hoặc 'in': Electric cars became much more popular ___ the 2020s.",
+        "answer": "in",
+        "explanation": "Dùng 'in' trước thập kỷ, thế kỷ, năm và tháng (ví dụ: 'in the 2020s').",
+        "out_of_scope": [
+          "electric"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Điền 'at', 'on' hoặc 'in': Heavy rain often causes traffic delays ___ the morning during monsoon season.",
+        "answer": "in",
+        "explanation": "Dùng 'in' cho các buổi trong ngày nói chung: 'in the morning', 'in the afternoon', 'in the evening'.",
+        "out_of_scope": [
+          "monsoon"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'We usually have a light lunch ___ noon before going back to work.'",
+        "options": [
+          "A. in",
+          "B. at",
+          "C. on",
+          "D. by"
+        ],
+        "answer": "B. at",
+        "explanation": "'noon' (giữa trưa) là một thời điểm cụ thể trong ngày nên đi với 'at' ('at noon').",
+        "out_of_scope": [
+          "noon"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+        "options": [
+          "A. Let's meet at this Friday afternoon.",
+          "B. Let's meet on this Friday afternoon.",
+          "C. Let's meet this Friday afternoon.",
+          "D. Let's meet in this Friday afternoon."
+        ],
+        "answer": "C. Let's meet this Friday afternoon.",
+        "explanation": "Không dùng giới từ 'at/on/in' trước cụm thời gian bắt đầu bằng 'this' ('this Friday afternoon').",
+        "out_of_scope": [
+          "trong",
+          "sau"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'She managed to finish the entire science project ___ four days.'",
+        "options": [
+          "A. at",
+          "B. on",
+          "C. in",
+          "D. during"
+        ],
+        "answer": "C. in",
+        "explanation": "Dùng 'in + khoảng thời gian' để diễn tả mất bao lâu để hoàn thành một việc gì đó ('in four days').",
+        "out_of_scope": [
+          "finish",
+          "project"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The library (A) stays open (B) until 10 p.m. (C) in (D) weekdays.",
+        "options": [
+          "A. stays",
+          "B. until",
+          "C. in",
+          "D. weekdays"
+        ],
+        "answer": "C. in -> on",
+        "explanation": "Với các ngày trong tuần nói chung, dùng 'on weekdays' (tiếng Anh-Anh) hoặc 'during the week', không dùng 'in weekdays'.",
+        "out_of_scope": [
+          "weekdays"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "Did you (A) receive any emails (B) from the HR team (C) at (D) Thursday morning?",
+        "options": [
+          "A. receive",
+          "B. from",
+          "C. at",
+          "D. Thursday morning"
+        ],
+        "answer": "C. at -> on",
+        "explanation": "Khi có tên thứ kết hợp với buổi trong ngày ('Thursday morning'), phải dùng 'on'.",
+        "out_of_scope": [
+          "hr"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 122,
+    "title": "on time and in time, at the end and in the end",
+    "focus": "Unit 122 phân biệt hai cặp cụm từ dễ nhầm lẫn: 'on time' (đúng giờ theo lịch) vs 'in time' (kịp lúc để làm gì), và 'at the end (of...)' (tại thời điểm kết thúc) vs 'in the end' (cuối cùng thì). | '`on time`' nghĩa là đúng giờ theo kế hoạch, đúng lịch trình, không bị trễ. => on time (punctual, not late) | '`in time (for something / to do something)`' nghĩa là kịp lúc, đủ sớm để làm việc gì đó; có thể nhấn mạnh bằng '`just in time`' (vừa kịp lúc, suýt thì muộn); trái nghĩa là '`too late`'. => (just) in time + for Noun / to V | '`at the end (of something)`' chỉ thời điểm kết thúc của một sự việc hoặc khoảng thời gian; không dùng '`in the end of...`'; trái nghĩa là '`at the beginning (of...)`'. => at the end of + Noun | '`in the end`' nghĩa là 'cuối cùng thì', dùng để nói về kết quả sau cùng của một tình huống; trái nghĩa với '`in the end`' là '`at first`' (ban đầu). => in the end (finally /",
+    "other_questions_in_unit": [
+      "Điền 'on time' hoặc 'in time': The ferry rarely departs ___ when the sea is rough.",
+      "Điền 'on time' hoặc 'in time': Thanks to the shortcut, we arrived at the airport ___ to check our luggage.",
+      "Chọn đáp án đúng: 'I reached the bus stop just ___ for the last bus.'",
+      "Chọn đáp án đúng: 'At first, the new software seemed confusing, but ___ I got used to it.'",
+      "Chọn câu đúng ngữ pháp:",
+      "He ran (A) down the platform (B) and jumped onto the train (C) just (D) on time to get a seat.",
+      "Điền 'on time' hoặc 'in time': The concert started right ___ at 8:00 p.m., without a single minute's delay.",
+      "Điền 'on time' hoặc 'in time': We ran to the post office and got there just ___ before it closed.",
+      "Điền 'at the end' hoặc 'in the end': All the actors came onto the stage and bowed ___ of the play.",
+      "Chọn đáp án đúng: 'Will you be home ___ for the live football match on TV?'",
+      "Chọn đáp án đúng: 'They looked at five different apartments, and ___ they chose the one near the park.'",
+      "I woke up (A) late, (B) so I didn't get (C) to the station (D) on time to catch the 6:30 train.",
+      "Please make sure (A) all invoices (B) are paid (C) in time (D) every month.",
+      "They arrived (A) at the theatre (B) just (C) on time for (D) the opening scene.",
+      "My aunt (A) is going (B) to retire (C) in the end of (D) this year."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Điền 'at the end' hoặc 'in the end': Employees usually receive their bonuses ___ of December.",
+        "answer": "at the end",
+        "explanation": "Trước 'of December' để chỉ thời điểm cuối tháng 12, phải dùng 'at the end'.",
+        "out_of_scope": [
+          "bonuses"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'We argued about where to go for dinner, and ___ we ordered pizza at home.'",
+        "options": [
+          "A. at the end",
+          "B. in the end",
+          "C. on time",
+          "D. at the end of"
+        ],
+        "answer": "B. in the end",
+        "explanation": "'cuối cùng thì' (kết quả sau cùng của một tình huống) -> dùng 'in the end'.",
+        "out_of_scope": [
+          "pizza"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "(A) In the end of (B) the marathon, (C) volunteers handed out (D) bottles of water.",
+        "options": [
+          "A. In the end of",
+          "B. the marathon",
+          "C. volunteers handed out",
+          "D. bottles of water"
+        ],
+        "answer": "A. In the end of -> At the end of",
+        "explanation": "Không dùng 'In the end of...'; phải dùng 'At the end of...'.",
+        "out_of_scope": [
+          "volunteers"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Our flight (A) was scheduled (B) for 8 a.m., and (C) it took off (D) in time.",
+        "options": [
+          "A. was scheduled",
+          "B. for 8 a.m.",
+          "C. it took off",
+          "D. in time"
+        ],
+        "answer": "D. in time -> on time",
+        "explanation": "Chuyến bay cất cánh đúng giờ theo lịch trình ('scheduled for 8 a.m.') phải dùng 'on time'.",
+        "out_of_scope": [
+          "scheduled"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền 'at the end' hoặc 'in the end': There is a short bibliography ___ of the research paper.",
+        "answer": "at the end",
+        "explanation": "'at the end of something' chỉ điểm kết thúc của một vật hoặc sự việc (cuối bài nghiên cứu).",
+        "out_of_scope": [
+          "bibliography"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền 'at the end' hoặc 'in the end': I tried fixing the printer myself for an hour, but ___ I called a technician.",
+        "answer": "in the end",
+        "explanation": "'in the end' nghĩa là cuối cùng thì (sau một quá trình cân nhắc hoặc thử nghiệm).",
+        "out_of_scope": [
+          "technician"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền 'on time' hoặc 'in time': If you submit your essay ___, you won't lose any marks for lateness.",
+        "answer": "on time",
+        "explanation": "Nộp bài đúng hạn quy định dùng 'on time'.",
+        "out_of_scope": [
+          "lateness"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền 'on time' hoặc 'in time': Firefighters arrived ___ to prevent the fire from spreading to the next building.",
+        "answer": "in time",
+        "explanation": "'in time to do something' nghĩa là đủ sớm/kịp lúc để làm gì đó.",
+        "out_of_scope": [
+          "prevent"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'We waited for the rain to stop for forty minutes, and ___ we decided to walk home.'",
+        "options": [
+          "A. at the end",
+          "B. in the end",
+          "C. on time",
+          "D. at last of"
+        ],
+        "answer": "B. in the end",
+        "explanation": "'in the end' diễn tả kết quả cuối cùng sau một khoảng thời gian chờ đợi.",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The conference schedule is very strict, so every speaker must finish ___.'",
+        "options": [
+          "A. in the end",
+          "B. at the end",
+          "C. on time",
+          "D. in time"
+        ],
+        "answer": "C. on time",
+        "explanation": "'on time' nghĩa là đúng giờ theo lịch trình nghiêm ngặt.",
+        "out_of_scope": [
+          "conference",
+          "schedule",
+          "finish"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+        "options": [
+          "A. In the end of the street, there is a small bakery.",
+          "B. At the end of the street, there is a small bakery.",
+          "C. On the end of the street, there is a small bakery.",
+          "D. By the end of the street, there is a small bakery."
+        ],
+        "answer": "B. At the end of the street, there is a small bakery.",
+        "explanation": "Dùng 'at the end of + danh từ' để chỉ vị trí cuối của con đường.",
+        "out_of_scope": [
+          "trong",
+          "sau"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The ambulance reached the accident scene ___ to save the driver's life.'",
+        "options": [
+          "A. on time",
+          "B. in time",
+          "C. at the end",
+          "D. in the end"
+        ],
+        "answer": "B. in time",
+        "explanation": "Dùng 'in time to + V' để nói kịp lúc làm việc gì đó.",
+        "out_of_scope": [
+          "ambulance"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The professor (A) always starts (B) his morning lecture (C) exactly (D) in time.",
+        "options": [
+          "A. always starts",
+          "B. his morning lecture",
+          "C. exactly",
+          "D. in time"
+        ],
+        "answer": "D. in time -> on time",
+        "explanation": "Bắt đầu bài giảng đúng giờ theo lịch trình phải dùng 'on time', không dùng 'in time'.",
+        "out_of_scope": [
+          "exactly"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "(A) In the end of (B) the movie, (C) the main character moves (D) to a quiet village.",
+        "options": [
+          "A. In the end of",
+          "B. the movie",
+          "C. moves",
+          "D. to a quiet village"
+        ],
+        "answer": "A. In the end of -> At the end of",
+        "explanation": "Khi có 'of + danh từ' (the movie), phải dùng 'At the end of', không dùng 'In the end of'.",
+        "out_of_scope": [
+          "movie"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "We had (A) many disagreements (B) during the project, (C) but (D) at the end everything worked out well.",
+        "options": [
+          "A. many disagreements",
+          "B. during the project",
+          "C. but",
+          "D. at the end"
+        ],
+        "answer": "D. at the end -> in the end",
+        "explanation": "Khi đứng một mình không có 'of' để nói 'cuối cùng thì', phải dùng 'in the end'.",
+        "out_of_scope": [
+          "project"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 123,
+    "title": "in/at/on (position) 1",
+    "focus": "Unit 123 hướng dẫn cách dùng giới từ chỉ vị trí cơ bản: 'in' (bên trong không gian khép kín hoặc chất lỏng), 'at' (điểm vị trí cụ thể), 'on' (bề mặt, đường thẳng, đảo), và sự khác biệt giữa chúng. | Dùng '`in`' để chỉ vị trí bên trong một không gian khép kín, khu vực có ranh giới hoặc trong chất lỏng. => in + enclosed space / area / liquid | Dùng '`at`' để chỉ một điểm vị trí cụ thể, nơi dừng chân hoặc vị trí gắn với chức năng. => at + specific point / functional spot | Phân biệt '`in`' và '`at`': '`in`' nhấn mạnh ở bên trong tòa nhà/không gian, còn '`at`' chỉ địa điểm nói chung hoặc điểm mốc bên ngoài/lối vào. => in (inside) ≠ at (point / outside / entrance) | Dùng '`on`' cho bề mặt, đường thẳng (sông, bờ biển, đường) hoặc hòn đảo. => on + surface / line / island | Đối chiếu '`in / on`' và '`at / on`': '`in the bottle`' (bên trong chai) khác '`on the bottle`' (nhãn dán trên bề mặt chai)",
+    "other_questions_in_unit": [
+      "Điền 'in', 'at' hoặc 'on': Let's meet ___ the main entrance of the art gallery at 3 p.m.",
+      "Chọn đáp án đúng: 'Who is that standing ___ the gate?'",
+      "Chọn đáp án đúng: 'My keys fell out of my pocket and landed ___ the grass.'",
+      "Chọn đáp án đúng: 'There isn't much juice left ___ the pitcher.'",
+      "Chọn đáp án đúng: 'You'll find the vocabulary list ___ page 42.'",
+      "The bus (A) stopped (B) in (C) the bus stop (D) near the central park.",
+      "Điền 'in', 'at' hoặc 'on': We spent the whole afternoon relaxing ___ a quiet sandy island.",
+      "Điền 'in', 'at' hoặc 'on': Have you seen my silver watch? I think I left it ___ the bedside table.",
+      "Điền 'in', 'at' hoặc 'on': The children are playing hide-and-seek ___ the garden behind the house.",
+      "Chọn đáp án đúng: 'Please put the dirty plates ___ the sink before you go to bed.'",
+      "She keeps (A) all her winter coats (B) on (C) the large wardrobe (D) in the hallway.",
+      "We arranged (A) to meet (B) in (C) the corner of the street (D) outside the bank.",
+      "There is (A) a polite notice (B) in (C) the glass door (D) of the café.",
+      "Don't forget (A) to put some stamps (B) in (C) the envelope (D) before mailing it.",
+      "He was (A) waiting patiently (B) in (C) the traffic lights (D) for his friend."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': There is a colorful label ___ the front of the jam jar.",
+        "answer": "on",
+        "explanation": "Nhãn dán nằm trên bề mặt của lọ mứt, nên dùng 'on'.",
+        "out_of_scope": [
+          "colorful",
+          "label"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': Please sign your name ___ the dotted line at the bottom.",
+        "answer": "on",
+        "explanation": "'the dotted line' là một đường kẻ trên bề mặt giấy, nên dùng 'on'.",
+        "out_of_scope": [
+          "dotted"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "There was (A) a spider (B) crawling (C) in (D) the ceiling above my bed.",
+        "options": [
+          "A. a spider",
+          "B. crawling",
+          "C. in",
+          "D. the ceiling"
+        ],
+        "answer": "C. in -> on",
+        "explanation": "Trần nhà là một bề mặt, nên phải dùng 'on the ceiling', không dùng 'in'.",
+        "out_of_scope": [
+          "ceiling"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "We pinned (A) a reminder note (B) at (C) the bulletin board (D) in the hallway.",
+        "options": [
+          "A. a reminder note",
+          "B. at",
+          "C. the bulletin board",
+          "D. in the hallway"
+        ],
+        "answer": "B. at -> on",
+        "explanation": "Ghim giấy lên bề mặt bảng tin phải dùng 'on the bulletin board'.",
+        "out_of_scope": [
+          "bulletin"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': There are several colorful paintings hanging ___ the living room wall.",
+        "answer": "on",
+        "explanation": "Dùng 'on' cho vị trí trên bề mặt thẳng đứng như bức tường ('on the wall').",
+        "out_of_scope": [
+          "colorful"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': Keep the fresh herbs ___ a small bowl of cold water.",
+        "answer": "in",
+        "explanation": "Dùng 'in' để chỉ vị trí bên trong một vật chứa hoặc trong chất lỏng ('in a small bowl').",
+        "out_of_scope": [
+          "herbs"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': Someone is knocking ___ the front door; could you check who it is?",
+        "answer": "at",
+        "explanation": "Dùng 'at' cho điểm vị trí cụ thể như cửa ra vào ('at the front door').",
+        "out_of_scope": [
+          "knocking"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': Turn left ___ the next crossroads and you will see the pharmacy.",
+        "answer": "at",
+        "explanation": "Dùng 'at' cho một điểm giao cắt trên đường như ngã tư ('at the crossroads').",
+        "out_of_scope": [
+          "pharmacy"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Vienna is a historic city located ___ the Danube River.'",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. inside"
+        ],
+        "answer": "B. on",
+        "explanation": "Dùng 'on' để chỉ thành phố hoặc thị trấn nằm dọc theo một con sông ('on the Danube River').",
+        "out_of_scope": [
+          "located"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The security guard is standing ___ the reception desk.'",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. into"
+        ],
+        "answer": "C. at",
+        "explanation": "Dùng 'at' để chỉ vị trí làm việc/chức năng tại bàn lễ tân ('at the reception desk').",
+        "out_of_scope": [
+          "guard"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'There is a small crack ___ the bottom of this ceramic mug.'",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "C. at",
+        "explanation": "Dùng 'at the bottom of...' để chỉ điểm dưới cùng của một vật.",
+        "out_of_scope": [
+          "ceramic"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'I noticed a tiny scratch ___ the screen of my new tablet.'",
+        "options": [
+          "A. in",
+          "B. at",
+          "C. on",
+          "D. inside"
+        ],
+        "answer": "C. on",
+        "explanation": "Màn hình là một bề mặt phẳng nên dùng 'on the screen'.",
+        "out_of_scope": [
+          "scratch"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The ducks were floating peacefully ___ the pond.'",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. by"
+        ],
+        "answer": "B. on",
+        "explanation": "Nổi trên mặt nước dùng 'on the pond' (hoặc 'on the water'); bơi bên dưới/trong nước dùng 'in'.",
+        "out_of_scope": [
+          "ducks",
+          "floating",
+          "pond"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "My grandmother (A) spends hours (B) sitting (C) on (D) her favorite armchair.",
+        "options": [
+          "A. spends hours",
+          "B. sitting",
+          "C. on",
+          "D. her favorite armchair"
+        ],
+        "answer": "C. on -> in",
+        "explanation": "Ngồi lọt lòng trong ghế bành có tay vịn (armchair) dùng 'in an armchair', khác với ghế thường (on a chair).",
+        "out_of_scope": [
+          "favorite"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The hikers (A) stopped to rest (B) in (C) the top (D) of the hill.",
+        "options": [
+          "A. stopped to rest",
+          "B. in",
+          "C. the top",
+          "D. of the hill"
+        ],
+        "answer": "B. in -> at",
+        "explanation": "Vị trí đỉnh đồi là một điểm cụ thể, phải dùng 'at the top of the hill'.",
+        "out_of_scope": [
+          "hikers"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 124,
+    "title": "in/at/on (position) 2",
+    "focus": "Unit 124 tổng hợp các cụm từ cố định chỉ vị trí với 'in', 'on' và 'at', cũng như cách phân biệt vị trí trước/sau ('in/at/on the front/back') và góc ('in/at/on the corner'). | Các cụm dùng '`in`': hàng/hàng ngũ ('`in a line`', '`in a row`', '`in a queue`'), hình ảnh và ấn phẩm ('`in a picture`', '`in a newspaper`', '`in a book`'), nơi làm việc/phòng ban ('`in an office`', '`in a department`'), không gian rộng ('`in the sky`', '`in the world`', '`in the country`'). => in a line/row | in a photo/newspaper | in the sky/world | Các cụm dùng '`on`': phương hướng trái/phải ('`on the left`', '`on the right`'), tầng nhà ('`on the ground floor`', '`on the second floor`'), danh sách/bản đồ/trang web ('`on a map`', '`on a menu`', '`on a list`', '`on a website`'), vị trí ven sông/bờ biển ('`on the coast`'), và '`on the way home`'. => on the left/right | on the ... floor | on a map/list/website | on t",
+    "other_questions_in_unit": [
+      "Điền 'in', 'at' hoặc 'on': Who is the person standing on the right ___ this photograph?",
+      "Chọn đáp án đúng: 'Please put a stamp ___ the top right corner of the envelope.'",
+      "Chọn đáp án đúng: 'The children sat quietly ___ the back of the car during the long drive.'",
+      "Chọn đáp án đúng: 'I couldn't find that tiny village ___ the map.'",
+      "Chọn đáp án đúng: 'We waited ___ a long queue outside the stadium for forty minutes.'",
+      "She placed (A) the antique armchair (B) on (C) the corner (D) of the living room.",
+      "You can check (A) the departure times (B) in (C) the airline's official website (D) tonight.",
+      "Điền 'in', 'at' hoặc 'on': In Britain, people drive ___ the left side of the road.",
+      "Điền 'in', 'at' hoặc 'on': Our seats were ___ the back of the cinema, so we could see the whole screen.",
+      "Điền 'in', 'at' hoặc 'on': I wrote my phone number ___ the back of the business card.",
+      "Điền 'in', 'at' hoặc 'on': Is there any vegetarian pasta dish ___ the menu tonight?",
+      "Điền 'in', 'at' hoặc 'on': Nha Trang is a popular seaside city ___ the central coast of Vietnam.",
+      "Điền 'in', 'at' hoặc 'on': She works ___ the marketing department of a multinational company.",
+      "Chọn đáp án đúng: 'There is a tall bookshelf ___ the corner of my study.'",
+      "Chọn đáp án đúng: 'Have you seen the photo of our team ___ today's newspaper?'",
+      "Chọn đáp án đúng: 'My grandmother prefers living ___ the country rather than in a crowded city.'",
+      "Chọn đáp án đúng: 'I sat ___ the front of the taxi so I could talk to the driver.'",
+      "Our apartment (A) is (B) in (C) the fifth floor, (D) right above the café.",
+      "There was (A) a long line (B) of people waiting (C) on (D) a queue outside the bakery.",
+      "The children (A) were seated (B) at (C) the back of the van (D) with their luggage."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': Our hotel room is ___ the third floor, overlooking the garden.",
+        "answer": "on",
+        "explanation": "Chỉ tầng nhà dùng 'on' ('on the third floor').",
+        "out_of_scope": [
+          "overlooking"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': Look! There are three hot-air balloons ___ the sky.",
+        "answer": "in",
+        "explanation": "Không gian bầu trời dùng 'in the sky'.",
+        "out_of_scope": [
+          "balloons"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The pharmacy (A) is located (B) in (C) the ground floor (D) of the shopping mall.",
+        "options": [
+          "A. is located",
+          "B. in",
+          "C. the ground floor",
+          "D. of the shopping mall"
+        ],
+        "answer": "B. in -> on",
+        "explanation": "Với tầng nhà ('the ground floor', 'the second floor'), phải dùng 'on', không dùng 'in'.",
+        "out_of_scope": [
+          "pharmacy",
+          "located",
+          "mall"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': All the students stood ___ a neat row for the school photograph.",
+        "answer": "in",
+        "explanation": "Dùng 'in a row / in a line / in a queue' khi xếp thành hàng.",
+        "out_of_scope": [
+          "neat"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The tallest skyscraper ___ the world is located in Dubai.'",
+        "options": [
+          "A. on",
+          "B. at",
+          "C. of",
+          "D. in"
+        ],
+        "answer": "D. in",
+        "explanation": "Cụm cố định là 'in the world' (trên thế giới).",
+        "out_of_scope": [
+          "skyscraper",
+          "located"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The teacher's desk is ___ the front of the classroom.'",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "C. at",
+        "explanation": "Với phòng học, hội trường, tòa nhà, dùng 'at the front/back of...'.",
+        "out_of_scope": [
+          "classroom"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Please write (A) your full name (B) in (C) the front (D) of your exam booklet.",
+        "options": [
+          "A. write",
+          "B. in",
+          "C. the front",
+          "D. of your exam booklet"
+        ],
+        "answer": "B. in -> on",
+        "explanation": "Viết lên mặt trước của tập đề thi (vật phẳng/bìa) phải dùng 'on the front of...'.",
+        "out_of_scope": [
+          "booklet"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Look! (A) Your name isn't (B) in (C) the guest list (D) for tonight's gala.",
+        "options": [
+          "A. Your name",
+          "B. in",
+          "C. the guest list",
+          "D. for tonight's gala"
+        ],
+        "answer": "B. in -> on",
+        "explanation": "Danh sách dùng với giới từ 'on' ('on the guest list').",
+        "out_of_scope": [
+          "guest",
+          "gala"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "The main post office (A) is situated (B) in (C) the right (D) as you exit the station.",
+        "options": [
+          "A. is situated",
+          "B. in",
+          "C. the right",
+          "D. as you exit"
+        ],
+        "answer": "B. in -> on",
+        "explanation": "Chỉ hướng bên phải dùng 'on the right', không dùng 'in the right'.",
+        "out_of_scope": [
+          "situated"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "I couldn't recognize (A) my cousin (B) on (C) that old family photo (D) at first.",
+        "options": [
+          "A. recognize",
+          "B. on",
+          "C. that old family photo",
+          "D. at first"
+        ],
+        "answer": "B. on -> in",
+        "explanation": "Nhân vật xuất hiện trong bức ảnh dùng 'in a photo', không dùng 'on a photo'.",
+        "out_of_scope": [
+          "recognize"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 125,
+    "title": "in/at/on (position) 3",
+    "focus": "Unit 125 hướng dẫn cách dùng 'in', 'at', 'on' với các trạng thái/địa điểm sinh hoạt ('in bed/hospital', 'at home/work/school'), sự kiện ('at a party/concert'), tòa nhà, điểm dừng hành trình và phương tiện đi lại. | Dùng '`in`' với trạng thái/nơi chốn đặc thù: '`in bed`', '`in hospital`', '`in prison`'. Dùng '`at`' với địa điểm sinh hoạt/học tập/làm việc: '`at home`', '`at work`', '`at school`', '`at university`', '`at college`' (có thể nói '`be home`' hoặc '`be at home`', nhưng hành động tại nhà luôn dùng '`do something at home`'). => in bed/hospital/prison ≠ at home/work/school/university | Dùng '`at`' khi nói ai đó đang tham dự một sự kiện ('`at a party`', '`at a conference`', '`at a concert`', '`at a wedding`', '`at a meeting`'). => at + event (party, concert, conference, wedding...) | Với tòa nhà, có thể dùng cả '`in`' và '`at`' tùy ngữ cảnh: ưu tiên '`at`' khi nói nơi diễn ra sự kiệ",
+    "other_questions_in_unit": [
+      "Điền 'in', 'at' hoặc 'on': There weren't many passengers ___ the bus this morning.",
+      "Điền 'in', 'at' hoặc 'on': I met my former classmate ___ a friend's wedding last weekend.",
+      "Chọn đáp án đúng: 'He works ___ home on Mondays and Wednesdays.'",
+      "Chọn đáp án đúng: 'Sorry, Ms. Hoa isn't ___ work today; she's taking a day off.'",
+      "We had (A) a wonderful time (B) in (C) the jazz concert (D) on Saturday night.",
+      "She is (A) still (B) on (C) bed because she (D) has a mild fever.",
+      "Điền 'in', 'at' hoặc 'on': Both of my sisters are studying engineering ___ university.",
+      "Điền 'in', 'at' hoặc 'on': He spent five years ___ prison before being released.",
+      "Điền 'in', 'at' hoặc 'on': It's unsafe to use your phone while riding ___ a motorbike.",
+      "Điền 'in', 'at' hoặc 'on': We got stuck in traffic ___ a taxi for nearly an hour.",
+      "Điền 'in', 'at' hoặc 'on': It's very hot outside, so it's much cooler ___ the cinema.",
+      "Chọn đáp án đúng: 'I didn't feel like going out, so I stayed ___ home and read a novel.'",
+      "Chọn đáp án đúng: 'I like reading e-books while travelling ___ the train.'",
+      "Chọn đáp án đúng: 'She usually listens to podcasts ___ her way to work.'",
+      "Chọn đáp án đúng: 'Excuse me, is Mr. Tuan ___ his desk? I need his signature.'",
+      "My younger brother (A) is still (B) in (C) school, (D) but he will graduate next June.",
+      "We had to wait (A) twenty minutes (B) on (C) the taxi (D) because of the street parade.",
+      "They sailed (A) across the bay (B) in (C) a large cruise ship (D) during the holiday.",
+      "Please don't call (A) after 10 p.m. because (B) I am usually (C) at (D) bed by then.",
+      "The kids (A) love riding (B) in (C) their bicycles (D) along the park path.",
+      "Does the express bus (A) stop (B) in (C) Da Lat (D) on its way to Nha Trang?"
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': My grandfather has been ___ hospital for three days for a routine checkup.",
+        "answer": "in",
+        "explanation": "Nằm viện điều trị dùng cụm cố định 'in hospital'.",
+        "out_of_scope": [
+          "checkup"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'It's raining hard, so let's wait ___ the car until it eases up.'",
+        "options": [
+          "A. on",
+          "B. at",
+          "C. in",
+          "D. to"
+        ],
+        "answer": "C. in",
+        "explanation": "Với ô tô ('car') và taxi, dùng giới từ 'in' ('in the car').",
+        "out_of_scope": [
+          "eases"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Does this train stop ___ Hue before continuing to Hanoi?'",
+        "options": [
+          "A. in",
+          "B. at",
+          "C. on",
+          "D. to"
+        ],
+        "answer": "B. at",
+        "explanation": "Khi coi một thành phố là một điểm dừng trên hành trình tàu/xe, dùng 'at' ('stop at Hue').",
+        "out_of_scope": [
+          "continuing"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "He (A) accidentally left (B) his laptop bag (C) in (D) the plane.",
+        "options": [
+          "A. accidentally left",
+          "B. his laptop bag",
+          "C. in",
+          "D. the plane"
+        ],
+        "answer": "C. in -> on",
+        "explanation": "Với máy bay ('plane'), phải dùng 'on the plane', không dùng 'in'.",
+        "out_of_scope": [
+          "accidentally"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': Did you see Dr. Minh ___ the medical conference yesterday?",
+        "answer": "at",
+        "explanation": "Dùng 'at' khi nói ai đó tham dự một sự kiện như hội nghị ('at the conference').",
+        "out_of_scope": [
+          "conference"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'at' hoặc 'on': Our flight from Seoul stopped ___ Taipei for two hours to refuel.",
+        "answer": "at",
+        "explanation": "Dùng 'at' cho điểm dừng chân trên một hành trình ('stop at a place').",
+        "out_of_scope": [
+          "refuel"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'There were over three hundred guests ___ the company's anniversary party.'",
+        "options": [
+          "A. in",
+          "B. at",
+          "C. on",
+          "D. inside"
+        ],
+        "answer": "B. at",
+        "explanation": "Dùng 'at' với các sự kiện: 'at a party', 'at a wedding', 'at a concert'.",
+        "out_of_scope": [
+          "guests"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'My uncle is ___ sea for three months working on a cargo ship.'",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. by"
+        ],
+        "answer": "C. at",
+        "explanation": "Cụm cố định 'at sea' nghĩa là đang lênh đênh trên biển (trên tàu thủy).",
+        "out_of_scope": [
+          "cargo"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "We met (A) several old colleagues (B) in (C) the annual charity dinner (D) last Friday.",
+        "options": [
+          "A. several old colleagues",
+          "B. in",
+          "C. the annual charity dinner",
+          "D. last Friday"
+        ],
+        "answer": "B. in -> at",
+        "explanation": "Tham dự một sự kiện/buổi tiệc tối dùng 'at', không dùng 'in'.",
+        "out_of_scope": [
+          "charity"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 126,
+    "title": "to, at, in and into",
+    "focus": "Unit 126 phân biệt giới từ chỉ hướng chuyển động ('to', 'into', 'out of') với giới từ chỉ vị trí tĩnh ('at', 'in'), cách dùng 'been to', phân biệt 'get to' vs 'arrive in/at', và quy tắc không dùng 'to' trước 'home'. | Dùng '`to`' để chỉ hướng chuyển động đến một địa điểm hoặc sự kiện; đối chiếu '`to`' (di chuyển) với '`in/at`' (vị trí tĩnh). => go / drive / fly / walk + to + place ≠ live in / stay at (static) | Cấu trúc '`(I've) been to`' dùng để nói từng đến một nơi hoặc tham gia một sự kiện nào đó. => have/has been to + place/event | Phân biệt '`get`' và '`arrive`': dùng '`get to`' một nơi, nhưng với '`arrive`' phải dùng '`arrive in`' (thành phố, quốc gia) hoặc '`arrive at`' (địa điểm cụ thể, sự kiện) — tuyệt đối không dùng '`arrive to`'. => get to + place | arrive in + city/country | arrive at + building/event | Với '`home`', không dùng giới từ '`to`' trước '`home`' khi đi với động từ",
+    "other_questions_in_unit": [
+      "Điền giới từ thích hợp (to / in / at): When we arrived ___ the museum, there was already a long line outside.",
+      "Điền giới từ thích hợp (to / in / at / -): I'm exhausted, so I'm going ___ home right after this meeting.",
+      "Điền giới từ thích hợp (into / out of / off): Don't forget to get ___ the bus at the next stop near the library.",
+      "Chọn đáp án đúng: 'Have you ever ___ Japan during the autumn season?'",
+      "Chọn câu đúng ngữ pháp:",
+      "Chọn đáp án đúng: 'I'm going ___ the supermarket to buy some fresh fruit.'",
+      "Chọn đáp án đúng: 'He opened the wooden box and put the old letters ___ it.'",
+      "They (A) arrived (B) to (C) the airport (D) two hours before their flight.",
+      "What time (A) did you (B) get (C) to home (D) last night?",
+      "She (A) got (B) out of (C) the train (D) at the central station.",
+      "Điền giới từ thích hợp (to / in / at / -): What time did your brother get ___ home from football practice?",
+      "Điền giới từ thích hợp (to / in / at): We have never been ___ a live opera performance before.",
+      "Điền giới từ thích hợp (to / in / at): How long does it usually take to get ___ the city centre from here?",
+      "Điền giới từ thích hợp (to / in / at): After driving for three hours, we stayed ___ a small guesthouse near the lake.",
+      "Chọn đáp án đúng: 'When we ___ the theatre, the play had already begun.'",
+      "Chọn đáp án đúng: 'Please ___ the train quickly; the doors are about to close.'",
+      "Chọn đáp án đúng: 'Next month, my cousin is moving ___ Melbourne to start a new job.'",
+      "Chọn đáp án đúng: 'It started pouring with rain just as we ___ home.'",
+      "We (A) arrived (B) to (C) the ferry terminal (D) twenty minutes early.",
+      "My parents (A) have never (B) been (C) in (D) Europe before.",
+      "Let's (A) go (B) to home (C) now before (D) the traffic gets worse.",
+      "I asked (A) the driver to stop (B) so I could (C) get off (D) the taxi near the bank.",
+      "She forgot (A) to lock the gate (B) when she (C) went out (D) the house."
+    ],
+    "items": [
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (to / in / at): Our flight finally arrived ___ Singapore shortly after midnight.",
+        "answer": "in",
+        "explanation": "Dùng 'arrive in' khi đến một thành phố hoặc quốc gia (Singapore).",
+        "out_of_scope": [
+          "midnight"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (into / out of / onto): The cat jumped ___ the open cardboard box and fell asleep.",
+        "answer": "into",
+        "explanation": "Chỉ sự chuyển động từ bên ngoài vào bên trong vật chứa dùng 'into'.",
+        "out_of_scope": [
+          "cardboard"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (into / out of / off): She unlocked the door, stepped ___ the taxi, and paid the driver.",
+        "answer": "out of",
+        "explanation": "Ra khỏi ô tô con hoặc taxi dùng 'get/step out of'.",
+        "out_of_scope": [
+          "stepped"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+        "options": [
+          "A. Have you ever been in South Korea?",
+          "B. Have you ever been at South Korea?",
+          "C. Have you ever been to South Korea?",
+          "D. Have you ever gone in South Korea?"
+        ],
+        "answer": "C. Have you ever been to South Korea?",
+        "explanation": "Hỏi ai đó đã từng đến một quốc gia nào chưa dùng 'Have you ever been to...?'.",
+        "out_of_scope": [
+          "trong",
+          "sau"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'He walked ___ the conference room and greeted everyone warmly.'",
+        "options": [
+          "A. into",
+          "B. at",
+          "C. on",
+          "D. onto"
+        ],
+        "answer": "A. into",
+        "explanation": "Di chuyển từ ngoài bước vào trong phòng dùng 'walk into'.",
+        "out_of_scope": [
+          "conference"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "When did (A) the delegation (B) arrive (C) at (D) Hanoi for the summit?",
+        "options": [
+          "A. the delegation",
+          "B. arrive",
+          "C. at",
+          "D. Hanoi"
+        ],
+        "answer": "C. at -> in",
+        "explanation": "Đến một thành phố lớn hoặc quốc gia ('Hanoi') dùng 'arrive in', không dùng 'arrive at'.",
+        "out_of_scope": [
+          "delegation"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "After graduating, (A) he decided (B) to return (C) at (D) his hometown.",
+        "options": [
+          "A. After graduating",
+          "B. to return",
+          "C. at",
+          "D. his hometown"
+        ],
+        "answer": "C. at -> to",
+        "explanation": "Động từ chỉ hướng quay trở về một nơi dùng 'return to', không dùng 'return at'.",
+        "out_of_scope": [
+          "decided",
+          "hometown"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 127,
+    "title": "in/on/at (other uses)",
+    "focus": "Ngoài chỉ thời gian và địa điểm, các giới từ in, on, at còn được dùng trong nhiều cụm cố định chỉ thời tiết, ánh sáng, ngôn ngữ, tiền tệ, phương tiện truyền thông, chuyến đi, độ tuổi, tốc độ và nhiệt độ. | Dùng `in` để diễn tả điều kiện thời tiết/ánh sáng (`in the rain`, `in the sun`, `in the shade`, `in the dark`), ngôn ngữ và đơn vị tiền tệ (`in Russian`, `in dollars`), cũng như trạng thái tâm lý hoặc quan điểm (`in love`, `in a good/bad mood`, `in my opinion`). => in + the rain/sun/shade/dark | in + ngôn ngữ/tiền tệ | in + love/a good mood/my opinion | Dùng `on` trong các cụm cố định về phương tiện truyền thông (`on TV`, `on the radio`, `on the phone`) và một số trạng thái nhất định (`on fire`, `on purpose` = cố ý, `on the whole` = nhìn chung). => on + TV/the radio/the phone | on fire / on purpose / on the whole | Dùng `on` cho các chuyến đi hoặc hoạt động mang tính tạm thời: `(be/go)",
+    "other_questions_in_unit": [
+      "Please write your full name and address ___ capital letters on the registration form.",
+      "I couldn't see the steps clearly because the hallway was completely ___.",
+      "All prices (A) at this duty-free shop (B) are listed (C) on US dollars (D) rather than euros.",
+      "The chef (A) seems to be (B) on a very bad mood (C) today, so let's not (D) bother him.",
+      "Điền 'in', 'on' hoặc 'at': Ms. Lan is currently away ___ business in Singapore until Friday.",
+      "Điền 'in', 'on' hoặc 'at': Water boils ___ a temperature of 100 degrees Celsius at sea level.",
+      "Điền 'in', 'on' hoặc 'at': Factory workers went ___ strike to demand safer working conditions.",
+      "Điền 'in', 'on' hoặc 'at': He started his first software company ___ the age of twenty-two.",
+      "Điền 'in', 'on' hoặc 'at': I saw a fascinating documentary about deep-sea creatures ___ television last night.",
+      "Chọn đáp án đúng: '___, this new textbook is much easier to follow than the old one.'",
+      "Chọn đáp án đúng: 'She has been ___ the phone with customer service for twenty minutes.'",
+      "Chọn đáp án đúng: 'The two friends fell ___ at first sight and got married a year later.'",
+      "Chọn đáp án đúng: 'Let's move our chairs ___ so we don't get sunburned.'",
+      "All announcements (A) at the airport (B) are made (C) on English (D) and Vietnamese.",
+      "She is (A) going (B) in a holiday (C) to Phu Quoc Island (D) next month.",
+      "I don't think (A) he broke the vase (B) by purpose; (C) it was (D) an accident.",
+      "In the age (A) of eighteen, (B) she won a full scholarship (C) to study music (D) in Vienna."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "He spilled coffee on my notebook ___ purpose just to annoy me.",
+        "answer": "on",
+        "explanation": "Cụm cố định `on purpose` có nghĩa là cố ý, có chủ đích.",
+        "out_of_scope": [
+          "annoy"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The express train travels ___ a speed of nearly 300 kilometres per hour.",
+        "answer": "at",
+        "explanation": "Dùng `at` để chỉ tốc độ (`at a speed of ...`).",
+        "out_of_scope": [
+          "kilometres"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Did you hear that live interview with the astronaut ___ this morning?",
+        "options": [
+          "A. in the radio",
+          "B. at the radio",
+          "C. on the radio",
+          "D. with the radio"
+        ],
+        "answer": "C. on the radio",
+        "explanation": "Dùng `on` với các phương tiện truyền thông phát sóng như `on the radio`, `on TV`.",
+        "out_of_scope": [
+          "astronaut"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "No, thanks—I can't eat cheesecake right now because I'm ___.",
+        "options": [
+          "A. in a diet",
+          "B. at a diet",
+          "C. on a diet",
+          "D. for a diet"
+        ],
+        "answer": "C. on a diet",
+        "explanation": "Hoạt động/trạng thái ăn kiêng tạm thời dùng cụm `on a diet`.",
+        "out_of_scope": [
+          "cheesecake"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Our neighbours have gone to Da Lat ___ a short holiday.",
+        "options": [
+          "A. for",
+          "B. at",
+          "C. in",
+          "D. with"
+        ],
+        "answer": "A. for",
+        "explanation": "Khi có danh từ chỉ nơi đến (`go somewhere`), có thể dùng `for a holiday` (hoặc `go on holiday`).",
+        "out_of_scope": [
+          "neighbours"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The mountaineers (A) set up camp (B) in an altitude (C) of 4,200 metres before (D) nightfall.",
+        "options": [
+          "A. set up",
+          "B. in an altitude",
+          "C. of 4,200 metres",
+          "D. nightfall"
+        ],
+        "answer": "B. in an altitude -> at an altitude",
+        "explanation": "Để chỉ độ cao, phải dùng giới từ `at`: `at an altitude of ...`.",
+        "out_of_scope": [
+          "camp",
+          "altitude",
+          "nightfall"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'on' hoặc 'at': Please fill out this official form ___ black ink only.",
+        "answer": "in",
+        "explanation": "Dùng 'in' với chất liệu viết như mực, bút chì: 'in ink', 'in pencil'.",
+        "out_of_scope": [
+          "ink"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền 'in', 'on' hoặc 'at': Walking ___ the rain without a raincoat can easily make you catch a cold.",
+        "answer": "in",
+        "explanation": "Dùng 'in' với điều kiện thời tiết và ánh sáng: 'in the rain', 'in the sun', 'in the shade'.",
+        "out_of_scope": [
+          "raincoat"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'A passerby called the fire brigade immediately when the warehouse was ___.'",
+        "options": [
+          "A. in fire",
+          "B. at fire",
+          "C. on fire",
+          "D. by fire"
+        ],
+        "answer": "C. on fire",
+        "explanation": "Cụm cố định 'on fire' nghĩa là đang bốc cháy.",
+        "out_of_scope": [
+          "passerby",
+          "warehouse"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Can you translate this instruction manual ___ Japanese for me?'",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. at",
+          "D. into"
+        ],
+        "answer": "D. into",
+        "explanation": "Với động từ 'translate' (dịch sang ngôn ngữ khác), dùng 'translate ... into ...'; còn nếu nói viết/nói bằng ngôn ngữ gì thì dùng 'in'.",
+        "out_of_scope": [
+          "instruction",
+          "manual"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The racing car (A) was travelling (B) in a speed (C) of over 250 km/h (D) on the straight track.",
+        "options": [
+          "A. was travelling",
+          "B. in a speed",
+          "C. of over 250 km/h",
+          "D. on the straight track"
+        ],
+        "answer": "B. in a speed -> at a speed",
+        "explanation": "Diễn tả tốc độ dùng 'at a speed of...', không dùng 'in a speed'.",
+        "out_of_scope": [
+          "km",
+          "h"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Grandpa (A) enjoys sitting (B) on the sun (C) for twenty minutes (D) every morning.",
+        "options": [
+          "A. enjoys sitting",
+          "B. on the sun",
+          "C. for twenty minutes",
+          "D. every morning"
+        ],
+        "answer": "B. on the sun -> in the sun",
+        "explanation": "Ngồi ngoài nắng dùng 'in the sun', không dùng 'on the sun'.",
+        "out_of_scope": [
+          "grandpa"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "You can (A) sketch the diagram (B) with pencil (C) first before tracing it (D) with a pen.",
+        "options": [
+          "A. sketch the diagram",
+          "B. with pencil",
+          "C. before tracing it",
+          "D. with a pen"
+        ],
+        "answer": "B. with pencil -> in pencil",
+        "explanation": "Vẽ hoặc viết bằng chất liệu (bút chì, mực) không có mạo từ dùng 'in pencil', 'in ink' (còn nếu có 'a/the' mới dùng 'with a pencil').",
+        "out_of_scope": [
+          "sketch",
+          "tracing"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 128,
+    "title": "by",
+    "focus": "Giới từ by có nhiều cách dùng quan trọng: diễn tả sự tình cờ, phương tiện đi lại nói chung, cách thức thực hiện/thanh toán, tác nhân trong câu bị động, vị trí ngay cạnh và mức độ chênh lệch. | Dùng `by + danh từ` (không có mạo từ `a`/`the`) để diễn tả sự việc xảy ra tình cờ hoặc nhầm lẫn (`by mistake`, `by accident`, `by chance`), đối lập với `on purpose` (cố ý). => by + mistake / accident / chance (không có a/the) | Dùng `by` để chỉ phương tiện đi lại nói chung (`by car`, `by train`, `by bus`, `by bike`). Nhưng nếu có từ hạn định (`my`, `the`, `a`) đứng trước, phải dùng `in` cho ô tô/taxi (`in my car`, `in a taxi`) và `on` cho xe đạp hoặc phương tiện công cộng (`on the 6.45 train`). Đi bộ dùng `on foot`. => by + car/train/bus | in + my car / a taxi | on + the train / a bike / foot | Dùng `by` để chỉ cách thức thực hiện hoặc thanh toán (`send by post`, `pay by card`, `by cheque`, `do som",
+    "other_questions_in_unit": [
+      "I left my umbrella on the bus ___ accident and never got it back.",
+      "The hotel accepts payment ___ credit card, or you can pay in cash at the desk.",
+      "Our team won the rowing final ___ less than two seconds.",
+      "She prefers reading detective novels ___ Agatha Christie on rainy weekends.",
+      "We couldn't find any parking near the stadium, so we came ___.",
+      "This small stall (A) does not accept cards, (B) so customers have to (C) pay by cash (D) at the counter.",
+      "Điền giới từ thích hợp: I picked up someone else's black suitcase ___ mistake at the baggage claim.",
+      "Điền giới từ thích hợp: Because the ferry was cancelled, we had to travel to the island ___ helicopter.",
+      "Điền giới từ thích hợp: Please keep a spare key ___ the front door just in case you lock yourself out.",
+      "Điền giới từ thích hợp: We met our former university lecturer completely ___ chance at a coffee shop.",
+      "Chọn đáp án đúng: 'Instead of taking the bus, I usually go to the office ___.'",
+      "Chọn đáp án đúng: 'Did you come here ___ or did someone give you a lift?'",
+      "Chọn đáp án đúng: 'I've always admired paintings ___ Claude Monet.'",
+      "This rural market (A) only accepts (B) payments (C) by cash (D) at the moment.",
+      "Her new apartment (A) is bigger than (B) her old one (C) with (D) twenty square metres."
+    ],
+    "items": [
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Since the distance was short, we decided to go to the museum ___.",
+        "options": [
+          "A. by foot",
+          "B. on foot",
+          "C. with foot",
+          "D. in foot"
+        ],
+        "answer": "B. on foot",
+        "explanation": "Đi bộ luôn dùng cụm `on foot`, không dùng `by foot`.",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "There is a quiet reading corner ___ the large window overlooking the garden.",
+        "options": [
+          "A. by",
+          "B. on",
+          "C. to",
+          "D. in"
+        ],
+        "answer": "A. by",
+        "explanation": "`by` mang nghĩa ngay bên cạnh (`by the large window`).",
+        "out_of_scope": [
+          "overlooking"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The locked drawer (A) was finally forced open (B) by a screwdriver (C) because the key (D) was missing.",
+        "options": [
+          "A. The locked drawer",
+          "B. was finally forced open",
+          "C. by a screwdriver",
+          "D. was missing"
+        ],
+        "answer": "C. by a screwdriver -> with a screwdriver",
+        "explanation": "Dùng `with` cho công cụ/dụng cụ thực hiện hành động (`with a screwdriver`), còn `by` chỉ tác nhân.",
+        "out_of_scope": [
+          "screwdriver"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "They travelled (A) to the coastal town (B) by the 7.15 morning train (C) so they could (D) catch the ferry.",
+        "options": [
+          "A. to the coastal town",
+          "B. by the 7.15 morning train",
+          "C. so they could",
+          "D. catch the ferry"
+        ],
+        "answer": "B. by the 7.15 morning train -> on the 7.15 morning train",
+        "explanation": "Khi có từ hạn định `the` trước phương tiện công cộng (`the 7.15 morning train`), phải dùng `on`, không dùng `by`.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: Electricity prices are expected to rise ___ 5% next quarter.",
+        "answer": "by",
+        "explanation": "Dùng 'by' để chỉ mức độ chênh lệch hoặc tỷ lệ tăng/giảm ('rise by 5%').",
+        "out_of_scope": [
+          "electricity"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: The ancient bridge was designed ___ a famous French architect in 1902.",
+        "answer": "by",
+        "explanation": "Dùng 'by' trong câu bị động để chỉ tác nhân thực hiện hành động.",
+        "out_of_scope": [
+          "ancient",
+          "designed"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: You can send these legal documents ___ post or upload them online.",
+        "answer": "by",
+        "explanation": "Dùng 'by' để chỉ cách thức gửi/liên lạc: 'by post', 'by email', 'by phone'.",
+        "out_of_scope": [
+          "legal"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The artist painted this landscape ___ a thin brush and oil paints.'",
+        "options": [
+          "A. by",
+          "B. with",
+          "C. on",
+          "D. in"
+        ],
+        "answer": "B. with",
+        "explanation": "Chỉ dụng cụ/công cụ dùng để làm gì phải dùng 'with' ('with a thin brush'), khác với 'by' (tác nhân).",
+        "out_of_scope": [
+          "painted",
+          "paints"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Online shoppers can pay ___ bank transfer or e-wallet.'",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. by",
+          "D. with"
+        ],
+        "answer": "C. by",
+        "explanation": "Phương thức thanh toán dùng 'by' ('by bank transfer', 'by credit card'), ngoại trừ 'in cash'.",
+        "out_of_scope": [
+          "shoppers",
+          "wallet"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The temperature dropped ___ six degrees overnight.'",
+        "options": [
+          "A. by",
+          "B. at",
+          "C. in",
+          "D. with"
+        ],
+        "answer": "A. by",
+        "explanation": "Chỉ mức độ tăng hoặc giảm ('drop by six degrees') dùng 'by'.",
+        "out_of_scope": [
+          "overnight"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Because the train (A) was delayed, (B) I decided to go (C) to the meeting (D) by my bike.",
+        "options": [
+          "A. was delayed",
+          "B. decided to go",
+          "C. to the meeting",
+          "D. by my bike"
+        ],
+        "answer": "D. by my bike -> on my bike",
+        "explanation": "Khi có từ hạn định 'my' trước 'bike', phải dùng 'on my bike', không dùng 'by my bike'.",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The wooden crate (A) was opened (B) by (C) a crowbar (D) by the warehouse worker.",
+        "options": [
+          "A. was opened",
+          "B. by",
+          "C. a crowbar",
+          "D. by the warehouse worker"
+        ],
+        "answer": "B. by -> with",
+        "explanation": "'a crowbar' (cái xà beng) là dụng cụ, nên phải dùng 'with a crowbar'; 'by the warehouse worker' mới là tác nhân.",
+        "out_of_scope": [
+          "crowbar",
+          "warehouse"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Sorry, (A) I took your notebook (B) by a mistake (C) because ours look (D) almost identical.",
+        "options": [
+          "A. took",
+          "B. by a mistake",
+          "C. because ours look",
+          "D. almost identical"
+        ],
+        "answer": "B. by a mistake -> by mistake",
+        "explanation": "Cụm cố định 'by mistake' không có mạo từ 'a'.",
+        "out_of_scope": [
+          "identical"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "To save money (A) and stay healthy, (B) many students commute (C) to campus (D) by foot.",
+        "options": [
+          "A. stay healthy",
+          "B. commute",
+          "C. to campus",
+          "D. by foot"
+        ],
+        "answer": "D. by foot -> on foot",
+        "explanation": "Đi bộ phải dùng 'on foot', không dùng 'by foot'.",
+        "out_of_scope": [
+          "commute"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "They flew (A) to Tokyo (B) by (C) the midnight flight (D) last Tuesday.",
+        "options": [
+          "A. flew",
+          "B. by",
+          "C. the midnight flight",
+          "D. last Tuesday"
+        ],
+        "answer": "B. by -> on",
+        "explanation": "Khi có 'the midnight flight' (cụm danh từ có mạo từ 'the'), phải dùng 'on the midnight flight', không dùng 'by'.",
+        "out_of_scope": [
+          "midnight"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 129,
+    "title": "Noun + preposition (reason for, cause of etc.)",
+    "focus": "Nhiều danh từ trong tiếng Anh đòi hỏi đi kèm một giới từ cố định phía sau (như for, of, in, with, between, to) để nối với danh từ hoặc cụm V-ing bổ nghĩa. | Nhóm danh từ đi với `for`: `a demand for` (nhu cầu), `a need for` (sự cần thiết), `an excuse for` (cái cớ), `a reason for` (lý do — lưu ý không dùng `reason of`). => a demand / need / excuse / reason + for + N/V-ing | Nhóm danh từ đi với `of`: `a picture / photo / map / plan / drawing of`, `a cause of` (nguyên nhân), `an advantage / disadvantage of` (nhưng khi nói lợi thế khi làm việc gì thì dùng `there is an advantage in/to doing something`). => picture / photo / map / cause / advantage + of + N | advantage in/to + V-ing | Nhóm danh từ đi với `in`: dùng cho các danh từ chỉ sự tăng hoặc giảm (`an increase in`, `a decrease in`, `a rise in`, `a fall in`). => an increase / a decrease / a rise / a fall + in + N | Nhóm danh từ đi với `wit",
+    "other_questions_in_unit": [
+      "Economists predict a steady increase ___ the cost of raw materials next quarter.",
+      "Do you have a clear map ___ the underground stations in central Tokyo?",
+      "There is (A) an urgent need (B) of clean drinking water (C) in the villages (D) affected by the drought.",
+      "I haven't had (A) any contact (B) to my former (C) flatmate since he (D) moved to Canada.",
+      "Điền giới từ thích hợp: There has been a sharp decrease ___ the number of plastic bags used at supermarkets.",
+      "Điền giới từ thích hợp: Can you explain the main difference ___ these two accounting systems?",
+      "Điền giới từ thích hợp: Nobody knows the real reason ___ her sudden decision to resign.",
+      "Điền giới từ thích hợp: Regular exercise is one of the keys ___ maintaining good mental health.",
+      "Chọn đáp án đúng: 'There is a huge demand ___ skilled software engineers this year.'",
+      "Chọn đáp án đúng: 'Have you received a reply ___ your job application yet?'",
+      "Chọn đáp án đúng: 'She has a very close relationship ___ her younger brother.'",
+      "There has been (A) a steady rise (B) of (C) global temperatures (D) over the past decade.",
+      "What was (A) the main cause (B) for (C) the delay (D) in releasing the software update?",
+      "I took (A) a wonderful photograph (B) about (C) the sunset (D) from the mountain peak."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Thank you very much for the invitation ___ your daughter's graduation ceremony.",
+        "answer": "to",
+        "explanation": "Danh từ `invitation` đi với giới từ `to` (`an invitation to ...`).",
+        "out_of_scope": [
+          "invitation",
+          "graduation"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Researchers found a direct connection ___ lack of sleep and poor concentration.",
+        "answer": "between",
+        "explanation": "Khi nối hai đối tượng (`A and B`), dùng `a connection between A and B`.",
+        "out_of_scope": [
+          "concentration"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Being late because of heavy traffic is not a valid excuse ___ missing the deadline.",
+        "answer": "for",
+        "explanation": "Danh từ `excuse` đi với giới từ `for` (`an excuse for ...`).",
+        "out_of_scope": [
+          "valid",
+          "deadline"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Engineers are still working hard to find a permanent solution ___ the drainage problem.",
+        "options": [
+          "A. of",
+          "B. for",
+          "C. to",
+          "D. with"
+        ],
+        "answer": "C. to",
+        "explanation": "`a solution` đi với giới từ `to` (`a solution to a problem`).",
+        "out_of_scope": [
+          "permanent",
+          "drainage"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "What was your manager's reaction ___ the new remote-work proposal?",
+        "options": [
+          "A. for",
+          "B. at",
+          "C. to",
+          "D. with"
+        ],
+        "answer": "C. to",
+        "explanation": "Danh từ `reaction` đi với giới từ `to` (`a reaction to something`).",
+        "out_of_scope": [
+          "proposal"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The committee (A) asked him to state (B) the exact reason (C) of cancelling the (D) annual charity run.",
+        "options": [
+          "A. asked him",
+          "B. the exact reason",
+          "C. of cancelling",
+          "D. annual charity run"
+        ],
+        "answer": "C. of cancelling -> for cancelling",
+        "explanation": "Danh từ `reason` đi với `for` (`reason for`), không dùng `reason of`.",
+        "out_of_scope": [
+          "committee",
+          "exact",
+          "charity"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: Heavy flooding caused serious damage ___ several bridges in the province.",
+        "answer": "to",
+        "explanation": "Danh từ 'damage' đi với giới từ 'to' ('damage to something').",
+        "out_of_scope": [
+          "province"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: Scientists are still investigating the exact cause ___ the forest fire.",
+        "answer": "of",
+        "explanation": "Danh từ 'cause' (nguyên nhân) đi với giới từ 'of' ('the cause of something').",
+        "out_of_scope": [
+          "exact"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: Do you have the spare key ___ the storage room?",
+        "answer": "to",
+        "explanation": "Danh từ 'key' (chìa khóa mở cái gì, hoặc giải pháp) đi với giới từ 'to' ('key to the door/room').",
+        "out_of_scope": [
+          "storage"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'One major advantage ___ living near a metro station is saving commuting time.'",
+        "options": [
+          "A. of",
+          "B. for",
+          "C. with",
+          "D. about"
+        ],
+        "answer": "A. of",
+        "explanation": "Cụm 'an advantage/disadvantage of + N/V-ing' (lợi thế/bất lợi của việc gì).",
+        "out_of_scope": [
+          "metro",
+          "commuting"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The architect showed us a detailed drawing ___ the new community library.'",
+        "options": [
+          "A. about",
+          "B. for",
+          "C. of",
+          "D. to"
+        ],
+        "answer": "C. of",
+        "explanation": "Các danh từ chỉ hình ảnh/bản vẽ ('a picture / photo / drawing / map / plan') đi với 'of'.",
+        "out_of_scope": [
+          "community"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'His positive attitude ___ challenges helped the whole team stay motivated.'",
+        "options": [
+          "A. for",
+          "B. to",
+          "C. with",
+          "D. of"
+        ],
+        "answer": "B. to",
+        "explanation": "Danh từ 'attitude' đi với 'to' (hoặc 'towards'): 'attitude to something'.",
+        "out_of_scope": [
+          "motivated"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The storm (A) caused considerable (B) damage (C) for (D) the coastal fishing boats.",
+        "options": [
+          "A. caused",
+          "B. damage",
+          "C. for",
+          "D. the coastal fishing boats"
+        ],
+        "answer": "C. for -> to",
+        "explanation": "Danh từ 'damage' phải đi với giới từ 'to' ('damage to the boats'), không dùng 'for'.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "I still (A) don't know (B) the answer (C) for (D) the final question on the quiz.",
+        "options": [
+          "A. don't know",
+          "B. the answer",
+          "C. for",
+          "D. the final question"
+        ],
+        "answer": "C. for -> to",
+        "explanation": "Danh từ 'answer' đi với giới từ 'to' ('the answer to the question').",
+        "out_of_scope": [
+          "quiz"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Thank you (A) very much (B) for your kind invitation (C) at (D) the opening exhibition.",
+        "options": [
+          "A. very much",
+          "B. your kind invitation",
+          "C. at",
+          "D. the opening exhibition"
+        ],
+        "answer": "C. at -> to",
+        "explanation": "Danh từ 'invitation' đi với giới từ 'to' ('invitation to something').",
+        "out_of_scope": [
+          "invitation",
+          "exhibition"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "There is (A) a growing need (B) of (C) affordable housing (D) in major cities.",
+        "options": [
+          "A. a growing need",
+          "B. of",
+          "C. affordable housing",
+          "D. in major cities"
+        ],
+        "answer": "B. of -> for",
+        "explanation": "Danh từ 'need' đi với giới từ 'for' ('a need for something').",
+        "out_of_scope": [
+          "affordable"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 130,
+    "title": "Adjective + preposition 1",
+    "focus": "Nhiều tính từ chỉ thái độ, cảm xúc, sự hài lòng, ngạc nhiên, hối lỗi, tức giận và chán nản đi kèm các giới từ chuyên biệt như of, to, with, at, by, about, for. | Phân biệt `of` và `to` sau tính từ chỉ tính cách/hành vi: dùng `nice/kind/good/generous/polite/stupid of somebody (to do something)` để nhận xét hành động của ai đó; dùng `be nice/kind/polite/rude/friendly/cruel to somebody` để chỉ thái độ đối xử với ai. => adj + of + sb (to do sth) | be + adj + to + sb | Nhóm tính từ chỉ sự hài lòng, thất vọng và ấn tượng: `pleased / satisfied / happy / delighted / disappointed with` một điều gì nhận được hoặc trải nghiệm; `impressed with / by` ai hoặc cái gì. => pleased / satisfied / delighted / disappointed + with | impressed + with/by | Nhóm tính từ chỉ sự ngạc nhiên hoặc sốc: `surprised / shocked / amazed / astonished / upset at / by` một sự việc. => surprised / shocked / amazed / astonishe",
+    "other_questions_in_unit": [
+      "It was careless ___ me to leave the front door unlocked all night.",
+      "We are really excited ___ moving into our new apartment next month.",
+      "The teacher was annoyed ___ the students for talking during the exam.",
+      "Why are you always so rude ___ the delivery drivers?",
+      "Are the customers satisfied ___ the repair service we provided?",
+      "I really (A) feel sorry (B) about poor Ben (C) because his bike (D) was stolen yesterday.",
+      "Điền giới từ thích hợp: It was very generous ___ your parents to donate so many books to the school.",
+      "Điền giới từ thích hợp: The customer was furious ___ the airline about losing his luggage twice.",
+      "Điền giới từ thích hợp: We were deeply disappointed ___ the quality of the hotel room.",
+      "Điền giới từ thích hợp: I'm really sorry ___ forgetting to return your umbrella yesterday.",
+      "Chọn đáp án đúng: 'It was silly ___ him to go hiking without checking the weather forecast.'",
+      "The manager (A) was very friendly (B) with (C) the new customers (D) on opening day.",
+      "I am (A) really fed up (B) about (C) waiting for this slow website (D) to load.",
+      "Are you (A) tired (B) from (C) hearing the same excuse (D) every single week?",
+      "He was (A) annoyed (B) at his roommate (C) for leaving dirty dishes (D) in the sink."
+    ],
+    "items": [
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Many commuters are fed up ___ the constant delays on this bus route.",
+        "options": [
+          "A. of",
+          "B. about",
+          "C. with",
+          "D. at"
+        ],
+        "answer": "C. with",
+        "explanation": "`fed up` luôn đi với giới từ `with` (`fed up with`).",
+        "out_of_scope": [
+          "constant"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The tourists were amazed ___ how quickly the street market came alive at dawn.",
+        "options": [
+          "A. at",
+          "B. with",
+          "C. for",
+          "D. of"
+        ],
+        "answer": "A. at",
+        "explanation": "Nhóm tính từ ngạc nhiên (`amazed`, `surprised`, `shocked`) đi với `at` hoặc `by`.",
+        "out_of_scope": [
+          "dawn"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "She is (A) getting very (B) tired with (C) commuting two hours (D) every morning.",
+        "options": [
+          "A. getting very",
+          "B. tired with",
+          "C. commuting two hours",
+          "D. every morning"
+        ],
+        "answer": "B. tired with -> tired of",
+        "explanation": "`tired` mang nghĩa chán ngấy/mệt mỏi vì việc gì đi với `of` (`tired of`), khác với `bored with` / `fed up with`.",
+        "out_of_scope": [
+          "commuting"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "It was (A) extremely kind (B) to your neighbour (C) to water our plants (D) while we were away.",
+        "options": [
+          "A. extremely kind",
+          "B. to your neighbour",
+          "C. to water our plants",
+          "D. while we were away"
+        ],
+        "answer": "B. to your neighbour -> of your neighbour",
+        "explanation": "Cấu trúc khen/chê hành động của ai (`It is kind of somebody to do something`) dùng `of`, không dùng `to`.",
+        "out_of_scope": [
+          "neighbour"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: Are you nervous ___ giving your first presentation in English tomorrow?",
+        "answer": "about",
+        "explanation": "Tính từ chỉ cảm xúc lo lắng, hồi hộp ('nervous', 'worried', 'excited') đi với 'about'.",
+        "out_of_scope": [
+          "presentation"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: The new intern is always polite ___ everyone in the office.",
+        "answer": "to",
+        "explanation": "Dùng 'polite to somebody' để chỉ thái độ cư xử lịch sự đối với ai đó.",
+        "out_of_scope": [
+          "intern"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: Everyone in the hall was astonished ___ how quickly the magician solved the puzzle.",
+        "answer": "at",
+        "explanation": "Tính từ chỉ sự ngạc nhiên ('surprised', 'amazed', 'astonished', 'shocked') đi với 'at' hoặc 'by'.",
+        "out_of_scope": [
+          "astonished",
+          "magician",
+          "solved",
+          "puzzle"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'I'm getting bored ___ eating the same sandwich for lunch every day.'",
+        "options": [
+          "A. of",
+          "B. with",
+          "C. about",
+          "D. to"
+        ],
+        "answer": "B. with",
+        "explanation": "Cụm cố định là 'bored with' (hoặc 'fed up with'), khác với 'tired of'.",
+        "out_of_scope": [
+          "sandwich"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The judges were very impressed ___ the young pianist's technique.'",
+        "options": [
+          "A. about",
+          "B. for",
+          "C. by",
+          "D. to"
+        ],
+        "answer": "C. by",
+        "explanation": "'impressed' đi với 'by' hoặc 'with' ('impressed by/with something').",
+        "out_of_scope": [
+          "technique"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Why was your supervisor so angry ___ the late shipment?'",
+        "options": [
+          "A. with",
+          "B. about",
+          "C. to",
+          "D. of"
+        ],
+        "answer": "B. about",
+        "explanation": "Tức giận về một sự việc/tình huống ('the late shipment') dùng 'angry about'.",
+        "out_of_scope": [
+          "shipment"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'She feels sorry ___ the stray puppies shivering in the cold rain.'",
+        "options": [
+          "A. about",
+          "B. with",
+          "C. for",
+          "D. to"
+        ],
+        "answer": "C. for",
+        "explanation": "Cảm thấy thương cảm, tội nghiệp cho ai/con gì dùng 'feel sorry for somebody'.",
+        "out_of_scope": [
+          "stray",
+          "puppies"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The residents are delighted ___ the new community park.'",
+        "options": [
+          "A. with",
+          "B. to",
+          "C. of",
+          "D. for"
+        ],
+        "answer": "A. with",
+        "explanation": "Hài lòng, vui mừng với điều gì dùng 'delighted with' (hoặc 'by/about').",
+        "out_of_scope": [
+          "residents",
+          "community"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "It was (A) rather rude (B) to you (C) to interrupt her (D) in the middle of her sentence.",
+        "options": [
+          "A. rather rude",
+          "B. to you",
+          "C. to interrupt her",
+          "D. in the middle"
+        ],
+        "answer": "B. to you -> of you",
+        "explanation": "Trong cấu trúc 'It is + adj + of + sb + to V' đánh giá hành vi của ai, phải dùng 'of you'.",
+        "out_of_scope": [
+          "interrupt"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "We were (A) shocked (B) with (C) the sudden announcement (D) of the factory closure.",
+        "options": [
+          "A. shocked",
+          "B. with",
+          "C. the sudden announcement",
+          "D. of the factory closure"
+        ],
+        "answer": "B. with -> at",
+        "explanation": "Tính từ 'shocked' đi với 'at' hoặc 'by', không đi với 'with'.",
+        "out_of_scope": [
+          "closure"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "My brother (A) is always (B) very worried (C) with (D) his upcoming driving test.",
+        "options": [
+          "A. is always",
+          "B. very worried",
+          "C. with",
+          "D. his upcoming driving test"
+        ],
+        "answer": "C. with -> about",
+        "explanation": "Lo lắng về điều gì dùng 'worried about', không dùng 'worried with'.",
+        "out_of_scope": [
+          "upcoming"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 131,
+    "title": "Adjective + preposition 2",
+    "focus": "Hệ thống các tính từ phổ biến đi với of, at, to, on, in, for, from và with (như afraid of, good at, keen on, interested in, famous for, crowded with, married to). | Nhóm tính từ đi với `of`: sợ hãi (`afraid / scared / frightened / terrified of`), thái độ/cảm xúc (`fond / proud / ashamed / jealous / envious / suspicious / critical / tolerant of`), nhận thức/năng lực (`aware / conscious / capable / incapable of`), đặc trưng (`typical of`), và `full / short of`. => afraid / proud / aware / capable / typical / full / short + of | Dùng `at` với các tính từ chỉ năng lực: `good / bad / brilliant / better / hopeless at` (lưu ý không dùng `good in`). => good / bad / brilliant / better / hopeless + at + N/V-ing | Các tính từ đi với `to`, `on`, `in`, `for`: `similar to`, `dependent on` (nhưng `independent of`), `keen on`, `interested in`, `famous for`, `responsible for`. => similar to | dependent o",
+    "other_questions_in_unit": [
+      "Even though she has lived abroad for years, she is still afraid ___ flying.",
+      "Who is responsible ___ locking the laboratory doors at the end of the day?",
+      "The main square was ___ spectators waiting for the fireworks display.",
+      "Most people (A) in the neighbourhood (B) were not aware (C) about the planned (D) power cut.",
+      "Điền giới từ thích hợp: We are a bit short ___ milk; could you buy a carton on your way home?",
+      "Điền giới từ thích hợp: I'm hopeless ___ remembering people's names at large parties.",
+      "Chọn đáp án đúng: 'My aunt is very fond ___ classical violin music.'",
+      "Chọn đáp án đúng: 'My cousin has been engaged ___ a doctor from Hue since last spring.'",
+      "During the festival, (A) the narrow streets (B) were crowded (C) of (D) excited tourists.",
+      "Our parents (A) have always been (B) very proud (C) for (D) our academic achievements.",
+      "Don't be (A) jealous (B) with (C) your classmate's success; (D) work hard on your own goals."
+    ],
+    "items": [
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Your handwriting is surprisingly similar ___ your father's.",
+        "answer": "to",
+        "explanation": "Tính từ `similar` đi với giới từ `to` (`similar to`).",
+        "out_of_scope": [
+          "handwriting",
+          "surprisingly"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Are you interested ___ joining our weekend photography club?",
+        "options": [
+          "A. on",
+          "B. in",
+          "C. at",
+          "D. for"
+        ],
+        "answer": "B. in",
+        "explanation": "Tính từ `interested` đi với giới từ `in` (`interested in`).",
+        "out_of_scope": [
+          "photography"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "That was so ___ him to forget his passport on the morning of the flight.",
+        "options": [
+          "A. typical of",
+          "B. typical for",
+          "C. typical with",
+          "D. typical to"
+        ],
+        "answer": "A. typical of",
+        "explanation": "`typical` đi với giới từ `of` (`typical of somebody`).",
+        "out_of_scope": [
+          "typical"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "She wants to become financially independent ___ her parents after graduation.",
+        "options": [
+          "A. on",
+          "B. from",
+          "C. of",
+          "D. to"
+        ],
+        "answer": "C. of",
+        "explanation": "`dependent` đi với `on`, nhưng `independent` đi với `of` (`independent of`).",
+        "out_of_scope": [
+          "financially",
+          "independent",
+          "graduation"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "My cousin (A) has always been (B) very good in (C) repairing old mechanical (D) watches.",
+        "options": [
+          "A. has always been",
+          "B. very good in",
+          "C. repairing old mechanical",
+          "D. watches"
+        ],
+        "answer": "B. very good in -> very good at",
+        "explanation": "Tính từ chỉ năng lực (`good`, `bad`, `brilliant`) đi với `at`, không dùng `good in`.",
+        "out_of_scope": [
+          "mechanical"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "He has been (A) married with (B) a paediatrician (C) for nearly (D) ten years.",
+        "options": [
+          "A. has been",
+          "B. married with",
+          "C. a paediatrician",
+          "D. for nearly"
+        ],
+        "answer": "B. married with -> married to",
+        "explanation": "Kết hôn với ai dùng `married to somebody` (`married with` chỉ dùng khi nói có mấy con).",
+        "out_of_scope": [
+          "paediatrician"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: Switzerland is famous ___ its scenic Alpine railways and precision watches.",
+        "answer": "for",
+        "explanation": "Tính từ 'famous' đi với giới từ 'for' ('famous for something').",
+        "out_of_scope": [
+          "scenic"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: Are you aware ___ the new parking regulations near the hospital?",
+        "answer": "of",
+        "explanation": "Tính từ 'aware' đi với giới từ 'of' ('aware of something').",
+        "out_of_scope": [
+          "regulations"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: My younger sister has always been keen ___ learning foreign languages.",
+        "answer": "on",
+        "explanation": "Cụm cố định 'keen on + N/V-ing' (say mê, thích thú cái gì).",
+        "out_of_scope": [
+          "foreign"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: The coastal economy is heavily dependent ___ tourism and fishing.",
+        "answer": "on",
+        "explanation": "Tính từ 'dependent' đi với 'on' ('dependent on'), ngược với 'independent of'.",
+        "out_of_scope": [
+          "coastal",
+          "dependent",
+          "tourism"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp: He felt deeply ashamed ___ his behaviour during the argument.",
+        "answer": "of",
+        "explanation": "Tính từ 'ashamed' đi với giới từ 'of' ('ashamed of something').",
+        "out_of_scope": [
+          "ashamed"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The museum hall was full ___ visitors admiring the ancient sculptures.'",
+        "options": [
+          "A. with",
+          "B. of",
+          "C. by",
+          "D. in"
+        ],
+        "answer": "B. of",
+        "explanation": "Tính từ 'full' đi với 'of' ('full of'), khác với 'crowded' đi với 'with'.",
+        "out_of_scope": [
+          "visitors",
+          "ancient"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Is this new smartphone model very different ___ last year's version?'",
+        "options": [
+          "A. with",
+          "B. of",
+          "C. from",
+          "D. than"
+        ],
+        "answer": "C. from",
+        "explanation": "Tính từ 'different' đi với 'from' (hoặc 'to'): 'different from'.",
+        "out_of_scope": [
+          "model",
+          "version"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Do you think she is capable ___ leading such a large engineering team?'",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. of",
+          "D. with"
+        ],
+        "answer": "C. of",
+        "explanation": "Tính từ 'capable' / 'incapable' đi với giới từ 'of' ('capable of + V-ing').",
+        "out_of_scope": [
+          "capable"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'Every member of the team is responsible ___ keeping the workspace tidy.'",
+        "options": [
+          "A. of",
+          "B. to",
+          "C. for",
+          "D. with"
+        ],
+        "answer": "C. for",
+        "explanation": "'responsible for + N/V-ing' (chịu trách nhiệm về việc gì).",
+        "out_of_scope": [
+          "workspace"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "She is (A) brilliant (B) in (C) solving complex algebra problems (D) under time pressure.",
+        "options": [
+          "A. brilliant",
+          "B. in",
+          "C. solving",
+          "D. under time pressure"
+        ],
+        "answer": "B. in -> at",
+        "explanation": "Chỉ khả năng giỏi về việc gì phải dùng 'brilliant at', không dùng 'in'.",
+        "out_of_scope": [
+          "solving",
+          "complex",
+          "algebra"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Some young children (A) are (B) terrified (C) from (D) loud thunderstorms at night.",
+        "options": [
+          "A. Some young children",
+          "B. terrified",
+          "C. from",
+          "D. loud thunderstorms"
+        ],
+        "answer": "C. from -> of",
+        "explanation": "Các tính từ chỉ nỗi sợ ('afraid', 'scared', 'frightened', 'terrified') đều đi với 'of'.",
+        "out_of_scope": [
+          "terrified"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The two dialects (A) are surprisingly (B) similar (C) with (D) each other in vocabulary.",
+        "options": [
+          "A. surprisingly",
+          "B. similar",
+          "C. with",
+          "D. each other"
+        ],
+        "answer": "C. with -> to",
+        "explanation": "Tính từ 'similar' đi với giới từ 'to' ('similar to'), không dùng 'with'.",
+        "out_of_scope": [
+          "surprisingly"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "He is (A) very keen (B) in (C) photography and spends weekends (D) taking street portraits.",
+        "options": [
+          "A. very keen",
+          "B. in",
+          "C. photography",
+          "D. taking street portraits"
+        ],
+        "answer": "B. in -> on",
+        "explanation": "'keen' đi với 'on' ('keen on photography'), còn 'interested' mới đi với 'in'.",
+        "out_of_scope": [
+          "photography"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 132,
+    "title": "Verb + preposition 1 to and at",
+    "focus": "Phân biệt nhóm động từ bắt buộc dùng to, nhóm động từ không dùng to trước tân ngữ, nhóm động từ đi với at, và các động từ thay đổi nghĩa khi đi với at hoặc to. | Nhóm động từ đi với `to`: `talk / speak to` (cũng có thể dùng `with`), `listen to`, `apologise to somebody (for...)`, `explain something to somebody`, `describe something to somebody`. Lưu ý không dùng `explain me` hay `describe you` mà phải có `to`. => talk/speak/listen/apologise + to + sb | explain/describe + sth + to + sb | Nhóm động từ không dùng `to` trước tân ngữ chỉ người/vật: `ask somebody`, `thank somebody (for...)`, `phone / call / email / text somebody`, `answer somebody/something`. Tuy nhiên vẫn nói `write (a letter) to somebody` và `reply to an email`. => ask / thank / phone / call / email / text / answer + sb (không có to) | Nhóm động từ đi với `at`: nhìn (`look / stare / glance / have a look / take a look at`), cư",
+    "other_questions_in_unit": [
+      "Don't point your finger ___ strangers; it is considered impolite.",
+      "He was standing across the noisy street, so I had to shout ___ him to wait.",
+      "I haven't had time to reply ___ your message yet, but I will tonight.",
+      "Remember to ___ the receptionist when you get back from lunch.",
+      "An angry protester threw a plastic bottle ___ the stage.",
+      "Could you (A) take a look (B) to this contract (C) before I sign (D) the bottom line?",
+      "Điền giới từ thích hợp (to / at / -): She glanced briefly ___ her watch and realized she was running late.",
+      "Điền giới từ thích hợp (to / at / -): The angry coach shouted ___ the players for missing an easy goal.",
+      "Chọn đáp án đúng: 'The photographer asked everyone to smile ___ the camera.'",
+      "Chọn đáp án đúng: 'It is impolite to stare ___ strangers on the subway.'",
+      "Chọn đáp án đúng: 'The archer aimed carefully ___ the centre of the target.'",
+      "Please (A) call to me (B) as soon as (C) your train arrives (D) at the central station.",
+      "He hasn't (A) replied (B) at (C) any of my text messages (D) since Monday.",
+      "She (A) apologised (B) me (C) for arriving twenty minutes late (D) to the interview."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "Could you please describe the suspect ___ the police officer?",
+        "answer": "to",
+        "explanation": "Động từ `describe` dùng cấu trúc `describe something to somebody`.",
+        "out_of_scope": [
+          "describe"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Why are those children laughing ___ the clown's oversized shoes?",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. at",
+          "D. with"
+        ],
+        "answer": "C. at",
+        "explanation": "Cười nhạo hoặc bật cười trước cái gì dùng `laugh at`.",
+        "out_of_scope": [
+          "clown",
+          "oversized"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "The tour guide (A) explained us (B) the history of (C) the ancient stone bridge (D) before we crossed it.",
+        "options": [
+          "A. The tour guide",
+          "B. explained us",
+          "C. the history of",
+          "D. before we crossed it"
+        ],
+        "answer": "B. explained us -> explained to us",
+        "explanation": "Không dùng `explain somebody something`; phải dùng `explain (something) to somebody`.",
+        "out_of_scope": [
+          "guide",
+          "ancient"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "I wanted (A) to thank to my mentor (B) for all the advice (C) she gave me (D) during my internship.",
+        "options": [
+          "A. to thank to my mentor",
+          "B. for all the advice",
+          "C. she gave me",
+          "D. during my internship"
+        ],
+        "answer": "A. to thank to my mentor -> to thank my mentor",
+        "explanation": "Động từ `thank` đi trực tiếp với tân ngữ (`thank somebody for...`), không dùng `to`.",
+        "out_of_scope": [
+          "mentor",
+          "internship"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (to / at / -): I need to apologise ___ my neighbours for the noise during the renovation.",
+        "answer": "to",
+        "explanation": "Động từ 'apologise' đi với 'to somebody (for something)'.",
+        "out_of_scope": [
+          "neighbours",
+          "renovation"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (to / at / -): Please listen carefully ___ the safety instructions before boarding.",
+        "answer": "to",
+        "explanation": "Động từ 'listen' luôn đi với 'to' khi có tân ngữ theo sau ('listen to something').",
+        "out_of_scope": [
+          "safety",
+          "instructions"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (to / at / -): Did you remember to email ___ the client about the updated schedule?",
+        "answer": "-",
+        "explanation": "Các động từ 'email', 'phone', 'call', 'text' đi trực tiếp với tân ngữ chỉ người, không dùng 'to'.",
+        "out_of_scope": [
+          "client",
+          "schedule"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (to / at / -): The goalkeeper caught the ball and threw it ___ his teammate near the halfway line.",
+        "answer": "to",
+        "explanation": "Ném cho ai đó để họ bắt lấy dùng 'throw something to somebody' (khác với 'throw at' là ném trúng/tấn công).",
+        "out_of_scope": [
+          "teammate",
+          "halfway"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (to / at / -): Can you explain this math problem ___ me step by step?",
+        "answer": "to",
+        "explanation": "Cấu trúc bắt buộc là 'explain something to somebody' (không dùng 'explain somebody something').",
+        "out_of_scope": [
+          "step"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+        "options": [
+          "A. Could you answer to my question, please?",
+          "B. Could you answer at my question, please?",
+          "C. Could you answer my question, please?",
+          "D. Could you answer for my question, please?"
+        ],
+        "answer": "C. Could you answer my question, please?",
+        "explanation": "Động từ 'answer' đi trực tiếp với tân ngữ, không dùng 'to' (khác với danh từ 'answer to' hoặc động từ 'reply to').",
+        "out_of_scope": [
+          "trong",
+          "sau"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'We ___ the waiter for the bill after finishing our dessert.'",
+        "options": [
+          "A. asked",
+          "B. asked to",
+          "C. talked",
+          "D. spoke"
+        ],
+        "answer": "A. asked",
+        "explanation": "Động từ 'ask' đi trực tiếp với tân ngữ chỉ người, không có 'to' ('ask somebody for something').",
+        "out_of_scope": [
+          "finishing"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'I promised to write ___ my pen pal in Osaka every month.'",
+        "options": [
+          "A. at",
+          "B. to",
+          "C. for",
+          "D. with"
+        ],
+        "answer": "B. to",
+        "explanation": "Viết thư/nhắn tin cho ai dùng 'write to somebody'.",
+        "out_of_scope": [
+          "pal"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "The witness (A) described us (B) the man's jacket (C) in great detail (D) at the police station.",
+        "options": [
+          "A. described us",
+          "B. the man's jacket",
+          "C. in great detail",
+          "D. at the police station"
+        ],
+        "answer": "A. described us -> described to us",
+        "explanation": "Động từ 'describe' phải dùng 'describe something to somebody' (không dùng 'describe somebody something').",
+        "out_of_scope": [
+          "described"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Don't throw (A) stones (B) to (C) the ducks (D) in the lake!",
+        "options": [
+          "A. stones",
+          "B. to",
+          "C. the ducks",
+          "D. in the lake"
+        ],
+        "answer": "B. to -> at",
+        "explanation": "Ném vật gì vào ai/con gì để làm đau hoặc trúng đích phải dùng 'throw ... at ...', không dùng 'to'.",
+        "out_of_scope": [
+          "ducks"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Why are you (A) looking (B) to (C) that empty envelope (D) so curiously?",
+        "options": [
+          "A. looking",
+          "B. to",
+          "C. that empty envelope",
+          "D. so curiously"
+        ],
+        "answer": "B. to -> at",
+        "explanation": "Nhìn vào vật gì phải dùng 'look at', không dùng 'look to'.",
+        "out_of_scope": [
+          "empty"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "We should (A) ask to the receptionist (B) whether the conference room (C) is available (D) this afternoon.",
+        "options": [
+          "A. ask to the receptionist",
+          "B. whether",
+          "C. is available",
+          "D. this afternoon"
+        ],
+        "answer": "A. ask to the receptionist -> ask the receptionist",
+        "explanation": "Động từ 'ask' đi trực tiếp với tân ngữ chỉ người, không dùng 'to'.",
+        "out_of_scope": [
+          "conference"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 133,
+    "title": "Verb + preposition 2 about/for/of/after",
+    "focus": "Hệ thống các động từ đi với about, for, of và after, bao gồm sự khác biệt giữa discuss và have a discussion about, leave for, và các cụm với care và look. | Động từ đi với `about`: `talk / read / know about...`, `do something/nothing about something` (hành động để cải thiện tình hình), `have a discussion about` (nhưng động từ `discuss` đi trực tiếp với tân ngữ, không có `about`). => talk/read/know + about | do sth + about | discuss + sth (không about) | Động từ đi với `for`: `apply (to...) for`, `search (a place/person) for`, `look for` (tìm kiếm), `leave (a place) for another place` (không dùng `leave to`), `wait for`, và `ask (somebody) for` (nhưng `ask somebody the way / the time` không dùng `for`). => apply/search/look/leave/wait + for | ask sb for sth (trừ the way/time) | Phân biệt `care for`, `care about`, `take care of`: `care for somebody` là chăm sóc, còn `not care for something",
+    "other_questions_in_unit": [
+      "I have been looking ___ my glasses everywhere, but they aren't on my desk.",
+      "The express coach leaves Ho Chi Minh City ___ Can Tho every thirty minutes.",
+      "Wait ___ me by the ticket office; I'll be right back with the passes.",
+      "My aunt (A) stayed at home (B) for several months (C) to take care for (D) my grandfather after his surgery.",
+      "I don't really (A) care about (B) where we go (C) for dinner tonight, (D) as long as it's quiet.",
+      "Điền giới từ thích hợp (about / for / of / after / -): She is going to apply ___ a scholarship to study architecture in Australia.",
+      "Điền giới từ thích hợp (about / for / of / after / -): What time does the night train leave Hanoi ___ Hue?",
+      "Điền giới từ thích hợp (about / for / of / after / -): Always remember to ask ___ a printed receipt when you pay at the counter.",
+      "Chọn đáp án đúng: 'We had a long ___ our holiday plans during dinner.'",
+      "Chọn đáp án đúng: 'Would you ___ a cup of herbal tea before we start the meeting?'",
+      "Chọn đáp án đúng: 'Thanks for offering to help, but I can ___ myself.'",
+      "Our flight (A) leaves (B) Ho Chi Minh City (C) to (D) Da Nang at 6:45 a.m.",
+      "I don't (A) care of (B) how much it costs, (C) as long as (D) the repair is done properly."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Security guards searched every suitcase ___ prohibited items at the entrance.",
+        "answer": "for",
+        "explanation": "Cấu trúc `search (a place/bag) for something` nghĩa là lục soát/tìm kiếm cái gì.",
+        "out_of_scope": [
+          "guards",
+          "prohibited"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "Who is going to look ___ the twins while their parents are at the conference?",
+        "answer": "after",
+        "explanation": "Trông nom, chăm sóc ai đó dùng `look after`.",
+        "out_of_scope": [
+          "conference"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "If you don't know where the museum is, let's ___ a local resident the way.",
+        "options": [
+          "A. ask for",
+          "B. ask to",
+          "C. ask",
+          "D. ask about"
+        ],
+        "answer": "C. ask",
+        "explanation": "Cụm `ask somebody the way / the time` không dùng giới từ `for`.",
+        "out_of_scope": [
+          "resident"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "She truly ___ the environment and refuses to use single-use plastic bags.",
+        "options": [
+          "A. cares about",
+          "B. cares for",
+          "C. cares of",
+          "D. cares after"
+        ],
+        "answer": "A. cares about",
+        "explanation": "`care about` mang nghĩa quan tâm, coi trọng điều gì.",
+        "out_of_scope": [
+          "truly",
+          "refuses"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "During the workshop, (A) the team leaders (B) discussed about (C) new ways to reduce (D) office waste.",
+        "options": [
+          "A. During the workshop",
+          "B. discussed about",
+          "C. new ways to reduce",
+          "D. office waste"
+        ],
+        "answer": "B. discussed about -> discussed",
+        "explanation": "Động từ `discuss` là ngoại động từ đi trực tiếp với tân ngữ, không có `about` (chỉ dùng `about` sau danh từ `discussion`).",
+        "out_of_scope": [
+          "workshop"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (about / for / of / after / -): The city council must do something ___ the severe traffic congestion on this bridge.",
+        "answer": "about",
+        "explanation": "Cụm từ 'do something about something' nghĩa là hành động để giải quyết/cải thiện một vấn đề.",
+        "out_of_scope": [
+          "council",
+          "congestion"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (about / for / of / after / -): The committee will discuss ___ the budget proposal thoroughly before the board meets.",
+        "answer": "-",
+        "explanation": "Động từ 'discuss' đi trực tiếp với tân ngữ, không dùng giới từ 'about' ở giữa.",
+        "out_of_scope": [
+          "committee",
+          "budget",
+          "proposal",
+          "thoroughly"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (about / for / of / after / -): Could you take care ___ my indoor plants while I'm away next week?",
+        "answer": "of",
+        "explanation": "Cụm cố định 'take care of' (chăm sóc, trông nom), đồng nghĩa với 'look after'.",
+        "out_of_scope": [
+          "indoor"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "Điền giới từ thích hợp (about / for / of / after / -): Have you read anything ___ the new renewable energy project in Ninh Thuan?",
+        "answer": "about",
+        "explanation": "Đọc/nói/biết về chủ đề gì dùng 'read / talk / know about something'.",
+        "out_of_scope": [
+          "renewable",
+          "project"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'The police searched the abandoned building ___ the missing documents.'",
+        "options": [
+          "A. about",
+          "B. after",
+          "C. for",
+          "D. of"
+        ],
+        "answer": "C. for",
+        "explanation": "Cấu trúc 'search (a place/person) for something' nghĩa là lục soát/tìm kiếm cái gì.",
+        "out_of_scope": [
+          "abandoned"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+        "options": [
+          "A. Let's discuss about the new marketing strategy.",
+          "B. Let's discuss on the new marketing strategy.",
+          "C. Let's discuss the new marketing strategy.",
+          "D. Let's discuss for the new marketing strategy."
+        ],
+        "answer": "C. Let's discuss the new marketing strategy.",
+        "explanation": "Động từ 'discuss' đi trực tiếp với tân ngữ, không dùng 'about' theo sau.",
+        "out_of_scope": [
+          "trong",
+          "sau",
+          "strategy"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án đúng: 'She is too busy with her own business to ___ celebrity gossip.'",
+        "options": [
+          "A. care about",
+          "B. care for",
+          "C. care of",
+          "D. look after"
+        ],
+        "answer": "A. care about",
+        "explanation": "'care about something' nghĩa là quan tâm, coi trọng điều gì.",
+        "out_of_scope": [
+          "gossip"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "The neighbours (A) asked us (B) to look for (C) their cat while they (D) were on vacation.",
+        "options": [
+          "A. asked us",
+          "B. to look for",
+          "C. their cat",
+          "D. were on vacation"
+        ],
+        "answer": "B. to look for -> to look after",
+        "explanation": "Trông nom, chăm sóc thú cưng khi chủ đi vắng phải dùng 'look after', không dùng 'look for' (tìm kiếm).",
+        "out_of_scope": [
+          "neighbours"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "We need (A) to discuss (B) about (C) the delivery schedule (D) with the supplier.",
+        "options": [
+          "A. to discuss",
+          "B. about",
+          "C. the delivery schedule",
+          "D. with the supplier"
+        ],
+        "answer": "B. about -> (bỏ 'about')",
+        "explanation": "Động từ 'discuss' không đi với 'about'.",
+        "out_of_scope": [
+          "schedule"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "I'm (A) looking after (B) a quiet café (C) where I can finish (D) my assignment.",
+        "options": [
+          "A. looking after",
+          "B. a quiet café",
+          "C. where",
+          "D. my assignment"
+        ],
+        "answer": "A. looking after -> looking for",
+        "explanation": "Tìm kiếm một quán cà phê yên tĩnh dùng 'looking for', không dùng 'looking after' (chăm sóc).",
+        "out_of_scope": [
+          "finish",
+          "assignment"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "He wants (A) to apply (B) to (C) the position of senior designer (D) at that studio.",
+        "options": [
+          "A. to apply",
+          "B. to",
+          "C. the position",
+          "D. at that studio"
+        ],
+        "answer": "B. to -> for",
+        "explanation": "Nộp đơn xin một vị trí công việc dùng 'apply for + vị trí' (chỉ dùng 'apply to' trước tên công ty/tổ chức).",
+        "out_of_scope": [
+          "senior"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Someone (A) ought to do (B) something (C) for (D) the broken streetlights on this road.",
+        "options": [
+          "A. ought to do",
+          "B. something",
+          "C. for",
+          "D. the broken streetlights"
+        ],
+        "answer": "C. for -> about",
+        "explanation": "Cụm từ đúng là 'do something about something' (làm gì để khắc phục tình trạng gì), không dùng 'for'.",
+        "out_of_scope": [
+          "streetlights"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 134,
+    "title": "Verb + preposition 3 about and of",
+    "focus": "Phân biệt sự khác nhau về nghĩa khi các động từ như hear, think, dream, complain và remind đi với about, of hoặc from. | Phân biệt `hear`: `hear about` (nghe kể về một sự việc), `hear of` (biết đến sự tồn tại của ai/cái gì), `hear from` (nhận được tin tức/thư từ/liên lạc từ ai). => hear about (nghe kể) | hear of (biết đến) | hear from (nhận tin từ) | Phân biệt `think about` và `think of`: `think about` là suy nghĩ, cân nhắc kỹ về việc gì (`I'll think about it`); `think of` là nảy ra ý tưởng (`thought of it first`) hoặc hỏi/nêu ý kiến (`What did you think of the movie?`). Khi nói về dự định tương lai hoặc nhớ đến ai, có thể dùng cả hai (`thinking of/about going`). => think about (cân nhắc) | think of (nảy ra ý tưởng / nêu ý kiến) | Phân biệt `dream`: `dream about` dùng cho giấc mơ khi ngủ; `dream of / about` dùng khi tưởng tượng, mơ ước; `wouldn't dream of doing something` nghĩa là không ",
+    "other_questions_in_unit": [
+      "Please remind me ___ the dentist appointment tomorrow morning so I don't forget.",
+      "Last night I ___ flying over snow-covered mountains like a bird.",
+      "Did you ___ the landslide that blocked the mountain pass yesterday?",
+      "Customers (A) often complain (B) of the slow delivery (C) whenever there is (D) a holiday sale.",
+      "I haven't heard ___ my cousin in Melbourne since he started his new job in March.",
+      "Could you remind your brother ___ locking the back gate before he goes to bed?",
+      "When did you first ___ the sudden resignation of the finance director?",
+      "I ___ my childhood primary school in my sleep last night, though I haven't visited it for years.",
+      "I wouldn't (A) dream for (B) borrowing your camera (C) without asking for (D) your permission first.",
+      "He spent (A) the whole afternoon (B) thinking of (C) whether he should (D) accept the transfer to Berlin."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "That old song immediately reminds me ___ our summer camp by the lake.",
+        "answer": "of",
+        "explanation": "Gợi cho ai nhớ lại một kỷ niệm/người/vật dùng `remind somebody of`.",
+        "out_of_scope": [
+          "camp"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "The runner stopped halfway and complained ___ a sharp pain in his left ankle.",
+        "answer": "of",
+        "explanation": "Nói về triệu chứng bệnh hoặc cơn đau dùng `complain of`.",
+        "out_of_scope": [
+          "halfway"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Who first ___ the idea of turning the abandoned railway into a public park?",
+        "options": [
+          "A. thought about",
+          "B. thought of",
+          "C. thought on",
+          "D. thought for"
+        ],
+        "answer": "B. thought of",
+        "explanation": "Nảy ra một ý tưởng dùng `think of` (`think of an idea`).",
+        "out_of_scope": [
+          "abandoned"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "We haven't ___ our uncle since he sailed out on the research vessel.",
+        "options": [
+          "A. heard of",
+          "B. heard about",
+          "C. heard from",
+          "D. heard to"
+        ],
+        "answer": "C. heard from",
+        "explanation": "Nhận được tin tức/liên lạc từ ai dùng `hear from somebody`.",
+        "out_of_scope": [
+          "vessel"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "I wouldn't (A) dream about (B) interrupting you (C) while you are recording (D) the podcast.",
+        "options": [
+          "A. wouldn't",
+          "B. dream about",
+          "C. interrupting you",
+          "D. while you are recording"
+        ],
+        "answer": "B. dream about -> dream of",
+        "explanation": "Thành ngữ `wouldn't dream of doing something` (không bao giờ dám/nghĩ đến việc làm gì) luôn dùng `of`.",
+        "out_of_scope": [
+          "interrupting"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "What did you (A) think about (B) the keynote speaker's (C) presentation at the tech summit (D) this morning?",
+        "options": [
+          "A. think about",
+          "B. the keynote speaker's",
+          "C. presentation",
+          "D. this morning"
+        ],
+        "answer": "A. think about -> think of",
+        "explanation": "Khi hỏi ý kiến, cảm nhận về ai/cái gì dùng `What did you think of ...?`.",
+        "out_of_scope": [
+          "keynote",
+          "presentation"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Have you ever heard ___ a small coastal village called Hallstatt in Austria?",
+        "answer": "of",
+        "explanation": "Hỏi xem ai đó có biết đến sự tồn tại của một nơi chốn/người/vật hay không dùng `hear of`.",
+        "out_of_scope": [
+          "coastal"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "We need time to think ___ the salary offer before signing the employment contract.",
+        "answer": "about",
+        "explanation": "Suy nghĩ, cân nhắc kỹ lưỡng về một vấn đề hoặc quyết định dùng `think about`.",
+        "out_of_scope": [
+          "employment"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Several passengers complained ___ the air conditioning not working on the overnight train.",
+        "answer": "about",
+        "explanation": "Phàn nàn, bày tỏ sự không hài lòng về một sự việc dùng `complain about`.",
+        "out_of_scope": [
+          "overnight"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The aroma of roasted chestnuts always reminds me ___ winter evenings in my hometown.",
+        "answer": "of",
+        "explanation": "Gợi cho ai nhớ lại một kỷ niệm, hương vị hay khung cảnh trong quá khứ dùng `remind somebody of`.",
+        "out_of_scope": [
+          "aroma",
+          "chestnuts",
+          "hometown"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "She has always dreamt ___ opening a cosy neighbourhood bakery near the river.",
+        "answer": "of",
+        "explanation": "Diễn tả ước mơ, hoài bão hoặc tưởng tượng về tương lai có thể dùng `dream of` (hoặc `dream about`).",
+        "out_of_scope": [
+          "cosy"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "What do you ___ the new mural painted on the side of the public library?",
+        "options": [
+          "A. think of",
+          "B. think on",
+          "C. think with",
+          "D. think for"
+        ],
+        "answer": "A. think of",
+        "explanation": "Hỏi ý kiến, đánh giá của ai về một sự vật/sự việc dùng `What do you think of...?`.",
+        "out_of_scope": [
+          "mural",
+          "painted"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "The elderly patient complained ___ dizziness and blurred vision after standing up too quickly.",
+        "options": [
+          "A. about",
+          "B. for",
+          "C. of",
+          "D. with"
+        ],
+        "answer": "C. of",
+        "explanation": "Nói về triệu chứng bệnh tật hoặc cảm giác khó chịu trong cơ thể dùng `complain of`.",
+        "out_of_scope": [
+          "dizziness",
+          "blurred"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "That polite young intern ___ my younger sister when she first started working here.",
+        "options": [
+          "A. reminds me about",
+          "B. reminds me to",
+          "C. reminds me of",
+          "D. reminds me for"
+        ],
+        "answer": "C. reminds me of",
+        "explanation": "Ai đó gợi cho mình nhớ đến một người khác vì có nét tương đồng dùng `remind somebody of`.",
+        "out_of_scope": [
+          "intern"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "I can't give you an answer right now, so let me ___ your proposal over the weekend.",
+        "options": [
+          "A. think about",
+          "B. think of",
+          "C. hear of",
+          "D. remind of"
+        ],
+        "answer": "A. think about",
+        "explanation": "Cân nhắc, suy nghĩ thấu đáo về một đề xuất trong một khoảng thời gian dùng `think about`.",
+        "out_of_scope": [
+          "proposal"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "I'm glad (A) we finally (B) heard of (C) our old classmate (D) after five years of silence.",
+        "options": [
+          "A. we finally",
+          "B. heard of",
+          "C. our old classmate",
+          "D. after five years of silence"
+        ],
+        "answer": "B. heard of -> heard from",
+        "explanation": "Nhận được tin tức hoặc liên lạc từ ai đó sau một thời gian dùng `hear from somebody`, không dùng `hear of`.",
+        "out_of_scope": [
+          "silence"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Thank you (A) for reminding me (B) of submitting (C) the tax forms (D) before Friday's deadline.",
+        "options": [
+          "A. for reminding me",
+          "B. of submitting",
+          "C. the tax forms",
+          "D. before Friday's deadline"
+        ],
+        "answer": "B. of submitting -> about submitting",
+        "explanation": "Nhắc nhở ai để họ không quên việc phải làm dùng `remind somebody about`, còn `remind somebody of` là gợi nhớ kỷ niệm.",
+        "out_of_scope": [
+          "deadline"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "During the marathon, (A) several athletes (B) complained about (C) severe muscle cramps (D) in their calves.",
+        "options": [
+          "A. several athletes",
+          "B. complained about",
+          "C. severe muscle cramps",
+          "D. in their calves"
+        ],
+        "answer": "B. complained about -> complained of",
+        "explanation": "Khi diễn tả cơn đau hoặc triệu chứng thể chất (chuột rút, đau đầu...), dùng `complain of`.",
+        "out_of_scope": [
+          "cramps"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Nobody (A) in the office (B) had ever (C) heard about (D) that obscure software developer before today.",
+        "options": [
+          "A. in the office",
+          "B. had ever",
+          "C. heard about",
+          "D. that obscure software developer"
+        ],
+        "answer": "C. heard about -> heard of",
+        "explanation": "Biết đến sự tồn tại của một người hoặc sự vật nào đó dùng `hear of` (đặc biệt với `ever/never`).",
+        "out_of_scope": [
+          "obscure"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "Every time (A) I see (B) a red vintage bicycle, (C) it reminds me (D) about my grandfather's old shop.",
+        "options": [
+          "A. I see",
+          "B. a red vintage bicycle",
+          "C. it reminds me",
+          "D. about my grandfather's old shop"
+        ],
+        "answer": "D. about my grandfather's old shop -> of my grandfather's old shop",
+        "explanation": "Gợi nhớ lại một người, đồ vật hay kỷ niệm cũ dùng `remind somebody of`.",
+        "out_of_scope": [
+          "vintage"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 135,
+    "title": "Verb + preposition 4 of/for/from/on",
+    "focus": "Các động từ đi kèm of, for, from và on như accuse/suspect of, thank/forgive/pay for, blame for/on, suffer/protect from, congratulate/live/depend/rely on. | Động từ đi với `of`: `accuse / suspect somebody of` (buộc tội/nghi ngờ ai), `approve / disapprove of` (tán thành/không tán thành), `consist of` (bao gồm), và `die of` (hoặc `die from`) một căn bệnh. => accuse/suspect sb of | approve/disapprove of | consist of | die of/from | Động từ đi với `for`: `thank / forgive somebody for`, `apologise (to somebody) for`, `pay (somebody) for` (nhưng khi trả hóa đơn, tiền phạt, thuế hoặc tiền thuê nhà thì không dùng `for`: `pay the rent`). => thank/forgive/apologise/pay + (sb) + for | pay + bill/fine/tax/rent (không for) | Phân biệt cách dùng `blame`: `blame somebody/something for` (hoặc `be to blame for`) để đổ lỗi cho ai/cái gì; nhưng khi đưa vấn đề lên làm tân ngữ trực tiếp thì dùng `blame (a pro",
+    "other_questions_in_unit": [
+      "You can always ___ Daniel to keep a promise when it really matters.",
+      "Our new apartment (A) consists from (B) two bedrooms, (C) a bright living room, (D) and a small balcony.",
+      "Whether we can afford a longer holiday ___ how much overtime I get this quarter.",
+      "Before we leave (A) the café, (B) I need to (C) pay for the bill (D) at the counter."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "My grandparents don't approve ___ children using smartphones at the dinner table.",
+        "answer": "of",
+        "explanation": "Động từ `approve` (tán thành) đi với giới từ `of` (`approve of`).",
+        "out_of_scope": [
+          "approve"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "He suffers ___ seasonal allergies every spring when the flowers bloom.",
+        "answer": "from",
+        "explanation": "Mắc hoặc chịu đựng chứng bệnh gì dùng `suffer from`.",
+        "out_of_scope": [
+          "seasonal",
+          "allergies",
+          "bloom"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "fill_in_blank",
+        "question": "It's hard to live ___ a student allowance in such an expensive city.",
+        "answer": "on",
+        "explanation": "Sống nhờ vào nguồn tiền hoặc thức ăn nào đó dùng `live on`.",
+        "out_of_scope": [
+          "allowance",
+          "expensive"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The manager complimented the design team ___ their creative packaging.",
+        "options": [
+          "A. for",
+          "B. on",
+          "C. about",
+          "D. of"
+        ],
+        "answer": "B. on",
+        "explanation": "Khen ngợi hoặc chúc mừng ai về việc gì dùng `compliment / congratulate somebody on`.",
+        "out_of_scope": [
+          "complimented",
+          "design"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Detectives suspected the night watchman ___ leaking the security code.",
+        "options": [
+          "A. for",
+          "B. with",
+          "C. of",
+          "D. on"
+        ],
+        "answer": "C. of",
+        "explanation": "Nghi ngờ ai về việc gì dùng `suspect somebody of`.",
+        "out_of_scope": [
+          "watchman"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "I'll never forgive him ___ spreading that rumour about my family.",
+        "options": [
+          "A. of",
+          "B. on",
+          "C. for",
+          "D. from"
+        ],
+        "answer": "C. for",
+        "explanation": "Tha thứ cho ai về điều gì dùng `forgive somebody for`.",
+        "out_of_scope": [
+          "forgive",
+          "rumour"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Because he parked (A) in a no-stopping zone, (B) he had to (C) pay for a heavy fine (D) last week.",
+        "options": [
+          "A. parked",
+          "B. in a no-stopping zone",
+          "C. pay for a heavy fine",
+          "D. last week"
+        ],
+        "answer": "C. pay for a heavy fine -> pay a heavy fine",
+        "explanation": "Khi trả hóa đơn, tiền phạt (`a fine`), thuế, hoặc tiền thuê nhà, không dùng `for` sau `pay`.",
+        "out_of_scope": [
+          "zone"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "Don't blame (A) the server crash (B) for the junior developer; (C) it was caused by (D) a power surge.",
+        "options": [
+          "A. Don't blame",
+          "B. the server crash",
+          "C. for the junior developer",
+          "D. caused by"
+        ],
+        "answer": "C. for the junior developer -> on the junior developer",
+        "explanation": "Khi đưa vấn đề (`the server crash`) lên trước người bị đổ lỗi, dùng `blame (problem) on somebody`.",
+        "out_of_scope": [
+          "junior",
+          "surge"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "We must all thank the volunteers ___ spending their Sunday cleaning up the riverside park.",
+        "answer": "for",
+        "explanation": "Cảm ơn ai về điều gì dùng `thank somebody for (doing) something`.",
+        "out_of_scope": [
+          "volunteers",
+          "riverside"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Sunscreen helps protect your skin ___ harmful ultraviolet rays during summer.",
+        "answer": "from",
+        "explanation": "Bảo vệ ai hoặc cái gì khỏi tác hại nào đó dùng `protect somebody/something from`.",
+        "out_of_scope": [
+          "ultraviolet"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "The coach congratulated the young goalkeeper ___ saving two penalties in the final.",
+        "answer": "on",
+        "explanation": "Chúc mừng ai về thành tích gì dùng `congratulate somebody on (doing) something`.",
+        "out_of_scope": [
+          "congratulated"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Local journalists accused the city council ___ hiding the environmental impact report.",
+        "answer": "of",
+        "explanation": "Buộc tội ai về việc gì dùng `accuse somebody of (doing) something`.",
+        "out_of_scope": [
+          "council",
+          "impact"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "Whether we hold the picnic indoors or outdoors depends ___ the weather forecast tomorrow.",
+        "answer": "on",
+        "explanation": "Phụ thuộc vào điều gì dùng `depend on`.",
+        "out_of_scope": [
+          "indoors",
+          "outdoors"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The chef apologised ___ the guests for the forty-minute delay in serving the main course.",
+        "answer": "to",
+        "explanation": "Xin lỗi ai về việc gì dùng `apologise to somebody for something`.",
+        "out_of_scope": [
+          "guests"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "The rescue team's survival kit consists ___ a flashlight, a whistle, bandages, and clean water.",
+        "answer": "of",
+        "explanation": "Bao gồm các thành phần gì dùng `consist of`.",
+        "out_of_scope": [
+          "rescue",
+          "survival",
+          "kit"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "It's unfair to ___ the entire project delay on one designer when the client changed the brief twice.",
+        "options": [
+          "A. accuse",
+          "B. blame",
+          "C. suspect",
+          "D. forgive"
+        ],
+        "answer": "B. blame",
+        "explanation": "Đổ lỗi một vấn đề lên ai đó dùng cấu trúc `blame something on somebody`.",
+        "out_of_scope": [
+          "project",
+          "client",
+          "forgive"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "Many small birds ___ seeds and berries throughout the coldest months of winter.",
+        "options": [
+          "A. live on",
+          "B. live from",
+          "C. live for",
+          "D. live of"
+        ],
+        "answer": "A. live on",
+        "explanation": "Sống nhờ vào loại thức ăn hoặc nguồn thu nhập nào đó dùng `live on`.",
+        "out_of_scope": [
+          "seeds",
+          "berries"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Could you tell me how much you had to ___ the electricity bill last month?",
+        "options": [
+          "A. pay for",
+          "B. pay",
+          "C. pay on",
+          "D. pay of"
+        ],
+        "answer": "B. pay",
+        "explanation": "Khi tân ngữ là hóa đơn (`a bill`), tiền thuế (`tax`), tiền thuê nhà (`rent`) hoặc tiền phạt (`a fine`), ta dùng `pay` không cần `for`.",
+        "out_of_scope": [
+          "electricity"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "In the nineteenth century, thousands of sailors ___ scurvy due to a lack of vitamin C.",
+        "options": [
+          "A. died from",
+          "B. died for",
+          "C. died of",
+          "D. died on"
+        ],
+        "answer": "C. died of",
+        "explanation": "Chết vì một căn bệnh cụ thể dùng `die of` (hoặc `die from` trong văn cảnh rộng hơn, nhưng chuẩn của sách bài học này cho bệnh tật là `die of`).",
+        "out_of_scope": [
+          "nineteenth",
+          "scurvy",
+          "vitamin"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "Her parents strongly ___ her decision to leave a stable bank job and become a freelance potter.",
+        "options": [
+          "A. disapproved of",
+          "B. disapproved from",
+          "C. disapproved for",
+          "D. disapproved on"
+        ],
+        "answer": "A. disapproved of",
+        "explanation": "Không tán thành hoặc phản đối điều gì dùng `disapprove of`.",
+        "out_of_scope": [
+          "stable",
+          "freelance"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "Police officers (A) suspected the former accountant (B) for stealing (C) confidential client files (D) last autumn.",
+        "options": [
+          "A. suspected the former accountant",
+          "B. for stealing",
+          "C. confidential client files",
+          "D. last autumn"
+        ],
+        "answer": "B. for stealing -> of stealing",
+        "explanation": "Nghi ngờ ai làm điều gì dùng `suspect somebody of (doing) something`, không dùng `for`.",
+        "out_of_scope": [
+          "confidential",
+          "client"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Everyone in the studio (A) complimented Maya (B) for her thoughtful layout (C) for the annual magazine (D) cover.",
+        "options": [
+          "A. complimented Maya",
+          "B. for her thoughtful layout",
+          "C. for the annual magazine",
+          "D. cover"
+        ],
+        "answer": "B. for her thoughtful layout -> on her thoughtful layout",
+        "explanation": "Khen ngợi ai về điều gì dùng `compliment somebody on something`, không dùng `for`.",
+        "out_of_scope": [
+          "complimented",
+          "thoughtful",
+          "layout"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "Thick thermal curtains (A) can protect (B) the wooden furniture (C) against fading, or rather, protect it of (D) direct sunlight.",
+        "options": [
+          "A. can protect",
+          "B. the wooden furniture",
+          "C. against fading, or rather, protect it of",
+          "D. direct sunlight"
+        ],
+        "answer": "C. against fading, or rather, protect it of -> from",
+        "explanation": "Cấu trúc đúng là `protect something from/against something`, không dùng `protect ... of`.",
+        "out_of_scope": [
+          "fading",
+          "sunlight"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "Don't blame (A) the referee (B) on the team's defeat; (C) our strikers missed (D) three clear chances.",
+        "options": [
+          "A. the referee",
+          "B. on the team's defeat",
+          "C. our strikers missed",
+          "D. three clear chances"
+        ],
+        "answer": "B. on the team's defeat -> for the team's defeat",
+        "explanation": "Khi đưa người bị đổ lỗi làm tân ngữ trực tiếp, ta dùng `blame somebody for something`.",
+        "out_of_scope": [
+          "strikers"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "My aunt (A) has suffered (B) of severe migraines (C) ever since she (D) changed her work shift.",
+        "options": [
+          "A. has suffered",
+          "B. of severe migraines",
+          "C. ever since she",
+          "D. changed her work shift"
+        ],
+        "answer": "B. of severe migraines -> from severe migraines",
+        "explanation": "Chịu đựng một căn bệnh hoặc vấn đề kéo dài dùng `suffer from`, không dùng `suffer of`.",
+        "out_of_scope": [
+          "migraines",
+          "shift"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "You can (A) always rely (B) at your mentor (C) to give you honest feedback (D) before an important presentation.",
+        "options": [
+          "A. always rely",
+          "B. at your mentor",
+          "C. to give you honest feedback",
+          "D. before an important presentation"
+        ],
+        "answer": "B. at your mentor -> on your mentor",
+        "explanation": "Tin tưởng, trông cậy vào ai dùng `rely on somebody`, không dùng `rely at`.",
+        "out_of_scope": [
+          "mentor",
+          "presentation"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 136,
+    "title": "Verb + preposition 5 in/into/with/to/on",
+    "focus": "Hệ thống các động từ đi kèm in, into, with, to và on như believe in, specialise in, break/crash/translate into, provide/fill with, happen/prefer/invite to, concentrate/spend/insist on. | Động từ đi với `in`: `believe in` (tin vào sự tồn tại hoặc giá trị đúng đắn của việc gì — khác với `believe something/somebody` là tin lời nói là thật), `specialise in` (chuyên về), `succeed in` (thành công trong). => believe in | specialise in | succeed in + N/V-ing | Động từ đi với `into`: đột nhập (`break into`), va chạm (`crash / drive / bump / run into`), chia tách (`divide / cut / split something into`), và dịch thuật (`translate from ... into ...`). => break / crash / drive / bump / divide / translate + into | Động từ đi với `with`: `collide with` (va chạm với), `provide / supply somebody with` (cung cấp cho ai cái gì), `fill something with` (làm đầy cái gì bằng — phân biệt với tính từ `full of`).",
+    "other_questions_in_unit": [
+      "Burglars broke ___ the jewellery store through a back window last night.",
+      "Please fill the kettle ___ fresh cold water before turning it on.",
+      "I prefer (A) cycling along (B) quiet country lanes (C) than driving (D) on crowded motorways.",
+      "The novel has been translated ___ more than thirty languages since its release.",
+      "I didn't see the low glass door and walked straight ___ it while looking at my phone.",
+      "After three unsuccessful attempts, the mountaineers finally succeeded ___ reaching the summit.",
+      "Most commuters here prefer taking the underground train ___ sitting in rush-hour traffic.",
+      "How much money did the school ___ upgrading the science laboratory this year?",
+      "I ___ everything he told me about the accident because he is always honest.",
+      "Do you (A) believe on (B) the power of daily reading (C) to improve children's (D) vocabulary?",
+      "My aunt (A) insisted for (B) paying for everyone's lunch (C) to celebrate her (D) retirement."
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "My grandfather insists ___ walking three kilometres every morning, rain or shine.",
+        "answer": "on",
+        "explanation": "Khăng khăng làm gì dùng `insist on + V-ing`.",
+        "out_of_scope": [
+          "kilometres",
+          "shine"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "What happened ___ the old oak tree that used to stand by the gate?",
+        "options": [
+          "A. with",
+          "B. for",
+          "C. to",
+          "D. on"
+        ],
+        "answer": "C. to",
+        "explanation": "Xảy ra với ai/cái gì dùng `happen to`.",
+        "out_of_scope": [
+          "happened"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "The teacher divided the class ___ four small groups for the debate.",
+        "options": [
+          "A. into",
+          "B. in",
+          "C. with",
+          "D. to"
+        ],
+        "answer": "A. into",
+        "explanation": "Chia tách thành các phần/nhóm dùng `divide something into`.",
+        "out_of_scope": [
+          "debate"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "Two cargo ships nearly collided ___ each other in the thick morning fog.",
+        "options": [
+          "A. into",
+          "B. to",
+          "C. with",
+          "D. at"
+        ],
+        "answer": "C. with",
+        "explanation": "`collide` đi với `with` (`collide with`), còn `crash`/`run` đi với `into`.",
+        "out_of_scope": [
+          "cargo",
+          "collided"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Do you ___ ghosts, or do you think those noises are just the wind?",
+        "options": [
+          "A. believe",
+          "B. believe in",
+          "C. believe on",
+          "D. believe to"
+        ],
+        "answer": "B. believe in",
+        "explanation": "Tin vào sự tồn tại của một thứ gì đó dùng `believe in`.",
+        "out_of_scope": [
+          "ghosts"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "Many teenagers (A) spend too much (B) of their allowance (C) for video games (D) and snacks.",
+        "options": [
+          "A. spend too much",
+          "B. of their allowance",
+          "C. for video games",
+          "D. and snacks"
+        ],
+        "answer": "C. for video games -> on video games",
+        "explanation": "Chi tiêu tiền bạc cho thứ gì dùng `spend money on something`, không dùng `for`.",
+        "out_of_scope": [
+          "allowance"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "We were (A) invited at (B) a rooftop barbecue (C) to celebrate (D) Maya's promotion.",
+        "options": [
+          "A. invited at",
+          "B. a rooftop barbecue",
+          "C. to celebrate",
+          "D. Maya's promotion"
+        ],
+        "answer": "A. invited at -> invited to",
+        "explanation": "Mời ai tới một sự kiện/địa điểm dùng `invite somebody to`, không dùng `at`.",
+        "out_of_scope": [
+          "rooftop"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "This boutique law firm specialises ___ intellectual property and software licensing.",
+        "answer": "in",
+        "explanation": "Chuyên về một lĩnh vực nào đó dùng `specialise in`.",
+        "out_of_scope": [
+          "boutique",
+          "licensing"
+        ]
+      },
+      {
+        "id": 13,
+        "type": "fill_in_blank",
+        "question": "Turn off your notifications so you can concentrate ___ finishing the lab report.",
+        "answer": "on",
+        "explanation": "Tập trung vào việc gì dùng `concentrate on`.",
+        "out_of_scope": [
+          "finishing"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "The emergency shelter provided all displaced families ___ warm blankets and hot meals.",
+        "answer": "with",
+        "explanation": "Cung cấp cho ai cái gì dùng `provide somebody with something`.",
+        "out_of_scope": [
+          "shelter",
+          "displaced"
+        ]
+      },
+      {
+        "id": 19,
+        "type": "multiple_choice",
+        "question": "We should ___ the large watermelon into eight equal slices so everyone gets a piece.",
+        "options": [
+          "A. cut ... with",
+          "B. cut ... into",
+          "C. cut ... to",
+          "D. cut ... in"
+        ],
+        "answer": "B. cut ... into",
+        "explanation": "Cắt hoặc chia một vật thành nhiều phần dùng `cut/divide/split something into`.",
+        "out_of_scope": [
+          "watermelon"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "The hotel ___ fresh towels and toiletries for every guest room each morning.",
+        "options": [
+          "A. supplies ... with",
+          "B. provides ... for",
+          "C. supplies ... to",
+          "D. fills ... of"
+        ],
+        "answer": "B. provides ... for",
+        "explanation": "Khi tân ngữ đứng sau là vật phẩm (`fresh towels...`) và đối tượng nhận đứng sau (`every guest room`), dùng `provide/supply something for somebody`.",
+        "out_of_scope": [
+          "toiletries",
+          "guest"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The bus driver braked sharply, yet the van behind still ___ the back of our bus.",
+        "options": [
+          "A. crashed to",
+          "B. crashed into",
+          "C. collided into",
+          "D. bumped with"
+        ],
+        "answer": "B. crashed into",
+        "explanation": "Đâm vào vật gì dùng `crash into` (còn `collide` đi với `with`).",
+        "out_of_scope": [
+          "collided"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "The stadium was completely ___ cheering supporters waving blue and white flags.",
+        "options": [
+          "A. full with",
+          "B. filled of",
+          "C. filled with",
+          "D. full into"
+        ],
+        "answer": "C. filled with",
+        "explanation": "Động từ `fill` đi với giới từ `with` (`be filled with`), trong khi tính từ `full` đi với `of` (`be full of`).",
+        "out_of_scope": [
+          "cheering",
+          "supporters"
+        ]
+      },
+      {
+        "id": 24,
+        "type": "find_error",
+        "question": "What happened (A) with the bicycle (B) you used to (C) ride to school (D) every morning?",
+        "options": [
+          "A. with the bicycle",
+          "B. you used to",
+          "C. ride to school",
+          "D. every morning"
+        ],
+        "answer": "A. with the bicycle -> to the bicycle",
+        "explanation": "Hỏi chuyện gì đã xảy ra với ai/cái gì dùng `happen to`, không dùng `happen with`.",
+        "out_of_scope": [
+          "happened"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "The waiter (A) filled the crystal pitcher (B) of iced lemon tea (C) and placed it (D) on our table.",
+        "options": [
+          "A. filled the crystal pitcher",
+          "B. of iced lemon tea",
+          "C. and placed it",
+          "D. on our table"
+        ],
+        "answer": "B. of iced lemon tea -> with iced lemon tea",
+        "explanation": "Làm đầy vật gì bằng chất gì dùng `fill something with`, không dùng `fill ... of`.",
+        "out_of_scope": [
+          "crystal"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "During the hailstorm, (A) a delivery scooter (B) collided into (C) a parked van (D) near the traffic lights.",
+        "options": [
+          "A. a delivery scooter",
+          "B. collided into",
+          "C. a parked van",
+          "D. near the traffic lights"
+        ],
+        "answer": "B. collided into -> collided with",
+        "explanation": "Động từ `collide` luôn đi với giới từ `with` (`collide with`), còn `crash/run/bump` mới đi với `into`.",
+        "out_of_scope": [
+          "hailstorm",
+          "scooter",
+          "collided"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "She is (A) hoping to (B) translate this Vietnamese poem (C) to English (D) for an international anthology.",
+        "options": [
+          "A. hoping to",
+          "B. translate this Vietnamese poem",
+          "C. to English",
+          "D. for an international anthology"
+        ],
+        "answer": "C. to English -> into English",
+        "explanation": "Dịch sang một ngôn ngữ khác dùng `translate something into a language`, không dùng `to`.",
+        "out_of_scope": [
+          "international",
+          "anthology"
+        ]
+      },
+      {
+        "id": 30,
+        "type": "find_error",
+        "question": "All department heads (A) have been invited (B) for the quarterly strategy meeting (C) at the main conference hall (D) on Tuesday.",
+        "options": [
+          "A. have been invited",
+          "B. for the quarterly strategy meeting",
+          "C. at the main conference hall",
+          "D. on Tuesday"
+        ],
+        "answer": "B. for the quarterly strategy meeting -> to the quarterly strategy meeting",
+        "explanation": "Mời ai đến một sự kiện hay buổi họp dùng `invite somebody to an event`.",
+        "out_of_scope": [
+          "strategy",
+          "conference"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 137,
+    "title": "Phrasal verbs 1 Introduction",
+    "focus": "Giới thiệu cấu tạo cụm động từ (động từ + tiểu từ), cách phân biệt nghĩa đen và nghĩa bóng, cụm 3 thành phần (verb + particle + preposition), và quy tắc vị trí tân ngữ là danh từ hay đại từ. | Cụm động từ (`phrasal verbs`) gồm động từ kết hợp với tiểu từ như `in`, `out`, `on`, `off`, `up`, `down`, `away`, `back`... Có loại chỉ hướng chuyển động trực tiếp (`get on`, `drive off`, `come back`, `turn round`) và loại mang nghĩa mới đặc biệt (`break down` = hỏng xe, `find out` = tìm ra, `take off` = cất cánh, `give up` = bỏ cuộc, `get by` = xoay xở đủ sống). => Verb + Particle (in/out/on/off/up/down/away/back...) | Một số cụm động từ có thể đi kèm thêm một giới từ phía sau tạo thành cụm 3 thành phần (`look up at`, `run away from`, `keep up with`, `look forward to`). => Verb + Particle + Preposition + Object | Vị trí tân ngữ của cụm động từ: khi tân ngữ là danh từ, có thể đặt sau tiểu từ hoặc g",
+    "other_questions_in_unit": [
+      "The baby is finally asleep, so please don't wake ___ up.",
+      "He walked too fast, and I couldn't keep ___ with him.",
+      "How did you ___ that the museum is closed on Mondays?",
+      "We are all looking forward ___ seeing our grandparents during the Lunar New Year holiday.",
+      "The cat jumped onto the fence and ran ___ from the barking dog.",
+      "I found an old silver coin on the pavement and picked ___ up.",
+      "My old laptop suddenly broke ___ right before I was about to save my essay.",
+      "You left the kitchen light on. Could you go back and ___?",
+      "I borrowed this novel from Claire last week, so I need to ___ tomorrow.",
+      "The train was delayed by a fallen tree on the track, so we ___ two hours late.",
+      "Your keys (A) are lying (B) under the sofa; (C) please pick up them (D) before you leave.",
+      "Here is (A) the warm coat (B) I bought for you; (C) why don't you (D) try on it right now?"
+    ],
+    "items": [
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Our flight is scheduled to take ___ at 6.30 a.m. sharp.",
+        "answer": "off",
+        "explanation": "Cụm động từ `take off` mang nghĩa máy bay cất cánh.",
+        "out_of_scope": [
+          "scheduled"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Those boxes are blocking the doorway. Please ___.",
+        "options": [
+          "A. put away them",
+          "B. put them away",
+          "C. away put them",
+          "D. them put away"
+        ],
+        "answer": "B. put them away",
+        "explanation": "Khi tân ngữ là đại từ (`them`), bắt buộc đặt ở giữa: `put them away`.",
+        "out_of_scope": [
+          "doorway"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "The frightened deer saw the hikers and quickly ___ them.",
+        "options": [
+          "A. looked up at",
+          "B. ran away from",
+          "C. looked forward to",
+          "D. got on with"
+        ],
+        "answer": "B. ran away from",
+        "explanation": "`run away from` nghĩa là bỏ chạy khỏi ai/cái gì.",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "Learning the violin was tough at first, but I refused to ___.",
+        "options": [
+          "A. drive off",
+          "B. give up",
+          "C. come back",
+          "D. look up"
+        ],
+        "answer": "B. give up",
+        "explanation": "`give up` nghĩa là bỏ cuộc, ngừng cố gắng.",
+        "out_of_scope": [
+          "refused"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "If you aren't (A) using the desk lamp, (B) please switch off it (C) to save (D) electricity.",
+        "options": [
+          "A. using the desk lamp",
+          "B. please switch off it",
+          "C. to save",
+          "D. electricity"
+        ],
+        "answer": "B. please switch off it -> please switch it off",
+        "explanation": "Đại từ `it` không được đặt sau tiểu từ `off`; phải đặt ở giữa: `switch it off`.",
+        "out_of_scope": [
+          "electricity"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "We are (A) looking forward (B) to hear (C) your feedback on (D) the new proposal.",
+        "options": [
+          "A. looking forward",
+          "B. to hear",
+          "C. your feedback on",
+          "D. the new proposal"
+        ],
+        "answer": "B. to hear -> to hearing",
+        "explanation": "Trong `look forward to`, `to` là giới từ nên động từ theo sau phải ở dạng V-ing (`to hearing`).",
+        "out_of_scope": [
+          "proposal"
+        ]
+      },
+      {
+        "id": 10,
+        "type": "find_error",
+        "question": "Here is (A) the application form; (B) make sure you (C) fill in it (D) with black ink.",
+        "options": [
+          "A. the application form",
+          "B. make sure you",
+          "C. fill in it",
+          "D. with black ink"
+        ],
+        "answer": "C. fill in it -> fill it in",
+        "explanation": "Đại từ `it` phải đứng giữa động từ `fill` và tiểu từ `in`: `fill it in`.",
+        "out_of_scope": [
+          "ink"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "My boots are muddy, so I'll take ___ off at the front door.",
+        "answer": "them",
+        "explanation": "Khi tân ngữ là đại từ (`them` thay cho `my boots`), bắt buộc đặt giữa động từ và tiểu từ (`take them off`).",
+        "out_of_scope": [
+          "muddy"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "The hikers stopped in the clearing and looked ___ at the snow-capped peaks above them.",
+        "answer": "up",
+        "explanation": "Cụm 3 thành phần `look up at` chỉ hướng nhìn ngước lên phía trên.",
+        "out_of_scope": [
+          "hikers"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "If you don't know what that idiom means, you can look ___ up in a learner's dictionary.",
+        "answer": "it",
+        "explanation": "Với cụm động từ tách được `look up`, đại từ tân ngữ `it` phải nằm ở giữa (`look it up`).",
+        "out_of_scope": [
+          "idiom"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "Which sentence has the INCORRECT word order?",
+        "options": [
+          "A. She put on her raincoat.",
+          "B. She put her raincoat on.",
+          "C. She put it on.",
+          "D. She put on it."
+        ],
+        "answer": "D. She put on it.",
+        "explanation": "Khi tân ngữ là danh từ (`her raincoat`), có thể đặt trước hoặc sau `on`; nhưng khi là đại từ (`it`), bắt buộc đặt giữa (`put it on`), nên `put on it` là sai.",
+        "out_of_scope": [
+          "raincoat"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "How did the dishonest cashier manage to ___ stealing money for so many months?",
+        "options": [
+          "A. get away with",
+          "B. keep up with",
+          "C. look up at",
+          "D. look forward to"
+        ],
+        "answer": "A. get away with",
+        "explanation": "Cụm 3 thành phần `get away with` nghĩa là làm điều sai trái mà không bị phát hiện hoặc trừng phạt.",
+        "out_of_scope": [
+          "cashier"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The neighbours' stereo is far too loud. I'll ask them to ___.",
+        "options": [
+          "A. turn down it",
+          "B. turn it down",
+          "C. down turn it",
+          "D. turn down them"
+        ],
+        "answer": "B. turn it down",
+        "explanation": "Với cụm động từ `turn down` (vặn nhỏ âm lượng) và đại từ `it`, vị trí đúng là `turn it down`.",
+        "out_of_scope": [
+          "neighbours",
+          "stereo"
+        ]
+      },
+      {
+        "id": 25,
+        "type": "find_error",
+        "question": "Don't throw (A) away those empty glass bottles; (B) we can wash out them (C) and reuse them (D) for juice.",
+        "options": [
+          "A. away those empty glass bottles",
+          "B. we can wash out them",
+          "C. and reuse them",
+          "D. for juice"
+        ],
+        "answer": "B. we can wash out them -> we can wash them out",
+        "explanation": "Khi tân ngữ là đại từ (`them`), phải đặt giữa động từ và tiểu từ (`wash them out`).",
+        "out_of_scope": [
+          "empty",
+          "reuse"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Although the grammar rules (A) seemed confusing at first, (B) I kept on practise (C) until I mastered (D) every pattern.",
+        "options": [
+          "A. seemed confusing at first",
+          "B. I kept on practise",
+          "C. until I mastered",
+          "D. every pattern"
+        ],
+        "answer": "B. I kept on practise -> I kept on practising",
+        "explanation": "Sau tiểu từ/giới từ `on` trong cụm `keep on`, động từ phải ở dạng V-ing (`practising`).",
+        "out_of_scope": [
+          "pattern"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "I wrote down (A) his phone number (B) on a sticky note, (C) and now I can't find out it (D) anywhere.",
+        "options": [
+          "A. his phone number",
+          "B. on a sticky note",
+          "C. and now I can't find out it",
+          "D. anywhere"
+        ],
+        "answer": "C. and now I can't find out it -> and now I can't find it",
+        "explanation": "`find` dùng cho đồ vật bị thất lạc, còn `find out` nghĩa là tìm hiểu thông tin; hơn nữa đại từ `it` không đặt sau tiểu từ.",
+        "out_of_scope": [
+          "sticky"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "She is (A) very excited (B) and looking forward (C) to meet (D) her pen pal at the airport.",
+        "options": [
+          "A. very excited",
+          "B. and looking forward",
+          "C. to meet",
+          "D. her pen pal at the airport"
+        ],
+        "answer": "C. to meet -> to meeting",
+        "explanation": "Trong cụm 3 thành phần `look forward to`, `to` là giới từ nên theo sau phải là danh từ hoặc V-ing (`meeting`).",
+        "out_of_scope": [
+          "pal"
+        ]
+      },
+      {
+        "id": 29,
+        "type": "find_error",
+        "question": "When the museum guide (A) started speaking faster, (B) some tourists (C) couldn't keep up to (D) her explanations.",
+        "options": [
+          "A. started speaking faster",
+          "B. some tourists",
+          "C. couldn't keep up to",
+          "D. her explanations"
+        ],
+        "answer": "C. couldn't keep up to -> couldn't keep up with",
+        "explanation": "Cụm động từ 3 thành phần có nghĩa bắt kịp ai/cái gì là `keep up with`, không dùng `keep up to`.",
+        "out_of_scope": [
+          "guide"
+        ]
+      }
+    ]
+  },
+  {
+    "book": "grammar_2",
+    "unit_number": 138,
+    "title": "Phrasal verbs 2 in/out",
+    "focus": "Các cụm động từ thông dụng với in và out, bao gồm các cặp đối lập về vào/ra (get in/out, move in/out, check in/out), fill in/out và các cụm mở rộng như drop in, join in, eat out, drop out of. | Cặp nghĩa đối lập `in` (vào trong) và `out` (ra ngoài): `get in / get out`, `move in / move out`, `check in / check out`, `let somebody in / lock somebody out`. Khi có tân ngữ chỉ nơi chốn theo sau thì dùng `into` và `out of` (`move into my new flat`, `climbed out of the pool`). => get/move/check + in/out | verb + into/out of + nơi chốn | Các cụm khác với `in`: `drop in` (ghé thăm bất ngờ), `join in` (tham gia vào hoạt động đang diễn ra), `take somebody in` (lừa gạt ai), `plug in` (cắm điện). => drop in | join in | take sb in | plug sth in | Cả `fill in` hoặc `fill out` đều dùng được cho việc điền thông tin vào biểu mẫu, tờ khai (`fill in/out a form`). => fill in / fill out + a form / questionnair",
+    "other_questions_in_unit": [
+      "You left my phone number ___ when you typed the contact list.",
+      "Please ___ at the reception desk at least two hours before your flight.",
+      "Although the course (A) was challenging, (B) very few students (C) dropped out from (D) the programme.",
+      "Feel free to drop ___ for a cup of tea whenever you are passing through our neighbourhood.",
+      "I forgot my spare key inside, so could you come downstairs and ___?",
+      "Don't forget (A) to sign your name (B) at the bottom (C) after you fill out it (D) completely.",
+      "We opened (A) the front door, (B) walked in the hall, (C) and hung our wet coats (D) on the rack.",
+      "If the kettle (A) isn't heating up, (B) check whether (C) you forgot (D) to plug in it.",
+      "Two injured players (A) had to (B) drop out from (C) the tennis tournament (D) before the quarter-finals."
+    ],
+    "items": [
+      {
+        "id": 1,
+        "type": "fill_in_blank",
+        "question": "We are too tired to cook tonight, so let's eat ___ at that new noodle shop.",
+        "answer": "out",
+        "explanation": "`eat out` có nghĩa là đi ăn ở bên ngoài/nhà hàng.",
+        "out_of_scope": [
+          "noodle"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "fill_in_blank",
+        "question": "Everyone was singing around the campfire, and soon the shyest guests joined ___.",
+        "answer": "in",
+        "explanation": "`join in` nghĩa là tham gia hòa cùng một hoạt động đang diễn ra.",
+        "out_of_scope": [
+          "singing",
+          "campfire",
+          "guests"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "The scammers used a fake bank website to ___ several elderly customers.",
+        "options": [
+          "A. take ... in",
+          "B. drop ... in",
+          "C. let ... in",
+          "D. move ... in"
+        ],
+        "answer": "A. take ... in",
+        "explanation": "`take somebody in` mang nghĩa lừa gạt, đánh lừa ai đó.",
+        "out_of_scope": [
+          "scammers"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "Our new neighbours are going to ___ the house across the street this Saturday.",
+        "options": [
+          "A. move in",
+          "B. move into",
+          "C. check in",
+          "D. get in"
+        ],
+        "answer": "B. move into",
+        "explanation": "Khi có danh từ chỉ nơi chốn theo sau (`the house`), phải dùng `move into` thay vì `move in`.",
+        "out_of_scope": [
+          "neighbours"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "multiple_choice",
+        "question": "He invented a headache to ___ helping his brother paint the garage.",
+        "options": [
+          "A. drop out of",
+          "B. get out of",
+          "C. cross out",
+          "D. check out of"
+        ],
+        "answer": "B. get out of",
+        "explanation": "`get out of (doing) something` nghĩa là thoái thác, trốn tránh làm việc gì.",
+        "out_of_scope": [
+          "paint",
+          "garage"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "find_error",
+        "question": "As soon as (A) the lifeguard blew the whistle, (B) all the children (C) climbed out (D) the swimming pool.",
+        "options": [
+          "A. blew the whistle",
+          "B. all the children",
+          "C. climbed out",
+          "D. the swimming pool"
+        ],
+        "answer": "C. climbed out -> climbed out of",
+        "explanation": "Khi có tân ngữ chỉ nơi chốn phía sau (`the swimming pool`), phải dùng `out of` (`climbed out of`).",
+        "out_of_scope": [
+          "lifeguard"
+        ]
+      },
+      {
+        "id": 9,
+        "type": "find_error",
+        "question": "If you write (A) the wrong date (B) on the cheque, (C) simply cross out it (D) and start a new one.",
+        "options": [
+          "A. the wrong date",
+          "B. on the cheque",
+          "C. simply cross out it",
+          "D. start a new one"
+        ],
+        "answer": "C. simply cross out it -> simply cross it out",
+        "explanation": "Tân ngữ đại từ `it` phải đứng giữa `cross` và `out`: `cross it out`.",
+        "out_of_scope": [
+          "simply"
+        ]
+      },
+      {
+        "id": 11,
+        "type": "fill_in_blank",
+        "question": "I accidentally locked myself ___ of the apartment and had to wait for my flatmate to come home.",
+        "answer": "out",
+        "explanation": "Khóa cửa khiến ai (hoặc chính mình) bị kẹt ở bên ngoài không vào được dùng `lock somebody out`.",
+        "out_of_scope": [
+          "accidentally"
+        ]
+      },
+      {
+        "id": 12,
+        "type": "fill_in_blank",
+        "question": "Before the printer will work, make sure you plug ___ the power cable.",
+        "answer": "in",
+        "explanation": "Cắm phích điện của thiết bị vào ổ cắm dùng `plug in`.",
+        "out_of_scope": [
+          "cable"
+        ]
+      },
+      {
+        "id": 14,
+        "type": "fill_in_blank",
+        "question": "Hotel guests are kindly requested to check ___ before 11 a.m. on their departure day.",
+        "answer": "out",
+        "explanation": "Làm thủ tục trả phòng khách sạn dùng `check out`.",
+        "out_of_scope": [
+          "guests"
+        ]
+      },
+      {
+        "id": 15,
+        "type": "fill_in_blank",
+        "question": "She decided to drop ___ of the architecture degree after realising her true passion was graphic design.",
+        "answer": "out",
+        "explanation": "Bỏ học hoặc bỏ cuộc giữa chừng một khóa học/cuộc thi dùng `drop out of`.",
+        "out_of_scope": [
+          "decided",
+          "passion",
+          "graphic",
+          "design"
+        ]
+      },
+      {
+        "id": 16,
+        "type": "fill_in_blank",
+        "question": "The taxi pulled up to the kerb, and four tourists got ___ with their suitcases.",
+        "answer": "out",
+        "explanation": "Bước ra khỏi xe ô tô hoặc xe taxi dùng `get out`.",
+        "out_of_scope": [
+          "kerb"
+        ]
+      },
+      {
+        "id": 17,
+        "type": "fill_in_blank",
+        "question": "Please fill ___ this medical questionnaire carefully before seeing the doctor.",
+        "answer": "in",
+        "explanation": "Điền thông tin vào biểu mẫu, tờ khai dùng `fill in` (hoặc `fill out`).",
+        "out_of_scope": [
+          "questionnaire"
+        ]
+      },
+      {
+        "id": 18,
+        "type": "multiple_choice",
+        "question": "When our old tenants ___ at the end of the month, we will repaint the living room.",
+        "options": [
+          "A. move out",
+          "B. move in",
+          "C. check in",
+          "D. plug in"
+        ],
+        "answer": "A. move out",
+        "explanation": "Dọn đồ đạc rời khỏi một ngôi nhà/căn hộ để chuyển đi nơi khác dùng `move out`.",
+        "out_of_scope": [
+          "repaint"
+        ]
+      },
+      {
+        "id": 20,
+        "type": "multiple_choice",
+        "question": "If you notice any spelling errors in your draft, just ___ and write the correct word above.",
+        "options": [
+          "A. cross them out",
+          "B. drop them in",
+          "C. fill them in",
+          "D. get them out"
+        ],
+        "answer": "A. cross them out",
+        "explanation": "Gạch bỏ chữ viết sai trên giấy dùng `cross something out`.",
+        "out_of_scope": [
+          "errors",
+          "draft"
+        ]
+      },
+      {
+        "id": 21,
+        "type": "multiple_choice",
+        "question": "We rarely ___ on weekdays because home-cooked meals are healthier and cheaper.",
+        "options": [
+          "A. join in",
+          "B. drop in",
+          "C. eat out",
+          "D. check out"
+        ],
+        "answer": "C. eat out",
+        "explanation": "Đi ăn ở nhà hàng, quán ăn thay vì nấu ở nhà dùng `eat out`.",
+        "out_of_scope": [
+          "weekdays",
+          "cheaper"
+        ]
+      },
+      {
+        "id": 22,
+        "type": "multiple_choice",
+        "question": "The charming salesman tried to ___ us ___ with promises of a free tropical cruise.",
+        "options": [
+          "A. let ... in",
+          "B. take ... in",
+          "C. fill ... in",
+          "D. plug ... in"
+        ],
+        "answer": "B. take ... in",
+        "explanation": "Lừa gạt, đánh lừa ai tin vào điều không có thật dùng `take somebody in`.",
+        "out_of_scope": [
+          "salesman"
+        ]
+      },
+      {
+        "id": 23,
+        "type": "multiple_choice",
+        "question": "He claimed he had a dentist appointment so he could ___ attending the boring committee meeting.",
+        "options": [
+          "A. drop out of",
+          "B. get out of",
+          "C. climb out of",
+          "D. move out of"
+        ],
+        "answer": "B. get out of",
+        "explanation": "Tìm cớ để trốn tránh một việc đã hẹn hoặc nghĩa vụ phải làm dùng `get out of`.",
+        "out_of_scope": [
+          "committee"
+        ]
+      },
+      {
+        "id": 26,
+        "type": "find_error",
+        "question": "Everyone (A) at the party (B) was dancing, (C) so I decided (D) to join out.",
+        "options": [
+          "A. at the party",
+          "B. was dancing",
+          "C. so I decided",
+          "D. to join out"
+        ],
+        "answer": "D. to join out -> to join in",
+        "explanation": "Tham gia vào một hoạt động đang diễn ra cùng mọi người dùng `join in`, không dùng `join out`.",
+        "out_of_scope": [
+          "decided"
+        ]
+      },
+      {
+        "id": 27,
+        "type": "find_error",
+        "question": "When you copy (A) the recipe, (B) make sure you (C) don't leave out of (D) the baking powder.",
+        "options": [
+          "A. the recipe",
+          "B. make sure you",
+          "C. don't leave out of",
+          "D. the baking powder"
+        ],
+        "answer": "C. don't leave out of -> don't leave out",
+        "explanation": "Bỏ sót một mục hoặc chi tiết dùng `leave something out`, không thêm giới từ `of`.",
+        "out_of_scope": [
+          "powder"
+        ]
+      },
+      {
+        "id": 28,
+        "type": "find_error",
+        "question": "The driver (A) stopped the van, (B) got out the vehicle, (C) and checked the rear tyre (D) for a puncture.",
+        "options": [
+          "A. stopped the van",
+          "B. got out the vehicle",
+          "C. and checked the rear tyre",
+          "D. for a puncture"
+        ],
+        "answer": "B. got out the vehicle -> got out of the vehicle",
+        "explanation": "Khi có tân ngữ chỉ nơi chốn/phương tiện theo sau `get out`, bắt buộc dùng `get out of`.",
+        "out_of_scope": [
+          "rear",
+          "puncture"
+        ]
+      }
+    ]
+  }
+]

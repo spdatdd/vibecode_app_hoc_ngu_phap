@@ -1,0 +1,187 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "The men at the door looked through every bag ___ things they could not take inside.",
+  "answer": "for",
+  "explanation": "Dùng search for để diễn tả việc tìm kiếm thứ gì."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Who is going to look ___ the two children while their parents are away?",
+  "answer": "after",
+  "explanation": "Dùng look after để diễn tả việc chăm sóc ai."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "If you don't know where the museum is, let's ___ a man who lives here the way.",
+  "options": [
+   "A. ask for",
+   "B. ask to",
+   "C. ask",
+   "D. ask about"
+  ],
+  "answer": "C. ask",
+  "explanation": "Dùng ask someone something, không cần giới từ trước người được hỏi."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "She really ___ nature and does not use plastic bags.",
+  "options": [
+   "A. cares about",
+   "B. cares for",
+   "C. cares of",
+   "D. cares after"
+  ],
+  "answer": "A. cares about",
+  "explanation": "Care about có nghĩa là quan tâm đến điều gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "During the class, (A) the teachers (B) discussed about (C) new ways to keep (D) the school clean.",
+  "options": [
+   "A. During the class",
+   "B. the teachers",
+   "C. discussed about",
+   "D. new ways to keep"
+  ],
+  "answer": "C. discussed about -> discussed",
+  "explanation": "Discuss là ngoại động từ, không dùng giới từ about phía sau."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (about / for / of / after / -): The town must do something ___ the heavy traffic on this road.",
+  "answer": "about",
+  "explanation": "Do something about something có nghĩa là làm gì đó để giải quyết vấn đề."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (about / for / of / after / -): The teachers will discuss ___ the money before the meeting.",
+  "answer": "-",
+  "explanation": "Discuss không đi với giới từ trước tân ngữ."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (about / for / of / after / -): Could you take care ___ my flowers while I'm away next week?",
+  "answer": "of",
+  "explanation": "Dùng take care of để diễn tả việc chăm sóc ai hoặc vật gì."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp (about / for / of / after / -): Have you read anything ___ the new school near our town?",
+  "answer": "about",
+  "explanation": "Dùng read about để nói về việc đọc thông tin về điều gì."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The police looked through the old house ___ the missing bag.'",
+  "options": [
+   "A. about",
+   "B. after",
+   "C. for",
+   "D. of"
+  ],
+  "answer": "C. for",
+  "explanation": "Dùng search for hoặc look for để diễn tả việc tìm kiếm."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Trong các câu sau, câu nào đúng ngữ pháp?",
+  "options": [
+   "A. Let's discuss about the new school plan.",
+   "B. Let's discuss on the new school plan.",
+   "C. Let's discuss the new school plan.",
+   "D. Let's discuss for the new school plan."
+  ],
+  "answer": "C. Let's discuss the new school plan.",
+  "explanation": "Discuss đi trực tiếp với tân ngữ, không cần giới từ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'She is too busy with her work to ___ what other people say.'",
+  "options": [
+   "A. care about",
+   "B. care for",
+   "C. care of",
+   "D. look after"
+  ],
+  "answer": "A. care about",
+  "explanation": "Care about có nghĩa là quan tâm đến điều gì."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "The people next door (A) asked us (B) to look for (C) their dog while they (D) were away.",
+  "options": [
+   "A. The people next door",
+   "B. asked us",
+   "C. to look for",
+   "D. their dog"
+  ],
+  "answer": "C. to look for -> to look after",
+  "explanation": "Look after có nghĩa là chăm sóc; look for có nghĩa là tìm kiếm."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "We need (A) to discuss (B) about (C) the time of the meeting (D) with the other people.",
+  "options": [
+   "A. We need",
+   "B. to discuss",
+   "C. about",
+   "D. the time of the meeting"
+  ],
+  "answer": "C. about -> (bỏ 'about')",
+  "explanation": "Discuss không cần giới từ about trước tân ngữ."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "I'm (A) looking after (B) a nice place (C) where I can sit (D) and read a book.",
+  "options": [
+   "A. I'm",
+   "B. looking after",
+   "C. a nice place",
+   "D. where I can sit"
+  ],
+  "answer": "B. looking after -> looking for",
+  "explanation": "Look for có nghĩa là tìm kiếm; look after có nghĩa là chăm sóc."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "He wants (A) to apply (B) to (C) a job at that shop (D) near his house.",
+  "options": [
+   "A. He wants",
+   "B. to apply",
+   "C. to",
+   "D. a job at that shop"
+  ],
+  "answer": "C. to -> for",
+  "explanation": "Dùng apply for a job để nói về việc xin việc."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Someone (A) should do (B) something (C) for (D) the broken lights on this road.",
+  "options": [
+   "A. Someone",
+   "B. should do",
+   "C. something",
+   "D. for"
+  ],
+  "answer": "D. for -> about",
+  "explanation": "Dùng do something about something để nói về việc giải quyết một vấn đề."
+ }
+]

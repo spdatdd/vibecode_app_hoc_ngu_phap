@@ -1,0 +1,220 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "She closed her eyes, made a wish, and blew ___ all the lights.",
+  "answer": "out",
+  "explanation": "Blow out: thổi tắt."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "People stood at the gate to hand ___ free bottles of water to the runners.",
+  "answer": "out",
+  "explanation": "Hand out: phát hoặc phân phát thứ gì."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Before we start using the app, we will try it ___ with a small group of people.",
+  "answer": "out",
+  "explanation": "Try something out: thử dùng hoặc kiểm tra thứ gì."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "We need to ___ the seats before the wedding starts.",
+  "options": [
+   "A. run out",
+   "B. sort out",
+   "C. go out",
+   "D. carry out"
+  ],
+  "answer": "B. sort out",
+  "explanation": "Sort something out: sắp xếp hoặc giải quyết việc gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The people (A) were a little afraid (B) when they saw (C) they had run out (D) fresh water.",
+  "options": [
+   "A. were a little afraid",
+   "B. when they saw",
+   "C. they had run out",
+   "D. fresh water"
+  ],
+  "answer": "C. they had run out -> they had run out of",
+  "explanation": "Run out of something: dùng hết hoặc cạn kiệt thứ gì."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "The doctors (A) will carry on (B) many tests (C) over the next (D) six months.",
+  "options": [
+   "A. will carry on",
+   "B. many tests",
+   "C. over the next",
+   "D. six months"
+  ],
+  "answer": "A. will carry on -> will carry out",
+  "explanation": "Carry out a test: tiến hành một bài kiểm tra hoặc xét nghiệm."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "During the storm, (A) all the lights (B) suddenly put out (C) and left the road (D) very dark.",
+  "options": [
+   "A. all the lights",
+   "B. suddenly put out",
+   "C. and left the road",
+   "D. very dark"
+  ],
+  "answer": "B. suddenly put out -> suddenly went out",
+  "explanation": "Go out: đèn tắt."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Before going to sleep, please turn ___ the light outside the front door.",
+  "answer": "out",
+  "explanation": "Turn out: tắt đèn."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "The firemen worked for three hours to put ___ the fire in the big building.",
+  "answer": "out",
+  "explanation": "Put out a fire: dập tắt đám cháy."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "I thought the test would be very hard, but it turned ___ to be quite easy.",
+  "answer": "out",
+  "explanation": "Turn out to be: hóa ra là."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The man pointed ___ a small name in the corner of the picture.",
+  "answer": "out",
+  "explanation": "Point out: chỉ ra hoặc làm cho ai chú ý đến điều gì."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "People stood outside the train station to ___ papers about the music show.",
+  "options": [
+   "A. give out",
+   "B. run out",
+   "C. try out",
+   "D. point out"
+  ],
+  "answer": "A. give out",
+  "explanation": "Give out: phát hoặc phân phát thứ gì."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Before buying the bike, I asked if I could ___ for ten minutes around the block.",
+  "options": [
+   "A. try it out",
+   "B. work it out",
+   "C. sort it out",
+   "D. put it out"
+  ],
+  "answer": "A. try it out",
+  "explanation": "Try something out: dùng thử để xem nó có tốt không."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The man (A) told everyone (B) to go out (C) the fire before leaving the woods (D) that night.",
+  "options": [
+   "A. told everyone",
+   "B. to go out",
+   "C. the fire",
+   "D. before leaving the woods"
+  ],
+  "answer": "B. to go out -> to put out",
+  "explanation": "Put out a fire: dập tắt lửa."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "We couldn't (A) make the cake (B) because we (C) ran out (D) brown sugar.",
+  "options": [
+   "A. make the cake",
+   "B. because we",
+   "C. ran out",
+   "D. brown sugar"
+  ],
+  "answer": "C. ran out -> ran out of",
+  "explanation": "Run out of something: dùng hết thứ gì."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "This maths question (A) is hard, (B) but I'm sure (C) you can (D) work out it.",
+  "options": [
+   "A. is hard",
+   "B. but I'm sure",
+   "C. you can",
+   "D. work out it"
+  ],
+  "answer": "D. work out it -> work it out",
+  "explanation": "Với đại từ tân ngữ, work out phải đặt đại từ ở giữa."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The man (A) pointed up (B) a mistake (C) in the old plan (D) during the meeting.",
+  "options": [
+   "A. pointed up",
+   "B. a mistake",
+   "C. in the old plan",
+   "D. during the meeting"
+  ],
+  "answer": "A. pointed up -> pointed out",
+  "explanation": "Point out: chỉ ra một lỗi hoặc điều gì đó."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Before the show starts, (A) the workers will (B) hand out to (C) papers (D) at the front door.",
+  "options": [
+   "A. the workers will",
+   "B. hand out to",
+   "C. papers",
+   "D. at the front door"
+  ],
+  "answer": "B. hand out to -> hand out",
+  "explanation": "Hand out something: phát thứ gì cho mọi người; không cần to trong cấu trúc này."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "They promised (A) to carry on (B) a full check (C) of the factory (D) next Monday.",
+  "options": [
+   "A. to carry on",
+   "B. a full check",
+   "C. of the factory",
+   "D. next Monday"
+  ],
+  "answer": "A. to carry on -> to carry out",
+  "explanation": "Carry out a check: tiến hành kiểm tra."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Here is (A) a cup of the new coffee; (B) why don't you (C) try out it (D) and tell me what you think?",
+  "options": [
+   "A. a cup of the new coffee",
+   "B. why don't you",
+   "C. try out it",
+   "D. and tell me what you think"
+  ],
+  "answer": "C. try out it -> try it out",
+  "explanation": "Với đại từ tân ngữ, try out phải đặt đại từ ở giữa."
+ }
+]

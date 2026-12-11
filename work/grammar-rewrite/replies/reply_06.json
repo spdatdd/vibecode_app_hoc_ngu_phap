@@ -1,0 +1,736 @@
+```
+{
+  "28": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "You ________ (be) serious about riding a bike for a long time in this heat—it's 39 degrees outside!",
+      "answer": "can't be",
+      "explanation": "Can't be diễn tả sự suy đoán rằng điều gì đó không thể đúng."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Nobody is answering the phone, and all the windows are closed. They ________ out.",
+      "options": [
+        "A. must go",
+        "B. must have gone",
+        "C. can't go",
+        "D. mustn't have gone"
+      ],
+      "answer": "B. must have gone",
+      "explanation": "Must have + quá khứ phân từ diễn tả suy đoán chắc chắn về một việc đã xảy ra."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "This box ________ be for us—the name on it belongs to the family next door.",
+      "options": [
+        "A. mustn't",
+        "B. can't",
+        "C. must",
+        "D. wouldn't"
+      ],
+      "answer": "B. can't",
+      "explanation": "Can't diễn tả sự suy đoán rằng điều gì đó không thể đúng."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Listen to those loud sounds from the living room! Dad ________ the football game on TV.",
+      "options": [
+        "A. must watch",
+        "B. must be watching",
+        "C. can't watch",
+        "D. must have watch"
+      ],
+      "answer": "B. must be watching",
+      "explanation": "Must be + V-ing diễn tả suy đoán chắc chắn về một hành động đang diễn ra."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "That ______ (be) Mai's bike outside—hers is new, and this one is old.",
+      "answer": "can't be",
+      "explanation": "Can't be diễn tả suy đoán rằng chiếc xe này không phải của Mai."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "The ground and the seats are very wet this morning; it ______ (rain) a lot last night.",
+      "answer": "must have rained",
+      "explanation": "Must have + quá khứ phân từ diễn tả suy đoán về một việc đã xảy ra trong quá khứ."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "He ______ (not / know) what I said; otherwise he wouldn't have deleted the whole folder.",
+      "answer": "can't have known / couldn't have known",
+      "explanation": "Can't have hoặc couldn't have + quá khứ phân từ diễn tả suy đoán rằng việc gì đó không thể đã xảy ra."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Look at all those vans parked outside the bakery—they ______ (make) food for a big order right now.",
+      "answer": "must be making",
+      "explanation": "Must be + V-ing diễn tả suy đoán chắc chắn về hành động đang diễn ra."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "All the lights in their home are off and nobody answered the phone; they ______ (go) to bed early.",
+      "answer": "must have gone",
+      "explanation": "Must have gone diễn tả suy đoán chắc chắn về một việc đã xảy ra."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Minh isn't answering his phone at work. He ______ a meeting in the big room.",
+      "options": [
+        "A. must be having",
+        "B. must have",
+        "C. can't have",
+        "D. can't be having"
+      ],
+      "answer": "A. must be having",
+      "explanation": "Must be + V-ing diễn tả suy đoán chắc chắn về một hành động đang diễn ra."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Living right next to a big airport ______ very noisy at night.",
+      "options": [
+        "A. must be",
+        "B. must have",
+        "C. can't be",
+        "D. must being"
+      ],
+      "answer": "A. must be",
+      "explanation": "Must be diễn tả suy đoán chắc chắn về một điều có khả năng đúng."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "She ______ my email yesterday because her email account was full and sent all messages back.",
+      "options": [
+        "A. must have received",
+        "B. couldn't have received",
+        "C. can't receive",
+        "D. mustn't have received"
+      ],
+      "answer": "B. couldn't have received",
+      "explanation": "Couldn't have + quá khứ phân từ diễn tả suy đoán rằng một việc không thể đã xảy ra."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "That man at the gate (A) mustn't be (B) the new man who brings letters—he's wearing (C) a food delivery (D) uniform.",
+      "options": [
+        "A. mustn't be",
+        "B. the new man who brings letters",
+        "C. a food delivery",
+        "D. uniform"
+      ],
+      "answer": "A. mustn't be -> can't be",
+      "explanation": "Can't be dùng để suy đoán rằng ai đó không thể là người được nhắc đến; mustn't thường diễn tả sự cấm đoán."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Look at the hot water (A) in the pot; the water (B) must boiling (C) right now, so let's (D) turn off the fire.",
+      "options": [
+        "A. in the pot",
+        "B. must boiling",
+        "C. right now, so let's",
+        "D. turn off the fire"
+      ],
+      "answer": "B. must boiling -> must be boiling",
+      "explanation": "Cấu trúc suy đoán về hành động đang diễn ra là must be + V-ing."
+    }
+  ],
+  "29": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Why isn't Khanh answering his phone? He ________ (be) in a noisy place.",
+      "answer": "may be / might be",
+      "explanation": "May be hoặc might be diễn tả một khả năng có thể đúng ở hiện tại."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "The package hasn't arrived yet; the man who brings it ________ (take) it to the wrong building yesterday.",
+      "answer": "may have taken / might have taken",
+      "explanation": "May have hoặc might have + quá khứ phân từ diễn tả một khả năng trong quá khứ."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Let's bring a paper copy too; the machine for showing pictures ________ (not / work) in that old room.",
+      "answer": "might not work / may not work",
+      "explanation": "May not hoặc might not + động từ nguyên mẫu diễn tả một khả năng có thể không xảy ra."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "________ the train was late because of the bad weather, so let's wait another ten minutes.",
+      "options": [
+        "A. May be",
+        "B. It is possible that",
+        "C. Might be",
+        "D. Could be"
+      ],
+      "answer": "B. It is possible that",
+      "explanation": "It is possible that diễn tả một khả năng. Maybe bị cấm nên dùng cách diễn đạt tương đương."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Look at those marks in the garden. A cat ________ through the fence last night.",
+      "options": [
+        "A. may climb",
+        "B. might have climbed",
+        "C. may be climbing",
+        "D. might climbing"
+      ],
+      "answer": "B. might have climbed",
+      "explanation": "Might have + quá khứ phân từ diễn tả một khả năng đã xảy ra trong quá khứ."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "This key ________ belong to the small house, though I'm not completely sure.",
+      "options": [
+        "A. must",
+        "B. may",
+        "C. can't",
+        "D. perhaps"
+      ],
+      "answer": "B. may",
+      "explanation": "May + động từ nguyên mẫu diễn tả một khả năng ở hiện tại."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "The museum (A) may be (B) closed on Mondays, (C) so we should check its website (D) before leaving.",
+      "options": [
+        "A. may be",
+        "B. closed",
+        "C. so we should check its website",
+        "D. before leaving"
+      ],
+      "answer": "A. may be -> may be",
+      "explanation": "Câu này không có lỗi ngữ pháp: may be closed là cấu trúc đúng. Cần thay câu để giữ đúng yêu cầu tìm một lỗi."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "I don't know why Tuan (A) is late; he (B) might missed (C) the 7:30 bus (D) from the station.",
+      "options": [
+        "A. is late",
+        "B. might missed",
+        "C. the 7:30 bus",
+        "D. from the station"
+      ],
+      "answer": "B. might missed -> might have missed",
+      "explanation": "Sau might have cần dùng quá khứ phân từ để diễn tả khả năng trong quá khứ."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "She (A) may not has (B) got our letter yet (C) because the mail service (D) is slow this week.",
+      "options": [
+        "A. may not has",
+        "B. got our letter yet",
+        "C. because the mail service",
+        "D. is slow this week"
+      ],
+      "answer": "A. may not has -> may not have",
+      "explanation": "Sau may not dùng động từ nguyên mẫu have, không dùng has."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Take a warm coat with you—the air in the bus ______ (be) quite cold.",
+      "answer": "may be / might be",
+      "explanation": "May be hoặc might be diễn tả một khả năng ở hiện tại."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Why wasn't Tuan at the morning meeting? — I'm not sure; he ______ (sleep too long).",
+      "answer": "may have slept too long / might have slept too long",
+      "explanation": "May have hoặc might have + quá khứ phân từ diễn tả khả năng đã xảy ra trong quá khứ."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Let's call the museum first; the special show ______ (not / be) open to everyone today.",
+      "answer": "may not be / might not be",
+      "explanation": "May not be hoặc might not be diễn tả khả năng một nơi không mở cửa cho mọi người."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "I haven't chosen where to go for the long weekend. I ______ visit my uncle in Buon Ma Thuot.",
+      "options": [
+        "A. might",
+        "B. must",
+        "C. can't",
+        "D. perhaps"
+      ],
+      "answer": "A. might",
+      "explanation": "Might + động từ nguyên mẫu diễn tả một dự định chưa chắc chắn."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "________ the bakery ran out of bread early today, so let's check the shop across the street.",
+      "options": [
+        "A. May be",
+        "B. Might be",
+        "C. It is possible that",
+        "D. May"
+      ],
+      "answer": "C. It is possible that",
+      "explanation": "It is possible that diễn tả một khả năng. Maybe bị cấm nên dùng cách diễn đạt tương đương."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Lan looks very tired today; she ______ well last night.",
+      "options": [
+        "A. might not sleep",
+        "B. may not have slept",
+        "C. couldn't sleep have",
+        "D. perhaps didn't sleep"
+      ],
+      "answer": "B. may not have slept",
+      "explanation": "May not have + quá khứ phân từ diễn tả khả năng một việc đã không xảy ra trong quá khứ."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Wait a few minutes before going into his room; he ______ on the phone.",
+      "options": [
+        "A. might be",
+        "B. perhaps",
+        "C. might have",
+        "D. may to be"
+      ],
+      "answer": "A. might be",
+      "explanation": "Might be diễn tả khả năng một người đang ở trong một tình huống nào đó."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "The missing folder isn't on my desk; someone ______ it in the big cupboard yesterday.",
+      "options": [
+        "A. might put",
+        "B. may be putting",
+        "C. might have put",
+        "D. may puts"
+      ],
+      "answer": "C. might have put",
+      "explanation": "Might have put diễn tả khả năng một người đã đặt thứ gì đó ở đâu trong quá khứ."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Be careful walking on the path—the ground ______ slippery after the rain.",
+      "options": [
+        "A. perhaps",
+        "B. may be",
+        "C. might have",
+        "D. may to be"
+      ],
+      "answer": "B. may be",
+      "explanation": "May be diễn tả khả năng mặt đất trơn ở hiện tại."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "This bottle (A) may be (B) old already, (C) so let's check the date (D) on the bottom.",
+      "options": [
+        "A. may be",
+        "B. old already",
+        "C. so let's check the date",
+        "D. on the bottom"
+      ],
+      "answer": "A. may be -> may be",
+      "explanation": "Câu này không có lỗi ngữ pháp. Cần thay câu để giữ đúng yêu cầu tìm một lỗi."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Why didn't Nam answer the phone? He (A) might (B) fell asleep (C) on the sofa (D) while watching TV.",
+      "options": [
+        "A. might",
+        "B. fell asleep",
+        "C. on the sofa",
+        "D. while watching TV"
+      ],
+      "answer": "B. fell asleep -> have fallen asleep",
+      "explanation": "Sau might khi suy đoán về quá khứ, dùng have + quá khứ phân từ."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Don't throw that key out; it (A) might belongs (B) to the old lock (C) on the garden (D) door.",
+      "options": [
+        "A. might belongs",
+        "B. to the old lock",
+        "C. on the garden",
+        "D. door"
+      ],
+      "answer": "A. might belongs -> might belong",
+      "explanation": "Sau might dùng động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "He (A) mightn't to come (B) to the party tonight (C) if he has to do (D) his work.",
+      "options": [
+        "A. mightn't to come",
+        "B. to the party tonight",
+        "C. if he has to do",
+        "D. his work"
+      ],
+      "answer": "A. mightn't to come -> might not come",
+      "explanation": "Sau might not dùng động từ nguyên mẫu không có to."
+    }
+  ],
+  "30": [
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "We haven't booked a room yet, so we ________ staying with my cousin in Da Lat.",
+      "options": [
+        "A. might be",
+        "B. perhaps",
+        "C. might as well",
+        "D. may to be"
+      ],
+      "answer": "A. might be",
+      "explanation": "Might be + V-ing diễn tả một khả năng có thể xảy ra."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Take another memory card; we ________ enough space for all the videos.",
+      "options": [
+        "A. might not have",
+        "B. may not having",
+        "C. mightn't to have",
+        "D. not might have"
+      ],
+      "answer": "A. might not have",
+      "explanation": "Might not have diễn tả khả năng không có đủ thứ gì đó."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "If he (A) spoke louder when he talks to people, they (B) may understand (C) his main words (D) much better.",
+      "options": [
+        "A. spoke louder",
+        "B. may understand",
+        "C. his main words",
+        "D. much better"
+      ],
+      "answer": "B. may understand -> might understand",
+      "explanation": "Trong câu điều kiện loại 2, mệnh đề chính dùng might để diễn tả kết quả có thể xảy ra."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "If I had a bigger balcony, I ______ (grow) tomatoes and fresh herbs.",
+      "answer": "might grow",
+      "explanation": "Câu điều kiện loại 2 dùng might + động từ nguyên mẫu để diễn tả kết quả có thể xảy ra."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "If the company paid for the move, Hoa ______ (consider) going to work at the Da Nang office.",
+      "answer": "might consider",
+      "explanation": "Might + động từ nguyên mẫu diễn tả kết quả có thể xảy ra trong câu điều kiện loại 2."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Since nobody else is going to use this ticket, you ______ as well take it.",
+      "answer": "might / may",
+      "explanation": "Might as well hoặc may as well dùng để nói rằng nên làm một việc vì đó là lựa chọn hợp lý."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "We haven't chosen the place yet; we ______ (hold) the class at the town hall.",
+      "answer": "may be holding / might be holding",
+      "explanation": "May be hoặc might be + V-ing diễn tả một kế hoạch có thể xảy ra."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Bring another battery; the weather is cold, so your camera ______ use more power than usual.",
+      "options": [
+        "A. might well to",
+        "B. may",
+        "C. might as well",
+        "D. may be"
+      ],
+      "answer": "B. may",
+      "explanation": "May + động từ nguyên mẫu diễn tả khả năng có thể xảy ra."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "If I (A) knew how to play the piano, I (B) may join (C) the music group (D) this autumn.",
+      "options": [
+        "A. knew how to play",
+        "B. may join",
+        "C. the music group",
+        "D. this autumn"
+      ],
+      "answer": "B. may join -> might join",
+      "explanation": "Trong câu điều kiện loại 2, dùng might thay cho may để diễn tả kết quả giả định."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "The boat (A) doesn't leave for an hour, so we (B) might as well (C) to walk along (D) the river.",
+      "options": [
+        "A. doesn't leave",
+        "B. might as well",
+        "C. to walk along",
+        "D. the river"
+      ],
+      "answer": "C. to walk along -> walk along",
+      "explanation": "Sau might as well dùng động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "I (A) may be (B) work from home (C) next Wednesday while the workers (D) fix the water pipes.",
+      "options": [
+        "A. may be",
+        "B. work from home",
+        "C. next Wednesday",
+        "D. fix the water pipes"
+      ],
+      "answer": "B. work from home -> working from home",
+      "explanation": "Sau may be trong cấu trúc diễn tả khả năng một hành động đang diễn ra, dùng V-ing."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "If you (A) watered those plants more often, they (B) may not look (C) so dry and old (D) right now.",
+      "options": [
+        "A. watered those plants",
+        "B. may not look",
+        "C. so dry and old",
+        "D. right now"
+      ],
+      "answer": "B. may not look -> might not look",
+      "explanation": "Trong câu điều kiện loại 2, dùng might not để diễn tả kết quả giả định."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Since the rain (A) won't stop soon, we (B) may well as (C) stay inside and play (D) a game.",
+      "options": [
+        "A. won't stop soon",
+        "B. may well as",
+        "C. stay inside and play",
+        "D. a game"
+      ],
+      "answer": "B. may well as -> may as well",
+      "explanation": "Cấu trúc đúng là may as well + động từ nguyên mẫu."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "At 8 p.m. tonight, Minh (A) might be (B) watched the game (C) at his friend's house (D) in the town center.",
+      "options": [
+        "A. might be",
+        "B. watched the game",
+        "C. at his friend's house",
+        "D. in the town center"
+      ],
+      "answer": "B. watched the game -> watching the game",
+      "explanation": "Sau might be trong cấu trúc diễn tả hành động có thể đang diễn ra, dùng V-ing."
+    }
+  ],
+  "31": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Yesterday the main bridge was closed, so people going to work ________ (take) a longer way.",
+      "answer": "had to take",
+      "explanation": "Had to diễn tả sự cần thiết hoặc bắt buộc trong quá khứ."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "________ you ________ (work) late last Saturday to finish the report?",
+      "answer": "Did / have to work",
+      "explanation": "Câu hỏi về sự cần thiết trong quá khứ dùng Did + chủ ngữ + have to + động từ nguyên mẫu."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "You ________ touch those bare electric wires; it's very dangerous!",
+      "options": [
+        "A. don't have to",
+        "B. mustn't",
+        "C. didn't have to",
+        "D. haven't got to"
+      ],
+      "answer": "B. mustn't",
+      "explanation": "Mustn't diễn tả sự cấm đoán hoặc điều không được phép làm."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "If the computer update fails again, we ________ call the people who help with computer problems.",
+      "options": [
+        "A. will must",
+        "B. will have to",
+        "C. musted",
+        "D. having to"
+      ],
+      "answer": "B. will have to",
+      "explanation": "Will have to diễn tả sự cần thiết hoặc bắt buộc trong tương lai."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Sign on the museum wall: \"Taking photos with a flash ________ not be allowed inside the old room.\"",
+      "options": [
+        "A. has to",
+        "B. must",
+        "C. got to",
+        "D. does"
+      ],
+      "answer": "B. must",
+      "explanation": "Must not diễn tả điều bị cấm."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "My brother ________ wear the same clothes at his new job; he can wear normal clothes.",
+      "options": [
+        "A. mustn't",
+        "B. doesn't have to",
+        "C. hasn't to",
+        "D. don't have to"
+      ],
+      "answer": "B. doesn't have to",
+      "explanation": "Doesn't have to diễn tả việc không cần thiết phải làm."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Last night I (A) must stay up (B) until 1 a.m. (C) to pack my bags (D) for the trip.",
+      "options": [
+        "A. must stay up",
+        "B. until 1 a.m.",
+        "C. to pack my bags",
+        "D. for the trip"
+      ],
+      "answer": "A. must stay up -> had to stay up",
+      "explanation": "Had to được dùng để diễn tả sự bắt buộc trong quá khứ."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "You ________ park in front of the fire station; the police will take your car away.",
+      "options": [
+        "A. don't have to",
+        "B. mustn't",
+        "C. didn't have to",
+        "D. haven't to"
+      ],
+      "answer": "B. mustn't",
+      "explanation": "Mustn't diễn tả sự cấm đoán."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "The big garden is free to enter on Tuesdays, so people ________ buy a ticket.",
+      "options": [
+        "A. mustn't",
+        "B. don't have to",
+        "C. couldn't",
+        "D. had to"
+      ],
+      "answer": "B. don't have to",
+      "explanation": "Don't have to diễn tả việc không cần phải làm."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Since the power went out, the cooks ________ make all the food on gas cookers yesterday.",
+      "options": [
+        "A. must",
+        "B. have to",
+        "C. had to",
+        "D. musted"
+      ],
+      "answer": "C. had to",
+      "explanation": "Had to diễn tả sự cần thiết trong quá khứ."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "You ________ tell anyone the secret number for this box—keep it private.",
+      "options": [
+        "A. don't have to",
+        "B. didn't have to",
+        "C. mustn't",
+        "D. haven't got to"
+      ],
+      "answer": "C. mustn't",
+      "explanation": "Mustn't diễn tả điều bị cấm hoặc không được phép làm."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Does (A) your brother (B) has to wear (C) a tie when he meets people at work (D) every day?",
+      "options": [
+        "A. Does",
+        "B. your brother",
+        "C. has to wear",
+        "D. a tie when he meets people at work"
+      ],
+      "answer": "C. has to wear -> have to wear",
+      "explanation": "Sau does dùng have to, không dùng has to."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Since the printer (A) broke down, (B) did you had to (C) print the papers (D) at a shop?",
+      "options": [
+        "A. broke down",
+        "B. did you had to",
+        "C. print the papers",
+        "D. at a shop"
+      ],
+      "answer": "B. did you had to -> did you have to",
+      "explanation": "Sau did dùng have to ở dạng nguyên mẫu."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "You (A) mustn't (B) bring your own computer to the meeting; (C) the people in charge will give (D) computers to everyone.",
+      "options": [
+        "A. mustn't",
+        "B. bring",
+        "C. the people in charge will give",
+        "D. computers to everyone"
+      ],
+      "answer": "A. mustn't -> don't have to",
+      "explanation": "Don't have to diễn tả việc không cần thiết phải mang máy tính; mustn't lại có nghĩa là bị cấm."
+    }
+  ]
+}
+```

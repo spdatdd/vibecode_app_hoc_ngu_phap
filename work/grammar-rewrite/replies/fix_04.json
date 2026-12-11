@@ -1,0 +1,488 @@
+{
+ "91": [
+  {
+   "id": 26,
+   "type": "find_error",
+   "question": "The man (A) checked his bag (B) carefully and held (C) a ball in (D) every hand.",
+   "options": [
+    "A. checked his bag",
+    "B. carefully and held",
+    "C. a ball in",
+    "D. every hand"
+   ],
+   "answer": "D. every hand -> each hand",
+   "explanation": "Có hai tay nên dùng each hand."
+  }
+ ],
+ "92": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "A farmer is a person _______ grows plants and food.",
+   "options": [
+    "A. which",
+    "B. what",
+    "C. who",
+    "D. whom"
+   ],
+   "answer": "C. who",
+   "explanation": "Chỉ người, làm chủ ngữ nên dùng who."
+  },
+  {
+   "id": 13,
+   "type": "fill_in_blank",
+   "question": "Is there a machine _______ can change these paper pages into text?",
+   "answer": "that",
+   "explanation": "Chỉ vật, làm chủ ngữ nên dùng that."
+  }
+ ],
+ "93": [
+  {
+   "id": 20,
+   "type": "multiple_choice",
+   "question": "_______ we need before the trip is a good map.",
+   "options": [
+    "A. That",
+    "B. Which",
+    "C. What",
+    "D. Who"
+   ],
+   "answer": "C. What",
+   "explanation": "What = the thing that, làm mệnh đề danh từ."
+  },
+  {
+   "id": 30,
+   "type": "find_error",
+   "question": "(A) That I really (B) liked about (C) the class was (D) the chance to make a small cup.",
+   "options": [
+    "A. That I really",
+    "B. liked about",
+    "C. the class was",
+    "D. the chance to make a small cup"
+   ],
+   "answer": "A. That I really -> What I really",
+   "explanation": "Mệnh đề danh từ chỉ vật dùng What, không dùng That."
+  }
+ ],
+ "95": [
+  {
+   "id": 9,
+   "type": "find_error",
+   "question": "My friend gave me (A) her phone, (B) I used to take (C) a photo of my family (D) in front of the school.",
+   "options": [
+    "A. her phone,",
+    "B. I used to take",
+    "C. a photo of my family",
+    "D. in front of the school"
+   ],
+   "answer": "B. I used to take -> which I used to take",
+   "explanation": "Cần đại từ quan hệ which để nối hai mệnh đề."
+  },
+  {
+   "id": 20,
+   "type": "multiple_choice",
+   "question": "Choose the sentence with correct commas and the right word.",
+   "options": [
+    "A. My sister who lives in London is a good cook.",
+    "B. My sister, that lives in London, is a good cook.",
+    "C. My sister, who lives in London, is a good cook.",
+    "D. My sister, lives in London, is a good cook."
+   ],
+   "answer": "C. My sister, who lives in London, is a good cook.",
+   "explanation": "Mệnh đề không xác định đặt giữa dấu phẩy và dùng who."
+  },
+  {
+   "id": 29,
+   "type": "find_error",
+   "question": "My aunt, (A) whom works (B) at the town library, (C) helped me find (D) some old books.",
+   "options": [
+    "A. whom works",
+    "B. at the town library",
+    "C. helped me find",
+    "D. some old books"
+   ],
+   "answer": "A. whom works -> who works",
+   "explanation": "Who làm chủ ngữ nên dùng who, không dùng whom."
+  }
+ ],
+ "96": [
+  {
+   "id": 10,
+   "type": "find_error",
+   "question": "The two men, (A) neither of which (B) had played this game before, (C) gave (D) good answers.",
+   "options": [
+    "A. neither of which",
+    "B. had played",
+    "C. gave",
+    "D. good answers"
+   ],
+   "answer": "A. neither of which -> neither of whom",
+   "explanation": "Chỉ người dùng neither of whom."
+  },
+  {
+   "id": 18,
+   "type": "multiple_choice",
+   "question": "The house, _______ was built many years ago, is now open to everyone.",
+   "options": [
+    "A. which door",
+    "B. the door of which",
+    "C. that door",
+    "D. the door of that"
+   ],
+   "answer": "B. the door of which",
+   "explanation": "The door of which dùng để chỉ sở hữu của vật."
+  }
+ ],
+ "97": [
+  {
+   "id": 6,
+   "type": "multiple_choice",
+   "question": "There was a red bike _______ against the shop window.",
+   "options": [
+    "A. stood",
+    "B. standing",
+    "C. stands",
+    "D. was standing"
+   ],
+   "answer": "B. standing",
+   "explanation": "Dùng cụm V-ing để rút gọn mệnh đề chủ động."
+  }
+ ],
+ "98": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "The film was very _______, so many people left early.",
+   "options": [
+    "A. bored",
+    "B. boring",
+    "C. boringly",
+    "D. boredom"
+   ],
+   "answer": "B. boring",
+   "explanation": "Tính từ -ing miêu tả vật gây ra cảm giác."
+  },
+  {
+   "id": 5,
+   "type": "multiple_choice",
+   "question": "I'm really _______ about starting my new job at the shop next Monday.",
+   "options": [
+    "A. worrying",
+    "B. worried",
+    "C. worry",
+    "D. worrier"
+   ],
+   "answer": "B. worried",
+   "explanation": "Tính từ -ed miêu tả cảm giác của người."
+  },
+  {
+   "id": 6,
+   "type": "multiple_choice",
+   "question": "It's _______ to listen to people talk loudly on their phones on a quiet bus.",
+   "options": [
+    "A. tired",
+    "B. tiring",
+    "C. tire",
+    "D. tiringly"
+   ],
+   "answer": "B. tiring",
+   "explanation": "Tính từ -ing miêu tả việc gây ra cảm giác."
+  },
+  {
+   "id": 7,
+   "type": "multiple_choice",
+   "question": "The children got _______ because they walked all day.",
+   "options": [
+    "A. tiring",
+    "B. tired",
+    "C. tire",
+    "D. tiredly"
+   ],
+   "answer": "B. tired",
+   "explanation": "Tính từ -ed miêu tả cảm giác của người."
+  },
+  {
+   "id": 13,
+   "type": "fill_in_blank",
+   "question": "It can be quite _______ (worry) when your phone stops working on a long trip.",
+   "answer": "worrying",
+   "explanation": "Miêu tả việc gây ra cảm giác nên dùng -ing."
+  },
+  {
+   "id": 14,
+   "type": "fill_in_blank",
+   "question": "She seemed really _______ (shock) to see her friend at the bus station.",
+   "answer": "shocked",
+   "explanation": "Miêu tả cảm giác của người nên dùng -ed."
+  },
+  {
+   "id": 15,
+   "type": "fill_in_blank",
+   "question": "The words in the book were so _______ (bore) that we stopped reading.",
+   "answer": "boring",
+   "explanation": "Miêu tả vật gây ra cảm giác nên dùng -ing."
+  },
+  {
+   "id": 18,
+   "type": "multiple_choice",
+   "question": "The sudden power cut during the TV show was _______ for the man on TV.",
+   "options": [
+    "A. frightened",
+    "B. frightening",
+    "C. frighten",
+    "D. frightens"
+   ],
+   "answer": "B. frightening",
+   "explanation": "Tính từ -ing miêu tả sự việc gây ra cảm giác."
+  },
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "We were _______ by how quickly the police came to help us.",
+   "options": [
+    "A. shocking",
+    "B. shocked",
+    "C. shock",
+    "D. shocks"
+   ],
+   "answer": "B. shocked",
+   "explanation": "Tính từ -ed miêu tả cảm giác của người."
+  },
+  {
+   "id": 20,
+   "type": "multiple_choice",
+   "question": "Travelling two hours each way in a busy car is _______.",
+   "options": [
+    "A. tired",
+    "B. tiring",
+    "C. tire",
+    "D. tiredly"
+   ],
+   "answer": "B. tiring",
+   "explanation": "Tính từ -ing miêu tả việc gây ra cảm giác."
+  },
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "Many people felt _______ when the school stopped the summer party.",
+   "options": [
+    "A. worrying",
+    "B. worried",
+    "C. worry",
+    "D. worrier"
+   ],
+   "answer": "B. worried",
+   "explanation": "Tính từ -ed miêu tả cảm giác của người."
+  },
+  {
+   "id": 30,
+   "type": "find_error",
+   "question": "The people (A) looked very (B) fascinating by (C) the man playing (D) music.",
+   "options": [
+    "A. looked very",
+    "B. fascinating by",
+    "C. the man playing",
+    "D. music"
+   ],
+   "answer": "B. fascinating by -> fascinated by",
+   "explanation": "Cảm giác của người dùng -ed: fascinated by."
+  }
+ ],
+ "99": [
+  {
+   "id": 3,
+   "type": "fill_in_blank",
+   "question": "We plan to do our work over _______ (next / two / the) days.",
+   "answer": "the next two",
+   "explanation": "Thứ tự đúng: the next two days."
+  },
+  {
+   "id": 5,
+   "type": "multiple_choice",
+   "question": "The men have been working _______ all morning.",
+   "options": [
+    "A. hard",
+    "B. hardly",
+    "C. look hard",
+    "D. seem hard"
+   ],
+   "answer": "A. hard",
+   "explanation": "Hard vừa là tính từ vừa là trạng từ, bổ nghĩa cho working."
+  },
+  {
+   "id": 28,
+   "type": "find_error",
+   "question": "The woman looked (A) happily (B) before going (C) into the room (D) with her mother.",
+   "options": [
+    "A. happily",
+    "B. before going",
+    "C. into the room",
+    "D. with her mother"
+   ],
+   "answer": "A. happily -> happy",
+   "explanation": "Sau look dùng tính từ: looked happy."
+  }
+ ],
+ "100": [
+  {
+   "id": 5,
+   "type": "multiple_choice",
+   "question": "The man learned the new words _______.",
+   "options": [
+    "A. quick",
+    "B. very quick",
+    "C. quicker",
+    "D. very quickly"
+   ],
+   "answer": "D. very quickly",
+   "explanation": "Bổ nghĩa cho động từ cần trạng từ quickly."
+  },
+  {
+   "id": 7,
+   "type": "multiple_choice",
+   "question": "Why does the machine keep making such a _______ sound?",
+   "options": [
+    "A. loudly",
+    "B. unusual",
+    "C. loudness",
+    "D. louder"
+   ],
+   "answer": "B. unusual",
+   "explanation": "Trước danh từ sound cần tính từ."
+  },
+  {
+   "id": 13,
+   "type": "fill_in_blank",
+   "question": "Please hold those glass cups _______ (care) when you put them in the box.",
+   "answer": "carefully",
+   "explanation": "Bổ nghĩa cho động từ cần trạng từ."
+  },
+  {
+   "id": 14,
+   "type": "fill_in_blank",
+   "question": "Two men were _______ (serious) hurt in the car crash near the school.",
+   "answer": "seriously",
+   "explanation": "Bổ nghĩa cho tính từ hurt cần trạng từ."
+  },
+  {
+   "id": 15,
+   "type": "fill_in_blank",
+   "question": "Our bus moved _______ (slow) because of the heavy rain.",
+   "answer": "slowly",
+   "explanation": "Bổ nghĩa cho động từ cần trạng từ."
+  },
+  {
+   "id": 17,
+   "type": "fill_in_blank",
+   "question": "The men were _______ (extreme) happy with the warm tea.",
+   "answer": "extremely",
+   "explanation": "Bổ nghĩa cho tính từ happy cần trạng từ."
+  },
+  {
+   "id": 18,
+   "type": "multiple_choice",
+   "question": "The teacher spoke _______ so as not to wake anyone sleeping.",
+   "options": [
+    "A. quiet",
+    "B. quietly",
+    "C. most quiet",
+    "D. quieter"
+   ],
+   "answer": "B. quietly",
+   "explanation": "Bổ nghĩa cho động từ spoke cần trạng từ."
+  },
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "It was _______ dark inside the room, so we turned on the lights.",
+   "options": [
+    "A. total",
+    "B. totally",
+    "C. totals",
+    "D. more total"
+   ],
+   "answer": "B. totally",
+   "explanation": "Bổ nghĩa cho tính từ dark cần trạng từ."
+  },
+  {
+   "id": 21,
+   "type": "multiple_choice",
+   "question": "The new light came on _______ when we opened the door.",
+   "options": [
+    "A. easy",
+    "B. easily",
+    "C. easier",
+    "D. easiest"
+   ],
+   "answer": "B. easily",
+   "explanation": "Bổ nghĩa cho động từ cần trạng từ."
+  },
+  {
+   "id": 22,
+   "type": "multiple_choice",
+   "question": "The words seemed _______ at first, but the picture made them clear.",
+   "options": [
+    "A. unusually",
+    "B. difficulty",
+    "C. difficult",
+    "D. difficultly"
+   ],
+   "answer": "C. difficult",
+   "explanation": "Sau seemed cần tính từ."
+  },
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "The weather changed _______ just as we reached the top of the hill.",
+   "options": [
+    "A. sudden",
+    "B. suddenly",
+    "C. suddenness",
+    "D. more sudden"
+   ],
+   "answer": "B. suddenly",
+   "explanation": "Bổ nghĩa cho động từ changed cần trạng từ."
+  },
+  {
+   "id": 24,
+   "type": "find_error",
+   "question": "The woman (A) sang the last (B) song so (C) beautiful that nobody (D) moved.",
+   "options": [
+    "A. sang the last",
+    "B. song so",
+    "C. beautiful that nobody",
+    "D. moved"
+   ],
+   "answer": "C. beautiful that nobody -> beautifully that nobody",
+   "explanation": "Bổ nghĩa cho động từ sang cần trạng từ beautifully."
+  }
+ ],
+ "101": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "The man ran _______ to get home before lunch.",
+   "options": [
+    "A. fastly",
+    "B. fast",
+    "C. hardly",
+    "D. lately"
+   ],
+   "answer": "B. fast",
+   "explanation": "Fast vừa là tính từ vừa là trạng từ."
+  },
+  {
+   "id": 6,
+   "type": "multiple_choice",
+   "question": "It is _______ likely that the shop is closed on Sunday.",
+   "options": [
+    "A. hard",
+    "B. hardly",
+    "C. well",
+    "D. late"
+   ],
+   "answer": "B. hardly",
+   "explanation": "Hardly nghĩa là hầu như không."
+  }
+ ]
+}

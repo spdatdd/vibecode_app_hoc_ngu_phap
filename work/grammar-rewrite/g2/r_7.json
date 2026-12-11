@@ -1,0 +1,134 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The driver has ______ brought your parcel; it's sitting by the front door.",
+  "options": [
+   "A. yet",
+   "B. just",
+   "C. ever",
+   "D. since"
+  ],
+  "answer": "B. just",
+  "explanation": "Just diễn tả hành động vừa mới xảy ra, dùng trong thì hiện tại hoàn thành."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Where have you ______? Your shoes are very dirty!",
+  "options": [
+   "A. gone",
+   "B. been",
+   "C. went",
+   "D. going"
+  ],
+  "answer": "B. been",
+  "explanation": "Have been hỏi ai đó đã đi đâu và trở về; sau have dùng quá khứ phân từ."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Duc isn't at (A) work today because he (B) has been to Hue (C) for a short (D) visit.",
+  "options": [
+   "A. work today",
+   "B. has been to Hue",
+   "C. for a short",
+   "D. visit"
+  ],
+  "answer": "B. has been to Hue -> has gone to Hue",
+  "explanation": "Has gone diễn tả người đã đi và hiện chưa trở về; has been thường diễn tả đã đi và trở về."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Oh no! I ______ (cut) my finger on this tin can.",
+  "answer": "have cut",
+  "explanation": "Hành động vừa xảy ra có kết quả ở hiện tại nên dùng hiện tại hoàn thành."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Has the plumber fixed the broken tap ______?",
+  "answer": "yet",
+  "explanation": "Yet thường dùng trong câu hỏi hiện tại hoàn thành, đặt ở cuối câu."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Don't bother making coffee; I ______ (just / make) a fresh pot.",
+  "answer": "have just made",
+  "explanation": "Just đứng giữa have/has và quá khứ phân từ trong thì hiện tại hoàn thành."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "We ______ (not / receive) any email from the hotel yet.",
+  "answer": "haven't received",
+  "explanation": "Phủ định hiện tại hoàn thành dùng haven't/hasn't + quá khứ phân từ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Mai isn't at her desk right now. She ______ to the small shop across the street.",
+  "options": [
+   "A. has been",
+   "B. went",
+   "C. has gone",
+   "D. goes"
+  ],
+  "answer": "C. has gone",
+  "explanation": "Has gone diễn tả Mai đã đi và hiện vẫn chưa trở về."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Would you like some food? — No thanks, I ______ lunch.",
+  "options": [
+   "A. just had",
+   "B. am just having",
+   "C. have just had",
+   "D. had just"
+  ],
+  "answer": "C. have just had",
+  "explanation": "Have just had diễn tả hành động vừa mới hoàn thành."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Have you (A) been reading (B) the book (C) yet, or do you need (D) another copy?",
+  "options": [
+   "A. been reading",
+   "B. the book",
+   "C. yet",
+   "D. another copy"
+  ],
+  "answer": "A. been reading -> read",
+  "explanation": "Câu hỏi muốn biết việc đọc đã hoàn thành chưa nên dùng hiện tại hoàn thành đơn: Have you read...?"
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Our team (A) has already (B) complete (C) the poster for (D) the school show.",
+  "options": [
+   "A. has already",
+   "B. complete",
+   "C. the poster for",
+   "D. the school show"
+  ],
+  "answer": "B. complete -> completed",
+  "explanation": "Sau has phải dùng quá khứ phân từ; complete có dạng completed."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Ms. Hoa isn't here; she (A) has been (B) to the bank to (C) put in the weekly (D) pay.",
+  "options": [
+   "A. has been",
+   "B. to the bank",
+   "C. put in the weekly",
+   "D. pay"
+  ],
+  "answer": "A. has been -> has gone",
+  "explanation": "Has gone diễn tả cô Hoa đã đi đến ngân hàng và hiện chưa trở về."
+ }
+]

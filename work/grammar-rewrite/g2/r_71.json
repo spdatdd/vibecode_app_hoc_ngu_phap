@@ -1,0 +1,186 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My older sister works as ______ (a / an / -) interpreter for a law firm.",
+  "answer": "an",
+  "explanation": "Interpreter bắt đầu bằng nguyên âm nên dùng mạo từ an."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Our next-door friend's dog has ______ (a / some / -) long white tail and small ears.",
+  "answer": "a",
+  "explanation": "Tail là danh từ đếm được số ít, bắt đầu bằng phụ âm nên dùng a."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "______ plants grow well in the sun, while other plants need a cool place.",
+  "options": [
+   "A. A",
+   "B. Some",
+   "C. An",
+   "D. Every"
+  ],
+  "answer": "B. Some",
+  "explanation": "Some dùng trước danh từ đếm được số nhiều trong câu khẳng định."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Those (A) are some (B) really nice (C) chairs (D) in this room.",
+  "options": [
+   "A. Those",
+   "B. are some",
+   "C. really nice",
+   "D. chairs"
+  ],
+  "answer": "B. are some -> are",
+  "explanation": "Some không cần thiết trong câu này vì Those đã chỉ rõ những chiếc ghế."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Our new friend has ______ (a / an / -) friendly smile and a warm voice.",
+  "answer": "a",
+  "explanation": "Smile là danh từ đếm được số ít, bắt đầu bằng phụ âm nên dùng a."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Would you like ______ (a / some / -) fresh apples from our garden?",
+  "answer": "some",
+  "explanation": "Some dùng trong lời mời với danh từ đếm được số nhiều."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "Excuse me, could you lend me ______? I need to cut this paper.",
+  "options": [
+   "A. a scissors",
+   "B. one scissors",
+   "C. a pair of scissors",
+   "D. some scissors pair"
+  ],
+  "answer": "C. a pair of scissors",
+  "explanation": "Scissors chỉ có dạng số nhiều; dùng a pair of scissors để chỉ một cái."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "My little sister is afraid of ______, even tiny ones in the garden.",
+  "options": [
+   "A. a spider",
+   "B. some spiders",
+   "C. spiders",
+   "D. spider"
+  ],
+  "answer": "C. spiders",
+  "explanation": "Dùng danh từ số nhiều không có mạo từ khi nói chung về một loài."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "What ______! I didn't expect to see you at the bus station.",
+  "options": [
+   "A. nice day",
+   "B. a nice day",
+   "C. some nice day",
+   "D. the nice day"
+  ],
+  "answer": "B. a nice day",
+  "explanation": "Cấu trúc cảm thán What + a/an + tính từ + danh từ đếm được số ít."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "______ students like studying early in the morning, while others study at night.",
+  "options": [
+   "A. A",
+   "B. An",
+   "C. Some",
+   "D. The some"
+  ],
+  "answer": "C. Some",
+  "explanation": "Some đứng trước danh từ đếm được số nhiều trong câu khẳng định."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "You shouldn't ride a motorbike on a busy road without ______.",
+  "options": [
+   "A. hat",
+   "B. a hat",
+   "C. some hat",
+   "D. hats"
+  ],
+  "answer": "B. a hat",
+  "explanation": "Hat là danh từ đếm được số ít nên cần mạo từ a."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The main animal in the cartoon is a happy fox with ______.",
+  "options": [
+   "A. long tail",
+   "B. a long tail",
+   "C. some long tail",
+   "D. the long tail"
+  ],
+  "answer": "B. a long tail",
+  "explanation": "Tail là danh từ đếm được số ít nên cần mạo từ a."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "My brother (A) wants to become (B) doctor (C) after he leaves (D) school.",
+  "options": [
+   "A. wants to become",
+   "B. doctor",
+   "C. after he leaves",
+   "D. school"
+  ],
+  "answer": "B. doctor -> a doctor",
+  "explanation": "Doctor là danh từ đếm được số ít nên cần mạo từ a."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Those (A) are some (B) very nice (C) shoes (D) for walking.",
+  "options": [
+   "A. are some",
+   "B. very nice",
+   "C. shoes",
+   "D. for walking"
+  ],
+  "answer": "A. are some -> are",
+  "explanation": "Some không cần thiết sau Those trong câu này."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Have you (A) ever seen (B) elephant (C) standing next to (D) a big tree?",
+  "options": [
+   "A. ever seen",
+   "B. elephant",
+   "C. standing next to",
+   "D. a big tree"
+  ],
+  "answer": "B. elephant -> an elephant",
+  "explanation": "Elephant bắt đầu bằng nguyên âm nên cần dùng an trước danh từ số ít."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "We picked (A) a nice (B) flower (C) and some (D) fresh apple on the way home.",
+  "options": [
+   "A. a nice",
+   "B. flower",
+   "C. and some",
+   "D. fresh apple on the way home"
+  ],
+  "answer": "D. fresh apple on the way home -> fresh apples on the way home",
+  "explanation": "Some đi với danh từ đếm được số nhiều nên apple phải đổi thành apples."
+ }
+]

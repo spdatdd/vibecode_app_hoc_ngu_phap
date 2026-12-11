@@ -1,0 +1,193 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "After weeks of practice, my grandfather ________ (be) able to walk without help since yesterday.",
+  "answer": "has been",
+  "explanation": "Dùng hiện tại hoàn thành với since để diễn tả trạng thái bắt đầu trong quá khứ và còn tiếp tục."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "We (A) might can (B) make the page tonight (C) if the artist sends (D) the photos on time.",
+  "options": [
+   "A. might can",
+   "B. make the page",
+   "C. if",
+   "D. on time"
+  ],
+  "answer": "A. might can -> might be able to",
+  "explanation": "Không dùng hai động từ khuyết thiếu liền nhau; sau might dùng be able to."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Even though the fog was thick on the mountain road, the bus driver ______ (able to) see the road signs.",
+  "answer": "could",
+  "explanation": "Could diễn tả khả năng hoặc năng lực trong quá khứ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "The old door was hard to open, but after ten minutes with some oil, Tuan ______ (able to) open it.",
+  "answer": "was able to",
+  "explanation": "Was able to diễn tả việc đã làm được một việc cụ thể trong quá khứ."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "My grandmother ______ (can) play the piano very well when she was a teenager.",
+  "answer": "could",
+  "explanation": "Could diễn tả khả năng chung trong quá khứ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The people looked for two hours, but they ______ (not / find) the way in the dark.",
+  "answer": "couldn't find / weren't able to find",
+  "explanation": "Could not hoặc was/were not able to diễn tả việc không thể làm được điều gì trong quá khứ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The road was full of cars, yet our taxi driver ______ get us to the station on time.",
+  "options": [
+   "A. could",
+   "B. was able to",
+   "C. can",
+   "D. has been able to"
+  ],
+  "answer": "B. was able to",
+  "explanation": "Was able to nhấn mạnh việc đã thành công trong một tình huống cụ thể ở quá khứ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Lan ______ sleep last night because the people next door were playing loud music until 2 a.m.",
+  "options": [
+   "A. couldn't",
+   "B. can't",
+   "C. wasn't able",
+   "D. hasn't been able to"
+  ],
+  "answer": "A. couldn't",
+  "explanation": "Couldn't diễn tả việc không thể làm gì trong quá khứ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Since the new health center opened, people ______ make appointments online easily.",
+  "options": [
+   "A. could",
+   "B. can",
+   "C. have been able to",
+   "D. were able to"
+  ],
+  "answer": "C. have been able to",
+  "explanation": "Since kết hợp với hiện tại hoàn thành để diễn tả khả năng có từ quá khứ đến hiện tại."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "When we went outside, we ______ hear the sound of the sea below.",
+  "options": [
+   "A. can",
+   "B. could",
+   "C. have been able to",
+   "D. are able to"
+  ],
+  "answer": "B. could",
+  "explanation": "Could diễn tả khả năng nghe tại một thời điểm trong quá khứ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "You ______ borrow my umbrella if it rains on your way out.",
+  "options": [
+   "A. are able",
+   "B. could to",
+   "C. can",
+   "D. managed to"
+  ],
+  "answer": "C. can",
+  "explanation": "Can dùng để cho phép hoặc đề nghị ai đó làm việc gì."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "After three months of practice, he might ______ pass the English test.",
+  "options": [
+   "A. can",
+   "B. could",
+   "C. able to",
+   "D. be able to"
+  ],
+  "answer": "D. be able to",
+  "explanation": "Sau might dùng động từ nguyên mẫu; cấu trúc đúng là might be able to."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "I haven't (A) can study (B) for my test all afternoon (C) because of the loud work (D) outside.",
+  "options": [
+   "A. can study",
+   "B. for my test",
+   "C. because of the loud work",
+   "D. outside"
+  ],
+  "answer": "A. can study -> been able to study",
+  "explanation": "Sau haven't cần dùng quá khứ phân từ; cấu trúc đúng là haven't been able to."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "She used to (A) can run for an hour (B) without stopping, (C) but her bad knee (D) slowed her down.",
+  "options": [
+   "A. can run for an hour",
+   "B. without stopping",
+   "C. but her bad knee",
+   "D. slowed her down"
+  ],
+  "answer": "A. can run for an hour -> be able to run for an hour",
+  "explanation": "Sau used to cần động từ nguyên mẫu; cấu trúc đúng là used to be able to."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Thankfully, the doctors (A) arrived within minutes and (B) could save (C) the hurt man (D) at the place.",
+  "options": [
+   "A. arrived within minutes",
+   "B. could save",
+   "C. the hurt man",
+   "D. at the place"
+  ],
+  "answer": "B. could save -> were able to save",
+  "explanation": "Were able to nhấn mạnh việc đã cứu được một người trong tình huống cụ thể ở quá khứ."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "We are (A) very pleased (B) to can offer (C) you a summer job (D) in our office.",
+  "options": [
+   "A. very pleased",
+   "B. to can offer",
+   "C. you a summer job",
+   "D. in our office"
+  ],
+  "answer": "B. to can offer -> to be able to offer",
+  "explanation": "Sau to không dùng can; dùng to be able to để diễn tả khả năng."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "(A) Did you were able to (B) find the old music record (C) you were looking for (D) at the market?",
+  "options": [
+   "A. Did you were able to",
+   "B. find the old music record",
+   "C. you were looking for",
+   "D. at the market"
+  ],
+  "answer": "A. Did you were able to -> Were you able to",
+  "explanation": "Câu hỏi với was/were able to đảo was/were lên trước chủ ngữ, không dùng did."
+ }
+]

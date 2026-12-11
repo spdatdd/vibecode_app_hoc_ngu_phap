@@ -1,0 +1,206 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Ships save time by going through ______ (Panama Canal / the Panama Canal).",
+  "answer": "the Panama Canal",
+  "explanation": "Tên kênh đào thường có mạo từ “the”."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "______ met the people at the airport this morning.",
+  "options": [
+   "A. The President Morales",
+   "B. President Morales",
+   "C. A President Morales",
+   "D. President the Morales"
+  ],
+  "answer": "B. President Morales",
+  "explanation": "Chức danh đi cùng tên riêng không dùng mạo từ: President Morales."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Our hotel is high in ______ near a small village.",
+  "options": [
+   "A. Alps",
+   "B. the Alps",
+   "C. an Alps",
+   "D. Mount Alps"
+  ],
+  "answer": "B. the Alps",
+  "explanation": "Tên dãy núi dùng the: the Alps."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The town is in ______ of the country, about two hours from the sea.",
+  "options": [
+   "A. east",
+   "B. the east",
+   "C. an east",
+   "D. east the"
+  ],
+  "answer": "B. the east",
+  "explanation": "Phương hướng chỉ một vùng của đất nước dùng the east."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "My aunt moved to (A) Czech Republic after (B) she finished school in (C) a big city (D) last year.",
+  "options": [
+   "A. Czech Republic",
+   "B. she finished school",
+   "C. a big city",
+   "D. last year"
+  ],
+  "answer": "A. Czech Republic -> the Czech Republic",
+  "explanation": "Tên nước “the Czech Republic” cần có mạo từ “the”."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "We spent two weeks travelling around ______ (Peru / the Peru) and walking in the mountains.",
+  "answer": "Peru",
+  "explanation": "Tên quốc gia “Peru” không dùng mạo từ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "People once crossed ______ (Sahara / the Sahara) with animals carrying salt and food.",
+  "answer": "the Sahara",
+  "explanation": "Tên sa mạc thường có mạo từ “the”."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "______ (Dr Patel / The Dr Patel) will be the new head of the hospital.",
+  "answer": "Dr Patel",
+  "explanation": "Không dùng “the” trước danh xưng đứng trước tên riêng."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "My brother plans to study science in ______ (Netherlands / the Netherlands) next year.",
+  "answer": "the Netherlands",
+  "explanation": "Tên nước “the Netherlands” luôn có mạo từ “the”."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "______ is between England and northern France.",
+  "options": [
+   "A. English Channel",
+   "B. An English Channel",
+   "C. The English Channel",
+   "D. Channel English"
+  ],
+  "answer": "C. The English Channel",
+  "explanation": "Tên biển hoặc eo biển thường có mạo từ “the”."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Heavy rain in ______ caused water to cover some roads in small towns.",
+  "options": [
+   "A. southern Spain",
+   "B. the southern Spain",
+   "C. south Spain",
+   "D. a southern Spain"
+  ],
+  "answer": "A. southern Spain",
+  "explanation": "Không dùng “the” trước tên khu vực khi có tính từ chỉ phương hướng đứng trước."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Next summer, (A) my cousin is going through (B) the South America to visit (C) some old places in (D) Peru.",
+  "options": [
+   "A. my cousin is going through",
+   "B. the South America",
+   "C. some old places in",
+   "D. Peru"
+  ],
+  "answer": "B. the South America -> South America",
+  "explanation": "Tên châu lục “South America” không dùng mạo từ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "(A) Rocky Mountains are very long and go (B) across many miles of land in (C) western Canada and (D) the United States.",
+  "options": [
+   "A. Rocky Mountains",
+   "B. across many miles of land",
+   "C. western Canada and",
+   "D. the United States"
+  ],
+  "answer": "A. Rocky Mountains -> The Rocky Mountains",
+  "explanation": "Tên dãy núi có dạng số nhiều thường dùng mạo từ “the”."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "During the boat trip, we swam in (A) Red Sea and saw (B) many fish near (C) the coast of (D) Egypt.",
+  "options": [
+   "A. Red Sea",
+   "B. many fish",
+   "C. the coast of",
+   "D. Egypt"
+  ],
+  "answer": "A. Red Sea -> the Red Sea",
+  "explanation": "Tên biển thường có mạo từ “the”."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "My sister is (A) studying in (B) United Arab Emirates after (C) she finished school in (D) June.",
+  "options": [
+   "A. studying in",
+   "B. United Arab Emirates",
+   "C. she finished school in",
+   "D. June"
+  ],
+  "answer": "B. United Arab Emirates -> the United Arab Emirates",
+  "explanation": "Tên nước “the United Arab Emirates” cần có mạo từ “the”."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "(A) The Captain Miller told (B) the men to check (C) all the boats before leaving (D) the port.",
+  "options": [
+   "A. The Captain Miller",
+   "B. the men to check",
+   "C. all the boats before leaving",
+   "D. the port"
+  ],
+  "answer": "A. The Captain Miller -> Captain Miller",
+  "explanation": "Không dùng “the” trước chức danh khi chức danh đứng trước tên riêng."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "We rented (A) a small house in (B) the Crete for two weeks and (C) saw many nice (D) places.",
+  "options": [
+   "A. a small house in",
+   "B. the Crete",
+   "C. saw many nice",
+   "D. places"
+  ],
+  "answer": "B. the Crete -> Crete",
+  "explanation": "Tên đảo “Crete” không dùng mạo từ."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Water from (A) the Lake Michigan goes to (B) many people in (C) Chicago and other (D) towns.",
+  "options": [
+   "A. the Lake Michigan",
+   "B. many people in",
+   "C. Chicago and other",
+   "D. towns"
+  ],
+  "answer": "A. the Lake Michigan -> Lake Michigan",
+  "explanation": "Tên hồ đứng sau từ “Lake” không dùng mạo từ “the”."
+ }
+]

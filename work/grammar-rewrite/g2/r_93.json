@@ -1,0 +1,193 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Where is the tool _______?",
+  "options": [
+   "A. you were using it",
+   "B. you were using",
+   "C. which you were using it",
+   "D. who you were using"
+  ],
+  "answer": "B. you were using",
+  "explanation": "Có thể lược bỏ đại từ quan hệ khi nó làm tân ngữ trong mệnh đề quan hệ xác định."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The café _______ is famous for its cakes.",
+  "options": [
+   "A. we met at",
+   "B. we met at it",
+   "C. where we met at",
+   "D. that we met"
+  ],
+  "answer": "A. we met at",
+  "explanation": "Có thể lược bỏ đại từ quan hệ làm tân ngữ. Giới từ at được giữ lại."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "_______ I need right now is a quiet hour to do this work.",
+  "options": [
+   "A. That",
+   "B. Which",
+   "C. What",
+   "D. All what"
+  ],
+  "answer": "C. What",
+  "explanation": "What có nghĩa là điều mà, đứng đầu mệnh đề danh từ làm chủ ngữ."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Do you remember the name of the man _______?",
+  "options": [
+   "A. you sent the letter",
+   "B. you sent the letter to",
+   "C. you sent the letter to him",
+   "D. which you sent the letter to"
+  ],
+  "answer": "B. you sent the letter to",
+  "explanation": "Có thể lược bỏ đại từ quan hệ làm tân ngữ. Giới từ to được giữ lại."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The woman (A) teaches English (B) at our school (C) used to be (D) a good singer.",
+  "options": [
+   "A. teaches English",
+   "B. at our school",
+   "C. used to be",
+   "D. a good singer"
+  ],
+  "answer": "A. teaches English -> who teaches English / that teaches English",
+  "explanation": "Woman là người và đại từ quan hệ làm chủ ngữ nên cần who hoặc that."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Those are (A) the new shoes (B) I have been (C) looking for them (D) all year.",
+  "options": [
+   "A. the new shoes",
+   "B. I have been",
+   "C. looking for them",
+   "D. all year"
+  ],
+  "answer": "C. looking for them -> looking for",
+  "explanation": "Không dùng them vì shoes đã được hiểu là tân ngữ của giới từ for."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "I lost (A) all the things (B) what I had written (C) during the afternoon (D) class.",
+  "options": [
+   "A. all the things",
+   "B. what",
+   "C. during the afternoon",
+   "D. class"
+  ],
+  "answer": "B. what -> that / (lược bỏ)",
+  "explanation": "Sau danh từ chỉ vật dùng that hoặc lược bỏ đại từ quan hệ khi nó làm tân ngữ."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The man _______ helped me use the computer is away this week.",
+  "answer": "who",
+  "explanation": "Who thay thế cho người và làm chủ ngữ trong mệnh đề quan hệ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "The ladder I got from my friend wasn't long enough to reach _______.",
+  "answer": "up",
+  "explanation": "Up là phần còn thiếu trong cụm reach up, giữ nguyên cách dùng của cụm động từ."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "The hotel _______ we stayed at during our trip had a pool on the roof.",
+  "answer": "that",
+  "explanation": "That làm tân ngữ trong mệnh đề quan hệ và có thể dùng trước mệnh đề có giới từ at ở cuối."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "_______ I like most about this home is the morning light.",
+  "answer": "What",
+  "explanation": "What có nghĩa là điều mà, đứng đầu mệnh đề danh từ làm chủ ngữ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Anyone _______ wants to sing with us should write their name here by Friday.",
+  "answer": "who",
+  "explanation": "Who thay thế cho anyone và làm chủ ngữ trong mệnh đề quan hệ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "_______ we need before the trip is a good map.",
+  "options": [
+   "A. That",
+   "B. Which",
+   "C. What",
+   "D. Who"
+  ],
+  "answer": "C. What",
+  "explanation": "What = the thing that, làm mệnh đề danh từ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The man (A) made this library (B) won a big prize (C) for good work (D) last year.",
+  "options": [
+   "A. made this library",
+   "B. won a big prize",
+   "C. for good work",
+   "D. last year"
+  ],
+  "answer": "A. made this library -> who made this library / that made this library",
+  "explanation": "Man là người và đại từ quan hệ làm chủ ngữ nên cần who hoặc that."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Is this (A) the old watch (B) you have been (C) saving up for it (D) since January?",
+  "options": [
+   "A. the old watch",
+   "B. you have been",
+   "C. saving up for it",
+   "D. since January"
+  ],
+  "answer": "C. saving up for it -> saving up for",
+  "explanation": "Không dùng it vì watch đã là tân ngữ của giới từ for trong mệnh đề quan hệ."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Anyone (A) wants to help (B) with the work (C) should bring gloves (D) and water.",
+  "options": [
+   "A. wants to help",
+   "B. with the work",
+   "C. should bring gloves",
+   "D. and water"
+  ],
+  "answer": "A. wants to help -> who wants to help / that wants to help",
+  "explanation": "Anyone cần who hoặc that làm chủ ngữ trong mệnh đề quan hệ."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "(A) That I really (B) liked about (C) the class was (D) the chance to make a small cup.",
+  "options": [
+   "A. That I really",
+   "B. liked about",
+   "C. the class was",
+   "D. the chance to make a small cup"
+  ],
+  "answer": "A. That I really -> What I really",
+  "explanation": "Mệnh đề danh từ chỉ vật dùng What, không dùng That."
+ }
+]

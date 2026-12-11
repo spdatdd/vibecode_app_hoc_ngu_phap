@@ -1,0 +1,445 @@
+```
+{
+  "36": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "If I had more free time during the week, I ________ (join) an evening cooking class.",
+      "answer": "would join / 'd join",
+      "explanation": "Câu điều kiện loại 2: If + quá khứ đơn, would + động từ nguyên mẫu."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "I tried turning my laptop off and on three times, but the screen still ________ (not / turn) on.",
+      "answer": "wouldn't turn",
+      "explanation": "Wouldn't + động từ nguyên mẫu diễn tả máy không chịu hoạt động."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Minh told me yesterday that he ________ help us clean the room this Saturday.",
+      "options": ["A. will", "B. would", "C. shall", "D. is"],
+      "answer": "B. would",
+      "explanation": "Trong lời nói gián tiếp, will thường đổi thành would khi động từ tường thuật ở quá khứ."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "I'd love to travel across Europe by train, ________ I don't have enough money this year.",
+      "options": ["A. so", "B. but", "C. because", "D. and"],
+      "answer": "B. but",
+      "explanation": "But nối hai ý trái ngược nhau."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "We ________ to stay longer at the art show, but the place closed at 5 p.m.",
+      "options": ["A. would like", "B. would have liked", "C. will like", "D. liked would"],
+      "answer": "B. would have liked",
+      "explanation": "Would have liked diễn tả mong muốn đã không thể thực hiện trong quá khứ."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "I (A) will buy that old camera (B) right now (C) if I had (D) enough money.",
+      "options": ["A. will buy", "B. right now", "C. if I had", "D. enough money"],
+      "answer": "A. will buy -> would buy",
+      "explanation": "Câu điều kiện loại 2 dùng would + động từ nguyên mẫu ở mệnh đề chính."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "I pushed the wooden gate with all my strength, but it ________ (not / move) at all.",
+      "answer": "wouldn't move",
+      "explanation": "Wouldn't + động từ nguyên mẫu diễn tả vật không chịu di chuyển."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "When my grandfather was young, he ________ (sit) outside every evening and tell us old stories.",
+      "answer": "would sit",
+      "explanation": "Would + động từ nguyên mẫu diễn tả thói quen lặp lại trong quá khứ."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Nam promised me last Monday that he ________ (return) my camping things by the weekend.",
+      "answer": "would return",
+      "explanation": "Would được dùng trong lời nói gián tiếp để thay cho will khi động từ tường thuật ở quá khứ."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "She tried calling the shop five times, but nobody ________ (answer).",
+      "answer": "would answer",
+      "explanation": "Wouldn't hoặc would có thể diễn tả việc ai đó không chịu hoặc không làm điều được mong đợi."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Whenever my cousin visited our village, we ________ spend hours catching small insects in the fields.",
+      "options": ["A. will", "B. would", "C. would have", "D. used"],
+      "answer": "B. would",
+      "explanation": "Would + động từ nguyên mẫu diễn tả hành động thường lặp lại trong quá khứ."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Thank you for lending me your notes—I ________ passed the test without them.",
+      "options": ["A. wouldn't", "B. wouldn't have", "C. won't have", "D. didn't"],
+      "answer": "B. wouldn't have",
+      "explanation": "Wouldn't have + quá khứ phân từ diễn tả điều đã không thể xảy ra nếu thiếu một điều kiện."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "My little brother did not want to eat his vegetables; he ________ even touch the green food on his plate.",
+      "options": ["A. won't", "B. wouldn't", "C. shouldn't", "D. mustn't"],
+      "answer": "B. wouldn't",
+      "explanation": "Wouldn't diễn tả sự không chịu làm một việc trong quá khứ."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "If we (A) had a bigger balcony, we (B) will grow (C) some small plants and (D) flowers.",
+      "options": ["A. had", "B. will grow", "C. some small plants and", "D. flowers"],
+      "answer": "B. will grow -> would grow",
+      "explanation": "Câu điều kiện loại 2 dùng would + động từ nguyên mẫu ở mệnh đề chính."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "I tried (A) turning the old key, (B) but the lock (C) won't open (D) at all.",
+      "options": ["A. turning the old key", "B. but the lock", "C. won't open", "D. at all"],
+      "answer": "C. won't open -> wouldn't open",
+      "explanation": "Wouldn't diễn tả vật không chịu hoạt động trong tình huống quá khứ."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Years ago, our family (A) would owned (B) a small shop (C) on Nguyen Hue Street (D).",
+      "options": ["A. Years ago, our family", "B. would owned", "C. a small shop", "D. on Nguyen Hue Street"],
+      "answer": "B. would owned -> used to own",
+      "explanation": "Used to + động từ nguyên mẫu diễn tả tình trạng hoặc thói quen trong quá khứ."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "She (A) told the woman at the desk (B) that she (C) will wait (D) in the room until 3 p.m.",
+      "options": ["A. told the woman at the desk", "B. that she", "C. will wait", "D. in the room"],
+      "answer": "C. will wait -> would wait",
+      "explanation": "Trong lời nói gián tiếp, will thường đổi thành would khi động từ tường thuật ở quá khứ."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Every summer when we were kids, my aunt (A) would baked (B) sweet cakes (C) for all of us (D).",
+      "options": ["A. Every summer when we were kids, my aunt", "B. would baked", "C. sweet cakes", "D. for all of us"],
+      "answer": "B. would baked -> would bake",
+      "explanation": "Sau would dùng động từ nguyên mẫu, không dùng dạng quá khứ."
+    }
+  ],
+  "37": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Do you think you _____ (can/could) check these numbers before 12 o'clock?",
+      "answer": "could",
+      "explanation": "Could dùng để đưa ra lời nhờ vả lịch sự hơn can."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "_____ you like a piece of lemon cake with your tea?",
+      "answer": "Would",
+      "explanation": "Would you like ...? dùng để mời hoặc đề nghị một cách lịch sự."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Which sentence is the most polite way to ask someone to come to your party?",
+      "options": [
+        "A. Do you like to come to my party?",
+        "B. Would you like to come to my party?",
+        "C. Do you think you can come to my party?",
+        "D. Are you liking to come to my party?"
+      ],
+      "answer": "B. Would you like to come to my party?",
+      "explanation": "Would you like to ...? là cách mời ai đó lịch sự."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Do you think (A) you can (B) send me the new (C) plan by email (D)?",
+      "options": ["A. Do you think", "B. you can", "C. send me the new", "D. plan by email"],
+      "answer": "B. you can -> you could",
+      "explanation": "Could làm cho lời nhờ vả lịch sự hơn can."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "________ (I / get) you a glass of cold tea while you wait?",
+      "answer": "Can I get",
+      "explanation": "Can I get ...? dùng để đề nghị lấy hoặc mang thứ gì cho ai."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Do you mind ________ (if / I / borrow) your pen for a few minutes?",
+      "answer": "if I borrow",
+      "explanation": "Do you mind if + chủ ngữ + động từ hiện tại đơn? dùng để xin phép."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Excuse me, ________ (I / try) on this jacket in a medium size?",
+      "answer": "can I try",
+      "explanation": "Can I ...? dùng để xin phép một cách lịch sự."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "\"Could you pass me the salt, please?\" — \"Yes, ________ (course). Here you are.\"",
+      "answer": "of course",
+      "explanation": "Of course là cách đồng ý lịch sự với lời nhờ vả."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "________ you possibly lend me your charger until my phone is ready?",
+      "options": ["A. May", "B. Could", "C. Shall", "D. Must"],
+      "answer": "B. Could",
+      "explanation": "Could you possibly ...? là cách nhờ vả rất lịch sự."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "At the cafe: '________ you like still or sparkling water with your meal?'",
+      "options": ["A. Do", "B. Will", "C. Would", "D. Can"],
+      "answer": "C. Would",
+      "explanation": "Would you like ...? dùng để hỏi khách muốn dùng món gì."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "May you (A) turn down (B) the sound on your speaker (C) a little, please (D)?",
+      "options": ["A. May you", "B. turn down", "C. the sound on your speaker", "D. a little, please"],
+      "answer": "A. May you -> Could you",
+      "explanation": "Could you ...? là cách nhờ vả lịch sự; May you không dùng theo cách này."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Do you (A) like to come (B) to my sister's art show (C) this Saturday afternoon (D)?",
+      "options": ["A. Do you", "B. like to come", "C. to my sister's art show", "D. this Saturday afternoon"],
+      "answer": "B. like to come -> Would you like to come",
+      "explanation": "Would you like to come ...? dùng để mời ai đó."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Do you think (A) you could (B) to send me (C) the bill before 5 p.m. (D)?",
+      "options": ["A. Do you think", "B. you could", "C. to send me", "D. the bill before 5 p.m."],
+      "answer": "C. to send me -> send me",
+      "explanation": "Sau could dùng động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "I'd (A) love joining (B) your sports club (C) next year if there is space (D).",
+      "options": ["A. I'd", "B. love joining", "C. your sports club", "D. next year if there is space"],
+      "answer": "B. love joining -> love to join",
+      "explanation": "Love + to V dùng để diễn tả mong muốn làm điều gì."
+    }
+  ],
+  "38": [
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "What would you do if you _____ (find) a bag full of money on the street?",
+      "answer": "found",
+      "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "If you _____ the directions carefully, you probably wouldn't make that mistake.",
+      "options": ["A. read", "B. would read", "C. reading", "D. will read"],
+      "answer": "A. read",
+      "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "If they would offer (A) me the job, I would accept (B) it without (C) any fear (D).",
+      "options": ["A. would offer", "B. would accept", "C. without", "D. any fear"],
+      "answer": "A. would offer -> offered",
+      "explanation": "Trong câu điều kiện loại 2, mệnh đề if dùng quá khứ đơn, không dùng would."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "We might (A) arrive earlier if there wasn't (B) so many cars (C) on the main road today, wouldn't we (D)?",
+      "options": ["A. might", "B. wasn't", "C. so many cars", "D. wouldn't we"],
+      "answer": "D. wouldn't we -> mightn't we",
+      "explanation": "Câu hỏi đuôi phải dùng mightn't để phù hợp với might trong mệnh đề chính."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "If the shop ________ (be) still open, I'll buy some bread.",
+      "answer": "is",
+      "explanation": "Câu điều kiện loại 1 dùng hiện tại đơn trong mệnh đề if."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "If I ________ (own) a small boat, I would spend every weekend on the sea.",
+      "answer": "owned",
+      "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "She ________ (not / feel) so tired at work if she went to bed before 12 o'clock.",
+      "answer": "wouldn't feel",
+      "explanation": "Câu điều kiện loại 2 dùng would + động từ nguyên mẫu ở mệnh đề chính."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "If there ________ (be) no traffic lights on this busy road, there would be many car crashes every day.",
+      "answer": "were",
+      "explanation": "Câu điều kiện loại 2 dùng were với chủ ngữ there trong giả định."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "I ________ that costly watch even if I had plenty of money.",
+      "options": ["A. won't buy", "B. wouldn't buy", "C. didn't buy", "D. don't buy"],
+      "answer": "B. wouldn't buy",
+      "explanation": "Wouldn't + động từ nguyên mẫu diễn tả kết quả giả định trong câu điều kiện loại 2."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "If the museum ________ free entry on Sundays, more local families would visit.",
+      "options": ["A. offers", "B. offered", "C. will offer", "D. would offer"],
+      "answer": "B. offered",
+      "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "If I ________ speak three languages well, I would apply for that job.",
+      "options": ["A. can", "B. could", "C. will", "D. would"],
+      "answer": "B. could",
+      "explanation": "Could diễn tả khả năng giả định trong câu điều kiện loại 2."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "If you (A) will do (B) your work before 8 p.m., we (C) can watch a film (D) together.",
+      "options": ["A. If you", "B. will do", "C. your work before 8 p.m.", "D. can watch a film together"],
+      "answer": "B. will do -> do",
+      "explanation": "Câu điều kiện loại 1 dùng hiện tại đơn trong mệnh đề if."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "If my office (A) is nearer (B) to the river, I (C) would ride my bike to work (D) every day.",
+      "options": ["A. If my office", "B. is nearer", "C. to the river, I", "D. would ride my bike to work"],
+      "answer": "B. is nearer -> were nearer",
+      "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if; với giả định, có thể dùng were."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "They (A) could save (B) a lot of money if they (C) turn off (D) the air cooler at night.",
+      "options": ["A. could save", "B. a lot of money", "C. turn off", "D. the air cooler at night"],
+      "answer": "C. turn off -> turned off",
+      "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+    }
+  ],
+  "39": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "If I _____ (be) taller, I could reach the top shelf without help.",
+      "answer": "were",
+      "explanation": "Trong câu giả định, If I were ... dùng để nói về điều không có thật ở hiện tại."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "I wish my journey to work _____ so tiring every day.",
+      "options": ["A. isn't", "B. wouldn't be", "C. weren't", "D. won't be"],
+      "answer": "C. weren't",
+      "explanation": "Wish + quá khứ đơn diễn tả mong muốn khác với thực tế hiện tại."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "If I _____ you, I would say sorry before the meeting starts.",
+      "options": ["A. am", "B. would be", "C. were", "D. have been"],
+      "answer": "C. were",
+      "explanation": "Cấu trúc lời khuyên giả định là If I were you, I would + động từ nguyên mẫu."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "He wishes (A) he knows (B) more about making pictures so he could (C) build his own website (D).",
+      "options": ["A. He wishes", "B. he knows", "C. so he could", "D. build his own website"],
+      "answer": "B. he knows -> he knew",
+      "explanation": "Wish + quá khứ đơn diễn tả mong muốn khác với thực tế hiện tại."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Minh wishes he ________ (can / swim) well enough to join the local boat club.",
+      "answer": "could swim",
+      "explanation": "Wish + could + động từ nguyên mẫu diễn tả mong muốn có khả năng làm gì."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "If she ________ (know) how to drive a car with a gear stick, she could rent a less costly car.",
+      "answer": "knew",
+      "explanation": "Câu điều kiện loại 2 dùng quá khứ đơn trong mệnh đề if."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "If I ________ you, I would save all those photos before cleaning the hard drive.",
+      "options": ["A. am", "B. were", "C. would be", "D. had been"],
+      "answer": "B. were",
+      "explanation": "If I were you dùng để đưa ra lời khuyên giả định."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "I wish we ________ to get up at 5:30 every morning.",
+      "options": ["A. don't have", "B. didn't have", "C. haven't", "D. wouldn't have"],
+      "answer": "B. didn't have",
+      "explanation": "Wish + quá khứ đơn diễn tả mong muốn một tình trạng hiện tại thay đổi."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "If I (A) am taller, (B) I wouldn't need (C) a small step to reach (D) the top shelf.",
+      "options": ["A. am taller", "B. I wouldn't need", "C. a small step", "D. to reach the top shelf"],
+      "answer": "A. am taller -> were taller",
+      "explanation": "Câu điều kiện loại 2 dùng were trong mệnh đề if để diễn tả giả định."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "I wish (A) I would have (B) a balcony where (C) I could grow flowers (D).",
+      "options": ["A. I wish", "B. I would have", "C. a balcony where", "D. I could grow flowers"],
+      "answer": "B. I would have -> I had",
+      "explanation": "Wish + quá khứ đơn diễn tả mong muốn có điều gì đó ở hiện tại."
+    }
+  ]
+}
+```

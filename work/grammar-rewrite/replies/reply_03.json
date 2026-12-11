@@ -1,0 +1,612 @@
+```
+{
+  "16": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "My shoulders hurt yesterday evening because I ______ (carry) a heavy bag all afternoon.",
+      "answer": "had been carrying",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn để diễn tả hành động kéo dài trước một thời điểm trong quá khứ."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Before she sold her bike, she ______ (have) it for six years.",
+      "answer": "had had",
+      "explanation": "Dùng quá khứ hoàn thành để diễn tả việc sở hữu đã kéo dài trước một hành động trong quá khứ."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "When I walked into the room, Phuong ______ a picture.",
+      "options": [
+        "A. had been making",
+        "B. was making",
+        "C. has made",
+        "D. makes"
+      ],
+      "answer": "B. was making",
+      "explanation": "Dùng quá khứ tiếp diễn cho hành động đang xảy ra khi một hành động khác xen vào."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Linh's hair was very wet (A) when she came inside because she (B) has been walking (C) home in the (D) heavy rain.",
+      "options": [
+        "A. when she came",
+        "B. has been walking",
+        "C. home",
+        "D. heavy rain"
+      ],
+      "answer": "B. has been walking -> had been walking",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn vì việc đi bộ xảy ra trước thời điểm cô ấy về nhà trong quá khứ."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "They (A) had been run in the (B) city park for an hour (C) when it suddenly (D) started to rain.",
+      "options": [
+        "A. had been run",
+        "B. city park",
+        "C. when it suddenly",
+        "D. started to rain"
+      ],
+      "answer": "A. had been run -> had been running",
+      "explanation": "Sau had been cần dùng động từ thêm -ing trong thì quá khứ hoàn thành tiếp diễn."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "The road was wet because it ______ (rain) for hours before we went out.",
+      "answer": "had been raining",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn để nhấn mạnh hành động mưa kéo dài trước một thời điểm trong quá khứ."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "By the time the man arrived, the office workers ______ (try) to turn the computer on for forty minutes.",
+      "answer": "had been trying",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn với khoảng thời gian kéo dài trước một thời điểm trong quá khứ."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "My eyes hurt late at night because I ______ (work) on computer files without a break.",
+      "answer": "had been working",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn để giải thích nguyên nhân của tình trạng trong quá khứ."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "When the museum closed, the man in charge ______ (own) those old maps for over ten years.",
+      "answer": "had owned",
+      "explanation": "Dùng quá khứ hoàn thành để diễn tả việc sở hữu đã tồn tại trước một thời điểm trong quá khứ."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Everything in the room was covered in wood dust because the man ______ (rub) wooden boards for hours.",
+      "answer": "had been rubbing",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn để diễn tả hành động kéo dài và để lại kết quả trong quá khứ."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "When I opened the door, the dog was barking loudly; it ______ at a cat on the wall.",
+      "options": [
+        "A. had been barking",
+        "B. was barking",
+        "C. has been barking",
+        "D. is barking"
+      ],
+      "answer": "A. had been barking",
+      "explanation": "Quá khứ hoàn thành tiếp diễn nhấn mạnh hành động đã diễn ra trước thời điểm người nói mở cửa."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "We ______ along the road for nearly two hours before we saw a petrol station.",
+      "options": [
+        "A. have been driving",
+        "B. are driving",
+        "C. had been driving",
+        "D. were driving"
+      ],
+      "answer": "C. had been driving",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn cho hành động kéo dài trước một hành động khác trong quá khứ."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Before he moved to Da Nang, Tuan ______ in Hue since he was a child.",
+      "options": [
+        "A. had been living",
+        "B. was living",
+        "C. has been living",
+        "D. lives"
+      ],
+      "answer": "A. had been living",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn với since để diễn tả việc sống kéo dài trước khi chuyển đi."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "The boys finally reached the top of the hill; they ______ up the hill since early morning.",
+      "options": [
+        "A. were walking",
+        "B. has been walking",
+        "C. walked",
+        "D. had been walking"
+      ],
+      "answer": "D. had been walking",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn để nhấn mạnh hành động đi bộ kéo dài trước khi đến nơi."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "Her hands (A) were dirty because she (B) has been making (C) small bowls by hand (D) all afternoon.",
+      "options": [
+        "A. were dirty",
+        "B. has been making",
+        "C. small bowls by hand",
+        "D. all afternoon"
+      ],
+      "answer": "B. has been making -> had been making",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn vì hành động làm bát diễn ra trước thời điểm tay bị bẩn trong quá khứ."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "I (A) had been knowing his story (B) for months until I (C) found the papers (D) in his desk.",
+      "options": [
+        "A. had been knowing",
+        "B. for months",
+        "C. found the papers",
+        "D. in his desk"
+      ],
+      "answer": "A. had been knowing -> had known",
+      "explanation": "Động từ know không thường dùng ở thì tiếp diễn; cần dùng quá khứ hoàn thành."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "They (A) had been practise the (B) first part of the show for three hours (C) when the man in charge (D) called a break.",
+      "options": [
+        "A. had been practise",
+        "B. first part of the show",
+        "C. when the man in charge",
+        "D. called a break"
+      ],
+      "answer": "A. had been practise -> had been practising",
+      "explanation": "Sau had been cần dùng động từ thêm -ing."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "How long (A) had she (B) waited at the doctor's office (C) before the nurse (D) called her name?",
+      "options": [
+        "A. had she",
+        "B. waited at the doctor's office",
+        "C. before the nurse",
+        "D. called her name"
+      ],
+      "answer": "B. waited at the doctor's office -> been waiting at the doctor's office",
+      "explanation": "Câu hỏi về khoảng thời gian của hành động kéo dài cần dùng had been + V-ing."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "The grass (A) was still wet (B) this morning because the water system (C) had running (D) all night.",
+      "options": [
+        "A. was still wet",
+        "B. this morning",
+        "C. had running",
+        "D. all night"
+      ],
+      "answer": "C. had running -> had been running",
+      "explanation": "Quá khứ hoàn thành tiếp diễn có cấu trúc had been + V-ing."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Minh (A) felt very tired yesterday evening (B) since he (C) was working in the garden (D) for four hours.",
+      "options": [
+        "A. felt very tired",
+        "B. since he",
+        "C. was working in the garden",
+        "D. for four hours"
+      ],
+      "answer": "C. was working in the garden -> had been working in the garden",
+      "explanation": "Dùng quá khứ hoàn thành tiếp diễn để nhấn mạnh hành động làm vườn kéo dài trước lúc Minh mệt."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "When we (A) arrived at the boat stop, the men (B) had been already taking (C) boxes of fish (D) off the boat.",
+      "options": [
+        "A. arrived at",
+        "B. had been already taking",
+        "C. boxes of fish",
+        "D. off the boat"
+      ],
+      "answer": "B. had been already taking -> had already been taking",
+      "explanation": "Trạng từ already đứng sau had và trước been trong thì quá khứ hoàn thành tiếp diễn."
+    }
+  ],
+  "17": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "______ you ______ (have) a good time at the night market last night?",
+      "answer": "Did / have",
+      "explanation": "Câu hỏi về sự việc đã xảy ra trong quá khứ dùng Did + chủ ngữ + động từ nguyên mẫu."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "______ your new home ______ a balcony with a view of the park?",
+      "options": [
+        "A. Is / having",
+        "B. Has / got",
+        "C. Do / have",
+        "D. Does / got"
+      ],
+      "answer": "B. Has / got",
+      "explanation": "Has got được dùng để hỏi về việc sở hữu với chủ ngữ ngôi thứ ba số ít."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "What time do you usually ______ dinner?",
+      "options": [
+        "A. have got",
+        "B. having",
+        "C. have",
+        "D. got"
+      ],
+      "answer": "C. have",
+      "explanation": "Sau do you usually cần dùng động từ nguyên mẫu; have dinner có nghĩa là ăn tối."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "Did you (A) had got a (B) bike when you (C) lived near the (D) river?",
+      "options": [
+        "A. had got",
+        "B. bike",
+        "C. lived near",
+        "D. river"
+      ],
+      "answer": "A. had got -> have",
+      "explanation": "Sau Did phải dùng động từ nguyên mẫu have, không dùng had."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "I can't read that small word without my glasses; I ______ (have) very poor sight in low light.",
+      "answer": "have / 've got",
+      "explanation": "Have hoặc have got được dùng để diễn tả việc có đặc điểm hoặc tình trạng nào đó."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Did the people next door ______ (have) a barbecue in their garden last Saturday evening?",
+      "answer": "have",
+      "explanation": "Sau Did dùng động từ nguyên mẫu have."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "______ your cousin ______ a driving licence before she moved to Australia?",
+      "options": [
+        "A. Had / got",
+        "B. Has / got",
+        "C. Did / have",
+        "D. Was / having"
+      ],
+      "answer": "C. Did / have",
+      "explanation": "Câu hỏi về việc sở hữu trong quá khứ dùng Did + chủ ngữ + have."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "I ______ any money with me right now, so let's pay by phone.",
+      "options": [
+        "A. haven't got",
+        "B. don't have got",
+        "C. am not having",
+        "D. hasn't got"
+      ],
+      "answer": "A. haven't got",
+      "explanation": "Haven't got diễn tả việc hiện tại không có tiền."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "This old camera ______ a small mark on the glass, though it still takes clear photos.",
+      "options": [
+        "A. is having",
+        "B. have got",
+        "C. has got",
+        "D. having"
+      ],
+      "answer": "C. has got",
+      "explanation": "Chủ ngữ số ít dùng has got để diễn tả đặc điểm hoặc việc sở hữu."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Did you ______ much trouble finding the doctor's office in the rain?",
+      "options": [
+        "A. have got",
+        "B. having",
+        "C. had",
+        "D. have"
+      ],
+      "answer": "D. have",
+      "explanation": "Sau Did dùng động từ nguyên mẫu have."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "Our new office (A) is having (B) three meeting rooms and a (C) small garden on the roof (D) for workers.",
+      "options": [
+        "A. is having",
+        "B. three meeting rooms",
+        "C. small garden on the roof",
+        "D. for workers"
+      ],
+      "answer": "A. is having -> has",
+      "explanation": "Have diễn tả sự sở hữu nên không dùng ở thì tiếp diễn trong câu này."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "I (A) don't have got (B) enough time to (C) put this bookcase together (D) without help.",
+      "options": [
+        "A. don't have got",
+        "B. enough time to",
+        "C. put this bookcase together",
+        "D. without help"
+      ],
+      "answer": "A. don't have got -> haven't got",
+      "explanation": "Không dùng đồng thời don't và got trong cấu trúc have got; dạng phủ định là haven't got."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "Has (A) your sister (B) got a good time (C) at the summer school (D) in Da Lat?",
+      "options": [
+        "A. Has",
+        "B. got a good time",
+        "C. at the summer school",
+        "D. in Da Lat"
+      ],
+      "answer": "B. got a good time -> had a good time",
+      "explanation": "Cụm từ đúng là have a good time; trong câu hỏi quá khứ dùng Did your sister have a good time."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Do you (A) have got (B) any experience in (C) working with social media (D) for small shops?",
+      "options": [
+        "A. Do you",
+        "B. have got",
+        "C. working with social media",
+        "D. for small shops"
+      ],
+      "answer": "B. have got -> have",
+      "explanation": "Khi câu hỏi đã dùng Do, động từ chính là have, không dùng have got."
+    }
+  ],
+  "18": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "My grandfather ______ (work) in a small shop before he stopped working.",
+      "answer": "used to work",
+      "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen hoặc tình trạng trong quá khứ."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "We ______ (not / use) to have air conditioning in our rooms ten years ago.",
+      "answer": "didn't use",
+      "explanation": "Dạng phủ định của used to là didn't use to + động từ nguyên mẫu."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "When I met Nam at the market yesterday, he ______ fresh fruit.",
+      "options": [
+        "A. used to buy",
+        "B. was buying",
+        "C. is used to buying",
+        "D. use to buy"
+      ],
+      "answer": "B. was buying",
+      "explanation": "Quá khứ tiếp diễn diễn tả hành động đang xảy ra tại thời điểm một hành động khác xen vào."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Did your parents (A) used to (B) take you to the (C) children's theatre during (D) the summer holidays?",
+      "options": [
+        "A. used to",
+        "B. take you",
+        "C. children's theatre",
+        "D. the summer holidays"
+      ],
+      "answer": "A. used to -> use to",
+      "explanation": "Sau Did phải dùng use to, không dùng used to."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "At first, working at night was hard, but soon Hoa got used to ______ (sleep) during the day.",
+      "answer": "sleeping",
+      "explanation": "Sau get used to cần dùng danh từ hoặc động từ thêm -ing."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "My father ______ (smoke) a lot every day, though he stopped five years ago.",
+      "answer": "used to smoke",
+      "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen đã từng có trong quá khứ."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "That wooden bridge ______ safe for cars, so the town built a new one last year.",
+      "options": [
+        "A. didn't used to be",
+        "B. wasn't used to be",
+        "C. didn't use to be",
+        "D. used not being"
+      ],
+      "answer": "C. didn't use to be",
+      "explanation": "Dạng phủ định của used to là didn't use to + be."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Did your grandmother ______ her own clothes by hand?",
+      "options": [
+        "A. used to make",
+        "B. use to make",
+        "C. use to making",
+        "D. used to making"
+      ],
+      "answer": "B. use to make",
+      "explanation": "Sau Did dùng use to và động từ nguyên mẫu."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "These days I ______ black coffee without sugar, although I used to add milk.",
+      "options": [
+        "A. use to drink",
+        "B. used to drink",
+        "C. am used to drink",
+        "D. usually drink"
+      ],
+      "answer": "D. usually drink",
+      "explanation": "Usually + động từ hiện tại đơn diễn tả thói quen ở hiện tại."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "While I ______ the dishes last night, a glass fell from my hands.",
+      "options": [
+        "A. used to wash",
+        "B. was washing",
+        "C. am used to washing",
+        "D. use to wash"
+      ],
+      "answer": "B. was washing",
+      "explanation": "Quá khứ tiếp diễn diễn tả hành động đang xảy ra khi một sự việc khác xen vào."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "We (A) didn't used to (B) have a microwave, so we (C) heated the soup again (D) on the cooker.",
+      "options": [
+        "A. didn't used to",
+        "B. have a microwave",
+        "C. heated the soup again",
+        "D. on the cooker"
+      ],
+      "answer": "A. didn't used to -> didn't use to",
+      "explanation": "Sau didn't phải dùng use to, không dùng used to."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Nowadays, Minh (A) use to (B) walk around the lake (C) every morning before (D) going to work.",
+      "options": [
+        "A. use to",
+        "B. walk around the lake",
+        "C. every morning before",
+        "D. going to work"
+      ],
+      "answer": "A. use to -> usually walks",
+      "explanation": "Thói quen hiện tại dùng hiện tại đơn; với chủ ngữ Minh, động từ walk thêm -s."
+    }
+  ],
+  "19": [
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "The autumn term ______ on September 5th according to the school calendar.",
+      "options": [
+        "A. is starting",
+        "B. starts",
+        "C. started",
+        "D. start"
+      ],
+      "answer": "B. starts",
+      "explanation": "Dùng hiện tại đơn để nói về lịch trình cố định."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "We ______ (have) dinner with our teacher at 7 p.m. tonight; I already booked a table.",
+      "answer": "are having / 're having",
+      "explanation": "Hiện tại tiếp diễn diễn tả kế hoạch đã sắp xếp trong tương lai gần."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "What time ______ the TV show ______ (end) tonight? I need to use the TV afterwards.",
+      "answer": "does / end",
+      "explanation": "Dùng hiện tại đơn để hỏi về giờ kết thúc theo lịch trình; với chủ ngữ số ít dùng does."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Don't leave yet—the bus to the airport ______ (not / arrive) for another twenty minutes.",
+      "answer": "doesn't arrive / does not arrive",
+      "explanation": "Dùng hiện tại đơn cho lịch trình xe buýt; dạng phủ định với chủ ngữ số ít là doesn't + động từ nguyên mẫu."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Hurry up! The science lesson ______ at 8:00, and the teacher does not like late students.",
+      "options": [
+        "A. starts",
+        "B. is starting",
+        "C. start",
+        "D. started"
+      ],
+      "answer": "A. starts",
+      "explanation": "Dùng hiện tại đơn để diễn tả giờ bắt đầu theo lịch cố định."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "______ your team ______ a person from Singapore tomorrow afternoon?",
+      "options": [
+        "A. Does / meet",
+        "B. Is / meeting",
+        "C. Do / meet",
+        "D. Are / meet"
+      ],
+      "answer": "B. Is / meeting",
+      "explanation": "Hiện tại tiếp diễn dùng để hỏi về một cuộc hẹn hoặc kế hoạch đã sắp xếp trong tương lai gần."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "The art shop ______ at 9 a.m. from Monday to Friday, so we have plenty of time for breakfast.",
+      "options": [
+        "A. is opening",
+        "B. open",
+        "C. opens",
+        "D. are opening"
+      ],
+      "answer": "C. opens",
+      "explanation": "Dùng hiện tại đơn để nói về giờ mở cửa theo lịch cố định."
+    }
+  ]
+}
+```

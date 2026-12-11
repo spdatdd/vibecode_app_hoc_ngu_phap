@@ -1,0 +1,3285 @@
+[
+ {
+  "book": "grammar_2",
+  "unit_number": 88,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Did you manage to read ______ (all / all of) the book before dinner?",
+    "answer": "all of",
+    "explanation": "Dùng all of trước danh từ có từ hạn định the."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "______ (Some / Some of) the pictures we took on the trip looked very dark.",
+    "answer": "Some of",
+    "explanation": "Dùng Some of trước the và danh từ số nhiều."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "______ these old books can be given to the children at school.",
+    "options": [
+     "A. Many",
+     "B. Many of",
+     "C. Most",
+     "D. Few"
+    ],
+    "answer": "B. Many of",
+    "explanation": "Many of đứng trước these và danh từ số nhiều."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "______ students in this class come from small towns.",
+    "options": [
+     "A. A few of",
+     "B. A few",
+     "C. None of",
+     "D. Most of"
+    ],
+    "answer": "B. A few",
+    "explanation": "A few đứng trực tiếp trước danh từ số nhiều không có từ hạn định."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "(A) Most of birds fly south (B) during the cold months (C) to find warmer places and (D) food.",
+    "options": [
+     "A. Most of birds",
+     "B. during the cold months",
+     "C. to find warmer places",
+     "D. food"
+    ],
+    "answer": "A. Most of birds -> Most birds",
+    "explanation": "Most đứng trực tiếp trước danh từ số nhiều khi không có từ hạn định. Không dùng Most of birds."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "I bought a big cake, and my younger brother ate (A) half it before (B) I even had time to (C) put it in (D) the fridge.",
+    "options": [
+     "A. half it",
+     "B. I even had time",
+     "C. put it in",
+     "D. the fridge"
+    ],
+    "answer": "A. half it -> half of it",
+    "explanation": "Khi half đứng trước đại từ it, cần dùng cấu trúc half of it."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "We watched the first show, and ______ (most / most of) us thought it was very good.",
+    "answer": "most of",
+    "explanation": "Trước đại từ us dùng most of."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "______ (Some / Some of) these bananas are too soft, so let's eat them today.",
+    "answer": "Some of",
+    "explanation": "Some of đứng trước these và danh từ số nhiều."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "______ (Many / Many of) people come to this town in the spring.",
+    "answer": "Many",
+    "explanation": "Trước danh từ không có the/these dùng many."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "We bought twelve cakes, and the children ate ______ before lunch.",
+    "options": [
+     "A. all them",
+     "B. all of them",
+     "C. every of them",
+     "D. most them"
+    ],
+    "answer": "B. all of them",
+    "explanation": "All of them là cấu trúc đúng khi all đứng trước đại từ them."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "______ the money from the school event will go to help poor children.",
+    "options": [
+     "A. All",
+     "B. All of",
+     "C. Both A and B are correct",
+     "D. Every of"
+    ],
+    "answer": "C. Both A and B are correct",
+    "explanation": "Cả All the money và All of the money đều đúng."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "(A) Most of students at this school (B) go to school by bus or (C) bike every (D) morning.",
+    "options": [
+     "A. Most of students",
+     "B. go to school by bus or",
+     "C. bike every",
+     "D. morning"
+    ],
+    "answer": "A. Most of students -> Most students",
+    "explanation": "Không dùng of khi Most đứng trước danh từ số nhiều không có từ hạn định."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "We tried (A) some new foods, and (B) most of were (C) very good for (D) my taste.",
+    "options": [
+     "A. some new foods",
+     "B. most of",
+     "C. very good for",
+     "D. my taste"
+    ],
+    "answer": "B. most of -> most / most of them",
+    "explanation": "Most đứng một mình khi không có danh từ theo sau; nếu dùng of thì cần có them."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "(A) Half of towns in this area (B) have new (C) street lights (D) at night.",
+    "options": [
+     "A. Half of towns",
+     "B. have new",
+     "C. street lights",
+     "D. at night"
+    ],
+    "answer": "A. Half of towns -> Half of the towns",
+    "explanation": "Half of đứng trước danh từ số nhiều cần có từ hạn định như the."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "(A) Many these old houses (B) were built after (C) the big storm ten years (D) ago.",
+    "options": [
+     "A. Many these old houses",
+     "B. were built after",
+     "C. the big storm ten years",
+     "D. ago"
+    ],
+    "answer": "A. Many these old houses -> Many of these old houses",
+    "explanation": "Trước these cần of: Many of these."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 89,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "I looked at two chairs in the shop, but ______ (neither / none) of them was right for our room.",
+    "answer": "neither",
+    "explanation": "Neither dùng để nói không có cái nào trong hai cái."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "I didn't like ______ of the two pictures on the wall.",
+    "options": [
+     "A. neither",
+     "B. either",
+     "C. both",
+     "D. none"
+    ],
+    "answer": "B. either",
+    "explanation": "Either dùng trong câu phủ định để nói không thích cái nào trong hai cái."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "I invited two friends to lunch, (A) but (B) neither them could come because of (C) a very (D) busy day.",
+    "options": [
+     "A. but",
+     "B. neither them",
+     "C. a very",
+     "D. busy day"
+    ],
+    "answer": "B. neither them -> neither of them",
+    "explanation": "Cấu trúc đúng là neither of them khi nói không ai trong hai người."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "(A) Either shops near the park (B) sell fresh food, (C) so we don't need to walk (D) any further.",
+    "options": [
+     "A. Either shops",
+     "B. sell fresh food",
+     "C. so we don't need to walk",
+     "D. any further"
+    ],
+    "answer": "A. Either shops -> Both shops",
+    "explanation": "Both dùng với danh từ số nhiều khi nói cả hai cửa hàng."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "There are two ways to get to the station, and ______ (both / either) of them take about twenty minutes.",
+    "answer": "both",
+    "explanation": "Both of them dùng để nói cả hai cách đều có đặc điểm giống nhau."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "I don't know ______ (either / neither) of the two men in this class.",
+    "answer": "either",
+    "explanation": "Câu phủ định dùng either, không dùng neither."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "There were five phones in the shop, and ______ (none / neither) of them was new.",
+    "answer": "none",
+    "explanation": "None dùng với nhóm có từ ba người hoặc vật trở lên."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "(A) The both brothers studied (B) English at school and (C) now have their own (D) small shop.",
+    "options": [
+     "A. The both brothers",
+     "B. English at school and",
+     "C. now have their own",
+     "D. small shop"
+    ],
+    "answer": "A. The both brothers -> Both brothers / Both of the brothers",
+    "explanation": "Both đứng trước danh từ không cần the; hoặc dùng Both of the + danh từ."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "There are (A) trees on (B) either sides of the road leading (C) to the old (D) house.",
+    "options": [
+     "A. trees on",
+     "B. either sides",
+     "C. to the old",
+     "D. house"
+    ],
+    "answer": "B. either sides -> both sides / either side",
+    "explanation": "Either đi với danh từ số ít; Both đi với danh từ số nhiều."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "All four phones were old, (A) but (B) neither of them had (C) enough space for (D) my pictures.",
+    "options": [
+     "A. but",
+     "B. neither of them",
+     "C. enough space for",
+     "D. my pictures"
+    ],
+    "answer": "B. neither of them -> none of them",
+    "explanation": "Có bốn cái nên dùng none of, không dùng neither of."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 90,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "______ (All / Everybody) in the office was happy to hear about the free day off.",
+    "answer": "Everybody",
+    "explanation": "Everybody là đại từ chỉ tất cả mọi người và đi với động từ số ít."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "I've been waiting for your package ______ (all / every) morning; did it arrive?",
+    "answer": "all",
+    "explanation": "All đi với danh từ chỉ khoảng thời gian morning."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "She has lived in this small town ______.",
+    "options": [
+     "A. whole her life",
+     "B. her whole life",
+     "C. all her the life",
+     "D. every her life"
+    ],
+    "answer": "B. her whole life",
+    "explanation": "Cấu trúc đúng là tính từ sở hữu + whole + danh từ."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "We check our phones ______ to make sure they work well.",
+    "options": [
+     "A. all six months",
+     "B. whole six months",
+     "C. every six months",
+     "D. six every months"
+    ],
+    "answer": "C. every six months",
+    "explanation": "Every + khoảng thời gian số nhiều diễn tả việc lặp lại theo chu kỳ."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "______ in the room has been cleaned and put back in its place.",
+    "options": [
+     "A. All",
+     "B. Everything",
+     "C. Whole",
+     "D. Every"
+    ],
+    "answer": "B. Everything",
+    "explanation": "Everything là đại từ chỉ tất cả mọi thứ và đi với động từ số ít."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "Did you manage to read (A) the whole news in the (B) book before (C) your mother (D) came home?",
+    "options": [
+     "A. the whole news",
+     "B. book",
+     "C. your mother",
+     "D. came home"
+    ],
+    "answer": "A. the whole news -> all the news",
+    "explanation": "News là danh từ không đếm được nên không dùng whole trực tiếp trước nó. Dùng all the news."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "______ (All / Everything) in the old room was covered in a lot of paper.",
+    "answer": "Everything",
+    "explanation": "Everything đi với động từ số ít; all in the room không tự nhiên."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "My grandparents spent ______ (all / the whole) afternoon in the garden.",
+    "answer": "the whole",
+    "explanation": "Cấu trúc the whole + danh từ số ít chỉ toàn bộ khoảng thời gian."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "We worked ______ (all / every) day on our homework so it would be ready for Monday.",
+    "answer": "all",
+    "explanation": "All day nghĩa là suốt cả ngày."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "She read ______ in one weekend because it was very interesting.",
+    "options": [
+     "A. whole the book",
+     "B. the whole book",
+     "C. all book",
+     "D. every the book"
+    ],
+    "answer": "B. the whole book",
+    "explanation": "Cấu trúc the whole + danh từ số ít mang nghĩa toàn bộ cuốn sách."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "______ in the room was happy before the school show began.",
+    "options": [
+     "A. All",
+     "B. Everyone",
+     "C. Every",
+     "D. Whole"
+    ],
+    "answer": "B. Everyone",
+    "explanation": "Everyone là đại từ chỉ tất cả mọi người và đi với động từ số ít."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "I've told you ______ I know about the trip; I don't know anything else.",
+    "options": [
+     "A. everything",
+     "B. whole",
+     "C. every",
+     "D. all the"
+    ],
+    "answer": "A. everything",
+    "explanation": "Everything có thể đứng một mình làm tân ngữ, chỉ tất cả mọi thứ."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "______ in the town helped build a new bridge after the big storm.",
+    "options": [
+     "A. All",
+     "B. Everybody",
+     "C. Whole",
+     "D. Every"
+    ],
+    "answer": "B. Everybody",
+    "explanation": "Everybody là đại từ chỉ tất cả mọi người, không cần danh từ theo sau."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "He spent (A) whole the morning (B) cleaning his room and putting (C) his old books (D) away.",
+    "options": [
+     "A. whole the morning",
+     "B. cleaning his room",
+     "C. his old books",
+     "D. away"
+    ],
+    "answer": "A. whole the morning -> the whole morning",
+    "explanation": "The phải đứng trước whole trong cấu trúc the whole + danh từ."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "(A) All in the room (B) smiled happily when (C) the man (D) finished.",
+    "options": [
+     "A. All in the room",
+     "B. smiled happily when",
+     "C. the man",
+     "D. finished"
+    ],
+    "answer": "A. All in the room -> Everyone / Everybody in the room",
+    "explanation": "Chỉ người dùng everyone/everybody, không dùng all."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "The family lost (A) their whole bags (B) when their plane (C) went to another city (D) yesterday.",
+    "options": [
+     "A. their whole bags",
+     "B. when their plane",
+     "C. went to another city",
+     "D. yesterday"
+    ],
+    "answer": "A. their whole bags -> all their bags",
+    "explanation": "Whole thường đi với danh từ số ít; dùng all trước tính từ sở hữu và danh từ số nhiều."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "It rained heavily (A) all the night, (B) so the road (C) was very wet (D) this morning.",
+    "options": [
+     "A. all the night",
+     "B. so the road",
+     "C. was very wet",
+     "D. this morning"
+    ],
+    "answer": "A. all the night -> all night / the whole night",
+    "explanation": "Không dùng the trong cấu trúc all night; có thể dùng the whole night."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "Everyone who came to (A) the class (B) were asked to fill out (C) a short paper (D) about the lesson.",
+    "options": [
+     "A. the class",
+     "B. were asked to fill out",
+     "C. a short paper",
+     "D. about the lesson"
+    ],
+    "answer": "B. were asked to fill out -> was asked to fill out",
+    "explanation": "Everyone là chủ ngữ số ít nên động từ phải chia ở dạng số ít: was asked."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "We check the water (A) in the pool (B) all two hours to (C) make sure it is (D) clean for everyone.",
+    "options": [
+     "A. in the pool",
+     "B. all two hours",
+     "C. make sure it is",
+     "D. clean for everyone"
+    ],
+    "answer": "B. all two hours -> every two hours",
+    "explanation": "Dùng every two hours để diễn tả hành động lặp lại sau mỗi hai giờ."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 91,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "The twins were _______ given a desk of their own so they could study quietly.",
+    "answer": "each",
+    "explanation": "Each có thể đứng sau chủ ngữ số nhiều để nhấn mạnh từng người."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "We checked five phones in the shop, and _______ one of them had a different set of keys.",
+    "answer": "every",
+    "explanation": "Every đứng trước danh từ số ít one để chỉ từng cái trong một nhóm."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "_______ in the room must wear glasses to protect their eyes.",
+    "options": [
+     "A. Every one",
+     "B. Each of",
+     "C. Everyone",
+     "D. Every"
+    ],
+    "answer": "C. Everyone",
+    "explanation": "Everyone đứng một mình để chỉ tất cả mọi người; không dùng Every trực tiếp một mình."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "_______ the students got a small gift from their teacher yesterday.",
+    "options": [
+     "A. Every of",
+     "B. Each",
+     "C. Each of",
+     "D. Every one"
+    ],
+    "answer": "C. Each of",
+    "explanation": "Each of đứng trước the + danh từ số nhiều."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "She bought (A) three story books last week (B) and read (C) everyone of them (D) over the weekend.",
+    "options": [
+     "A. three story books",
+     "B. and read",
+     "C. everyone of them",
+     "D. over the weekend"
+    ],
+    "answer": "C. everyone of them -> every one of them",
+    "explanation": "Every one of them chỉ từng vật trong một nhóm. Everyone dùng để chỉ người."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "There is a light in _______ corner of the garden.",
+    "answer": "each",
+    "explanation": "Each đứng trước danh từ số ít corner để chỉ từng góc."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "The teacher spoke to _______ student before the class ended.",
+    "answer": "each",
+    "explanation": "Each đứng trước danh từ số ít student để chỉ từng học sinh."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "The people next door water their plants _______ morning at six o'clock.",
+    "answer": "every",
+    "explanation": "Every đứng trước danh từ số ít morning để diễn tả việc xảy ra mỗi ngày."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "_______ of the twelve lessons ends with a short test.",
+    "answer": "Each",
+    "explanation": "Each of đứng trước the + danh từ số nhiều và nhấn mạnh từng phần tử."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "The bus leaves from the station _______ fifteen minutes.",
+    "answer": "every",
+    "explanation": "Every fifteen minutes diễn tả hành động xảy ra sau mỗi mười lăm phút."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "_______ in the room stood up when the teacher came in.",
+    "options": [
+     "A. Every",
+     "B. Each of",
+     "C. Everyone",
+     "D. Every one"
+    ],
+    "answer": "C. Everyone",
+    "explanation": "Everyone là đại từ chỉ tất cả mọi người, có thể đứng một mình làm chủ ngữ."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "These cups cost eight euros _______ at the shop.",
+    "options": [
+     "A. every",
+     "B. each",
+     "C. everyone",
+     "D. all"
+    ],
+    "answer": "B. each",
+    "explanation": "Each đứng sau danh từ số nhiều để chỉ giá của từng chiếc."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "The two students _______ received a new book from their teacher.",
+    "options": [
+     "A. every",
+     "B. everyone",
+     "C. each",
+     "D. every one"
+    ],
+    "answer": "C. each",
+    "explanation": "Each đứng sau chủ ngữ số nhiều để chỉ từng người."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Almost _______ in our school has a school bag.",
+    "options": [
+     "A. every",
+     "B. each",
+     "C. everyone",
+     "D. every one"
+    ],
+    "answer": "C. everyone",
+    "explanation": "Everyone đứng một mình sau almost để chỉ gần như tất cả mọi người."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "Every of (A) the children (B) got (C) a small gift (D) at the party.",
+    "options": [
+     "A. Every of",
+     "B. got",
+     "C. a small gift",
+     "D. at the party"
+    ],
+    "answer": "A. Every of -> Every one of / Each of",
+    "explanation": "Không dùng Every of. Dùng Every one of hoặc Each of trước the + danh từ số nhiều."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "The man (A) checked his bag (B) carefully and held (C) a ball in (D) every hand.",
+    "options": [
+     "A. checked his bag",
+     "B. carefully and held",
+     "C. a ball in",
+     "D. every hand"
+    ],
+    "answer": "D. every hand -> each hand",
+    "explanation": "Có hai tay nên dùng each hand."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "We baked (A) two dozen (B) small cakes and (C) ate everyone of them (D) after dinner.",
+    "options": [
+     "A. two dozen",
+     "B. small cakes",
+     "C. ate everyone of them",
+     "D. after dinner"
+    ],
+    "answer": "C. ate everyone of them -> ate every one of them",
+    "explanation": "Every one of them dùng để chỉ từng chiếc bánh. Everyone chỉ người."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "The hotel workers (A) cleaned (B) the rooms (C) each days (D) before lunch.",
+    "options": [
+     "A. cleaned",
+     "B. the rooms",
+     "C. each days",
+     "D. before lunch"
+    ],
+    "answer": "C. each days -> every day",
+    "explanation": "Every day đi với danh từ số ít day để chỉ mỗi ngày. Each cũng phải đi với danh từ số ít."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 92,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "The man _______ made this house used old wood for the roof.",
+    "answer": "who",
+    "explanation": "Dùng who để thay thế cho danh từ chỉ người và làm chủ ngữ trong mệnh đề quan hệ."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "Did you find the food _______ makes the outside hard without using butter?",
+    "answer": "that",
+    "explanation": "Dùng that thay thế cho danh từ chỉ vật trong mệnh đề quan hệ."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "A farmer is a person _______ grows plants and food.",
+    "options": [
+     "A. which",
+     "B. what",
+     "C. who",
+     "D. whom"
+    ],
+    "answer": "C. who",
+    "explanation": "Chỉ người, làm chủ ngữ nên dùng who."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "Everything _______ took place during the storm was saved on the computer.",
+    "options": [
+     "A. what",
+     "B. that",
+     "C. who",
+     "D. whom"
+    ],
+    "answer": "B. that",
+    "explanation": "Sau everything dùng that trong mệnh đề quan hệ."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "The road _______ leads to the river is closed this week.",
+    "options": [
+     "A. who",
+     "B. what",
+     "C. which",
+     "D. where"
+    ],
+    "answer": "C. which",
+    "explanation": "Dùng which thay thế cho danh từ chỉ vật hoặc sự vật."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Nobody believed _______ the man said at first.",
+    "options": [
+     "A. that",
+     "B. which",
+     "C. what",
+     "D. who"
+    ],
+    "answer": "C. what",
+    "explanation": "What mang nghĩa là điều mà, dùng để mở đầu mệnh đề danh từ."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "Where are (A) the books (B) that they were (C) put next to (D) the computer?",
+    "options": [
+     "A. the books",
+     "B. that they were",
+     "C. put next to",
+     "D. the computer"
+    ],
+    "answer": "B. that they were -> that were",
+    "explanation": "Không dùng đại từ they vì that đã làm chủ ngữ trong mệnh đề quan hệ."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "I carefully (A) wrote down (B) all the things (C) what the teacher (D) gave us.",
+    "options": [
+     "A. wrote down",
+     "B. all the things",
+     "C. what",
+     "D. gave us"
+    ],
+    "answer": "C. what -> that / which",
+    "explanation": "Dùng that hoặc which sau danh từ chỉ vật, không dùng what."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "The man _______ helped me choose this medicine was very kind.",
+    "answer": "who",
+    "explanation": "Who thay thế cho người và làm chủ ngữ trong mệnh đề quan hệ."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "_______ surprised the children was how quietly the new machine worked.",
+    "answer": "What",
+    "explanation": "What có nghĩa là điều mà, đứng đầu mệnh đề danh từ làm chủ ngữ."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Is there a machine _______ can change these paper pages into text?",
+    "answer": "that",
+    "explanation": "Chỉ vật, làm chủ ngữ nên dùng that."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "I still haven't met the man _______ put up our new windows last week.",
+    "answer": "who",
+    "explanation": "Who thay thế cho người và làm chủ ngữ của mệnh đề quan hệ."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Did you hear _______ the teacher said this morning?",
+    "answer": "what",
+    "explanation": "What dùng để chỉ điều mà ai đó nói."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "A map maker is a person _______ makes and changes maps.",
+    "options": [
+     "A. which",
+     "B. what",
+     "C. who",
+     "D. whom"
+    ],
+    "answer": "C. who",
+    "explanation": "Who thay thế cho người và làm chủ ngữ trong mệnh đề quan hệ."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Nothing _______ the man said could make us wait longer.",
+    "options": [
+     "A. what",
+     "B. who",
+     "C. that",
+     "D. whom"
+    ],
+    "answer": "C. that",
+    "explanation": "Sau nothing dùng that trong mệnh đề quan hệ."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "The bridge _______ goes over the river took four years to build.",
+    "options": [
+     "A. who",
+     "B. which",
+     "C. what",
+     "D. whom"
+    ],
+    "answer": "B. which",
+    "explanation": "Which thay thế cho bridge, là danh từ chỉ vật."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Please tell me _______ took place after the fire alarm rang.",
+    "options": [
+     "A. that",
+     "B. which",
+     "C. what",
+     "D. who"
+    ],
+    "answer": "C. what",
+    "explanation": "What có nghĩa là điều gì, dùng trong mệnh đề danh từ."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "The people _______ helped with the book sale put more than two thousand books in order.",
+    "options": [
+     "A. which",
+     "B. what",
+     "C. who",
+     "D. whose"
+    ],
+    "answer": "C. who",
+    "explanation": "Who thay thế cho people và làm chủ ngữ trong mệnh đề quan hệ."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "All _______ is left in the kitchen is a glass of milk and some bread.",
+    "options": [
+     "A. what",
+     "B. that",
+     "C. who",
+     "D. whom"
+    ],
+    "answer": "B. that",
+    "explanation": "Sau all dùng that trong mệnh đề quan hệ."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "Have you seen (A) the man (B) that he brought (C) these big bags (D) this morning?",
+    "options": [
+     "A. the man",
+     "B. that he brought",
+     "C. these big bags",
+     "D. this morning"
+    ],
+    "answer": "B. that he brought -> that brought / who brought",
+    "explanation": "Không dùng he vì that hoặc who đã làm chủ ngữ của mệnh đề quan hệ."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "She forgot (A) everything what (B) the man (C) had told her (D) at home.",
+    "options": [
+     "A. everything what",
+     "B. the man",
+     "C. had told her",
+     "D. at home"
+    ],
+    "answer": "A. everything what -> everything that",
+    "explanation": "Sau everything dùng that, không dùng what."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "The coffee machine (A) who stands (B) on the table (C) needs to be cleaned (D) every month.",
+    "options": [
+     "A. who stands",
+     "B. on the table",
+     "C. needs to be cleaned",
+     "D. every month"
+    ],
+    "answer": "A. who stands -> which stands / that stands",
+    "explanation": "Dùng which hoặc that thay thế cho vật, không dùng who."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "That annoyed (A) the people most (B) was the heavy rain (C) covering the road (D) outside.",
+    "options": [
+     "A. That annoyed",
+     "B. the people most",
+     "C. covering the road",
+     "D. outside"
+    ],
+    "answer": "A. That annoyed -> What annoyed",
+    "explanation": "What đứng đầu mệnh đề danh từ, mang nghĩa điều mà; That không phù hợp ở đây."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "The doctor (A) who saw (B) my teeth she (C) told me to use a softer (D) toothbrush.",
+    "options": [
+     "A. who saw",
+     "B. my teeth she",
+     "C. told me to use a softer",
+     "D. toothbrush"
+    ],
+    "answer": "B. my teeth she -> my teeth",
+    "explanation": "Không dùng she vì who đã làm chủ ngữ của mệnh đề quan hệ."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 93,
+  "items": [
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "Where is the tool _______?",
+    "options": [
+     "A. you were using it",
+     "B. you were using",
+     "C. which you were using it",
+     "D. who you were using"
+    ],
+    "answer": "B. you were using",
+    "explanation": "Có thể lược bỏ đại từ quan hệ khi nó làm tân ngữ trong mệnh đề quan hệ xác định."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "The café _______ is famous for its cakes.",
+    "options": [
+     "A. we met at",
+     "B. we met at it",
+     "C. where we met at",
+     "D. that we met"
+    ],
+    "answer": "A. we met at",
+    "explanation": "Có thể lược bỏ đại từ quan hệ làm tân ngữ. Giới từ at được giữ lại."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "_______ I need right now is a quiet hour to do this work.",
+    "options": [
+     "A. That",
+     "B. Which",
+     "C. What",
+     "D. All what"
+    ],
+    "answer": "C. What",
+    "explanation": "What có nghĩa là điều mà, đứng đầu mệnh đề danh từ làm chủ ngữ."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Do you remember the name of the man _______?",
+    "options": [
+     "A. you sent the letter",
+     "B. you sent the letter to",
+     "C. you sent the letter to him",
+     "D. which you sent the letter to"
+    ],
+    "answer": "B. you sent the letter to",
+    "explanation": "Có thể lược bỏ đại từ quan hệ làm tân ngữ. Giới từ to được giữ lại."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "The woman (A) teaches English (B) at our school (C) used to be (D) a good singer.",
+    "options": [
+     "A. teaches English",
+     "B. at our school",
+     "C. used to be",
+     "D. a good singer"
+    ],
+    "answer": "A. teaches English -> who teaches English / that teaches English",
+    "explanation": "Woman là người và đại từ quan hệ làm chủ ngữ nên cần who hoặc that."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "Those are (A) the new shoes (B) I have been (C) looking for them (D) all year.",
+    "options": [
+     "A. the new shoes",
+     "B. I have been",
+     "C. looking for them",
+     "D. all year"
+    ],
+    "answer": "C. looking for them -> looking for",
+    "explanation": "Không dùng them vì shoes đã được hiểu là tân ngữ của giới từ for."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "I lost (A) all the things (B) what I had written (C) during the afternoon (D) class.",
+    "options": [
+     "A. all the things",
+     "B. what",
+     "C. during the afternoon",
+     "D. class"
+    ],
+    "answer": "B. what -> that / (lược bỏ)",
+    "explanation": "Sau danh từ chỉ vật dùng that hoặc lược bỏ đại từ quan hệ khi nó làm tân ngữ."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "The man _______ helped me use the computer is away this week.",
+    "answer": "who",
+    "explanation": "Who thay thế cho người và làm chủ ngữ trong mệnh đề quan hệ."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "The ladder I got from my friend wasn't long enough to reach _______.",
+    "answer": "up",
+    "explanation": "Up là phần còn thiếu trong cụm reach up, giữ nguyên cách dùng của cụm động từ."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "The hotel _______ we stayed at during our trip had a pool on the roof.",
+    "answer": "that",
+    "explanation": "That làm tân ngữ trong mệnh đề quan hệ và có thể dùng trước mệnh đề có giới từ at ở cuối."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "_______ I like most about this home is the morning light.",
+    "answer": "What",
+    "explanation": "What có nghĩa là điều mà, đứng đầu mệnh đề danh từ làm chủ ngữ."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Anyone _______ wants to sing with us should write their name here by Friday.",
+    "answer": "who",
+    "explanation": "Who thay thế cho anyone và làm chủ ngữ trong mệnh đề quan hệ."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "_______ we need before the trip is a good map.",
+    "options": [
+     "A. That",
+     "B. Which",
+     "C. What",
+     "D. Who"
+    ],
+    "answer": "C. What",
+    "explanation": "What = the thing that, làm mệnh đề danh từ."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The man (A) made this library (B) won a big prize (C) for good work (D) last year.",
+    "options": [
+     "A. made this library",
+     "B. won a big prize",
+     "C. for good work",
+     "D. last year"
+    ],
+    "answer": "A. made this library -> who made this library / that made this library",
+    "explanation": "Man là người và đại từ quan hệ làm chủ ngữ nên cần who hoặc that."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "Is this (A) the old watch (B) you have been (C) saving up for it (D) since January?",
+    "options": [
+     "A. the old watch",
+     "B. you have been",
+     "C. saving up for it",
+     "D. since January"
+    ],
+    "answer": "C. saving up for it -> saving up for",
+    "explanation": "Không dùng it vì watch đã là tân ngữ của giới từ for trong mệnh đề quan hệ."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "Anyone (A) wants to help (B) with the work (C) should bring gloves (D) and water.",
+    "options": [
+     "A. wants to help",
+     "B. with the work",
+     "C. should bring gloves",
+     "D. and water"
+    ],
+    "answer": "A. wants to help -> who wants to help / that wants to help",
+    "explanation": "Anyone cần who hoặc that làm chủ ngữ trong mệnh đề quan hệ."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "(A) That I really (B) liked about (C) the class was (D) the chance to make a small cup.",
+    "options": [
+     "A. That I really",
+     "B. liked about",
+     "C. the class was",
+     "D. the chance to make a small cup"
+    ],
+    "answer": "A. That I really -> What I really",
+    "explanation": "Mệnh đề danh từ chỉ vật dùng What, không dùng That."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 94,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "We helped a man _______ bag had been taken near the park.",
+    "answer": "whose",
+    "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ bag."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Do you know the small town _______ they made that film?",
+    "answer": "where",
+    "explanation": "Where thay thế cho nơi chốn, có nghĩa là ở nơi mà."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "That's the main reason _______ I asked you to check the numbers again.",
+    "answer": "why",
+    "explanation": "Why thay thế cho reason trong mệnh đề quan hệ chỉ lý do."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "The man _______ dog makes noise all night finally put up a high fence.",
+    "options": [
+     "A. who's",
+     "B. whose",
+     "C. whom",
+     "D. which"
+    ],
+    "answer": "B. whose",
+    "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ dog."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "The man with _______ we worked last year has moved to another city.",
+    "options": [
+     "A. who",
+     "B. that",
+     "C. whom",
+     "D. whose"
+    ],
+    "answer": "C. whom",
+    "explanation": "Whom dùng sau giới từ và thay thế cho người trong mệnh đề quan hệ."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "I still remember the day _______ I got my first letter from the school.",
+    "options": [
+     "A. where",
+     "B. which",
+     "C. that",
+     "D. whom"
+    ],
+    "answer": "C. that",
+    "explanation": "That có thể thay thế cho when khi nói về thời gian trong mệnh đề quan hệ."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "The woman (A) who's bag (B) fell on the floor (C) picked it up (D) from her friend.",
+    "options": [
+     "A. who's",
+     "B. fell on the floor",
+     "C. picked it up",
+     "D. from her friend"
+    ],
+    "answer": "A. who's -> whose",
+    "explanation": "Whose chỉ sự sở hữu. Who's là dạng viết tắt của who is hoặc who has."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Nobody knows the reason _______ the plane went to a different airport.",
+    "answer": "why",
+    "explanation": "Why thay thế cho reason trong mệnh đề quan hệ chỉ lý do."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "The man to _______ I sent the new letter wrote back in ten minutes.",
+    "answer": "whom",
+    "explanation": "Whom dùng sau giới từ to khi thay thế cho người."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Is there a quiet place in the library _______ we can practise speaking?",
+    "answer": "where",
+    "explanation": "Where thay thế cho nơi chốn trong mệnh đề quan hệ."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "The man with _______ I wrote the book has won a prize.",
+    "options": [
+     "A. who",
+     "B. that",
+     "C. whom",
+     "D. whose"
+    ],
+    "answer": "C. whom",
+    "explanation": "Whom dùng sau giới từ with khi thay thế cho người."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The woman (A) who's show (B) started yesterday (C) went across (D) the country.",
+    "options": [
+     "A. who's show",
+     "B. started yesterday",
+     "C. went across",
+     "D. the country"
+    ],
+    "answer": "A. who's show -> whose show",
+    "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ show."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "The man (A) to who (B) I sent (C) my letter (D) called me back soon.",
+    "options": [
+     "A. to who",
+     "B. I sent",
+     "C. my letter",
+     "D. called me back soon"
+    ],
+    "answer": "A. to who -> to whom",
+    "explanation": "Sau giới từ to dùng whom khi thay thế cho người."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "This is the room (A) which the boys (B) made their (C) first school video (D) in 2019.",
+    "options": [
+     "A. which the boys",
+     "B. made their",
+     "C. first school video",
+     "D. in 2019"
+    ],
+    "answer": "A. which the boys -> where the boys / in which the boys",
+    "explanation": "Where thay thế cho nơi chốn. Không dùng which trực tiếp để chỉ nơi chốn trong cấu trúc này."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "I still remember (A) the day (B) where I gave in (C) my last school paper (D) at school.",
+    "options": [
+     "A. the day",
+     "B. where I gave in",
+     "C. my last school paper",
+     "D. at school"
+    ],
+    "answer": "B. where I gave in -> when I gave in / that I gave in",
+    "explanation": "When hoặc that dùng để thay thế cho the day. Where chỉ nơi chốn."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "We spoke to (A) a man (B) whom car (C) had been stopped (D) by a big truck.",
+    "options": [
+     "A. a man",
+     "B. whom car",
+     "C. had been stopped",
+     "D. by a big truck"
+    ],
+    "answer": "B. whom car -> whose car",
+    "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ car. Whom không diễn tả sự sở hữu."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 95,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "My uncle's farm, _______ is near a quiet river, was built in 1920.",
+    "answer": "which",
+    "explanation": "Which dùng trong mệnh đề quan hệ không xác định để thay thế cho vật hoặc sự vật. Có dấu phẩy."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "Mr. Brown, _______ garden won first place in the town show, gave us some small tomato plants.",
+    "answer": "whose",
+    "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ garden."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "The new bus line, _______ started last month, has made the roads less busy.",
+    "options": [
+     "A. that",
+     "B. which",
+     "C. what",
+     "D. (lược bỏ)"
+    ],
+    "answer": "B. which",
+    "explanation": "Trong mệnh đề quan hệ không xác định có dấu phẩy, dùng which thay cho vật. Không dùng that."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "Mrs. Green, _______ we asked to speak at our school, sent her notes early.",
+    "options": [
+     "A. that",
+     "B. which",
+     "C. whom",
+     "D. (lược bỏ)"
+    ],
+    "answer": "C. whom",
+    "explanation": "Whom thay thế cho người và làm tân ngữ trong mệnh đề quan hệ không xác định. Không dùng that hoặc lược bỏ."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "Which sentence has the correct commas?",
+    "options": [
+     "A. My mother, who likes cooking, makes bread every Sunday.",
+     "B. My mother who likes cooking makes bread every Sunday.",
+     "C. My mother, that likes cooking, makes bread every Sunday.",
+     "D. My mother, likes cooking, makes bread every Sunday."
+    ],
+    "answer": "A. My mother, who likes cooking, makes bread every Sunday.",
+    "explanation": "Mệnh đề quan hệ không xác định được đặt giữa hai dấu phẩy. Dùng who thay cho người, không dùng that."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "The old bridge, _______ was blue, can be seen from our house.",
+    "options": [
+     "A. who",
+     "B. that",
+     "C. which",
+     "D. where"
+    ],
+    "answer": "C. which",
+    "explanation": "Which thay thế cho vật trong mệnh đề quan hệ không xác định có dấu phẩy."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "Our friends' dog, (A) that often meets everyone (B) at the door, (C) is sleeping (D) outside.",
+    "options": [
+     "A. that",
+     "B. at the door",
+     "C. is sleeping",
+     "D. outside"
+    ],
+    "answer": "A. that -> which",
+    "explanation": "Trong mệnh đề quan hệ không xác định có dấu phẩy, dùng which thay cho vật, không dùng that."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "My friend gave me (A) her phone, (B) I used to take (C) a photo of my family (D) in front of the school.",
+    "options": [
+     "A. her phone,",
+     "B. I used to take",
+     "C. a photo of my family",
+     "D. in front of the school"
+    ],
+    "answer": "B. I used to take -> which I used to take",
+    "explanation": "Cần đại từ quan hệ which để nối hai mệnh đề."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "We visited (A) the old lake, (B) which my aunt (C) has a small house (D) near it.",
+    "options": [
+     "A. the old lake,",
+     "B. which",
+     "C. has a small house",
+     "D. near it"
+    ],
+    "answer": "B. which -> where",
+    "explanation": "Where thay thế cho nơi chốn trong mệnh đề quan hệ không xác định."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "My aunt's shop, _______ has been open since 1985, sells good bread.",
+    "answer": "which",
+    "explanation": "Which thay thế cho shop trong mệnh đề quan hệ không xác định có dấu phẩy."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "We spent a long weekend in Kyoto, _______ the flowers were very beautiful.",
+    "answer": "where",
+    "explanation": "Where thay thế cho địa điểm Kyoto trong mệnh đề quan hệ không xác định."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Dr. Lee, _______ work is about sea animals, gave a talk at our school.",
+    "answer": "whose",
+    "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ work."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "The old clock, _______ was fixed last spring, rings every hour.",
+    "answer": "which",
+    "explanation": "Which thay thế cho vật trong mệnh đề quan hệ không xác định."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Ms. Green, _______ we chose to help us with money, checked all the tax papers.",
+    "answer": "whom",
+    "explanation": "Whom thay thế cho người và làm tân ngữ trong mệnh đề quan hệ không xác định."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "Our new car, _______ we bought in April, does not need much care.",
+    "options": [
+     "A. that",
+     "B. which",
+     "C. what",
+     "D. where"
+    ],
+    "answer": "B. which",
+    "explanation": "Which thay thế cho car trong mệnh đề quan hệ không xác định có dấu phẩy."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "Mr. Brown, _______ I spoke to at the party, showed us around his house.",
+    "options": [
+     "A. that",
+     "B. which",
+     "C. whom",
+     "D. what"
+    ],
+    "answer": "C. whom",
+    "explanation": "Whom thay thế cho người và làm tân ngữ trong mệnh đề quan hệ không xác định."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Choose the sentence with correct commas and the right word.",
+    "options": [
+     "A. My sister who lives in London is a good cook.",
+     "B. My sister, that lives in London, is a good cook.",
+     "C. My sister, who lives in London, is a good cook.",
+     "D. My sister, lives in London, is a good cook."
+    ],
+    "answer": "C. My sister, who lives in London, is a good cook.",
+    "explanation": "Mệnh đề không xác định đặt giữa dấu phẩy và dùng who."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "They moved to Galway, _______ they opened a small bookshop.",
+    "options": [
+     "A. which",
+     "B. that",
+     "C. where",
+     "D. what"
+    ],
+    "answer": "C. where",
+    "explanation": "Where thay thế cho địa điểm Galway trong mệnh đề quan hệ không xác định."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "The old hall, _______ roof was made by a well-known man, opened again today.",
+    "options": [
+     "A. who",
+     "B. which",
+     "C. whose",
+     "D. that"
+    ],
+    "answer": "C. whose",
+    "explanation": "Whose chỉ sự sở hữu, đứng trước danh từ roof."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Anna, _______ has been learning Japanese for three years, read the menu for us.",
+    "options": [
+     "A. that",
+     "B. who",
+     "C. whom",
+     "D. which"
+    ],
+    "answer": "B. who",
+    "explanation": "Who thay thế cho người và làm chủ ngữ trong mệnh đề quan hệ không xác định."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "Mr. Brown, (A) that left (B) his job in June, (C) still helps (D) young people.",
+    "options": [
+     "A. that left",
+     "B. his job in June",
+     "C. still helps",
+     "D. young people"
+    ],
+    "answer": "A. that left -> who left",
+    "explanation": "Trong mệnh đề quan hệ không xác định có dấu phẩy, dùng who thay cho người, không dùng that."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "This old tree, (A) who has stood (B) in the park (C) for many years, (D) gives us cool shade.",
+    "options": [
+     "A. who has stood",
+     "B. in the park",
+     "C. for many years",
+     "D. gives us cool shade"
+    ],
+    "answer": "A. who has stood -> which has stood",
+    "explanation": "Which thay thế cho vật hoặc cây cối trong mệnh đề quan hệ không xác định, không dùng who."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "My aunt, (A) whom works (B) at the town library, (C) helped me find (D) some old books.",
+    "options": [
+     "A. whom works",
+     "B. at the town library",
+     "C. helped me find",
+     "D. some old books"
+    ],
+    "answer": "A. whom works -> who works",
+    "explanation": "Who làm chủ ngữ nên dùng who, không dùng whom."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "The meeting (A) took place in Geneva, (B) that people (C) from forty countries (D) went to.",
+    "options": [
+     "A. took place in Geneva",
+     "B. that people",
+     "C. from forty countries",
+     "D. went to"
+    ],
+    "answer": "B. that people -> which people",
+    "explanation": "Trong mệnh đề quan hệ không xác định có dấu phẩy, dùng which thay cho that."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 96,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "The teacher checked twelve books, none of _______ were new.",
+    "answer": "which",
+    "explanation": "Dùng none of which để nói không có quyển nào trong nhóm đồ vật."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "My phone stopped working, _______ was very bad.",
+    "answer": "which",
+    "explanation": "Which thay thế cho cả mệnh đề đứng trước."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "The bus, _______ was late because of the rain, left many people waiting.",
+    "options": [
+     "A. the time of what",
+     "B. the time of which",
+     "C. whose time of which",
+     "D. that time"
+    ],
+    "answer": "B. the time of which",
+    "explanation": "Dùng the time of which để chỉ thời gian của chuyến xe."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "The teacher to _______ I owe my success is leaving next month.",
+    "options": [
+     "A. who",
+     "B. whom",
+     "C. that",
+     "D. which"
+    ],
+    "answer": "B. whom",
+    "explanation": "Whom được dùng sau giới từ to để thay thế cho người."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "We bought five cakes, two of _______ were for my mother.",
+    "options": [
+     "A. them",
+     "B. whom",
+     "C. which",
+     "D. that"
+    ],
+    "answer": "C. which",
+    "explanation": "Dùng two of which để nói về hai vật trong một nhóm."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "The shop sold (A) forty old books, (B) half of them (C) were bought (D) by my friends.",
+    "options": [
+     "A. forty old books",
+     "B. half of them",
+     "C. were bought",
+     "D. by my friends"
+    ],
+    "answer": "B. half of them -> half of which",
+    "explanation": "Dùng half of which để nối hai mệnh đề nói về đồ vật."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "They chose (A) to close (B) the small shop, (C) what made (D) many people sad.",
+    "options": [
+     "A. to close",
+     "B. the small shop,",
+     "C. what made",
+     "D. many people sad"
+    ],
+    "answer": "C. what made -> which made",
+    "explanation": "Which thay thế cho toàn bộ sự việc được nói đến trước đó."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "The two men, (A) neither of which (B) had played this game before, (C) gave (D) good answers.",
+    "options": [
+     "A. neither of which",
+     "B. had played",
+     "C. gave",
+     "D. good answers"
+    ],
+    "answer": "A. neither of which -> neither of whom",
+    "explanation": "Chỉ người dùng neither of whom."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "She owns two old bags, neither of _______ is good now.",
+    "answer": "which",
+    "explanation": "Dùng neither of which để nói không có vật nào trong hai vật."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "The house, _______ was built many years ago, is now open to everyone.",
+    "options": [
+     "A. which door",
+     "B. the door of which",
+     "C. that door",
+     "D. the door of that"
+    ],
+    "answer": "B. the door of which",
+    "explanation": "The door of which dùng để chỉ sở hữu của vật."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "They have three daughters, none of _______ live near us now.",
+    "options": [
+     "A. who",
+     "B. whom",
+     "C. which",
+     "D. them"
+    ],
+    "answer": "B. whom",
+    "explanation": "Whom được dùng sau none of khi nói về người."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "The class was moved to another room, _______ was good for everyone.",
+    "options": [
+     "A. that",
+     "B. what",
+     "C. which",
+     "D. where"
+    ],
+    "answer": "C. which",
+    "explanation": "Which thay thế cho cả sự việc được nói đến trước đó."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The shop had (A) twenty boxes of apples, (B) most of them (C) were sold at (D) the Sunday market.",
+    "options": [
+     "A. twenty boxes of apples",
+     "B. most of them",
+     "C. were sold at",
+     "D. the Sunday market"
+    ],
+    "answer": "B. most of them -> most of which",
+    "explanation": "Dùng most of which để nối hai mệnh đề nói về đồ vật."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "She forgot (A) to close the door, (B) what allowed (C) the cat to go (D) into the street.",
+    "options": [
+     "A. to close the door",
+     "B. what allowed",
+     "C. the cat to go",
+     "D. into the street"
+    ],
+    "answer": "B. what allowed -> which allowed",
+    "explanation": "Which thay thế cho cả hành động quên đóng cửa."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "The five people, (A) none of which (B) had worked in a shop before, (C) did well (D) in the game.",
+    "options": [
+     "A. none of which",
+     "B. had worked in a shop before",
+     "C. did well",
+     "D. in the game"
+    ],
+    "answer": "A. none of which -> none of whom",
+    "explanation": "Whom được dùng sau none of khi nói về người."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "The house (A) in where we lived (B) for two years (C) had a big garden (D) for children.",
+    "options": [
+     "A. in where we lived",
+     "B. for two years",
+     "C. had a big garden",
+     "D. for children"
+    ],
+    "answer": "A. in where we lived -> where we lived",
+    "explanation": "Where đã mang nghĩa chỉ nơi chốn nên không dùng thêm in."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "I met (A) two old friends, (B) both of who (C) remembered our first (D) school.",
+    "options": [
+     "A. two old friends",
+     "B. both of who",
+     "C. remembered our first",
+     "D. school"
+    ],
+    "answer": "B. both of who -> both of whom",
+    "explanation": "Whom được dùng sau both of khi nói về người."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "The teacher (A) checked twelve books, (B) three of whom (C) got good (D) marks.",
+    "options": [
+     "A. checked twelve books",
+     "B. three of whom",
+     "C. got good",
+     "D. marks"
+    ],
+    "answer": "B. three of whom -> three of which",
+    "explanation": "Which được dùng sau three of khi nói về đồ vật."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 97,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "The people _______ (help) after the storm were tired but safe.",
+    "answer": "helped",
+    "explanation": "Dùng quá khứ phân từ helped để rút gọn mệnh đề bị động."
+   },
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Do you know the woman _______ (draw) a picture in the park?",
+    "answer": "drawing",
+    "explanation": "Dùng V-ing để rút gọn mệnh đề chủ động, chỉ người đang vẽ."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "None of the bags _______ at the party were taken home.",
+    "options": [
+     "A. finding",
+     "B. found",
+     "C. were found",
+     "D. to find"
+    ],
+    "answer": "B. found",
+    "explanation": "Found là quá khứ phân từ, mang nghĩa những chiếc túi được tìm thấy."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "There was a red bike _______ against the shop window.",
+    "options": [
+     "A. stood",
+     "B. standing",
+     "C. stands",
+     "D. was standing"
+    ],
+    "answer": "B. standing",
+    "explanation": "Dùng cụm V-ing để rút gọn mệnh đề chủ động."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "All people _______ in this room must read the rules.",
+    "options": [
+     "A. worked",
+     "B. working",
+     "C. work",
+     "D. are working"
+    ],
+    "answer": "B. working",
+    "explanation": "Working là V-ing, rút gọn mệnh đề chủ động."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "A letter (A) writing in (B) simple words (C) came to my home (D) this morning.",
+    "options": [
+     "A. writing in",
+     "B. simple words",
+     "C. came to",
+     "D. this morning"
+    ],
+    "answer": "A. writing in -> written in",
+    "explanation": "Dùng written vì lá thư được viết bằng những từ đơn giản."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "The people _______ (wait) at the door were given food during the delay.",
+    "answer": "waiting",
+    "explanation": "Dùng V-ing để rút gọn mệnh đề chủ động, chỉ những người đang chờ."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "All clothes _______ (sell) in this shop are made from cotton.",
+    "answer": "sold",
+    "explanation": "Dùng quá khứ phân từ sold để rút gọn mệnh đề bị động."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "We saw a cat _______ (sleep) under the car.",
+    "answer": "sleeping",
+    "explanation": "Dùng V-ing để chỉ con mèo đang ngủ."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "The old book _______ (find) in the box is from the 1700s.",
+    "answer": "found",
+    "explanation": "Dùng quá khứ phân từ found vì quyển sách được tìm thấy trong hộp."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "Most of the food _______ (grow) here is sold in nearby towns.",
+    "answer": "grown",
+    "explanation": "Dùng quá khứ phân từ grown để rút gọn mệnh đề bị động."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "The road _______ through the green trees leads to the sea.",
+    "options": [
+     "A. wound",
+     "B. winding",
+     "C. winds",
+     "D. to winding"
+    ],
+    "answer": "B. winding",
+    "explanation": "Winding là V-ing dùng để bổ nghĩa cho con đường."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "There was a large sign _______ from the wall.",
+    "options": [
+     "A. hung",
+     "B. hanging",
+     "C. hangs",
+     "D. to hang"
+    ],
+    "answer": "B. hanging",
+    "explanation": "Hanging là V-ing, chỉ tấm biển đang được treo."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "Students _______ to join the school trip must give their names by Friday.",
+    "options": [
+     "A. wished",
+     "B. wishing",
+     "C. wish",
+     "D. are wishing"
+    ],
+    "answer": "B. wishing",
+    "explanation": "Wishing là V-ing rút gọn mệnh đề chủ động."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "The pictures _______ at the party will be shown next week.",
+    "options": [
+     "A. taking",
+     "B. took",
+     "C. taken",
+     "D. were taken"
+    ],
+    "answer": "C. taken",
+    "explanation": "Taken là quá khứ phân từ, chỉ những bức ảnh được chụp."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Who is the man _______ next to the piano?",
+    "options": [
+     "A. stood",
+     "B. standing",
+     "C. stands",
+     "D. is standing"
+    ],
+    "answer": "B. standing",
+    "explanation": "Standing là V-ing, chỉ người đang đứng cạnh đàn piano."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The boxes (A) sending by (B) fast post (C) came before (D) nine o'clock.",
+    "options": [
+     "A. sending by",
+     "B. fast post",
+     "C. came before",
+     "D. nine o'clock"
+    ],
+    "answer": "A. sending by -> sent by",
+    "explanation": "Dùng sent vì những chiếc hộp được gửi đi."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "A note (A) pinning to (B) the door (C) told us about the change (D) in class time.",
+    "options": [
+     "A. pinning to",
+     "B. the door",
+     "C. told us about the change",
+     "D. in class time"
+    ],
+    "answer": "A. pinning to -> pinned to",
+    "explanation": "Dùng pinned vì tờ giấy được ghim lên cửa."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "The man (A) fixing our (B) washing machine yesterday (C) left his bag (D) in the hall.",
+    "options": [
+     "A. fixing our",
+     "B. washing machine yesterday",
+     "C. left his bag",
+     "D. in the hall"
+    ],
+    "answer": "A. fixing our -> who fixed our",
+    "explanation": "Dùng who fixed để tạo mệnh đề quan hệ bổ nghĩa cho the man."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "All cars (A) parking in (B) this place (C) will be moved (D) without warning.",
+    "options": [
+     "A. parking in",
+     "B. this place",
+     "C. will be moved",
+     "D. without warning"
+    ],
+    "answer": "A. parking in -> parked in",
+    "explanation": "Dùng parked vì những chiếc xe được đỗ ở đó."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "I couldn't hear (A) the words (B) because of the children (C) laughed loudly (D) in the room.",
+    "options": [
+     "A. the words",
+     "B. because of the children",
+     "C. laughed loudly",
+     "D. in the room"
+    ],
+    "answer": "C. laughed loudly -> laughing loudly",
+    "explanation": "Sau because of dùng danh từ hoặc cụm danh từ, nên dùng the children laughing loudly."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "The bowls (A) making by (B) people in this town (C) are sold only (D) in this shop.",
+    "options": [
+     "A. making by",
+     "B. people in this town",
+     "C. are sold only",
+     "D. in this shop"
+    ],
+    "answer": "A. making by -> made by",
+    "explanation": "Dùng made vì những chiếc bát được làm bởi người trong thị trấn."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 98,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "We were _______ (sad) when the school trip was cancelled because of the rain.",
+    "answer": "sad",
+    "explanation": "Dùng tính từ sad để diễn tả cảm xúc của người."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "The children looked _______ (interest) in the new card game.",
+    "answer": "interested",
+    "explanation": "Dùng interested để diễn tả cảm xúc của người."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "The film was very _______, so many people left early.",
+    "options": [
+     "A. bored",
+     "B. boring",
+     "C. boringly",
+     "D. boredom"
+    ],
+    "answer": "B. boring",
+    "explanation": "Tính từ -ing miêu tả vật gây ra cảm giác."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "I'm really _______ about starting my new job at the shop next Monday.",
+    "options": [
+     "A. worrying",
+     "B. worried",
+     "C. worry",
+     "D. worrier"
+    ],
+    "answer": "B. worried",
+    "explanation": "Tính từ -ed miêu tả cảm giác của người."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "It's _______ to listen to people talk loudly on their phones on a quiet bus.",
+    "options": [
+     "A. tired",
+     "B. tiring",
+     "C. tire",
+     "D. tiringly"
+    ],
+    "answer": "B. tiring",
+    "explanation": "Tính từ -ing miêu tả việc gây ra cảm giác."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "The children got _______ because they walked all day.",
+    "options": [
+     "A. tiring",
+     "B. tired",
+     "C. tire",
+     "D. tiredly"
+    ],
+    "answer": "B. tired",
+    "explanation": "Tính từ -ed miêu tả cảm giác của người."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "My younger brother (A) is very interesting (B) in music (C) and spends hours (D) listening to songs.",
+    "options": [
+     "A. is very interesting",
+     "B. in music",
+     "C. spends hours",
+     "D. listening to songs"
+    ],
+    "answer": "A. is very interesting -> is very interested",
+    "explanation": "Dùng interested để diễn tả sở thích của người."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "The end of (A) the film (B) was truly amazed, (C) making everyone (D) happy.",
+    "options": [
+     "A. the film",
+     "B. was truly amazed",
+     "C. making everyone",
+     "D. happy"
+    ],
+    "answer": "B. was truly amazed -> was truly amazing",
+    "explanation": "Dùng amazing để miêu tả sự việc gây ngạc nhiên."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "She felt (A) very embarrassing (B) when she saw (C) her friend (D) at the shop.",
+    "options": [
+     "A. very embarrassing",
+     "B. when she saw",
+     "C. her friend",
+     "D. at the shop"
+    ],
+    "answer": "A. very embarrassing -> very embarrassed",
+    "explanation": "Dùng embarrassed để diễn tả cảm xúc xấu hổ của người."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "The film about life under the sea was very _______ (interest).",
+    "answer": "interesting",
+    "explanation": "Dùng interesting để miêu tả sự vật gây hứng thú."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "My family looked _______ (tire) after walking for three hours.",
+    "answer": "tired",
+    "explanation": "Dùng tired để diễn tả cảm giác mệt mỏi của người."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "It can be quite _______ (worry) when your phone stops working on a long trip.",
+    "answer": "worrying",
+    "explanation": "Miêu tả việc gây ra cảm giác nên dùng -ing."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "She seemed really _______ (shock) to see her friend at the bus station.",
+    "answer": "shocked",
+    "explanation": "Miêu tả cảm giác của người nên dùng -ed."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "The words in the book were so _______ (bore) that we stopped reading.",
+    "answer": "boring",
+    "explanation": "Miêu tả vật gây ra cảm giác nên dùng -ing."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "Hearing everyone say good things made the young singer feel very _______ (please).",
+    "answer": "pleased",
+    "explanation": "Dùng pleased để diễn tả cảm xúc vui và hài lòng của người."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "The sudden power cut during the TV show was _______ for the man on TV.",
+    "options": [
+     "A. frightened",
+     "B. frightening",
+     "C. frighten",
+     "D. frightens"
+    ],
+    "answer": "B. frightening",
+    "explanation": "Tính từ -ing miêu tả sự việc gây ra cảm giác."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "We were _______ by how quickly the police came to help us.",
+    "options": [
+     "A. shocking",
+     "B. shocked",
+     "C. shock",
+     "D. shocks"
+    ],
+    "answer": "B. shocked",
+    "explanation": "Tính từ -ed miêu tả cảm giác của người."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Travelling two hours each way in a busy car is _______.",
+    "options": [
+     "A. tired",
+     "B. tiring",
+     "C. tire",
+     "D. tiredly"
+    ],
+    "answer": "B. tiring",
+    "explanation": "Tính từ -ing miêu tả việc gây ra cảm giác."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "That was one of the most _______ stories I have ever read.",
+    "options": [
+     "A. interested",
+     "B. interesting",
+     "C. interest",
+     "D. interestingly"
+    ],
+    "answer": "B. interesting",
+    "explanation": "Dùng interesting để miêu tả câu chuyện gây hứng thú."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "Many people felt _______ when the school stopped the summer party.",
+    "options": [
+     "A. worrying",
+     "B. worried",
+     "C. worry",
+     "D. worrier"
+    ],
+    "answer": "B. worried",
+    "explanation": "Tính từ -ed miêu tả cảm giác của người."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "The long walk (A) in the park (B) was so exhausted (C) that we sat down (D) for an hour.",
+    "options": [
+     "A. in the park",
+     "B. was so exhausted",
+     "C. that we sat down",
+     "D. for an hour"
+    ],
+    "answer": "B. was so exhausted -> was so exhausting",
+    "explanation": "Dùng exhausting để miêu tả hoạt động gây mệt mỏi."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "His loud (A) talking during (B) the class was (C) very annoyed (D) to everyone.",
+    "options": [
+     "A. loud talking during",
+     "B. the class was",
+     "C. very annoyed",
+     "D. to everyone"
+    ],
+    "answer": "C. very annoyed -> very annoying",
+    "explanation": "Dùng annoying để miêu tả hành động gây khó chịu."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "It's always (A) discouraged to get (B) a bad email (C) after waiting (D) for many days.",
+    "options": [
+     "A. discouraged to get",
+     "B. a bad email",
+     "C. after waiting",
+     "D. for many days"
+    ],
+    "answer": "A. discouraged to get -> discouraging to get",
+    "explanation": "Dùng discouraging để miêu tả sự việc gây thất vọng."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "The people (A) looked very (B) fascinating by (C) the man playing (D) music.",
+    "options": [
+     "A. looked very",
+     "B. fascinating by",
+     "C. the man playing",
+     "D. music"
+    ],
+    "answer": "B. fascinating by -> fascinated by",
+    "explanation": "Cảm giác của người dùng -ed: fascinated by."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 99,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "The tea smells _______ (good) on a cold day.",
+    "answer": "good",
+    "explanation": "Sau động từ chỉ giác quan smells dùng tính từ."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "We plan to do our work over _______ (next / two / the) days.",
+    "answer": "the next two",
+    "explanation": "Thứ tự đúng: the next two days."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "The men have been working _______ all morning.",
+    "options": [
+     "A. hard",
+     "B. hardly",
+     "C. look hard",
+     "D. seem hard"
+    ],
+    "answer": "A. hard",
+    "explanation": "Hard vừa là tính từ vừa là trạng từ, bổ nghĩa cho working."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "They have a _______ dog.",
+    "options": [
+     "A. brown and white small",
+     "B. small brown white",
+     "C. small brown and white",
+     "D. white brown small"
+    ],
+    "answer": "C. small brown and white",
+    "explanation": "Tính từ kích thước small đứng trước màu sắc brown and white."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Your idea about going to school by bus _______ very good.",
+    "options": [
+     "A. sounds",
+     "B. sounds like",
+     "C. sounding",
+     "D. is sounding"
+    ],
+    "answer": "A. sounds",
+    "explanation": "Sound là động từ nối, theo sau là tính từ."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "He bought (A) a leather black (B) bag (C) before his trip (D) to Ha Noi.",
+    "options": [
+     "A. bought",
+     "B. a leather black",
+     "C. bag",
+     "D. before his trip"
+    ],
+    "answer": "B. a leather black -> a black leather",
+    "explanation": "Thứ tự đúng là màu sắc black đứng trước chất liệu leather."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "During (A) the two first days (B) of the trip, (C) we stayed at home (D) and watched TV.",
+    "options": [
+     "A. the two first days",
+     "B. of the trip",
+     "C. we stayed at home",
+     "D. and watched TV"
+    ],
+    "answer": "A. the two first days -> the first two days",
+    "explanation": "First đứng trước số lượng two trong cụm the first two days."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "They stayed in a _______ (stone / nice / small) house near the sea.",
+    "answer": "nice small stone",
+    "explanation": "Thứ tự tính từ đúng là ý kiến, kích thước rồi đến chất liệu."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "This soup tastes _______ (good) with some salt.",
+    "answer": "good",
+    "explanation": "Sau động từ chỉ vị giác tastes dùng tính từ."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "We spent most of our time during _______ (last / three / the) days of the month.",
+    "answer": "the last three",
+    "explanation": "Thứ tự đúng là the last three + danh từ số nhiều."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "She carried a _______ (leather / old / brown) bag to school every day.",
+    "answer": "old brown leather",
+    "explanation": "Thứ tự tính từ đúng là tuổi, màu sắc rồi đến chất liệu."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Your idea for a new school club _______ (sound) very good.",
+    "answer": "sounds",
+    "explanation": "Chủ ngữ số ít your idea nên động từ sound thêm s."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "The shop has a _______ (glass / round / blue) cup.",
+    "answer": "round blue glass",
+    "explanation": "Thứ tự tính từ đúng là hình dáng, màu sắc rồi đến chất liệu."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "After the rain, the air felt very _______ (fresh).",
+    "answer": "fresh",
+    "explanation": "Sau động từ nối felt dùng tính từ fresh."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "The curtains in the old room look _______ under the lights.",
+    "options": [
+     "A. wonderfully",
+     "B. wonderful",
+     "C. wonder",
+     "D. more wonderfully"
+    ],
+    "answer": "B. wonderful",
+    "explanation": "Look là động từ nối nên theo sau là tính từ wonderful."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "We are expecting rain over _______ of the school year.",
+    "options": [
+     "A. the two first weeks",
+     "B. first the two weeks",
+     "C. the first two weeks",
+     "D. two the first weeks"
+    ],
+    "answer": "C. the first two weeks",
+    "explanation": "Thứ tự đúng là the first two + danh từ số nhiều."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "She bought a _______ dress at the shop.",
+    "options": [
+     "A. cotton big red",
+     "B. big red cotton",
+     "C. red big cotton",
+     "D. big cotton red"
+    ],
+    "answer": "B. big red cotton",
+    "explanation": "Thứ tự tính từ đúng là kích thước, màu sắc rồi đến chất liệu."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "The hot food smells _______ from the kitchen.",
+    "options": [
+     "A. wonderfully",
+     "B. wonderful",
+     "C. wonder",
+     "D. wondered"
+    ],
+    "answer": "B. wonderful",
+    "explanation": "Sau động từ chỉ khứu giác smells dùng tính từ."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "They have a _______ house near the sea.",
+    "options": [
+     "A. French nice old",
+     "B. old nice French",
+     "C. nice old French",
+     "D. nice French old"
+    ],
+    "answer": "C. nice old French",
+    "explanation": "Thứ tự tính từ đúng là ý kiến, tuổi rồi đến nguồn gốc."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "She wore (A) a silk red (B) dress (C) to the school (D) party.",
+    "options": [
+     "A. wore",
+     "B. a silk red",
+     "C. dress",
+     "D. to the school"
+    ],
+    "answer": "B. a silk red -> a red silk",
+    "explanation": "Màu sắc red đứng trước chất liệu silk."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "During (A) the three next days, (B) the school will (C) have many new classes (D) for children.",
+    "options": [
+     "A. the three next days",
+     "B. the school will",
+     "C. have many new classes",
+     "D. for children"
+    ],
+    "answer": "A. the three next days -> the next three days",
+    "explanation": "Next đứng trước số lượng three trong cụm the next three days."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "They found (A) a metal small (B) round box (C) under the bed (D) in the room.",
+    "options": [
+     "A. found",
+     "B. a metal small",
+     "C. round box",
+     "D. under the bed"
+    ],
+    "answer": "B. a metal small -> a small round metal",
+    "explanation": "Thứ tự tính từ đúng là kích thước, hình dáng rồi đến chất liệu."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "The woman looked (A) happily (B) before going (C) into the room (D) with her mother.",
+    "options": [
+     "A. happily",
+     "B. before going",
+     "C. into the room",
+     "D. with her mother"
+    ],
+    "answer": "A. happily -> happy",
+    "explanation": "Sau look dùng tính từ: looked happy."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "He drives (A) a German old (B) red car (C) to work (D) every day.",
+    "options": [
+     "A. drives",
+     "B. a German old",
+     "C. red car",
+     "D. to work"
+    ],
+    "answer": "B. a German old -> an old German",
+    "explanation": "Thứ tự tính từ đúng là tuổi old đứng trước nguồn gốc German."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 100,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "The school party was _______ (terrible) planned, so people waited an hour for chairs.",
+    "answer": "terribly",
+    "explanation": "Dùng trạng từ terribly để bổ nghĩa cho động từ planned."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "Our new friends are very _______ and invited us over for tea.",
+    "options": [
+     "A. friend",
+     "B. friendly",
+     "C. friendlily",
+     "D. friendship"
+    ],
+    "answer": "B. friendly",
+    "explanation": "Sau động từ to be cần tính từ friendly."
+   },
+   {
+    "id": 5,
+    "type": "multiple_choice",
+    "question": "The man learned the new words _______.",
+    "options": [
+     "A. quick",
+     "B. very quick",
+     "C. quicker",
+     "D. very quickly"
+    ],
+    "answer": "D. very quickly",
+    "explanation": "Bổ nghĩa cho động từ cần trạng từ quickly."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "The house was _______ damaged by the strong wind.",
+    "options": [
+     "A. severe",
+     "B. severity",
+     "C. severely",
+     "D. more severe"
+    ],
+    "answer": "C. severely",
+    "explanation": "Dùng trạng từ severely để bổ nghĩa cho damaged."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Why does the machine keep making such a _______ sound?",
+    "options": [
+     "A. loudly",
+     "B. unusual",
+     "C. loudness",
+     "D. louder"
+    ],
+    "answer": "B. unusual",
+    "explanation": "Trước danh từ sound cần tính từ."
+   },
+   {
+    "id": 8,
+    "type": "find_error",
+    "question": "The teacher (A) explained the hard (B) lesson (C) very clear (D) to the class.",
+    "options": [
+     "A. explained",
+     "B. the hard",
+     "C. very clear",
+     "D. to the class"
+    ],
+    "answer": "C. very clear -> very clearly",
+    "explanation": "Cần trạng từ clearly để bổ nghĩa cho động từ explained."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "They found (A) an absolute (B) quiet place (C) near some trees (D) by the lake.",
+    "options": [
+     "A. an absolute",
+     "B. quiet place",
+     "C. near some trees",
+     "D. by the lake"
+    ],
+    "answer": "A. an absolute -> an absolutely",
+    "explanation": "Absolutely là trạng từ bổ nghĩa cho tính từ quiet."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "The teacher explained the steps _______ (clear) to the students.",
+    "answer": "clearly",
+    "explanation": "Dùng trạng từ clearly để bổ nghĩa cho explained."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "The room was _______ (complete) quiet after everyone left.",
+    "answer": "completely",
+    "explanation": "Dùng completely để bổ nghĩa cho tính từ quiet."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "Please hold those glass cups _______ (care) when you put them in the box.",
+    "answer": "carefully",
+    "explanation": "Bổ nghĩa cho động từ cần trạng từ."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "Two men were _______ (serious) hurt in the car crash near the school.",
+    "answer": "seriously",
+    "explanation": "Bổ nghĩa cho tính từ hurt cần trạng từ."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "Our bus moved _______ (slow) because of the heavy rain.",
+    "answer": "slowly",
+    "explanation": "Bổ nghĩa cho động từ cần trạng từ."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "She stayed _______ (calm) during the big fire.",
+    "answer": "calm",
+    "explanation": "Sau động từ nối stayed dùng tính từ calm."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "The men were _______ (extreme) happy with the warm tea.",
+    "answer": "extremely",
+    "explanation": "Bổ nghĩa cho tính từ happy cần trạng từ."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "The teacher spoke _______ so as not to wake anyone sleeping.",
+    "options": [
+     "A. quiet",
+     "B. quietly",
+     "C. most quiet",
+     "D. quieter"
+    ],
+    "answer": "B. quietly",
+    "explanation": "Bổ nghĩa cho động từ spoke cần trạng từ."
+   },
+   {
+    "id": 19,
+    "type": "multiple_choice",
+    "question": "It was _______ dark inside the room, so we turned on the lights.",
+    "options": [
+     "A. total",
+     "B. totally",
+     "C. totals",
+     "D. more total"
+    ],
+    "answer": "B. totally",
+    "explanation": "Bổ nghĩa cho tính từ dark cần trạng từ."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "The bus driver spoke to all people in a _______ way.",
+    "options": [
+     "A. friend",
+     "B. friendly",
+     "C. friendship",
+     "D. friendlily"
+    ],
+    "answer": "B. friendly",
+    "explanation": "Friendly là tính từ bổ nghĩa cho danh từ way."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "The new light came on _______ when we opened the door.",
+    "options": [
+     "A. easy",
+     "B. easily",
+     "C. easier",
+     "D. easiest"
+    ],
+    "answer": "B. easily",
+    "explanation": "Bổ nghĩa cho động từ cần trạng từ."
+   },
+   {
+    "id": 22,
+    "type": "multiple_choice",
+    "question": "The words seemed _______ at first, but the picture made them clear.",
+    "options": [
+     "A. unusually",
+     "B. difficulty",
+     "C. difficult",
+     "D. difficultly"
+    ],
+    "answer": "C. difficult",
+    "explanation": "Sau seemed cần tính từ."
+   },
+   {
+    "id": 23,
+    "type": "multiple_choice",
+    "question": "The weather changed _______ just as we reached the top of the hill.",
+    "options": [
+     "A. sudden",
+     "B. suddenly",
+     "C. suddenness",
+     "D. more sudden"
+    ],
+    "answer": "B. suddenly",
+    "explanation": "Bổ nghĩa cho động từ changed cần trạng từ."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "The woman (A) sang the last (B) song so (C) beautiful that nobody (D) moved.",
+    "options": [
+     "A. sang the last",
+     "B. song so",
+     "C. beautiful that nobody",
+     "D. moved"
+    ],
+    "answer": "C. beautiful that nobody -> beautifully that nobody",
+    "explanation": "Bổ nghĩa cho động từ sang cần trạng từ beautifully."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "We were (A) surprising happy (B) to find an old (C) car right (D) outside the house.",
+    "options": [
+     "A. surprising happy",
+     "B. to find an old",
+     "C. car right",
+     "D. outside the house"
+    ],
+    "answer": "A. surprising happy -> surprisingly happy",
+    "explanation": "Dùng trạng từ surprisingly để bổ nghĩa cho tính từ happy."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "She answered (A) every question (B) honest and (C) got good (D) marks.",
+    "options": [
+     "A. every question",
+     "B. honest and",
+     "C. got good",
+     "D. marks"
+    ],
+    "answer": "B. honest and -> honestly and",
+    "explanation": "Cần trạng từ honestly để bổ nghĩa cho answered."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "It's (A) reasonable cheap (B) to rent a room (C) for one night (D) near the beach.",
+    "options": [
+     "A. reasonable cheap",
+     "B. to rent a room",
+     "C. for one night",
+     "D. near the beach"
+    ],
+    "answer": "A. reasonable cheap -> reasonably cheap",
+    "explanation": "Dùng trạng từ reasonably để bổ nghĩa cho tính từ cheap."
+   },
+   {
+    "id": 29,
+    "type": "find_error",
+    "question": "The new music player (A) works very (B) smooth on old (C) phones (D) too.",
+    "options": [
+     "A. works very",
+     "B. smooth on old",
+     "C. phones",
+     "D. too"
+    ],
+    "answer": "B. smooth on old -> smoothly on old",
+    "explanation": "Cần trạng từ smoothly để bổ nghĩa cho works."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 101,
+  "items": [
+   {
+    "id": 1,
+    "type": "fill_in_blank",
+    "question": "Even though the words were in French, I understood them quite _______ (good).",
+    "answer": "well",
+    "explanation": "Dùng well là trạng từ của good để bổ nghĩa cho understood."
+   },
+   {
+    "id": 4,
+    "type": "multiple_choice",
+    "question": "The man ran _______ to get home before lunch.",
+    "options": [
+     "A. fastly",
+     "B. fast",
+     "C. hardly",
+     "D. lately"
+    ],
+    "answer": "B. fast",
+    "explanation": "Fast vừa là tính từ vừa là trạng từ."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "It is _______ likely that the shop is closed on Sunday.",
+    "options": [
+     "A. hard",
+     "B. hardly",
+     "C. well",
+     "D. late"
+    ],
+    "answer": "B. hardly",
+    "explanation": "Hardly nghĩa là hầu như không."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "Although she studied _______ for the English test, she felt calm on test day.",
+    "options": [
+     "A. hardly",
+     "B. hard",
+     "C. good",
+     "D. lately"
+    ],
+    "answer": "B. hard",
+    "explanation": "Hard là trạng từ mang nghĩa chăm chỉ, không thêm -ly."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "Our class (A) did very (B) good during (C) the school game (D) last Saturday.",
+    "options": [
+     "A. did very",
+     "B. good",
+     "C. during",
+     "D. the school game"
+    ],
+    "answer": "B. good -> well",
+    "explanation": "Sau động từ did cần trạng từ well để chỉ cách thực hiện."
+   },
+   {
+    "id": 10,
+    "type": "find_error",
+    "question": "The new bus (A) goes very fastly (B) between the town (C) and the city (D) every morning.",
+    "options": [
+     "A. goes very",
+     "B. fastly",
+     "C. between the town",
+     "D. every morning"
+    ],
+    "answer": "B. fastly -> fast",
+    "explanation": "Fast là trạng từ đúng, không dùng fastly."
+   },
+   {
+    "id": 12,
+    "type": "fill_in_blank",
+    "question": "I've been sleeping much better _______ (late) since I stopped drinking tea at night.",
+    "answer": "lately",
+    "explanation": "Lately là trạng từ chỉ thời gian gần đây."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "The children walked _______ (fast) to get home before the rain started.",
+    "answer": "fast",
+    "explanation": "Fast là trạng từ chỉ cách thức di chuyển nhanh."
+   },
+   {
+    "id": 15,
+    "type": "fill_in_blank",
+    "question": "They worked _______ (hard) all weekend to clean the school.",
+    "answer": "hard",
+    "explanation": "Hard là trạng từ chỉ cách thức làm việc chăm chỉ."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "My grandfather speaks English very _______ (good) for someone who never lived abroad.",
+    "answer": "well",
+    "explanation": "Well là trạng từ của good, bổ nghĩa cho speaks."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "She _______ ever checks her phone during the day.",
+    "answer": "hardly",
+    "explanation": "Hardly ever có nghĩa là hầu như không bao giờ."
+   },
+   {
+    "id": 20,
+    "type": "multiple_choice",
+    "question": "Why are you home so _______? Did the class end early?",
+    "options": [
+     "A. lately",
+     "B. early",
+     "C. fastly",
+     "D. hardly"
+    ],
+    "answer": "B. early",
+    "explanation": "Early là trạng từ chỉ thời gian sớm."
+   },
+   {
+    "id": 21,
+    "type": "multiple_choice",
+    "question": "The boat moved _______ through the water.",
+    "options": [
+     "A. fastly",
+     "B. fast",
+     "C. more fastly",
+     "D. hardly"
+    ],
+    "answer": "B. fast",
+    "explanation": "Fast là trạng từ đúng, không thêm đuôi -ly."
+   },
+   {
+    "id": 25,
+    "type": "find_error",
+    "question": "I could (A) hardly not hear (B) the teacher (C) over the loud music (D) in the room.",
+    "options": [
+     "A. could",
+     "B. hardly not hear",
+     "C. the teacher",
+     "D. over the loud music"
+    ],
+    "answer": "B. hardly not hear -> hardly hear",
+    "explanation": "Hardly đã mang nghĩa phủ định nên không dùng thêm not."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "The new machine (A) makes small (B) boxes very fastly (C) without stopping (D) at all.",
+    "options": [
+     "A. makes small",
+     "B. boxes very fastly",
+     "C. without stopping",
+     "D. at all"
+    ],
+    "answer": "B. boxes very fastly -> boxes very fast",
+    "explanation": "Fast là trạng từ đúng, không dùng fastly."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "She has been (A) working hardly (B) on her English (C) all week (D) at home.",
+    "options": [
+     "A. has been",
+     "B. working hardly",
+     "C. on her English",
+     "D. all week"
+    ],
+    "answer": "B. working hardly -> working hard",
+    "explanation": "Hard mang nghĩa chăm chỉ; hardly mang nghĩa hầu như không."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "Have you (A) visited any (B) good shops (C) late in the (D) town?",
+    "options": [
+     "A. visited any",
+     "B. good shops",
+     "C. late in the",
+     "D. town"
+    ],
+    "answer": "C. late in the -> lately in the",
+    "explanation": "Lately mang nghĩa gần đây, phù hợp với câu hỏi về trải nghiệm."
+   }
+  ]
+ },
+ {
+  "book": "grammar_2",
+  "unit_number": 102,
+  "items": [
+   {
+    "id": 2,
+    "type": "fill_in_blank",
+    "question": "Why did it take _______ long to get the email?",
+    "answer": "so",
+    "explanation": "Dùng so trước trạng từ long để nhấn mạnh mức độ."
+   },
+   {
+    "id": 3,
+    "type": "fill_in_blank",
+    "question": "There is no _______ word in this book; please check the spelling again.",
+    "answer": "such",
+    "explanation": "Dùng such trước danh từ để nhấn mạnh loại hoặc mức độ."
+   },
+   {
+    "id": 6,
+    "type": "multiple_choice",
+    "question": "I didn't expect the house to be _______ from the main road.",
+    "options": [
+     "A. such far",
+     "B. so a long way",
+     "C. such a long way",
+     "D. so way"
+    ],
+    "answer": "C. such a long way",
+    "explanation": "Dùng such a long way vì phía sau such là cụm danh từ."
+   },
+   {
+    "id": 7,
+    "type": "multiple_choice",
+    "question": "We got _______ calls after the TV ad that our phones stopped working.",
+    "options": [
+     "A. such many",
+     "B. so a lot of",
+     "C. so many",
+     "D. such much"
+    ],
+    "answer": "C. so many",
+    "explanation": "Dùng so many trước danh từ đếm được số nhiều."
+   },
+   {
+    "id": 9,
+    "type": "find_error",
+    "question": "We waited (A) for so a long time (B) at the bus stop (C) that we missed (D) the last bus.",
+    "options": [
+     "A. for so a long time",
+     "B. at the bus stop",
+     "C. that we missed",
+     "D. the last bus"
+    ],
+    "answer": "A. for so a long time -> for such a long time",
+    "explanation": "Dùng such a trước cụm danh từ số ít."
+   },
+   {
+    "id": 11,
+    "type": "fill_in_blank",
+    "question": "The water was _______ deep that we couldn't see the bottom.",
+    "answer": "so",
+    "explanation": "Dùng so trước tính từ deep trong cấu trúc so...that."
+   },
+   {
+    "id": 13,
+    "type": "fill_in_blank",
+    "question": "I didn't know the road had _______ many turns.",
+    "answer": "so",
+    "explanation": "Dùng so many trước danh từ đếm được số nhiều."
+   },
+   {
+    "id": 14,
+    "type": "fill_in_blank",
+    "question": "There is no _______ person in this office; you may have called the wrong place.",
+    "answer": "such",
+    "explanation": "Dùng such trước danh từ person."
+   },
+   {
+    "id": 16,
+    "type": "fill_in_blank",
+    "question": "They brought _______ good food that everything was gone in ten minutes.",
+    "answer": "such",
+    "explanation": "Dùng such trước cụm danh từ good food."
+   },
+   {
+    "id": 17,
+    "type": "fill_in_blank",
+    "question": "The children sang _______ well that everyone stopped to listen.",
+    "answer": "so",
+    "explanation": "Dùng so trước trạng từ well trong cấu trúc so...that."
+   },
+   {
+    "id": 18,
+    "type": "multiple_choice",
+    "question": "She has _______ a nice smile that new students feel happy around her.",
+    "options": [
+     "A. so",
+     "B. such",
+     "C. very",
+     "D. too"
+    ],
+    "answer": "B. such",
+    "explanation": "Dùng such a trước cụm danh từ số ít."
+   },
+   {
+    "id": 24,
+    "type": "find_error",
+    "question": "It was (A) a such nice (B) day that we sat (C) in the garden (D) until evening.",
+    "options": [
+     "A. a such nice",
+     "B. day that we sat",
+     "C. in the garden",
+     "D. until evening"
+    ],
+    "answer": "A. a such nice -> such a nice",
+    "explanation": "Trật tự đúng là such + a + tính từ + danh từ."
+   },
+   {
+    "id": 26,
+    "type": "find_error",
+    "question": "The shop (A) made such (B) good food (C) until I stayed awake (D) past two a.m.",
+    "options": [
+     "A. made such",
+     "B. good food",
+     "C. until I stayed awake",
+     "D. past two a.m."
+    ],
+    "answer": "C. until I stayed awake -> that I stayed awake",
+    "explanation": "Dùng that để nối kết quả trong cấu trúc such...that."
+   },
+   {
+    "id": 27,
+    "type": "find_error",
+    "question": "We packed (A) such many (B) clothes for the trip (C) that our bag (D) was too full.",
+    "options": [
+     "A. such many",
+     "B. clothes for the trip",
+     "C. that our bag",
+     "D. was too full"
+    ],
+    "answer": "A. such many -> so many",
+    "explanation": "Dùng so many trước danh từ đếm được số nhiều."
+   },
+   {
+    "id": 28,
+    "type": "find_error",
+    "question": "He spoke (A) with such quiet (B) voice that the (C) people could not hear (D) his words.",
+    "options": [
+     "A. with such quiet",
+     "B. voice that the",
+     "C. people could not hear",
+     "D. his words"
+    ],
+    "answer": "A. with such quiet -> with such a quiet",
+    "explanation": "Dùng such a trước cụm tính từ và danh từ số ít."
+   },
+   {
+    "id": 30,
+    "type": "find_error",
+    "question": "She made (A) so good (B) cakes that everyone (C) asked for (D) another one.",
+    "options": [
+     "A. made",
+     "B. so good",
+     "C. cakes that everyone",
+     "D. asked for"
+    ],
+    "answer": "B. so good -> such good",
+    "explanation": "Dùng such trước cụm tính từ và danh từ số nhiều."
+   }
+  ]
+ }
+]

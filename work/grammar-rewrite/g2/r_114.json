@@ -1,0 +1,142 @@
+[
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "She (A) kept the paper (B) in her bag (C) in case she (D) needs to change the shoes.",
+  "options": [
+   "A. kept the paper",
+   "B. in her bag",
+   "C. in case she",
+   "D. needs"
+  ],
+  "answer": "D. needs -> needed",
+  "explanation": "Khi mệnh đề chính ở quá khứ, động từ sau 'in case' cũng thường được lùi về quá khứ."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: Take another pair of socks in case your feet _______ (get) wet when you walk.",
+  "answer": "get",
+  "explanation": "Sau 'in case' khi nói về khả năng trong tương lai, dùng thì hiện tại đơn."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền 'in case' hoặc 'in case of': Keep a fire tool in the kitchen _______ a fire.",
+  "answer": "in case of",
+  "explanation": "'In case of' đứng trước danh từ hoặc cụm danh từ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: She wrote the phone number on paper in case she _______ (forget) it.",
+  "answer": "forgot",
+  "explanation": "Mệnh đề chính ở quá khứ nên dùng quá khứ đơn 'forgot' sau 'in case'."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền 'if' hoặc 'in case': We'll buy some more chairs _______ more people come than we thought.",
+  "answer": "in case",
+  "explanation": "'In case' diễn tả việc chuẩn bị trước cho một khả năng có thể xảy ra."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền 'if' hoặc 'in case': Tell me _______ you want to have dinner with us tonight.",
+  "answer": "if",
+  "explanation": "'If' dùng để diễn tả điều kiện: hãy nói với tôi nếu bạn muốn ăn tối cùng chúng tôi."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Chia động từ trong ngoặc: I've brought a small machine just in case the room _______ (be) too warm.",
+  "answer": "is",
+  "explanation": "Sau 'in case' nói về khả năng trong tương lai, dùng hiện tại đơn 'is'."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Điền 'in case' hoặc 'in case of': _______ heavy rain, the school party will move to the town hall.",
+  "answer": "In case of",
+  "explanation": "'In case of' đứng trước cụm danh từ 'heavy rain'."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Please call this number _______ any problems during the meeting.'",
+  "options": [
+   "A. in case",
+   "B. in case of",
+   "C. just in case",
+   "D. if"
+  ],
+  "answer": "B. in case of",
+  "explanation": "'In case of' đứng trước danh từ 'any problems', mang nghĩa trong trường hợp có vấn đề."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: '_______ you see Tom at the party, please say hello to him.'",
+  "options": [
+   "A. In case of",
+   "B. In case",
+   "C. If",
+   "D. Just in case"
+  ],
+  "answer": "C. If",
+  "explanation": "'If' dùng để diễn tả điều kiện có thể xảy ra: nếu bạn gặp Tom."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'I'll take a small bag _______ it rains.'",
+  "options": [
+   "A. just in case",
+   "B. in case of",
+   "C. if only",
+   "D. unless"
+  ],
+  "answer": "A. just in case",
+  "explanation": "'Just in case' diễn tả việc chuẩn bị trước cho một tình huống có thể xảy ra."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "She (A) carried a small light (B) in her bag (C) in case the lights (D) go out that night.",
+  "options": [
+   "A. carried a small light",
+   "B. in her bag",
+   "C. in case the lights",
+   "D. go out that night"
+  ],
+  "answer": "D. go out that night -> went out that night",
+  "explanation": "Mệnh đề chính ở quá khứ nên động từ sau 'in case' được lùi về quá khứ đơn."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The school (A) keeps more food (B) in the kitchen (C) in case (D) a storm.",
+  "options": [
+   "A. keeps more food",
+   "B. in the kitchen",
+   "C. in case",
+   "D. a storm"
+  ],
+  "answer": "C. in case -> in case of",
+  "explanation": "'In case of' đứng trước danh từ 'a storm'."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "I'll (A) write down (B) your phone number (C) in case I will have (D) more questions.",
+  "options": [
+   "A. write down",
+   "B. your phone number",
+   "C. in case I will have",
+   "D. more questions"
+  ],
+  "answer": "C. in case I will have -> in case I have",
+  "explanation": "Sau 'in case' khi nói về tương lai, dùng hiện tại đơn, không dùng 'will'."
+ }
+]

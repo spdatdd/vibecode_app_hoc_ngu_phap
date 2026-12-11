@@ -1,0 +1,504 @@
+{
+ "68": [
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "______ what the road sign meant, the people asked a man for help.",
+   "options": [
+    "A. Didn't know",
+    "B. Not to know",
+    "C. Not knowing",
+    "D. Knowing not"
+   ],
+   "answer": "C. Not knowing",
+   "explanation": "Dùng Not + V-ing ở đầu câu để nêu lý do (không biết nên hỏi)."
+  }
+ ],
+ "70": [
+  {
+   "id": 6,
+   "type": "multiple_choice",
+   "question": "We are looking for a ______ near the school because we don't have a car.",
+   "options": [
+    "A. good accommodation",
+    "B. good accommodations",
+    "C. place to stay",
+    "D. an accommodation"
+   ],
+   "answer": "C. place to stay",
+   "explanation": "Accommodation thường không đếm được; place to stay là cách nói tự nhiên để chỉ chỗ ở."
+  }
+ ],
+ "71": [
+  {
+   "id": 18,
+   "type": "multiple_choice",
+   "question": "Excuse me, could you lend me ______? I need to cut this paper.",
+   "options": [
+    "A. a scissors",
+    "B. one scissors",
+    "C. a pair of scissors",
+    "D. some scissors pair"
+   ],
+   "answer": "C. a pair of scissors",
+   "explanation": "Scissors chỉ có dạng số nhiều; dùng a pair of scissors để chỉ một cái."
+  }
+ ],
+ "73": [
+  {
+   "id": 8,
+   "type": "find_error",
+   "question": "Our town is (A) the second biggest in (B) the country, and it is roughly (C) same size as (D) the capital.",
+   "options": [
+    "A. the second biggest",
+    "B. the country",
+    "C. same size as",
+    "D. the capital"
+   ],
+   "answer": "C. same size as -> the same size as",
+   "explanation": "Cụm đúng là the same size as."
+  },
+  {
+   "id": 9,
+   "type": "find_error",
+   "question": "We are planning to (A) go to (B) the cinema tonight after (C) we eat (D) the dinner.",
+   "options": [
+    "A. go to",
+    "B. the cinema tonight",
+    "C. we eat",
+    "D. the dinner"
+   ],
+   "answer": "D. the dinner -> dinner",
+   "explanation": "Không dùng the trước tên bữa ăn (dinner)."
+  },
+  {
+   "id": 11,
+   "type": "fill_in_blank",
+   "question": "Before the sun sets, ______ (sky / the sky) often turns orange and red.",
+   "answer": "the sky",
+   "explanation": "Sky là vật duy nhất nên dùng the sky."
+  },
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "The big city, not our small town, is ______ of the country.",
+   "options": [
+    "A. capital",
+    "B. a capital",
+    "C. the capital",
+    "D. capitals"
+   ],
+   "answer": "C. the capital",
+   "explanation": "Chỉ có một thủ đô nên dùng the capital."
+  }
+ ],
+ "75": [
+  {
+   "id": 18,
+   "type": "multiple_choice",
+   "question": "______ can be hard if you have to drive in heavy rain for hours.",
+   "options": [
+    "A. The driving",
+    "B. Driving",
+    "C. A driving",
+    "D. Drives"
+   ],
+   "answer": "B. Driving",
+   "explanation": "Driving là danh động từ làm chủ ngữ, không dùng mạo từ."
+  }
+ ],
+ "76": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "______ in this town are known for being kind to people.",
+   "options": [
+    "A. The Thai",
+    "B. Thais",
+    "C. The Thais people",
+    "D. Thai"
+   ],
+   "answer": "B. Thais",
+   "explanation": "Thais là danh từ chỉ người Thái, dùng làm chủ ngữ số nhiều."
+  },
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "Before people had ______, they wrote letters to talk to friends far away.",
+   "options": [
+    "A. telephone",
+    "B. the telephone",
+    "C. a telephones",
+    "D. telephones the"
+   ],
+   "answer": "B. the telephone",
+   "explanation": "Dùng the với phát minh nói chung: the telephone."
+  },
+  {
+   "id": 26,
+   "type": "find_error",
+   "question": "(A) The Japanese is (B) known for their (C) good food and care for (D) small things.",
+   "options": [
+    "A. The Japanese is",
+    "B. known for their",
+    "C. good food and",
+    "D. small things"
+   ],
+   "answer": "A. The Japanese is -> The Japanese are",
+   "explanation": "The Japanese chỉ cả dân tộc, là số nhiều nên dùng are."
+  }
+ ],
+ "77": [
+  {
+   "id": 5,
+   "type": "multiple_choice",
+   "question": "______ met the people at the airport this morning.",
+   "options": [
+    "A. The President Morales",
+    "B. President Morales",
+    "C. A President Morales",
+    "D. President the Morales"
+   ],
+   "answer": "B. President Morales",
+   "explanation": "Chức danh đi cùng tên riêng không dùng mạo từ: President Morales."
+  },
+  {
+   "id": 6,
+   "type": "multiple_choice",
+   "question": "Our hotel is high in ______ near a small village.",
+   "options": [
+    "A. Alps",
+    "B. the Alps",
+    "C. an Alps",
+    "D. Mount Alps"
+   ],
+   "answer": "B. the Alps",
+   "explanation": "Tên dãy núi dùng the: the Alps."
+  },
+  {
+   "id": 7,
+   "type": "multiple_choice",
+   "question": "The town is in ______ of the country, about two hours from the sea.",
+   "options": [
+    "A. east",
+    "B. the east",
+    "C. an east",
+    "D. east the"
+   ],
+   "answer": "B. the east",
+   "explanation": "Phương hướng chỉ một vùng của đất nước dùng the east."
+  }
+ ],
+ "78": [
+  {
+   "id": 18,
+   "type": "multiple_choice",
+   "question": "Which sentence is grammatically correct?",
+   "options": [
+    "A. Let's meet near the Times Square at seven.",
+    "B. He flew into the Heathrow Airport last night.",
+    "C. We walked past Buckingham Palace on our way to the park.",
+    "D. She walked across the Tower Bridge."
+   ],
+   "answer": "C. We walked past Buckingham Palace on our way to the park.",
+   "explanation": "Tên cung điện như Buckingham Palace không dùng the."
+  },
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "We will meet at ______ on Sunday afternoon.",
+   "options": [
+    "A. the Tower Bridge",
+    "B. Tower Bridge",
+    "C. a Tower Bridge",
+    "D. Bridge of Tower"
+   ],
+   "answer": "B. Tower Bridge",
+   "explanation": "Tên cầu riêng như Tower Bridge không dùng mạo từ."
+  },
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "My father has used ______ for more than twenty years.",
+   "options": [
+    "A. the Google",
+    "B. a Google",
+    "C. Google",
+    "D. Google's the"
+   ],
+   "answer": "C. Google",
+   "explanation": "Tên công ty không dùng mạo từ."
+  }
+ ],
+ "79": [
+  {
+   "id": 4,
+   "type": "multiple_choice",
+   "question": "I need to buy ______ before we go on our trip.",
+   "options": [
+    "A. a new trousers",
+    "B. a pair of trousers",
+    "C. new trouser",
+    "D. one trousers"
+   ],
+   "answer": "B. a pair of trousers",
+   "explanation": "Trousers chỉ có dạng số nhiều; dùng a pair of trousers để chỉ một cái."
+  },
+  {
+   "id": 7,
+   "type": "multiple_choice",
+   "question": "______ the subject I liked most when I was at school.",
+   "options": [
+    "A. Maths were",
+    "B. Math was",
+    "C. Maths was",
+    "D. The maths were"
+   ],
+   "answer": "C. Maths was",
+   "explanation": "Tên môn học tận cùng -s vẫn đi với động từ số ít."
+  },
+  {
+   "id": 13,
+   "type": "fill_in_blank",
+   "question": "Fifty miles ______ (is / are) too far to walk in this hot weather.",
+   "answer": "is",
+   "explanation": "Khoảng cách được xem là một đơn vị nên dùng is."
+  }
+ ],
+ "80": [
+  {
+   "id": 6,
+   "type": "multiple_choice",
+   "question": "I have a terrible ______ because I looked at my computer all day.",
+   "options": [
+    "A. head ache",
+    "B. headaches",
+    "C. headache",
+    "D. aching head"
+   ],
+   "answer": "C. headache",
+   "explanation": "Headache là một từ ghép, số ít sau a terrible."
+  },
+  {
+   "id": 16,
+   "type": "fill_in_blank",
+   "question": "I need to buy a new ______ (toothbrush / toothbrushes) before we go away.",
+   "answer": "toothbrush",
+   "explanation": "Sau a new cần danh từ số ít: toothbrush."
+  }
+ ],
+ "82": [
+  {
+   "id": 9,
+   "type": "find_error",
+   "question": "Turn off the sound on your phone (A) if you want to (B) relax (C) yourself (D) after work.",
+   "options": [
+    "A. if you want to",
+    "B. relax",
+    "C. yourself",
+    "D. after work"
+   ],
+   "answer": "C. yourself -> (bỏ yourself)",
+   "explanation": "Relax không cần đại từ phản thân; bỏ yourself."
+  },
+  {
+   "id": 19,
+   "type": "multiple_choice",
+   "question": "We had a great time at the party; we really enjoyed ______.",
+   "options": [
+    "A. us",
+    "B. each other",
+    "C. ourselves",
+    "D. our"
+   ],
+   "answer": "C. ourselves",
+   "explanation": "Chủ ngữ we và tân ngữ cùng chỉ một người nên dùng ourselves."
+  },
+  {
+   "id": 20,
+   "type": "multiple_choice",
+   "question": "Even though they played on different teams, the two players respected ______.",
+   "options": [
+    "A. themselves",
+    "B. each other",
+    "C. them",
+    "D. ourselves"
+   ],
+   "answer": "B. each other",
+   "explanation": "Hai người tôn trọng lẫn nhau nên dùng each other."
+  },
+  {
+   "id": 22,
+   "type": "multiple_choice",
+   "question": "The children were told to ______ while the teacher went outside.",
+   "options": [
+    "A. behave themselves",
+    "B. behave them",
+    "C. behave each other",
+    "D. behave their"
+   ],
+   "answer": "A. behave themselves",
+   "explanation": "Behave themselves nghĩa là cư xử tốt."
+  },
+  {
+   "id": 23,
+   "type": "multiple_choice",
+   "question": "She blamed ______ for missing the early bus, even though she got up on time.",
+   "options": [
+    "A. her",
+    "B. herself",
+    "C. hers",
+    "D. himself"
+   ],
+   "answer": "B. herself",
+   "explanation": "Chủ ngữ she và tân ngữ cùng một người nên dùng herself."
+  }
+ ],
+ "83": [
+  {
+   "id": 29,
+   "type": "find_error",
+   "question": "They want to (A) make (B) them own birthday cake using (C) a recipe from (D) their mother.",
+   "options": [
+    "A. make",
+    "B. them own birthday cake",
+    "C. a recipe from",
+    "D. their mother"
+   ],
+   "answer": "B. them own birthday cake -> their own birthday cake",
+   "explanation": "Dùng tính từ sở hữu their trước own, không dùng them."
+  }
+ ],
+ "84": [
+  {
+   "id": 8,
+   "type": "find_error",
+   "question": "(A) There is very hard (B) to find a free place to park (C) near the big shop (D) on Sundays.",
+   "options": [
+    "A. There is",
+    "B. to find a free place to park",
+    "C. near the big shop",
+    "D. on Sundays"
+   ],
+   "answer": "A. There is -> It is",
+   "explanation": "Dùng It is + tính từ + to V, không dùng There is."
+  },
+  {
+   "id": 21,
+   "type": "multiple_choice",
+   "question": "______ sad that nobody saw the wrong word on the first page.",
+   "options": [
+    "A. There was",
+    "B. There is",
+    "C. It was",
+    "D. It has"
+   ],
+   "answer": "C. It was",
+   "explanation": "Dùng It was + tính từ + that."
+  }
+ ],
+ "86": [
+  {
+   "id": 12,
+   "type": "fill_in_blank",
+   "question": "How many mistakes did you make in the test? — ______ (No / None); it was completely correct.",
+   "answer": "None",
+   "explanation": "None đứng một mình làm câu trả lời."
+  }
+ ],
+ "88": [
+  {
+   "id": 12,
+   "type": "fill_in_blank",
+   "question": "We watched the first show, and ______ (most / most of) us thought it was very good.",
+   "answer": "most of",
+   "explanation": "Trước đại từ us dùng most of."
+  },
+  {
+   "id": 15,
+   "type": "fill_in_blank",
+   "question": "______ (Many / Many of) people come to this town in the spring.",
+   "answer": "Many",
+   "explanation": "Trước danh từ không có the/these dùng many."
+  },
+  {
+   "id": 30,
+   "type": "find_error",
+   "question": "(A) Many these old houses (B) were built after (C) the big storm ten years (D) ago.",
+   "options": [
+    "A. Many these old houses",
+    "B. were built after",
+    "C. the big storm ten years",
+    "D. ago"
+   ],
+   "answer": "A. Many these old houses -> Many of these old houses",
+   "explanation": "Trước these cần of: Many of these."
+  }
+ ],
+ "89": [
+  {
+   "id": 15,
+   "type": "fill_in_blank",
+   "question": "I don't know ______ (either / neither) of the two men in this class.",
+   "answer": "either",
+   "explanation": "Câu phủ định dùng either, không dùng neither."
+  },
+  {
+   "id": 29,
+   "type": "find_error",
+   "question": "All four phones were old, (A) but (B) neither of them had (C) enough space for (D) my pictures.",
+   "options": [
+    "A. but",
+    "B. neither of them",
+    "C. enough space for",
+    "D. my pictures"
+   ],
+   "answer": "B. neither of them -> none of them",
+   "explanation": "Có bốn cái nên dùng none of, không dùng neither of."
+  }
+ ],
+ "90": [
+  {
+   "id": 11,
+   "type": "fill_in_blank",
+   "question": "______ (All / Everything) in the old room was covered in a lot of paper.",
+   "answer": "Everything",
+   "explanation": "Everything đi với động từ số ít; all in the room không tự nhiên."
+  },
+  {
+   "id": 17,
+   "type": "fill_in_blank",
+   "question": "We worked ______ (all / every) day on our homework so it would be ready for Monday.",
+   "answer": "all",
+   "explanation": "All day nghĩa là suốt cả ngày."
+  },
+  {
+   "id": 25,
+   "type": "find_error",
+   "question": "(A) All in the room (B) smiled happily when (C) the man (D) finished.",
+   "options": [
+    "A. All in the room",
+    "B. smiled happily when",
+    "C. the man",
+    "D. finished"
+   ],
+   "answer": "A. All in the room -> Everyone / Everybody in the room",
+   "explanation": "Chỉ người dùng everyone/everybody, không dùng all."
+  }
+ ],
+ "91": [
+  {
+   "id": 22,
+   "type": "multiple_choice",
+   "question": "The two students _______ received a new book from their teacher.",
+   "options": [
+    "A. every",
+    "B. everyone",
+    "C. each",
+    "D. every one"
+   ],
+   "answer": "C. each",
+   "explanation": "Each đứng sau chủ ngữ số nhiều để chỉ từng người."
+  }
+ ]
+}

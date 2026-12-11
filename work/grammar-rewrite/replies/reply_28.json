@@ -1,0 +1,817 @@
+```
+{
+  "116": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Điền 'as' hoặc 'when': ___ I was a student, I worked part-time at a bookshop.",
+      "answer": "When",
+      "explanation": "'When' dùng để nói về một khoảng thời gian trong quá khứ."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Điền 'as' hoặc 'when': ___ we went higher up the hill, the air became cooler.",
+      "answer": "As",
+      "explanation": "'As' diễn tả hai sự việc thay đổi cùng lúc: càng lên cao, không khí càng mát."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Trong câu nào 'as' mang nghĩa 'bởi vì' (reason)?",
+      "options": [
+        "A. As I opened the door, a small key fell out.",
+        "B. As it was getting dark, we decided to go back home.",
+        "C. He smiled as he gave me the paper.",
+        "D. As the bus came, people stood up."
+      ],
+      "answer": "B. As it was getting dark, we decided to go back home.",
+      "explanation": "'As' trong câu B có nghĩa là bởi vì, dùng để nêu lý do."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng nhất: '___ she finished her homework, she turned on the TV.'",
+      "options": [
+        "A. As",
+        "B. Just as",
+        "C. When",
+        "D. While"
+      ],
+      "answer": "C. When",
+      "explanation": "'When' diễn tả một hành động xảy ra sau khi hành động khác kết thúc."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Chọn câu tự nhiên và đúng ngữ pháp nhất:",
+      "options": [
+        "A. As I was a child, I used to play with toys.",
+        "B. When I was a child, I used to play with toys.",
+        "C. Just as I was a child, I used to play with toys.",
+        "D. As I grew up in the 1990s, I liked cartoons."
+      ],
+      "answer": "B. When I was a child, I used to play with toys.",
+      "explanation": "'When I was a child' là cấu trúc tự nhiên để nói về thời thơ ấu."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '___ the singers walked onto the stage, the people shouted happily.'",
+      "options": [
+        "A. As",
+        "B. During",
+        "C. Because of",
+        "D. For"
+      ],
+      "answer": "A. As",
+      "explanation": "'As' diễn tả hai hành động xảy ra cùng lúc."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "(A) As I was (B) twelve years old, (C) my family moved (D) to a small town.",
+      "options": [
+        "A. As",
+        "B. twelve years old",
+        "C. my family moved",
+        "D. to a small town"
+      ],
+      "answer": "A. As -> When",
+      "explanation": "'When' được dùng để nói về thời điểm một người ở độ tuổi nào đó."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "(A) As (B) the busy road, (C) we arrived at the cinema (D) ten minutes late.",
+      "options": [
+        "A. As",
+        "B. the busy road",
+        "C. we arrived at the cinema",
+        "D. ten minutes late"
+      ],
+      "answer": "A. As -> Because of",
+      "explanation": "'Because of' đứng trước cụm danh từ để chỉ nguyên nhân."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "He (A) dropped his bag (B) during (C) he was running (D) to catch the bus.",
+      "options": [
+        "A. dropped his bag",
+        "B. during",
+        "C. he was running",
+        "D. to catch the bus"
+      ],
+      "answer": "B. during -> as / while",
+      "explanation": "'During' đứng trước danh từ, còn 'while' hoặc 'as' đứng trước mệnh đề."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Điền 'as' hoặc 'when': _______ I opened the door, some birds flew away.",
+      "answer": "As / When",
+      "explanation": "Cả 'as' và 'when' đều có thể diễn tả hai hành động xảy ra gần như cùng lúc."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền 'as' hoặc 'when': _______ she lived in Japan, she learned how to make flower pictures.",
+      "answer": "When",
+      "explanation": "'When' dùng để nói về một khoảng thời gian trong quá khứ."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền 'as' hoặc 'because of': _______ the boat was late because of bad weather, we took the bus instead.",
+      "answer": "As",
+      "explanation": "'As' đứng trước mệnh đề để nêu lý do."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền 'as' hoặc 'when': _______ the school year went on, the homework became harder.",
+      "answer": "As",
+      "explanation": "'As' diễn tả sự thay đổi diễn ra dần dần theo thời gian."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Điền 'as' hoặc 'when': _______ the alarm rang at 6 a.m., he got up and made coffee.",
+      "answer": "When",
+      "explanation": "'When' chỉ thời điểm một hành động xảy ra."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Điền 'as' hoặc 'while': We listened to music _______ we drove through the country.",
+      "answer": "as / while",
+      "explanation": "Cả 'as' và 'while' đều có thể diễn tả hai hành động xảy ra đồng thời."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Trong câu nào 'as' mang nghĩa 'bởi vì' (reason)?",
+      "options": [
+        "A. As I was walking past the shop, I smelled fresh bread.",
+        "B. As the school was closed, we studied at home.",
+        "C. Just as the bus came, it started to rain.",
+        "D. As the days became shorter, we turned on the lights earlier."
+      ],
+      "answer": "B. As the school was closed, we studied at home.",
+      "explanation": "'As' trong câu B có nghĩa là bởi vì, dùng để giải thích lý do."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng nhất: '_______ he turned eighteen, he got his driving card.'",
+      "options": [
+        "A. As",
+        "B. When",
+        "C. While",
+        "D. During"
+      ],
+      "answer": "B. When",
+      "explanation": "'When' diễn tả thời điểm một sự việc xảy ra."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '_______ she got off the bus, she saw that she had left her bag upstairs.'",
+      "options": [
+        "A. Just as",
+        "B. During",
+        "C. Because",
+        "D. For"
+      ],
+      "answer": "A. Just as",
+      "explanation": "'Just as' có nghĩa là đúng lúc, diễn tả hai sự việc xảy ra gần như đồng thời."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "(A) As (B) the power cut, (C) all the shops on the street (D) closed early.",
+      "options": [
+        "A. As",
+        "B. the power cut",
+        "C. all the shops on the street",
+        "D. closed early"
+      ],
+      "answer": "A. As -> Because of",
+      "explanation": "'Because of' đứng trước cụm danh từ để chỉ nguyên nhân."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "(A) While (B) nobody had a spare key, (C) we had to wait (D) for the man who could open the door.",
+      "options": [
+        "A. While",
+        "B. nobody had a spare key",
+        "C. we had to wait",
+        "D. for the man who could open the door"
+      ],
+      "answer": "A. While -> As",
+      "explanation": "'As' có thể mang nghĩa bởi vì khi đứng trước một mệnh đề nêu lý do."
+    }
+  ],
+  "117": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Điền 'like' hoặc 'as': During the summer break, Linh worked ___ a teacher at the school.",
+      "answer": "as",
+      "explanation": "'As' dùng để nói về vai trò hoặc công việc của một người."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Điền 'like' hoặc 'as': Your shirt is the same color ___ mine.",
+      "answer": "as",
+      "explanation": "Cấu trúc 'the same ... as' dùng để so sánh hai sự vật giống nhau."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Điền 'like' hoặc 'as': You shouldn't fold the paper ___ this; fold it the other way.",
+      "answer": "like",
+      "explanation": "'Like' dùng để so sánh cách làm với một cách làm khác."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '___ you know, the last day to finish the work has been moved to Friday.'",
+      "options": [
+        "A. Like",
+        "B. As",
+        "C. Such as",
+        "D. So"
+      ],
+      "answer": "B. As",
+      "explanation": "'As you know' có nghĩa là như bạn đã biết."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. Sweet fruits as apples and bananas are good to eat.",
+        "B. Sweet fruits like apples and bananas are good to eat.",
+        "C. Sweet fruits as apple and banana are good to eat.",
+        "D. Sweet fruits same as apples and bananas are good to eat."
+      ],
+      "answer": "B. Sweet fruits like apples and bananas are good to eat.",
+      "explanation": "'Like' dùng để đưa ra ví dụ về các loại trái cây."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Why are you (A) looking at me (B) as (C) that? Did I say (D) something wrong?",
+      "options": [
+        "A. looking at me",
+        "B. as",
+        "C. that",
+        "D. something wrong"
+      ],
+      "answer": "B. as -> like",
+      "explanation": "'Like that' có nghĩa là như thế. Không dùng 'as that' trong cách diễn đạt này."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "(A) Like usual, (B) the morning bus (C) came at eight (D) on time.",
+      "options": [
+        "A. Like usual",
+        "B. the morning bus",
+        "C. came at eight",
+        "D. on time"
+      ],
+      "answer": "A. Like usual -> As usual",
+      "explanation": "Cụm từ đúng là 'as usual', có nghĩa là như thường lệ."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền 'like' hoặc 'as': _______ I said in my message, the class has been moved to Room 302.",
+      "answer": "As",
+      "explanation": "'As I said' có nghĩa là như tôi đã nói."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Điền 'like' hoặc 'as': Sports _______ football and swimming are good for your health.",
+      "answer": "like",
+      "explanation": "'Like' dùng để đưa ra ví dụ về các môn thể thao."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền 'like' hoặc 'as': We used a large box _______ a table during the trip.",
+      "answer": "as",
+      "explanation": "'As' dùng để diễn tả một vật được sử dụng với vai trò hoặc chức năng nào đó."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '_______ a teacher, I know how hard it can be to work all day.'",
+      "options": [
+        "A. Like",
+        "B. As",
+        "C. Such as",
+        "D. Alike"
+      ],
+      "answer": "B. As",
+      "explanation": "'As' đứng trước danh từ chỉ nghề nghiệp để nói về vai trò của người nói."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'He isn't a good singer, though he sings _______ one.'",
+      "options": [
+        "A. as",
+        "B. like",
+        "C. alike",
+        "D. such as"
+      ],
+      "answer": "B. like",
+      "explanation": "'Like' có nghĩa là giống như, dùng để so sánh cách hát với một ca sĩ giỏi."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '_______ usual, the small shop opens at 5:30 a.m.'",
+      "options": [
+        "A. Like",
+        "B. As",
+        "C. Similar",
+        "D. Such"
+      ],
+      "answer": "B. As",
+      "explanation": "Cụm từ cố định là 'as usual', có nghĩa là như thường lệ."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Please put the papers on my desk, _______ we said earlier.'",
+      "options": [
+        "A. like",
+        "B. as",
+        "C. alike",
+        "D. such as"
+      ],
+      "answer": "B. as",
+      "explanation": "'As we said' có nghĩa là như chúng ta đã nói."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Fruits _______ apples and oranges have vitamin C.'",
+      "options": [
+        "A. as",
+        "B. like",
+        "C. as if",
+        "D. alike"
+      ],
+      "answer": "B. like",
+      "explanation": "'Like' dùng để đưa ra ví dụ về các loại trái cây."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "During college, (A) Minh worked (B) like (C) a part-time cook (D) at a small restaurant.",
+      "options": [
+        "A. Minh worked",
+        "B. like",
+        "C. a part-time cook",
+        "D. at a small restaurant"
+      ],
+      "answer": "B. like -> as",
+      "explanation": "'As' dùng để nói về công việc hoặc vai trò thực tế của một người."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "(A) Like you can see (B) from the picture, (C) the number of people was highest (D) in July.",
+      "options": [
+        "A. Like you can see",
+        "B. from the picture",
+        "C. the number of people was highest",
+        "D. in July"
+      ],
+      "answer": "A. Like you can see -> As you can see",
+      "explanation": "'As you can see' là cụm từ cố định, có nghĩa là như bạn có thể thấy."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "This tea (A) tastes (B) as (C) fresh fruit and (D) sweet milk.",
+      "options": [
+        "A. tastes",
+        "B. as",
+        "C. fresh fruit and",
+        "D. sweet milk"
+      ],
+      "answer": "B. as -> like",
+      "explanation": "'Like' dùng sau động từ chỉ cảm giác để so sánh mùi vị với một thứ khác."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Her new home (A) is almost (B) the same size (C) like (D) her parents' house.",
+      "options": [
+        "A. is almost",
+        "B. the same size",
+        "C. like",
+        "D. her parents' house"
+      ],
+      "answer": "C. like -> as",
+      "explanation": "Cấu trúc đúng là 'the same ... as', không dùng 'the same ... like'."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "He (A) has been asked (B) to work (C) like (D) a judge at the school game.",
+      "options": [
+        "A. has been asked",
+        "B. to work",
+        "C. like",
+        "D. a judge"
+      ],
+      "answer": "C. like -> as",
+      "explanation": "'As' dùng để chỉ vai trò thực tế mà một người đảm nhận."
+    }
+  ],
+  "118": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc (giả định không có thật ở hiện tại): She talks to the little dog as if it ___ (know) every word.",
+      "answer": "knew",
+      "explanation": "'As if' diễn tả điều không có thật ở hiện tại, nên dùng quá khứ đơn 'knew'."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Điền 'as if' hoặc 'tính từ': That soup smells ___. Did you add some fresh fruit to it? (good)",
+      "answer": "good",
+      "explanation": "Sau động từ chỉ giác quan 'smells', dùng tính từ để miêu tả mùi."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "Chia động từ 'be' trong ngoặc (giả định): He spends money as though he ___ (be) a very rich man.",
+      "answer": "were",
+      "explanation": "'As though' diễn tả điều không có thật, nên dùng 'were' với chủ ngữ 'he'."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Look at the street. It looks ___ everyone has already gone home.'",
+      "options": [
+        "A. as",
+        "B. like",
+        "C. as though",
+        "D. Cả B và C đều đúng"
+      ],
+      "answer": "D. Cả B và C đều đúng",
+      "explanation": "Cả 'looks like' và 'looks as though' đều có thể đứng trước một mệnh đề."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Kevin (A) acts (B) as if he (C) knows everything about music, (D) though he hardly listens to it.",
+      "options": [
+        "A. acts",
+        "B. as if he",
+        "C. knows",
+        "D. though he hardly listens"
+      ],
+      "answer": "C. knows -> knew",
+      "explanation": "'As if' diễn tả một điều không có thật ở hiện tại nên dùng quá khứ đơn 'knew'."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền 'as if' hoặc 'tính từ': That fresh bread smells _______. (good)",
+      "answer": "good",
+      "explanation": "Sau 'smells' dùng tính từ để miêu tả mùi của bánh mì."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc (giả định): She smiled calmly as if nothing unusual _______ (happen) — though the phone was ringing.",
+      "answer": "had happened / was happening",
+      "explanation": "Dùng quá khứ hoàn thành nếu sự việc xảy ra trước đó; dùng quá khứ tiếp diễn nếu sự việc đang diễn ra."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. She treats the children as if she were their grandmother, even though she's only thirty.",
+        "B. She treats the children as if she is their grandmother, even though she's only thirty.",
+        "C. She treats the children as she were their grandmother, even though she's only thirty.",
+        "D. She treats the children like she was their grandmother if she's only thirty."
+      ],
+      "answer": "A. She treats the children as if she were their grandmother, even though she's only thirty.",
+      "explanation": "'As if + were' diễn tả một tình huống giả định không có thật ở hiện tại."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "The soft shirt (A) feels (B) like (C) very nice (D) on my skin.",
+      "options": [
+        "A. feels",
+        "B. like",
+        "C. very nice",
+        "D. on my skin"
+      ],
+      "answer": "B. like -> (bỏ 'like')",
+      "explanation": "Sau động từ 'feel' có thể dùng trực tiếp tính từ để miêu tả cảm giác."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "He (A) spends money (B) as if he (C) has a lot of money, (D) though he is actually poor.",
+      "options": [
+        "A. spends money",
+        "B. as if he",
+        "C. has a lot of money",
+        "D. though he is actually poor"
+      ],
+      "answer": "C. has a lot of money -> had a lot of money",
+      "explanation": "'As if' diễn tả điều trái với thực tế hiện tại nên dùng quá khứ đơn 'had'."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Your plan (A) sounds (B) as if (C) a good idea (D) for the holiday.",
+      "options": [
+        "A. sounds",
+        "B. as if",
+        "C. a good idea",
+        "D. for the holiday"
+      ],
+      "answer": "B. as if -> like",
+      "explanation": "'Like' có thể đứng trước cụm danh từ 'a good idea'."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "She (A) looked at me (B) like if (C) she had never seen (D) a camera before.",
+      "options": [
+        "A. looked at me",
+        "B. like if",
+        "C. she had never seen",
+        "D. a camera before"
+      ],
+      "answer": "B. like if -> as if / as though",
+      "explanation": "Cấu trúc đúng là 'as if' hoặc 'as though', không dùng 'like if'."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "The old house (A) looks (B) as though (C) very quiet (D) from the outside.",
+      "options": [
+        "A. looks",
+        "B. as though",
+        "C. very quiet",
+        "D. from the outside"
+      ],
+      "answer": "B. as though -> (bỏ 'as though')",
+      "explanation": "Khi theo sau 'looks' là tính từ, không cần dùng 'as though'."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Why does (A) he walk (B) as if he (C) is walking slowly (D) when his leg isn't hurt?",
+      "options": [
+        "A. he walk",
+        "B. as if he",
+        "C. is walking slowly",
+        "D. when his leg isn't hurt?"
+      ],
+      "answer": "C. is walking slowly -> were walking slowly",
+      "explanation": "'As if' diễn tả tình huống giả định trái với thực tế, dùng 'were' trong cấu trúc này."
+    }
+  ],
+  "119": [
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Please turn off your phone ___ the test.'",
+      "options": [
+        "A. while",
+        "B. for",
+        "C. during",
+        "D. since"
+      ],
+      "answer": "C. during",
+      "explanation": "'During' đứng trước danh từ để nói một việc xảy ra trong suốt một sự kiện."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '___ we were walking through the woods, we saw a deer.'",
+      "options": [
+        "A. During",
+        "B. For",
+        "C. While",
+        "D. Until"
+      ],
+      "answer": "C. While",
+      "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "Please (A) sit down (B) while (C) the short film (D) at the start of the trip.",
+      "options": [
+        "A. sit down",
+        "B. while",
+        "C. the short film",
+        "D. at the start of the trip"
+      ],
+      "answer": "B. while -> during",
+      "explanation": "'During' đứng trước cụm danh từ 'the short film', còn 'while' đứng trước mệnh đề."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "During (A) I was (B) making dinner, (C) my son set (D) the table.",
+      "options": [
+        "A. During",
+        "B. making dinner",
+        "C. my son set",
+        "D. the table"
+      ],
+      "answer": "A. During -> While",
+      "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Điền 'during', 'for' hoặc 'while': Nobody is allowed to take photos _______ the school play.",
+      "answer": "during",
+      "explanation": "'During' đứng trước danh từ chỉ một sự kiện."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền 'during', 'for' hoặc 'while': _______ I was cutting the food, my brother made the soup.",
+      "answer": "While",
+      "explanation": "'While' đứng trước một mệnh đề diễn tả hành động đang xảy ra."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Chia động từ trong ngoặc: Don't forget to water the plants while I _______ (be) away next week.",
+      "answer": "am",
+      "explanation": "Sau 'while' khi nói về tương lai, dùng hiện tại đơn 'am'."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Điền 'during' hoặc 'for': I haven't heard from my friend _______ more than six months.",
+      "answer": "for",
+      "explanation": "'For' đứng trước khoảng thời gian để diễn tả một việc kéo dài bao lâu."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Điền 'during', 'for' hoặc 'while': Please watch my bag _______ I buy the bus tickets.",
+      "answer": "while",
+      "explanation": "'While' diễn tả hai hành động xảy ra cùng lúc."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'Some people felt sick _______ the school party.'",
+      "options": [
+        "A. while",
+        "B. for",
+        "C. during",
+        "D. since"
+      ],
+      "answer": "C. during",
+      "explanation": "'During' đứng trước danh từ chỉ sự kiện."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: '_______ she was waiting for the bus, she drew a picture in her book.'",
+      "options": [
+        "A. During",
+        "B. For",
+        "C. While",
+        "D. Until"
+      ],
+      "answer": "C. While",
+      "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'The people next door have been working on their kitchen _______ the past three weeks.'",
+      "options": [
+        "A. during",
+        "B. while",
+        "C. for",
+        "D. when"
+      ],
+      "answer": "C. for",
+      "explanation": "'For' đứng trước khoảng thời gian để nói một hành động kéo dài bao lâu."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'He dropped coffee on his paper _______ the English lesson.'",
+      "options": [
+        "A. while",
+        "B. during",
+        "C. for",
+        "D. until"
+      ],
+      "answer": "B. during",
+      "explanation": "'During' đứng trước danh từ chỉ một sự kiện hoặc hoạt động."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "They (A) talked about the new plan (B) during (C) almost an hour (D) before leaving.",
+      "options": [
+        "A. talked about the new plan",
+        "B. during",
+        "C. almost an hour",
+        "D. before leaving"
+      ],
+      "answer": "B. during -> for",
+      "explanation": "'For' đứng trước khoảng thời gian như 'almost an hour'."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "Please (A) turn off your phones (B) while (C) the school show (D) in the main room.",
+      "options": [
+        "A. turn off your phones",
+        "B. while",
+        "C. the school show",
+        "D. in the main room"
+      ],
+      "answer": "B. while -> during",
+      "explanation": "'During' đứng trước cụm danh từ 'the school show'."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "(A) During (B) we were walking by the river, (C) we saw a bird (D) looking for food.",
+      "options": [
+        "A. During",
+        "B. we were walking by the river",
+        "C. we saw a bird",
+        "D. looking for food"
+      ],
+      "answer": "A. During -> While",
+      "explanation": "'While' đứng trước mệnh đề có chủ ngữ và động từ."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "I'll (A) read your story (B) while I (C) will wait (D) at the doctor's office.",
+      "options": [
+        "A. read your story",
+        "B. while I",
+        "C. will wait",
+        "D. at the doctor's office"
+      ],
+      "answer": "C. will wait -> wait / am waiting",
+      "explanation": "Trong mệnh đề thời gian với 'while', không dùng 'will' để nói về tương lai."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Nobody (A) left the room (B) for (C) the teacher's long (D) talk.",
+      "options": [
+        "A. left the room",
+        "B. for",
+        "C. the teacher's long",
+        "D. talk"
+      ],
+      "answer": "B. for -> during",
+      "explanation": "'During' đứng trước danh từ chỉ sự kiện hoặc hoạt động."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "(A) For (B) the lights were off, (C) we used three small lights (D) and played card games.",
+      "options": [
+        "A. For",
+        "B. the lights were off",
+        "C. we used three small lights",
+        "D. and played card games"
+      ],
+      "answer": "A. For -> As",
+      "explanation": "'As' đứng trước mệnh đề để nêu lý do. 'For' không phù hợp với cách nối câu này."
+    }
+  ]
+}
+```

@@ -1,0 +1,148 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "You ________ (be) serious about riding a bike for a long time in this heat—it's 39 degrees outside!",
+  "answer": "can't be",
+  "explanation": "Can't be diễn tả sự suy đoán rằng điều gì đó không thể đúng."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Nobody is answering the phone, and all the windows are closed. They ________ out.",
+  "options": [
+   "A. must go",
+   "B. must have gone",
+   "C. can't go",
+   "D. mustn't have gone"
+  ],
+  "answer": "B. must have gone",
+  "explanation": "Must have + quá khứ phân từ diễn tả suy đoán chắc chắn về một việc đã xảy ra."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "This box ________ be for us—the name on it belongs to the family next door.",
+  "options": [
+   "A. mustn't",
+   "B. can't",
+   "C. must",
+   "D. wouldn't"
+  ],
+  "answer": "B. can't",
+  "explanation": "Can't diễn tả sự suy đoán rằng điều gì đó không thể đúng."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Listen to those loud sounds from the living room! Dad ________ the football game on TV.",
+  "options": [
+   "A. must watch",
+   "B. must be watching",
+   "C. can't watch",
+   "D. must have watch"
+  ],
+  "answer": "B. must be watching",
+  "explanation": "Must be + V-ing diễn tả suy đoán chắc chắn về một hành động đang diễn ra."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "That ______ (be) Mai's bike outside—hers is new, and this one is old.",
+  "answer": "can't be",
+  "explanation": "Can't be diễn tả suy đoán rằng chiếc xe này không phải của Mai."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "The ground and the seats are very wet this morning; it ______ (rain) a lot last night.",
+  "answer": "must have rained",
+  "explanation": "Must have + quá khứ phân từ diễn tả suy đoán về một việc đã xảy ra trong quá khứ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "He ______ (not / know) what I said; otherwise he wouldn't have deleted the whole folder.",
+  "answer": "can't have known / couldn't have known",
+  "explanation": "Can't have hoặc couldn't have + quá khứ phân từ diễn tả suy đoán rằng việc gì đó không thể đã xảy ra."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Look at all those vans parked outside the bakery—they ______ (make) food for a big order right now.",
+  "answer": "must be making",
+  "explanation": "Must be + V-ing diễn tả suy đoán chắc chắn về hành động đang diễn ra."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "All the lights in their home are off and nobody answered the phone; they ______ (go) to bed early.",
+  "answer": "must have gone",
+  "explanation": "Must have gone diễn tả suy đoán chắc chắn về một việc đã xảy ra."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Minh isn't answering his phone at work. He ______ a meeting in the big room.",
+  "options": [
+   "A. must be having",
+   "B. must have",
+   "C. can't have",
+   "D. can't be having"
+  ],
+  "answer": "A. must be having",
+  "explanation": "Must be + V-ing diễn tả suy đoán chắc chắn về một hành động đang diễn ra."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Living right next to a big airport ______ very noisy at night.",
+  "options": [
+   "A. must be",
+   "B. must have",
+   "C. can't be",
+   "D. must being"
+  ],
+  "answer": "A. must be",
+  "explanation": "Must be diễn tả suy đoán chắc chắn về một điều có khả năng đúng."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "She ______ my email yesterday because her email account was full and sent all messages back.",
+  "options": [
+   "A. must have received",
+   "B. couldn't have received",
+   "C. can't receive",
+   "D. mustn't have received"
+  ],
+  "answer": "B. couldn't have received",
+  "explanation": "Couldn't have + quá khứ phân từ diễn tả suy đoán rằng một việc không thể đã xảy ra."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "That man at the gate (A) mustn't be (B) the new man who brings letters—he's wearing (C) a food delivery (D) uniform.",
+  "options": [
+   "A. mustn't be",
+   "B. the new man who brings letters",
+   "C. a food delivery",
+   "D. uniform"
+  ],
+  "answer": "A. mustn't be -> can't be",
+  "explanation": "Can't be dùng để suy đoán rằng ai đó không thể là người được nhắc đến; mustn't thường diễn tả sự cấm đoán."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Look at the hot water (A) in the pot; the water (B) must boiling (C) right now, so let's (D) turn off the fire.",
+  "options": [
+   "A. in the pot",
+   "B. must boiling",
+   "C. right now, so let's",
+   "D. turn off the fire"
+  ],
+  "answer": "B. must boiling -> must be boiling",
+  "explanation": "Cấu trúc suy đoán về hành động đang diễn ra là must be + V-ing."
+ }
+]

@@ -1,0 +1,141 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (still / yet / already): Hurry up! The people have ___ arrived, and we aren't ready.",
+  "answer": "already",
+  "explanation": "Already dùng trong câu khẳng định để nói một việc đã xảy ra."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "Chọn câu đúng ngữ pháp:",
+  "options": [
+   "A. He doesn't live in this town no more.",
+   "B. He no more lives in this town.",
+   "C. He no longer lives in this town.",
+   "D. He lives in this town any longer."
+  ],
+  "answer": "C. He no longer lives in this town.",
+  "explanation": "No longer đứng trước động từ chính để diễn tả việc không còn xảy ra."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Chọn câu thể hiện sự sốt ruột/ngạc nhiên rõ nhất:",
+  "options": [
+   "A. The man hasn't fixed the air conditioner yet.",
+   "B. The man still hasn't fixed the air conditioner.",
+   "C. The man hasn't still fixed the air conditioner.",
+   "D. The man already hasn't fixed the air conditioner."
+  ],
+  "answer": "B. The man still hasn't fixed the air conditioner.",
+  "explanation": "Still đứng trước haven't/hasn't để nhấn mạnh việc vẫn chưa xảy ra."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Chọn câu hỏi tự nhiên và đúng ngữ pháp nhất:",
+  "options": [
+   "A. Have you read that book still?",
+   "B. Have you read that book yet?",
+   "C. Have you yet read that book?",
+   "D. Did you read that book any more?"
+  ],
+  "answer": "B. Have you read that book yet?",
+  "explanation": "Yet thường đứng cuối câu hỏi ở thì hiện tại hoàn thành."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (still / yet / already): Does your grandfather _______ grow flowers in the garden?",
+  "answer": "still",
+  "explanation": "Still dùng trong câu hỏi để hỏi một việc có còn tiếp tục hay không."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (still / yet / any more): The place is closed, so it isn't open to people _______.",
+  "answer": "yet / any more",
+  "explanation": "Yet diễn tả việc chưa xảy ra đến hiện tại; any more diễn tả việc không còn xảy ra."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (no longer / any longer / still): After moving to Da Lat, they _______ travel by bus.",
+  "answer": "no longer",
+  "explanation": "No longer đứng trước động từ chính để diễn tả việc không còn xảy ra."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Điền từ thích hợp (still / yet / already): It's late, and the shop _______ hasn't turned off its light.",
+  "answer": "still",
+  "explanation": "Still đứng trước hasn't để nhấn mạnh việc vẫn chưa xảy ra."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'I told him twice, _______ he insisted on going by car.'",
+  "options": [
+   "A. yet",
+   "B. still",
+   "C. already",
+   "D. any more"
+  ],
+  "answer": "A. yet",
+  "explanation": "Yet nối hai ý tương phản, mang nghĩa nhưng vẫn."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The man (A) hasn't (B) brought still (C) the things (D) we asked for.",
+  "options": [
+   "A. The man",
+   "B. hasn't",
+   "C. brought still",
+   "D. the things"
+  ],
+  "answer": "C. brought still -> still hasn't brought",
+  "explanation": "Still đứng trước trợ động từ hasn't để diễn tả việc vẫn chưa xảy ra."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "After the change, (A) that shop (B) doesn't sell (C) old music CDs (D) no longer.",
+  "options": [
+   "A. After the change",
+   "B. that shop",
+   "C. doesn't sell",
+   "D. no longer"
+  ],
+  "answer": "D. no longer -> any longer",
+  "explanation": "Any longer thường đứng cuối câu phủ định; không dùng thêm no longer khi đã có doesn't."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Have you (A) finished (B) your work still (C) or are you busy (D)?",
+  "options": [
+   "A. Have you",
+   "B. finished",
+   "C. your work still",
+   "D. or are you busy"
+  ],
+  "answer": "C. your work still -> your work yet",
+  "explanation": "Yet thường đứng cuối câu hỏi để hỏi một việc đã hoàn thành hay chưa."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "My aunt (A) is (B) any more (C) working at the (D) town library.",
+  "options": [
+   "A. My aunt",
+   "B. is",
+   "C. any more",
+   "D. working at the"
+  ],
+  "answer": "C. any more -> no longer",
+  "explanation": "No longer đứng sau động từ be để diễn tả việc không còn xảy ra."
+ }
+]

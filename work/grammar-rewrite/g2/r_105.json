@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "This cotton shirt feels much _______ (soft) than the other one.",
+  "answer": "softer",
+  "explanation": "Tính từ ngắn soft thêm -er để tạo dạng so sánh hơn."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The road behind the school is _______ than the main road.",
+  "options": [
+   "A. narrowest",
+   "B. more narrower",
+   "C. narrower",
+   "D. most narrow"
+  ],
+  "answer": "C. narrower",
+  "explanation": "Tính từ ngắn narrow thêm -er để tạo dạng so sánh hơn."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Do you have any _______ questions before we start the class?",
+  "options": [
+   "A. far",
+   "B. further",
+   "C. most far",
+   "D. more far"
+  ],
+  "answer": "B. further",
+  "explanation": "Further có nghĩa là thêm nữa, thường dùng trước questions."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Her English has become much _______ since she started learning every day.",
+  "options": [
+   "A. gooder",
+   "B. more good",
+   "C. better",
+   "D. weller"
+  ],
+  "answer": "C. better",
+  "explanation": "Good có dạng so sánh hơn bất quy tắc là better."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "The second game was _______ than the first one.",
+  "options": [
+   "A. more happy",
+   "B. happier",
+   "C. happyer",
+   "D. more happier"
+  ],
+  "answer": "B. happier",
+  "explanation": "Tính từ kết thúc bằng phụ âm + y đổi y thành i rồi thêm -er."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The new bike (A) goes up high hills (B) more easily and (C) quietlier than (D) the old one.",
+  "options": [
+   "A. goes up high hills",
+   "B. more easily and",
+   "C. quietlier than",
+   "D. the old one"
+  ],
+  "answer": "C. quietlier than -> more quietly than",
+  "explanation": "Quietly là trạng từ dài nên dùng more quietly trong so sánh hơn."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Please let me know (A) if there are (B) any farther news (C) about the plane (D) time.",
+  "options": [
+   "A. let me know",
+   "B. any farther news",
+   "C. about the plane",
+   "D. time"
+  ],
+  "answer": "B. any farther news -> any further news",
+  "explanation": "Further dùng với nghĩa thêm thông tin; farther thường chỉ khoảng cách."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The road by the sea is much _______ (beautiful) than the road in the town.",
+  "answer": "more beautiful",
+  "explanation": "Tính từ dài beautiful dùng more + tính từ trong so sánh hơn."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "This winter has been much _______ (cold) than last year.",
+  "answer": "colder",
+  "explanation": "Tính từ ngắn cold thêm -er để tạo dạng so sánh hơn."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "This room is _______ (bright) now that we have new lights.",
+  "answer": "brighter",
+  "explanation": "Tính từ ngắn bright thêm -er để tạo dạng so sánh hơn."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "You'll do the work _______ (easily) if you write the steps down first.",
+  "answer": "more easily",
+  "explanation": "Easily là trạng từ dài nên dùng more easily trong so sánh hơn."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "The small road is _______ than the main road at busy times.",
+  "options": [
+   "A. quiet",
+   "B. quieter",
+   "C. more quieter",
+   "D. quietlier"
+  ],
+  "answer": "B. quieter",
+  "explanation": "Tính từ ngắn quiet thêm -er để tạo dạng so sánh hơn."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Please ask our office if you need _______ help.",
+  "options": [
+   "A. far",
+   "B. further",
+   "C. more far",
+   "D. most far"
+  ],
+  "answer": "B. further",
+  "explanation": "Further có nghĩa là thêm nữa khi nói về sự giúp đỡ."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The second road was _______ than we thought.",
+  "options": [
+   "A. wide",
+   "B. more wider",
+   "C. wider",
+   "D. widest"
+  ],
+  "answer": "C. wider",
+  "explanation": "Tính từ ngắn wide thêm -r để tạo dạng so sánh hơn."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "This coat is _______ than my old one.",
+  "options": [
+   "A. heavy",
+   "B. more heavy",
+   "C. heavier",
+   "D. more heavier"
+  ],
+  "answer": "C. heavier",
+  "explanation": "Tính từ kết thúc bằng phụ âm + y đổi y thành i rồi thêm -er."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The new kettle (A) heats water (B) more faster (C) than our old (D) one.",
+  "options": [
+   "A. heats water",
+   "B. more faster",
+   "C. than our old",
+   "D. one"
+  ],
+  "answer": "B. more faster -> faster",
+  "explanation": "Faster đã là dạng so sánh hơn nên không dùng thêm more."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "We chose (A) to go by bus (B) because it was (C) more safer than (D) going by car.",
+  "options": [
+   "A. to go by bus",
+   "B. because it was",
+   "C. more safer than",
+   "D. going by car"
+  ],
+  "answer": "C. more safer than -> safer than",
+  "explanation": "Safer đã là dạng so sánh hơn nên không dùng thêm more."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "She explained (A) the new class rules (B) clearlier than (C) the last (D) teacher did.",
+  "options": [
+   "A. the new class rules",
+   "B. clearlier than",
+   "C. the last",
+   "D. teacher did"
+  ],
+  "answer": "B. clearlier than -> more clearly than",
+  "explanation": "Clearly là trạng từ dài nên dùng more clearly trong so sánh hơn."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "If you need (A) any farther news (B) about the school trip, (C) please call (D) the office.",
+  "options": [
+   "A. any farther news",
+   "B. about the school trip",
+   "C. please call",
+   "D. the office"
+  ],
+  "answer": "A. any farther news -> any further news",
+  "explanation": "Further dùng với nghĩa thêm tin tức; farther thường chỉ khoảng cách."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "My younger brother (A) is much gooder (B) at maths (C) than I am (D) at English.",
+  "options": [
+   "A. is much gooder",
+   "B. at maths",
+   "C. than I am",
+   "D. at English"
+  ],
+  "answer": "A. is much gooder -> is much better",
+  "explanation": "Good có dạng so sánh hơn bất quy tắc là better."
+ }
+]

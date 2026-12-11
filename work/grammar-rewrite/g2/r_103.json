@@ -1,0 +1,193 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My writing isn't good _______ (enough) for the teacher to read.",
+  "answer": "enough",
+  "explanation": "Enough đứng sau tính từ good."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Do we have _______ (sugar / enough) to make two cakes?",
+  "answer": "enough sugar",
+  "explanation": "Enough đứng trước danh từ không đếm được sugar."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "I couldn't do my work because I didn't have _______.",
+  "options": [
+   "A. time enough",
+   "B. enough time",
+   "C. too time",
+   "D. enough of time"
+  ],
+  "answer": "B. enough time",
+  "explanation": "Enough đứng trước danh từ time."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "These shoes (A) are comfortable enough (B) to wear them (C) on a long (D) walk.",
+  "options": [
+   "A. are comfortable enough",
+   "B. to wear them",
+   "C. on a long",
+   "D. walk"
+  ],
+  "answer": "B. to wear them -> to wear",
+  "explanation": "Không dùng tân ngữ them vì these shoes đã là tân ngữ của wear."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "The lesson (A) was too much difficult (B) for new students (C) to do without (D) help.",
+  "options": [
+   "A. was too much difficult",
+   "B. for new students",
+   "C. to do without",
+   "D. help"
+  ],
+  "answer": "A. was too much difficult -> was too difficult",
+  "explanation": "Dùng too + tính từ, không dùng much giữa too và tính từ."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The table isn't strong _______ (enough) to hold all these books.",
+  "answer": "enough",
+  "explanation": "Enough đứng sau tính từ strong."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Do you have _______ (chairs / enough) for all the people?",
+  "answer": "enough chairs",
+  "explanation": "Enough đứng trước danh từ đếm được số nhiều chairs."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "The room is _______ small for two people to sit in at the same time.",
+  "answer": "too",
+  "explanation": "Dùng too + tính từ để diễn tả quá mức."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "They couldn't get a big dog because their house wasn't _______.",
+  "options": [
+   "A. enough large",
+   "B. large enough",
+   "C. too large",
+   "D. largely enough"
+  ],
+  "answer": "B. large enough",
+  "explanation": "Enough đứng sau tính từ large."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "We had to stop playing because there were _______ flies near the food.",
+  "options": [
+   "A. enough",
+   "B. too much",
+   "C. too many",
+   "D. very much"
+  ],
+  "answer": "C. too many",
+  "explanation": "Too many dùng trước danh từ đếm được số nhiều."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The bag was _______ big to fit in the car.",
+  "options": [
+   "A. big enough",
+   "B. too big",
+   "C. big too",
+   "D. too much big"
+  ],
+  "answer": "B. too big",
+  "explanation": "Dùng too + tính từ để diễn tả quá mức."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The soup (A) wasn't enough hot (B) to give to (C) the children, so I heated (D) it again.",
+  "options": [
+   "A. wasn't enough hot",
+   "B. to give to",
+   "C. the children, so I heated",
+   "D. it again"
+  ],
+  "answer": "A. wasn't enough hot -> wasn't hot enough",
+  "explanation": "Enough đứng sau tính từ hot."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "This question (A) is too hard (B) to answer it (C) without a small (D) book.",
+  "options": [
+   "A. is too hard",
+   "B. to answer it",
+   "C. without a small",
+   "D. book"
+  ],
+  "answer": "B. to answer it -> to answer",
+  "explanation": "Không dùng tân ngữ it vì this question đã là tân ngữ của answer."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "We didn't bring (A) food enough (B) for the long (C) trip with our (D) friends.",
+  "options": [
+   "A. food enough",
+   "B. for the long",
+   "C. trip with our",
+   "D. friends"
+  ],
+  "answer": "A. food enough -> enough food",
+  "explanation": "Enough đứng trước danh từ: enough food."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The music (A) was too much loud (B) for new people (C) to hear well (D) at home.",
+  "options": [
+   "A. was too much loud",
+   "B. for new people",
+   "C. to hear well",
+   "D. at home"
+  ],
+  "answer": "A. was too much loud -> was too loud",
+  "explanation": "Dùng too + tính từ loud, không dùng much ở giữa."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "She speaks (A) clear enough (B) for everyone in (C) the room (D) to hear.",
+  "options": [
+   "A. speaks",
+   "B. clear enough",
+   "C. for everyone in",
+   "D. the room"
+  ],
+  "answer": "B. clear enough -> clearly enough",
+  "explanation": "Cần trạng từ clearly để bổ nghĩa cho speaks."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The table (A) is strong enough (B) for three people (C) to sit on it (D) together.",
+  "options": [
+   "A. is strong enough",
+   "B. for three people",
+   "C. to sit on it",
+   "D. together"
+  ],
+  "answer": "C. to sit on it -> to sit on",
+  "explanation": "Không dùng it vì the table đã là đối tượng của giới từ on."
+ }
+]

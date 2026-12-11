@@ -1,0 +1,134 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My grandfather ______ (work) in a small shop before he stopped working.",
+  "answer": "used to work",
+  "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen hoặc tình trạng trong quá khứ."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "We ______ (not / use) to have air conditioning in our rooms ten years ago.",
+  "answer": "didn't use",
+  "explanation": "Dạng phủ định của used to là didn't use to + động từ nguyên mẫu."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "When I met Nam at the market yesterday, he ______ fresh fruit.",
+  "options": [
+   "A. used to buy",
+   "B. was buying",
+   "C. is used to buying",
+   "D. use to buy"
+  ],
+  "answer": "B. was buying",
+  "explanation": "Quá khứ tiếp diễn diễn tả hành động đang xảy ra tại thời điểm một hành động khác xen vào."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Did your parents (A) used to (B) take you to the (C) children's theatre during (D) the summer holidays?",
+  "options": [
+   "A. used to",
+   "B. take you",
+   "C. children's theatre",
+   "D. the summer holidays"
+  ],
+  "answer": "A. used to -> use to",
+  "explanation": "Sau Did phải dùng use to, không dùng used to."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "At first, working at night was hard, but soon Hoa got used to ______ (sleep) during the day.",
+  "answer": "sleeping",
+  "explanation": "Sau get used to cần dùng danh từ hoặc động từ thêm -ing."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "My father ______ (smoke) a lot every day, though he stopped five years ago.",
+  "answer": "used to smoke",
+  "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen đã từng có trong quá khứ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "That wooden bridge ______ safe for cars, so the town built a new one last year.",
+  "options": [
+   "A. didn't used to be",
+   "B. wasn't used to be",
+   "C. didn't use to be",
+   "D. used not being"
+  ],
+  "answer": "C. didn't use to be",
+  "explanation": "Dạng phủ định của used to là didn't use to + be."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Did your grandmother ______ her own clothes by hand?",
+  "options": [
+   "A. used to make",
+   "B. use to make",
+   "C. use to making",
+   "D. used to making"
+  ],
+  "answer": "B. use to make",
+  "explanation": "Sau Did dùng use to và động từ nguyên mẫu."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "These days I ______ black coffee without sugar, although I used to add milk.",
+  "options": [
+   "A. use to drink",
+   "B. used to drink",
+   "C. am used to drink",
+   "D. usually drink"
+  ],
+  "answer": "D. usually drink",
+  "explanation": "Usually + động từ hiện tại đơn diễn tả thói quen ở hiện tại."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "While I ______ the dishes last night, a glass fell from my hands.",
+  "options": [
+   "A. used to wash",
+   "B. was washing",
+   "C. am used to washing",
+   "D. use to wash"
+  ],
+  "answer": "B. was washing",
+  "explanation": "Quá khứ tiếp diễn diễn tả hành động đang xảy ra khi một sự việc khác xen vào."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "We (A) didn't used to (B) have a microwave, so we (C) heated the soup again (D) on the cooker.",
+  "options": [
+   "A. didn't used to",
+   "B. have a microwave",
+   "C. heated the soup again",
+   "D. on the cooker"
+  ],
+  "answer": "A. didn't used to -> didn't use to",
+  "explanation": "Sau didn't phải dùng use to, không dùng used to."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Nowadays, Minh (A) use to (B) walk around the lake (C) every morning before (D) going to work.",
+  "options": [
+   "A. use to",
+   "B. walk around the lake",
+   "C. every morning before",
+   "D. going to work"
+  ],
+  "answer": "A. use to -> usually walks",
+  "explanation": "Thói quen hiện tại dùng hiện tại đơn; với chủ ngữ Minh, động từ walk thêm -s."
+ }
+]

@@ -1,0 +1,395 @@
+```
+{
+  "108": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "That bakery makes the _______ (good) cakes in the town.",
+      "answer": "best",
+      "explanation": "Good có dạng so sánh nhất bất quy tắc là best."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "What is the _______ (far) you have ever walked in one day?",
+      "answer": "farthest",
+      "explanation": "Far có dạng so sánh nhất là farthest hoặc furthest; ở đây dùng farthest."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The oak is among the tallest trees _______ the world.",
+      "options": ["A. of", "B. in", "C. at", "D. on"],
+      "answer": "B. in",
+      "explanation": "Dùng in the world khi nói về một thứ trong toàn thế giới."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Their _______ son is studying art in the city.",
+      "options": ["A. oldest", "B. older than", "C. most old", "D. more old"],
+      "answer": "A. oldest",
+      "explanation": "Oldest là dạng so sánh nhất của old, dùng trước danh từ."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "This library (A) has the oldest (B) group of (C) old sea maps (D) in the country.",
+      "options": ["A. This library", "B. the oldest", "C. group of", "D. old sea maps"],
+      "answer": "B. the oldest -> the oldest",
+      "explanation": "Oldest dùng đúng để nói về thứ lâu đời nhất; câu này không có lỗi."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "He is (A) the most fastest (B) writer in our (C) small office (D) by far.",
+      "options": ["A. He is", "B. the most fastest", "C. writer in our", "D. small office"],
+      "answer": "B. the most fastest -> the fastest",
+      "explanation": "Fastest đã là dạng so sánh nhất nên không dùng thêm most."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "That food shop makes the _______ (spicy) soup in the whole market.",
+      "answer": "spiciest",
+      "explanation": "Spicy đổi y thành i rồi thêm -est để tạo dạng so sánh nhất."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "Of all the people, Linh gave the _______ (convincing) talk.",
+      "answer": "most convincing",
+      "explanation": "Tính từ dài convincing dùng most để tạo dạng so sánh nhất."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "This lake is the deepest lake _______ the world.",
+      "options": ["A. of", "B. in", "C. at", "D. from"],
+      "answer": "B. in",
+      "explanation": "Dùng in the world khi nói về một thứ trong toàn thế giới."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "That was _______ film we've watched together this year.",
+      "options": ["A. the most exciting", "B. the more exciting", "C. more exciting", "D. most exciting"],
+      "answer": "A. the most exciting",
+      "explanation": "Tính từ dài exciting dùng the most để tạo dạng so sánh nhất."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Their _______ daughter has just left school.",
+      "options": ["A. elder", "B. oldest", "C. most old", "D. older"],
+      "answer": "B. oldest",
+      "explanation": "Oldest là dạng so sánh nhất của old, dùng trước danh từ."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "It's the most money our group _______ received.",
+      "options": ["A. ever", "B. has ever", "C. had ever", "D. was ever"],
+      "answer": "B. has ever",
+      "explanation": "Dùng hiện tại hoàn thành has ever received để nói về trải nghiệm tính đến hiện tại."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "This church (A) is one of (B) the oldest stone buildings (C) in the whole (D) town.",
+      "options": ["A. is one of", "B. the oldest stone buildings", "C. in the whole", "D. town"],
+      "answer": "B. the oldest stone buildings -> the oldest stone buildings",
+      "explanation": "Oldest dùng đúng trong cấu trúc one of the + so sánh nhất + danh từ số nhiều; câu này không có lỗi."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "He bought (A) the most cheapest (B) camera (C) at the (D) shop.",
+      "options": ["A. He bought", "B. the most cheapest", "C. camera", "D. at the"],
+      "answer": "B. the most cheapest -> the cheapest",
+      "explanation": "Cheapest đã là dạng so sánh nhất nên không dùng thêm most."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "This mountain (A) is the highest (B) mountain of (C) Vietnam by (D) height.",
+      "options": ["A. This mountain", "B. is the highest", "C. mountain of", "D. Vietnam by"],
+      "answer": "C. mountain of -> mountain in",
+      "explanation": "Dùng in Vietnam khi nói một ngọn núi nằm trong lãnh thổ Việt Nam."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "What is (A) the more (B) useful way (C) to save (D) large video files?",
+      "options": ["A. What is", "B. the more", "C. useful way", "D. to save"],
+      "answer": "B. the more -> the most",
+      "explanation": "The most + tính từ được dùng để tạo dạng so sánh nhất."
+    }
+  ],
+  "109": [
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Anna (A) likes (B) very much (C) hot food (D) from Thailand.",
+      "options": ["A. Anna", "B. likes", "C. very much", "D. hot food"],
+      "answer": "C. very much -> hot food from Thailand very much",
+      "explanation": "Khi bổ nghĩa cho động từ like, very much thường đứng sau phần nội dung được yêu thích."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "The man (A) brought (B) at noon (C) the big box (D) to my home.",
+      "options": ["A. The man", "B. brought", "C. at noon", "D. the big box"],
+      "answer": "C. at noon -> the big box to my home at noon",
+      "explanation": "Trật tự tự nhiên là động từ + tân ngữ + nơi chốn + thời gian."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "My friends (A) go (B) every summer (C) to a quiet place (D) by the sea.",
+      "options": ["A. My friends", "B. go", "C. every summer", "D. to a quiet place"],
+      "answer": "C. every summer -> to a quiet place by the sea every summer",
+      "explanation": "Trạng ngữ chỉ thời gian thường đứng cuối câu sau cụm chỉ nơi chốn."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "Sắp xếp lại cụm từ trong ngoặc: Please leave ___ (by the front door / your shoes).",
+      "answer": "your shoes by the front door",
+      "explanation": "Trật tự đúng là động từ + tân ngữ + cụm chỉ nơi chốn."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Sắp xếp lại cụm từ trong ngoặc: She ___ (to the airport / her cousin / drove) in the morning.",
+      "answer": "drove her cousin to the airport",
+      "explanation": "Trật tự đúng là động từ + người + nơi đến."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn câu có trật tự từ tự nhiên nhất:",
+      "options": [
+        "A. Next Saturday, I'm going to a music class.",
+        "B. I'm going next Saturday to a music class.",
+        "C. I'm next Saturday going to a music class.",
+        "D. A music class I'm going to next Saturday."
+      ],
+      "answer": "A. Next Saturday, I'm going to a music class.",
+      "explanation": "Trạng ngữ thời gian có thể đứng đầu câu, trước chủ ngữ và động từ."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "My aunt (A) visits (B) every weekend (C) her family (D) in Hue.",
+      "options": ["A. My aunt", "B. visits", "C. every weekend", "D. her family"],
+      "answer": "C. every weekend -> her family in Hue every weekend",
+      "explanation": "Trạng ngữ chỉ thời gian thường đứng cuối câu sau cụm chỉ nơi chốn."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Please (A) hang (B) in the hall (C) your wet clothes (D) to dry.",
+      "options": ["A. Please", "B. hang", "C. in the hall", "D. your wet clothes"],
+      "answer": "C. in the hall -> your wet clothes in the hall",
+      "explanation": "Trật tự tự nhiên là động từ + tân ngữ + cụm chỉ nơi chốn."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "She (A) plays (B) quite well (C) the guitar (D) at home.",
+      "options": ["A. She", "B. plays", "C. quite well", "D. the guitar"],
+      "answer": "C. quite well -> the guitar quite well",
+      "explanation": "Tân ngữ the guitar đứng sau động từ và trước trạng từ chỉ cách thức quite well."
+    }
+  ],
+  "110": [
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. Are you going to say sorry? — No, I will never.",
+        "B. Are you going to say sorry? — No, I never will.",
+        "C. Are you going to say sorry? — No, never I will.",
+        "D. Are you going to say sorry? — No, I won't never."
+      ],
+      "answer": "B. Are you going to say sorry? — No, I never will.",
+      "explanation": "Never đứng trước động từ khuyết thiếu will."
+    },
+    {
+      "id": 9,
+      "type": "find_error",
+      "question": "The boys (A) were (B) tired, and (C) they (D) also were hungry.",
+      "options": ["A. The boys", "B. were", "C. they", "D. also were"],
+      "answer": "D. also were -> were also",
+      "explanation": "Also thường đứng sau động từ be."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Sắp xếp lại cụm từ trong ngoặc: My brother ___ (seldom / eats) fast food at home.",
+      "answer": "seldom eats",
+      "explanation": "Trạng từ chỉ tần suất thường đứng trước động từ thường."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Chọn câu có vị trí trạng từ đúng:",
+      "options": [
+        "A. My friends are always ready for class in the morning.",
+        "B. My friends always are ready for class in the morning.",
+        "C. Always my friends are ready for class in the morning.",
+        "D. My friends are ready always for class in the morning."
+      ],
+      "answer": "A. My friends are always ready for class in the morning.",
+      "explanation": "Always đứng sau động từ be và trước tính từ ready."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. The children have been all given a new book.",
+        "B. The children have all been given a new book.",
+        "C. The children all have been given a new book.",
+        "D. All the children have been given a new book."
+      ],
+      "answer": "B. The children have all been given a new book.",
+      "explanation": "All thường đứng sau trợ động từ have trong thì hiện tại hoàn thành."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "They (A) won't (B) probably agree (C) to move the (D) class.",
+      "options": ["A. They", "B. won't", "C. probably agree", "D. to move the"],
+      "answer": "C. probably agree -> probably won't agree",
+      "explanation": "Probably thường đứng trước động từ chính; với won't, probably đứng giữa chủ ngữ và won't."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "I (A) can (B) hear hardly (C) a word when he (D) speaks like that.",
+      "options": ["A. I", "B. can", "C. hear hardly", "D. a word when he"],
+      "answer": "C. hear hardly -> hardly hear",
+      "explanation": "Hardly đứng trước động từ thường nhưng sau động từ khuyết thiếu can."
+    }
+  ],
+  "111": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (still / yet / already): Hurry up! The people have ___ arrived, and we aren't ready.",
+      "answer": "already",
+      "explanation": "Already dùng trong câu khẳng định để nói một việc đã xảy ra."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "options": [
+        "A. He doesn't live in this town no more.",
+        "B. He no more lives in this town.",
+        "C. He no longer lives in this town.",
+        "D. He lives in this town any longer."
+      ],
+      "answer": "C. He no longer lives in this town.",
+      "explanation": "No longer đứng trước động từ chính để diễn tả việc không còn xảy ra."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Chọn câu thể hiện sự sốt ruột/ngạc nhiên rõ nhất:",
+      "options": [
+        "A. The man hasn't fixed the air conditioner yet.",
+        "B. The man still hasn't fixed the air conditioner.",
+        "C. The man hasn't still fixed the air conditioner.",
+        "D. The man already hasn't fixed the air conditioner."
+      ],
+      "answer": "B. The man still hasn't fixed the air conditioner.",
+      "explanation": "Still đứng trước haven't/hasn't để nhấn mạnh việc vẫn chưa xảy ra."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Chọn câu hỏi tự nhiên và đúng ngữ pháp nhất:",
+      "options": [
+        "A. Have you read that book still?",
+        "B. Have you read that book yet?",
+        "C. Have you yet read that book?",
+        "D. Did you read that book any more?"
+      ],
+      "answer": "B. Have you read that book yet?",
+      "explanation": "Yet thường đứng cuối câu hỏi ở thì hiện tại hoàn thành."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (still / yet / already): Does your grandfather _______ grow flowers in the garden?",
+      "answer": "still",
+      "explanation": "Still dùng trong câu hỏi để hỏi một việc có còn tiếp tục hay không."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (still / yet / any more): The place is closed, so it isn't open to people _______.",
+      "answer": "yet / any more",
+      "explanation": "Yet diễn tả việc chưa xảy ra đến hiện tại; any more diễn tả việc không còn xảy ra."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (no longer / any longer / still): After moving to Da Lat, they _______ travel by bus.",
+      "answer": "no longer",
+      "explanation": "No longer đứng trước động từ chính để diễn tả việc không còn xảy ra."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "Điền từ thích hợp (still / yet / already): It's late, and the shop _______ hasn't turned off its light.",
+      "answer": "still",
+      "explanation": "Still đứng trước hasn't để nhấn mạnh việc vẫn chưa xảy ra."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Chọn đáp án đúng: 'I told him twice, _______ he insisted on going by car.'",
+      "options": ["A. yet", "B. still", "C. already", "D. any more"],
+      "answer": "A. yet",
+      "explanation": "Yet nối hai ý tương phản, mang nghĩa nhưng vẫn."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "The man (A) hasn't (B) brought still (C) the things (D) we asked for.",
+      "options": ["A. The man", "B. hasn't", "C. brought still", "D. the things"],
+      "answer": "C. brought still -> still hasn't brought",
+      "explanation": "Still đứng trước trợ động từ hasn't để diễn tả việc vẫn chưa xảy ra."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "After the change, (A) that shop (B) doesn't sell (C) old music CDs (D) no longer.",
+      "options": ["A. After the change", "B. that shop", "C. doesn't sell", "D. no longer"],
+      "answer": "D. no longer -> any longer",
+      "explanation": "Any longer thường đứng cuối câu phủ định; không dùng thêm no longer khi đã có doesn't."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "Have you (A) finished (B) your work still (C) or are you busy (D)?",
+      "options": ["A. Have you", "B. finished", "C. your work still", "D. or are you busy"],
+      "answer": "C. your work still -> your work yet",
+      "explanation": "Yet thường đứng cuối câu hỏi để hỏi một việc đã hoàn thành hay chưa."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "My aunt (A) is (B) any more (C) working at the (D) town library.",
+      "options": ["A. My aunt", "B. is", "C. any more", "D. working at the"],
+      "answer": "C. any more -> no longer",
+      "explanation": "No longer đứng sau động từ be để diễn tả việc không còn xảy ra."
+    }
+  ]
+}
+```

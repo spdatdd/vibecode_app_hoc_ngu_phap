@@ -1,0 +1,213 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Because he grew up in a town by the sea, he is used to ______ (swim) in cold water.",
+  "answer": "swimming",
+  "explanation": "Be used to + V-ing diễn tả việc đã quen với điều gì."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Are you used to ______ with other people in different countries yet?",
+  "options": [
+   "A. work",
+   "B. working",
+   "C. worked",
+   "D. be worked"
+  ],
+  "answer": "B. working",
+  "explanation": "Be used to + V-ing: quen với việc gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "She is (A) a designer, (B) so she is (C) used to work (D) from home.",
+  "options": [
+   "A. a designer",
+   "B. so she is",
+   "C. used to work",
+   "D. from home"
+  ],
+  "answer": "C. used to work -> used to working",
+  "explanation": "Be used to + V-ing diễn tả sự quen thuộc với một việc."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "It took (A) the new dog (B) several days to (C) get used to sleep (D) in its bed.",
+  "options": [
+   "A. the new dog",
+   "B. several days",
+   "C. get used to sleep",
+   "D. in its bed"
+  ],
+  "answer": "C. get used to sleep -> get used to sleeping",
+  "explanation": "Get used to + V-ing: dần quen với việc gì."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Ten years ago, (A) my family (B) was used to live (C) in a small flat (D) near the sea.",
+  "options": [
+   "A. my family",
+   "B. was used to live",
+   "C. in a small flat",
+   "D. near the sea"
+  ],
+  "answer": "B. was used to live -> used to live",
+  "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen trong quá khứ."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Working at night was hard at first, but now I am used to ______ (sleep) during the day.",
+  "answer": "sleeping",
+  "explanation": "Be used to + V-ing: đã quen với việc gì."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Before the new road was built, people used to ______ (spend) two hours going over the mountain.",
+  "answer": "spend",
+  "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen trong quá khứ."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Since I grew up in a noisy city flat, I ______ (be) used to the sound of trains passing by.",
+  "answer": "am",
+  "explanation": "Am used to + danh từ diễn tả sự quen thuộc ở hiện tại."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Did your parents use to ______ (grow) their own food in the garden when you lived in Hue?",
+  "answer": "grow",
+  "explanation": "Did + chủ ngữ + use to + động từ nguyên mẫu."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Give the new phone a few days; you'll soon get used ______ (preposition) how it works.",
+  "answer": "to",
+  "explanation": "Cụm get used to có giới từ to cố định."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "My grandmother ______ walk a long way to the market every morning, though she takes a taxi nowadays.",
+  "options": [
+   "A. is used to",
+   "B. used to",
+   "C. gets used to",
+   "D. was used to"
+  ],
+  "answer": "B. used to",
+  "explanation": "Used to + động từ nguyên mẫu diễn tả thói quen đã chấm dứt trong quá khứ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Life in a very hot place is hard, but the people who live there are completely ______ the heat.",
+  "options": [
+   "A. used to",
+   "B. use to",
+   "C. using to",
+   "D. used for"
+  ],
+  "answer": "A. used to",
+  "explanation": "Be used to + danh từ hoặc V-ing: quen với điều gì."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "I work from home, so I ______ my own work hours rather than working from nine to five.",
+  "options": [
+   "A. used to set",
+   "B. am used to setting",
+   "C. get used to set",
+   "D. am used to set"
+  ],
+  "answer": "B. am used to setting",
+  "explanation": "Be used to + V-ing diễn tả việc đã quen với một hoạt động."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "There ______ an old bridge over this river before the new one was opened.",
+  "options": [
+   "A. was used to be",
+   "B. got used to being",
+   "C. used to be",
+   "D. is used to being"
+  ],
+  "answer": "C. used to be",
+  "explanation": "Used to be diễn tả một sự việc từng tồn tại trong quá khứ."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "After moving to (A) a small town, my parents (B) quickly got (C) used to wake up (D) early.",
+  "options": [
+   "A. a small town",
+   "B. quickly got",
+   "C. used to wake up",
+   "D. early"
+  ],
+  "answer": "C. used to wake up -> used to waking up",
+  "explanation": "Get used to + V-ing: dần quen với một việc."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I haven't (A) got used to (B) the cold weather yet, (C) because I am used to live (D) in a hot place.",
+  "options": [
+   "A. got used to",
+   "B. the cold weather yet",
+   "C. because I am used to live",
+   "D. in a hot place"
+  ],
+  "answer": "C. because I am used to live -> because I am used to living",
+  "explanation": "Be used to + V-ing: quen với một điều hoặc hoạt động."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Are you (A) use to (B) working under (C) a lot of pressure in (D) your new job?",
+  "options": [
+   "A. use to",
+   "B. working under",
+   "C. a lot of pressure in",
+   "D. your new job"
+  ],
+  "answer": "A. use to -> used to",
+  "explanation": "Cấu trúc đúng là be used to + V-ing hoặc danh từ."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Don't worry (A) about the new dog; (B) it will soon (C) get used to stay (D) in the garden.",
+  "options": [
+   "A. about the new dog",
+   "B. it will soon",
+   "C. get used to stay",
+   "D. in the garden"
+  ],
+  "answer": "C. get used to stay -> get used to staying",
+  "explanation": "Get used to + V-ing: dần quen với việc gì."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "My uncle (A) has been (B) a man who catches fish for twenty years, (C) so he is used to (D) wake up early.",
+  "options": [
+   "A. has been",
+   "B. a man who catches fish for twenty years",
+   "C. so he is used to",
+   "D. wake up early"
+  ],
+  "answer": "D. wake up early -> waking up early",
+  "explanation": "Be used to + V-ing: đã quen với một hoạt động."
+ }
+]

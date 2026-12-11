@@ -1,0 +1,272 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "The man _______ made this house used old wood for the roof.",
+  "answer": "who",
+  "explanation": "Dùng who để thay thế cho danh từ chỉ người và làm chủ ngữ trong mệnh đề quan hệ."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "Did you find the food _______ makes the outside hard without using butter?",
+  "answer": "that",
+  "explanation": "Dùng that thay thế cho danh từ chỉ vật trong mệnh đề quan hệ."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "A farmer is a person _______ grows plants and food.",
+  "options": [
+   "A. which",
+   "B. what",
+   "C. who",
+   "D. whom"
+  ],
+  "answer": "C. who",
+  "explanation": "Chỉ người, làm chủ ngữ nên dùng who."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "Everything _______ took place during the storm was saved on the computer.",
+  "options": [
+   "A. what",
+   "B. that",
+   "C. who",
+   "D. whom"
+  ],
+  "answer": "B. that",
+  "explanation": "Sau everything dùng that trong mệnh đề quan hệ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "The road _______ leads to the river is closed this week.",
+  "options": [
+   "A. who",
+   "B. what",
+   "C. which",
+   "D. where"
+  ],
+  "answer": "C. which",
+  "explanation": "Dùng which thay thế cho danh từ chỉ vật hoặc sự vật."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Nobody believed _______ the man said at first.",
+  "options": [
+   "A. that",
+   "B. which",
+   "C. what",
+   "D. who"
+  ],
+  "answer": "C. what",
+  "explanation": "What mang nghĩa là điều mà, dùng để mở đầu mệnh đề danh từ."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Where are (A) the books (B) that they were (C) put next to (D) the computer?",
+  "options": [
+   "A. the books",
+   "B. that they were",
+   "C. put next to",
+   "D. the computer"
+  ],
+  "answer": "B. that they were -> that were",
+  "explanation": "Không dùng đại từ they vì that đã làm chủ ngữ trong mệnh đề quan hệ."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "I carefully (A) wrote down (B) all the things (C) what the teacher (D) gave us.",
+  "options": [
+   "A. wrote down",
+   "B. all the things",
+   "C. what",
+   "D. gave us"
+  ],
+  "answer": "C. what -> that / which",
+  "explanation": "Dùng that hoặc which sau danh từ chỉ vật, không dùng what."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "The man _______ helped me choose this medicine was very kind.",
+  "answer": "who",
+  "explanation": "Who thay thế cho người và làm chủ ngữ trong mệnh đề quan hệ."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "_______ surprised the children was how quietly the new machine worked.",
+  "answer": "What",
+  "explanation": "What có nghĩa là điều mà, đứng đầu mệnh đề danh từ làm chủ ngữ."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Is there a machine _______ can change these paper pages into text?",
+  "answer": "that",
+  "explanation": "Chỉ vật, làm chủ ngữ nên dùng that."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "I still haven't met the man _______ put up our new windows last week.",
+  "answer": "who",
+  "explanation": "Who thay thế cho người và làm chủ ngữ của mệnh đề quan hệ."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "Did you hear _______ the teacher said this morning?",
+  "answer": "what",
+  "explanation": "What dùng để chỉ điều mà ai đó nói."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "A map maker is a person _______ makes and changes maps.",
+  "options": [
+   "A. which",
+   "B. what",
+   "C. who",
+   "D. whom"
+  ],
+  "answer": "C. who",
+  "explanation": "Who thay thế cho người và làm chủ ngữ trong mệnh đề quan hệ."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Nothing _______ the man said could make us wait longer.",
+  "options": [
+   "A. what",
+   "B. who",
+   "C. that",
+   "D. whom"
+  ],
+  "answer": "C. that",
+  "explanation": "Sau nothing dùng that trong mệnh đề quan hệ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "The bridge _______ goes over the river took four years to build.",
+  "options": [
+   "A. who",
+   "B. which",
+   "C. what",
+   "D. whom"
+  ],
+  "answer": "B. which",
+  "explanation": "Which thay thế cho bridge, là danh từ chỉ vật."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Please tell me _______ took place after the fire alarm rang.",
+  "options": [
+   "A. that",
+   "B. which",
+   "C. what",
+   "D. who"
+  ],
+  "answer": "C. what",
+  "explanation": "What có nghĩa là điều gì, dùng trong mệnh đề danh từ."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The people _______ helped with the book sale put more than two thousand books in order.",
+  "options": [
+   "A. which",
+   "B. what",
+   "C. who",
+   "D. whose"
+  ],
+  "answer": "C. who",
+  "explanation": "Who thay thế cho people và làm chủ ngữ trong mệnh đề quan hệ."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "All _______ is left in the kitchen is a glass of milk and some bread.",
+  "options": [
+   "A. what",
+   "B. that",
+   "C. who",
+   "D. whom"
+  ],
+  "answer": "B. that",
+  "explanation": "Sau all dùng that trong mệnh đề quan hệ."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "Have you seen (A) the man (B) that he brought (C) these big bags (D) this morning?",
+  "options": [
+   "A. the man",
+   "B. that he brought",
+   "C. these big bags",
+   "D. this morning"
+  ],
+  "answer": "B. that he brought -> that brought / who brought",
+  "explanation": "Không dùng he vì that hoặc who đã làm chủ ngữ của mệnh đề quan hệ."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "She forgot (A) everything what (B) the man (C) had told her (D) at home.",
+  "options": [
+   "A. everything what",
+   "B. the man",
+   "C. had told her",
+   "D. at home"
+  ],
+  "answer": "A. everything what -> everything that",
+  "explanation": "Sau everything dùng that, không dùng what."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The coffee machine (A) who stands (B) on the table (C) needs to be cleaned (D) every month.",
+  "options": [
+   "A. who stands",
+   "B. on the table",
+   "C. needs to be cleaned",
+   "D. every month"
+  ],
+  "answer": "A. who stands -> which stands / that stands",
+  "explanation": "Dùng which hoặc that thay thế cho vật, không dùng who."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "That annoyed (A) the people most (B) was the heavy rain (C) covering the road (D) outside.",
+  "options": [
+   "A. That annoyed",
+   "B. the people most",
+   "C. covering the road",
+   "D. outside"
+  ],
+  "answer": "A. That annoyed -> What annoyed",
+  "explanation": "What đứng đầu mệnh đề danh từ, mang nghĩa điều mà; That không phù hợp ở đây."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "The doctor (A) who saw (B) my teeth she (C) told me to use a softer (D) toothbrush.",
+  "options": [
+   "A. who saw",
+   "B. my teeth she",
+   "C. told me to use a softer",
+   "D. toothbrush"
+  ],
+  "answer": "B. my teeth she -> my teeth",
+  "explanation": "Không dùng she vì who đã làm chủ ngữ của mệnh đề quan hệ."
+ }
+]

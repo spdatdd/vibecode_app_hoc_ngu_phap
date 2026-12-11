@@ -1,0 +1,227 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "Who invented ______ (printing press / the printing press) many years ago?",
+  "answer": "the printing press",
+  "explanation": "Dùng “the” trước tên một phát minh khi nói về phát minh đó nói chung."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "This group gives free job training to ______ (unemployed / the unemployed) in small towns.",
+  "answer": "the unemployed",
+  "explanation": "“The unemployed” chỉ một nhóm người thất nghiệp."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "______ in this town are known for being kind to people.",
+  "options": [
+   "A. The Thai",
+   "B. Thais",
+   "C. The Thais people",
+   "D. Thai"
+  ],
+  "answer": "B. Thais",
+  "explanation": "Thais là danh từ chỉ người Thái, dùng làm chủ ngữ số nhiều."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "(A) The young often (B) uses (C) new phones much faster than (D) older people.",
+  "options": [
+   "A. The young",
+   "B. uses",
+   "C. new phones",
+   "D. older people"
+  ],
+  "answer": "B. uses -> use",
+  "explanation": "“The young” chỉ một nhóm người nên động từ chia ở dạng số nhiều."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "During the storm, (A) the old man needed help, and (B) the disable people (C) were taken to a safe place (D) first.",
+  "options": [
+   "A. the old man",
+   "B. the disable people",
+   "C. were taken to a safe place",
+   "D. first"
+  ],
+  "answer": "B. the disable people -> the disabled",
+  "explanation": "“The disabled” chỉ một nhóm người khuyết tật; không thêm danh từ “people” sau tính từ này."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "______ (The bamboo / Bamboo) grows fast and is food for some animals.",
+  "answer": "Bamboo",
+  "explanation": "Tên cây nói chung dùng không có mạo từ."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Has ______ (the smartphone / smartphone) changed the way young people talk to their friends?",
+  "answer": "the smartphone",
+  "explanation": "Dùng “the” trước tên một loại phát minh khi nói về nó nói chung."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "People gave hot meals to ______ (the homeless / homeless) near the train station.",
+  "answer": "the homeless",
+  "explanation": "“The homeless” chỉ một nhóm người không có nhà ở."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "In the film, ______ (the blue whale / a blue whale) is the largest animal in the world.",
+  "answer": "the blue whale",
+  "explanation": "Dùng “the” với một loài động vật khi đại diện cho cả loài."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "For a long time, ______ (man / the man) has used rivers for drinking water and growing food.",
+  "answer": "man",
+  "explanation": "“Man” không có mạo từ được dùng để chỉ con người nói chung."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "______ (The yen / Yen) fell slightly after the bank made an announcement.",
+  "answer": "The yen",
+  "explanation": "Dùng “the” trước tên đơn vị tiền tệ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "______ are known for making very good watches.",
+  "options": [
+   "A. The Swiss",
+   "B. A Swiss",
+   "C. Swisses",
+   "D. The Swisses"
+  ],
+  "answer": "A. The Swiss",
+  "explanation": "“The Swiss” chỉ người Thụy Sĩ nói chung."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Before people had ______, they wrote letters to talk to friends far away.",
+  "options": [
+   "A. telephone",
+   "B. the telephone",
+   "C. a telephones",
+   "D. telephones the"
+  ],
+  "answer": "B. the telephone",
+  "explanation": "Dùng the với phát minh nói chung: the telephone."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "The town centre gives free swimming lessons to ______ every Tuesday morning.",
+  "options": [
+   "A. elderly",
+   "B. the elderlies",
+   "C. the elderly",
+   "D. an elderly"
+  ],
+  "answer": "C. the elderly",
+  "explanation": "“The elderly” chỉ một nhóm người cao tuổi."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "______ is a bird that comes out at night and looks for food in fields.",
+  "options": [
+   "A. Bird",
+   "B. The bird",
+   "C. Birds is",
+   "D. A birds"
+  ],
+  "answer": "B. The bird",
+  "explanation": "Dùng “the” với tên một loài động vật khi đại diện cho cả loài."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "______ often have trouble finding a home in big cities.",
+  "options": [
+   "A. The unemployed is",
+   "B. Unemployed",
+   "C. An unemployed",
+   "D. The unemployed"
+  ],
+  "answer": "D. The unemployed",
+  "explanation": "“The unemployed” chỉ những người không có việc làm và đi với động từ số nhiều."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "(A) The injured was (B) taken to (C) the nearest hospital immediately after (D) the bus accident.",
+  "options": [
+   "A. The injured was",
+   "B. taken to",
+   "C. the nearest hospital",
+   "D. the bus accident"
+  ],
+  "answer": "A. The injured was -> The injured were",
+  "explanation": "“The injured” chỉ những người bị thương nên dùng động từ số nhiều."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "(A) The Japanese is (B) known for their (C) good food and care for (D) small things.",
+  "options": [
+   "A. The Japanese is",
+   "B. known for their",
+   "C. good food and",
+   "D. small things"
+  ],
+  "answer": "A. The Japanese is -> The Japanese are",
+  "explanation": "The Japanese chỉ cả dân tộc, là số nhiều nên dùng are."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "According to (A) the book, (B) car changed (C) how people made things in (D) the past.",
+  "options": [
+   "A. the book",
+   "B. car changed",
+   "C. how people made things in",
+   "D. the past"
+  ],
+  "answer": "B. car changed -> the car changed",
+  "explanation": "Danh từ số ít “car” cần có mạo từ “the” trong câu này."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "The group (A) gets money (B) every winter to help (C) the blinds and people with (D) hearing problems.",
+  "options": [
+   "A. gets money",
+   "B. every winter",
+   "C. the blinds",
+   "D. hearing problems"
+  ],
+  "answer": "C. the blinds -> the blind",
+  "explanation": "“The blind” chỉ một nhóm người khiếm thị; không thêm “s” vào tính từ."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "(A) The tiger is (B) faster than any other animal on land, whereas (C) the man can only run at a small part of (D) that speed.",
+  "options": [
+   "A. The tiger is",
+   "B. faster than",
+   "C. the man",
+   "D. that speed"
+  ],
+  "answer": "C. the man -> man",
+  "explanation": "“Man” không có mạo từ được dùng để chỉ con người nói chung."
+ }
+]

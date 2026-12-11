@@ -1,0 +1,280 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "My grandparents don't agree ___ children using phones at the dinner table.",
+  "answer": "with",
+  "explanation": "Cấu trúc agree with someone/something diễn tả sự đồng ý. Tuy nhiên, câu gốc kiểm tra approve of nên cần dùng một cấu trúc tương đương phù hợp."
+ },
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "He suffers ___ a bad cold every winter when the weather gets cold.",
+  "answer": "from",
+  "explanation": "Dùng suffer from để nói về việc mắc bệnh hoặc chịu đựng một vấn đề."
+ },
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "It's hard to live ___ a small amount of money in a big city.",
+  "answer": "on",
+  "explanation": "Dùng live on để nói về việc sống bằng một khoản tiền."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The teacher praised the children ___ their good work.",
+  "options": [
+   "A. for",
+   "B. on",
+   "C. about",
+   "D. of"
+  ],
+  "answer": "B. on",
+  "explanation": "Dùng compliment someone on something để khen ai về điều gì."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The police thought the man ___ taking the money.",
+  "options": [
+   "A. for",
+   "B. with",
+   "C. of",
+   "D. on"
+  ],
+  "answer": "C. of",
+  "explanation": "Dùng suspect someone of + V-ing để nói nghi ngờ ai làm việc gì."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "I'm still angry with him ___ telling lies about my family.",
+  "options": [
+   "A. of",
+   "B. on",
+   "C. for",
+   "D. from"
+  ],
+  "answer": "C. for",
+  "explanation": "Dùng angry with someone for + V-ing để nói giận ai vì việc gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Because he parked (A) in the wrong place, (B) he had to (C) pay for a large fine (D) last week.",
+  "options": [
+   "A. Because he parked",
+   "B. in the wrong place",
+   "C. pay for a large fine",
+   "D. last week"
+  ],
+  "answer": "C. pay for a large fine -> pay a large fine",
+  "explanation": "Pay a fine không dùng giới từ for."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "Don't blame (A) the broken computer (B) for the boy; (C) it stopped working because (D) there was no power.",
+  "options": [
+   "A. Don't blame",
+   "B. the broken computer",
+   "C. for the boy",
+   "D. it stopped working because"
+  ],
+  "answer": "C. for the boy -> on the boy",
+  "explanation": "Dùng blame something on someone để đổ lỗi cho ai về điều gì."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "We must all thank the people who helped us ___ spending their Sunday cleaning the park.",
+  "answer": "for",
+  "explanation": "Dùng thank someone for + danh từ hoặc V-ing để cảm ơn ai vì điều gì."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "This cream helps protect your skin ___ the strong sun in summer.",
+  "answer": "from",
+  "explanation": "Dùng protect something from something để nói về việc bảo vệ khỏi điều gì."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "The teacher praised the young child ___ getting two answers right in the test.",
+  "answer": "for",
+  "explanation": "Dùng praise someone for + V-ing để khen ai về việc gì."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Some people said that the town leaders were ___ hiding the report.",
+  "answer": "of",
+  "explanation": "Dùng accuse someone of + V-ing để buộc tội ai làm việc gì."
+ },
+ {
+  "id": 15,
+  "type": "fill_in_blank",
+  "question": "Whether we have the picnic inside or outside depends ___ the weather tomorrow.",
+  "answer": "on",
+  "explanation": "Dùng depend on để nói về sự phụ thuộc vào điều gì."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "The cook said sorry ___ the people for the long wait before dinner.",
+  "answer": "to",
+  "explanation": "Dùng apologise to someone để xin lỗi ai."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "The bag for the trip consists ___ a light, a whistle, some bandages and clean water.",
+  "answer": "of",
+  "explanation": "Dùng consist of để nói về các thành phần tạo nên một thứ."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "It's not fair to ___ the whole delay on one person when many people made mistakes.",
+  "options": [
+   "A. accuse",
+   "B. blame",
+   "C. suspect",
+   "D. thank"
+  ],
+  "answer": "B. blame",
+  "explanation": "Dùng blame something on someone để đổ lỗi cho ai về điều gì."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Many small birds ___ fruit and nuts during the cold winter months.",
+  "options": [
+   "A. live on",
+   "B. live from",
+   "C. live for",
+   "D. live of"
+  ],
+  "answer": "A. live on",
+  "explanation": "Dùng live on để nói về thức ăn mà động vật hoặc con người sống nhờ."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'Could you tell me how much you had to ___ the phone bill last month?'",
+  "options": [
+   "A. pay for",
+   "B. pay",
+   "C. pay on",
+   "D. pay of"
+  ],
+  "answer": "B. pay",
+  "explanation": "Pay something không cần giới từ khi tân ngữ là khoản tiền hoặc hóa đơn."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "Many people in the past ___ a lack of food and poor living conditions.",
+  "options": [
+   "A. died from",
+   "B. died for",
+   "C. died of",
+   "D. died on"
+  ],
+  "answer": "C. died of",
+  "explanation": "Dùng die of để nói về nguyên nhân gây ra cái chết như bệnh tật hoặc thiếu ăn."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Her parents strongly ___ her choice to leave her job and work at home.",
+  "options": [
+   "A. disapproved of",
+   "B. disapproved from",
+   "C. disapproved for",
+   "D. disapproved on"
+  ],
+  "answer": "A. disapproved of",
+  "explanation": "Dùng disapprove of để diễn tả sự không đồng tình với điều gì."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "The police (A) suspected the man (B) for taking (C) money from the shop (D) last year.",
+  "options": [
+   "A. The police",
+   "B. suspected the man",
+   "C. for taking",
+   "D. money from the shop"
+  ],
+  "answer": "C. for taking -> of taking",
+  "explanation": "Dùng suspect someone of + V-ing."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Everyone in the shop (A) praised Anna (B) for her good work (C) for the school book (D) cover.",
+  "options": [
+   "A. Everyone in the shop",
+   "B. praised Anna",
+   "C. for her good work",
+   "D. for the school book"
+  ],
+  "answer": "C. for her good work -> on her good work",
+  "explanation": "Dùng compliment someone on something để khen ai về điều gì."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "Thick curtains (A) can protect (B) the table and chairs (C) of (D) strong sun.",
+  "options": [
+   "A. can protect",
+   "B. the table and chairs",
+   "C. of",
+   "D. strong sun"
+  ],
+  "answer": "C. of -> from",
+  "explanation": "Dùng protect someone or something from something để nói về việc bảo vệ khỏi tác động xấu."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "Don't blame (A) the teacher (B) on the bad result; (C) we did not study (D) enough.",
+  "options": [
+   "A. Don't blame",
+   "B. the teacher",
+   "C. on the bad result",
+   "D. we did not study"
+  ],
+  "answer": "C. on the bad result -> for the bad result",
+  "explanation": "Dùng blame someone for something để đổ lỗi cho ai vì điều gì."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "My aunt (A) has suffered (B) of a bad cold (C) ever since she (D) started her new job.",
+  "options": [
+   "A. My aunt",
+   "B. has suffered",
+   "C. of a bad cold",
+   "D. ever since she"
+  ],
+  "answer": "C. of a bad cold -> from a bad cold",
+  "explanation": "Dùng suffer from để nói về việc mắc bệnh hoặc chịu đựng vấn đề."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "You can (A) always rely (B) at your teacher (C) to give you good advice (D) before an important test.",
+  "options": [
+   "A. You can",
+   "B. always rely",
+   "C. at your teacher",
+   "D. to give you good advice"
+  ],
+  "answer": "C. at your teacher -> on your teacher",
+  "explanation": "Dùng rely on someone để nói về việc tin tưởng và dựa vào ai."
+ }
+]

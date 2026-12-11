@@ -1,0 +1,225 @@
+[
+ {
+  "id": 2,
+  "type": "fill_in_blank",
+  "question": "My grandfather insists ___ walking three miles every morning, rain or snow.",
+  "answer": "on",
+  "explanation": "Insist on + V-ing: khăng khăng làm việc gì."
+ },
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "What did they do ___ the old tree that used to stand by the gate?",
+  "options": [
+   "A. with",
+   "B. for",
+   "C. to",
+   "D. on"
+  ],
+  "answer": "C. to",
+  "explanation": "Do something to someone/something: làm gì đó với ai hoặc vật gì."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "The teacher divided the class ___ four small groups for the game.",
+  "options": [
+   "A. into",
+   "B. in",
+   "C. with",
+   "D. to"
+  ],
+  "answer": "A. into",
+  "explanation": "Divide something into groups: chia thành các nhóm."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "Two large ships nearly hit ___ each other in the morning fog.",
+  "options": [
+   "A. into",
+   "B. to",
+   "C. with",
+   "D. at"
+  ],
+  "answer": "C. with",
+  "explanation": "Collide with nghĩa là va chạm với."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "Do you ___ the things people say they saw at night, or do you think they are just stories?",
+  "options": [
+   "A. believe",
+   "B. believe in",
+   "C. believe on",
+   "D. believe to"
+  ],
+  "answer": "B. believe in",
+  "explanation": "Believe in + danh từ: tin vào sự tồn tại của ai hoặc điều gì."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Many teenagers (A) spend too much (B) of their pocket money (C) for computer games (D) and snacks.",
+  "options": [
+   "A. spend too much",
+   "B. of their pocket money",
+   "C. for computer games",
+   "D. and snacks"
+  ],
+  "answer": "C. for computer games -> on computer games",
+  "explanation": "Spend money on something: tiêu tiền vào việc gì."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "We were (A) invited at (B) a meal at a friend's home (C) to celebrate (D) her new job.",
+  "options": [
+   "A. invited at",
+   "B. a meal at a friend's home",
+   "C. to celebrate",
+   "D. her new job"
+  ],
+  "answer": "A. invited at -> invited to",
+  "explanation": "Invite someone to an event or place: mời ai đến sự kiện hoặc địa điểm."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "This small law office works ___ computer law and other new laws.",
+  "answer": "in",
+  "explanation": "Specialise in: chuyên về một lĩnh vực."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Turn off your phone so you can concentrate ___ writing your school report.",
+  "answer": "on",
+  "explanation": "Concentrate on + danh từ/V-ing: tập trung vào việc gì."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: The centre provided all the families who had lost their homes ___ warm blankets and hot meals.",
+  "answer": "with",
+  "explanation": "Provide someone with something: cung cấp cho ai thứ gì."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "We should ___ the large cake into eight equal pieces so everyone gets one.",
+  "options": [
+   "A. cut ... with",
+   "B. cut ... into",
+   "C. cut ... to",
+   "D. cut ... in"
+  ],
+  "answer": "B. cut ... into",
+  "explanation": "Cut something into pieces: cắt thứ gì thành nhiều miếng."
+ },
+ {
+  "id": 21,
+  "type": "multiple_choice",
+  "question": "The hotel ___ clean towels and soap ___ every room each morning.",
+  "options": [
+   "A. supplies ... with",
+   "B. provides ... for",
+   "C. supplies ... to",
+   "D. fills ... of"
+  ],
+  "answer": "B. provides ... for",
+  "explanation": "Provide something for someone: cung cấp thứ gì cho ai."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "The bus driver stopped quickly, but the van behind still ___ the back of our bus.",
+  "options": [
+   "A. crashed to",
+   "B. crashed into",
+   "C. hit into",
+   "D. bumped with"
+  ],
+  "answer": "B. crashed into",
+  "explanation": "Crash into: đâm vào một vật hoặc phương tiện."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The room was completely ___ people waving blue and white flags.",
+  "options": [
+   "A. full with",
+   "B. filled of",
+   "C. filled with",
+   "D. full into"
+  ],
+  "answer": "C. filled with",
+  "explanation": "Be filled with: được lấp đầy bởi."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "What did you do (A) with the bike (B) you used to (C) ride to school (D) every morning?",
+  "options": [
+   "A. with the bike",
+   "B. you used to",
+   "C. ride to school",
+   "D. every morning"
+  ],
+  "answer": "A. with the bike -> to the bike",
+  "explanation": "Do something to something: làm gì đó với một vật."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "The waiter (A) filled the glass jug (B) of cold lemon tea (C) and put it (D) on our table.",
+  "options": [
+   "A. filled the glass jug",
+   "B. of cold lemon tea",
+   "C. and put it",
+   "D. on our table"
+  ],
+  "answer": "B. of cold lemon tea -> with cold lemon tea",
+  "explanation": "Fill something with something: đổ đầy thứ gì bằng thứ gì."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "During the storm, (A) a small motorbike (B) crashed into (C) a parked car (D) near the traffic lights.",
+  "options": [
+   "A. a small motorbike",
+   "B. crashed into",
+   "C. a parked car",
+   "D. near the traffic lights"
+  ],
+  "answer": "B. crashed into -> crashed with",
+  "explanation": "Collide with là cấu trúc đúng để diễn tả hai vật va chạm."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "She is (A) hoping to (B) translate this poem (C) to English (D) for her class.",
+  "options": [
+   "A. hoping to",
+   "B. translate this poem",
+   "C. to English",
+   "D. for her class"
+  ],
+  "answer": "C. to English -> into English",
+  "explanation": "Translate something into a language: dịch thứ gì sang ngôn ngữ nào."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "All the team leaders (A) have been invited (B) for the big meeting (C) in the main room (D) on Tuesday.",
+  "options": [
+   "A. have been invited",
+   "B. for the big meeting",
+   "C. in the main room",
+   "D. on Tuesday"
+  ],
+  "answer": "B. for the big meeting -> to the big meeting",
+  "explanation": "Invite someone to a meeting: mời ai tham dự cuộc họp."
+ }
+]

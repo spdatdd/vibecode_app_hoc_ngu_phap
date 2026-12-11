@@ -1,0 +1,68 @@
+[
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "I'd rather you ______ your dirty shoes by the door before coming into the living room.",
+  "options": [
+   "A. leave",
+   "B. left",
+   "C. to leave",
+   "D. leaving"
+  ],
+  "answer": "B. left",
+  "explanation": "Would rather + chủ ngữ + quá khứ đơn diễn tả mong muốn người khác làm gì."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "I'd rather you _____ (call) me after six o'clock because I'm busy all afternoon.",
+  "answer": "called",
+  "explanation": "Would rather + chủ ngữ + quá khứ đơn diễn tả mong muốn ở hiện tại hoặc tương lai."
+ },
+ {
+  "id": 17,
+  "type": "fill_in_blank",
+  "question": "I'd rather you _____ (not/park) your motorbike in front of the house gate.",
+  "answer": "didn't park",
+  "explanation": "Would rather + chủ ngữ + didn't + động từ nguyên mẫu."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "She prefers to walk along the river _____ the bus in heavy traffic.",
+  "options": [
+   "A. than take",
+   "B. to taking",
+   "C. rather than take",
+   "D. instead take"
+  ],
+  "answer": "C. rather than take",
+  "explanation": "Prefer to do A rather than do B: thích làm A hơn làm B."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I'd rather you (A) pay the phone bill (B) today instead of (C) waiting until the last day (D).",
+  "options": [
+   "A. I'd rather you",
+   "B. pay the phone bill",
+   "C. today instead of",
+   "D. waiting until the last day"
+  ],
+  "answer": "B. pay the phone bill -> paid the phone bill",
+  "explanation": "Would rather + chủ ngữ + quá khứ đơn diễn tả mong muốn người khác làm gì."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "We'd prefer (A) going to a small shop (B) rather than eat (C) at a fast-food place (D).",
+  "options": [
+   "A. We'd prefer",
+   "B. going to a small shop",
+   "C. rather than eat",
+   "D. at a fast-food place"
+  ],
+  "answer": "B. going to a small shop -> to go to a small shop",
+  "explanation": "Prefer dùng với to + động từ nguyên mẫu khi nói về lựa chọn."
+ }
+]

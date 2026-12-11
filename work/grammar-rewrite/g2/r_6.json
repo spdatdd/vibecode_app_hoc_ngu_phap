@@ -1,0 +1,140 @@
+[
+ {
+  "id": 3,
+  "type": "fill_in_blank",
+  "question": "When the phone rang, I ______ (put) down my book and walked to the door.",
+  "answer": "put",
+  "explanation": "Put có dạng quá khứ đơn giống nguyên mẫu."
+ },
+ {
+  "id": 5,
+  "type": "multiple_choice",
+  "question": "I ______ to stop their talk, so I waited quietly in the hall.",
+  "options": [
+   "A. wasn't wanting",
+   "B. didn't want",
+   "C. weren't wanting",
+   "D. don't want"
+  ],
+  "answer": "B. didn't want",
+  "explanation": "Want là động từ chỉ trạng thái; phủ định quá khứ đơn dùng didn't want."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "We ______ across the old wooden bridge when one part broke.",
+  "options": [
+   "A. walked",
+   "B. were walking",
+   "C. walk",
+   "D. are walking"
+  ],
+  "answer": "B. were walking",
+  "explanation": "Hành động đang diễn ra thì một hành động khác xen vào, dùng quá khứ tiếp diễn."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "While the kids (A) played in the yard, a sudden (B) strong wind (C) blew the gate (D) closed.",
+  "options": [
+   "A. played",
+   "B. strong wind",
+   "C. blew",
+   "D. closed"
+  ],
+  "answer": "A. played -> were playing",
+  "explanation": "Hành động đang diễn ra trong quá khứ dùng quá khứ tiếp diễn."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "When the teacher (A) entered the room, all the students (B) were getting up and (C) greeted her (D) kindly.",
+  "options": [
+   "A. entered the room",
+   "B. were getting up",
+   "C. greeted her",
+   "D. kindly"
+  ],
+  "answer": "B. were getting up -> got up",
+  "explanation": "Hành động đứng dậy xảy ra khi giáo viên bước vào nên dùng quá khứ đơn."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "At 10 p.m. last night, I ______ (still / write) my school work.",
+  "answer": "was still writing",
+  "explanation": "Diễn tả hành động đang xảy ra tại một thời điểm trong quá khứ nên dùng was/were + V-ing."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "What ______ your cousins ______ (do) when the heavy rain started?",
+  "answer": "were / doing",
+  "explanation": "Câu hỏi quá khứ tiếp diễn dùng were + chủ ngữ số nhiều + V-ing."
+ },
+ {
+  "id": 18,
+  "type": "multiple_choice",
+  "question": "This time last Sunday, we ______ along the road in Phu Yen.",
+  "options": [
+   "A. drove",
+   "B. were driving",
+   "C. are driving",
+   "D. drive"
+  ],
+  "answer": "B. were driving",
+  "explanation": "This time last Sunday chỉ một thời điểm cụ thể trong quá khứ, dùng quá khứ tiếp diễn."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "She ______ her glasses while she was standing near the bridge to take a photo.",
+  "options": [
+   "A. was dropping",
+   "B. dropped",
+   "C. drops",
+   "D. has dropped"
+  ],
+  "answer": "B. dropped",
+  "explanation": "Hành động làm rơi xảy ra xen vào hành động đang diễn ra nên dùng quá khứ đơn."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "While we (A) had a picnic by the lake, (B) some heavy rain (C) forced us (D) to pack up quickly.",
+  "options": [
+   "A. had a picnic",
+   "B. some heavy rain",
+   "C. forced us",
+   "D. to pack up quickly"
+  ],
+  "answer": "A. had a picnic -> were having a picnic",
+  "explanation": "Hành động đang diễn ra khi trời mưa nên dùng quá khứ tiếp diễn."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "I (A) was believing (B) his story at first, (C) until I heard him say something different (D).",
+  "options": [
+   "A. was believing",
+   "B. his story",
+   "C. until I heard him",
+   "D. say something different"
+  ],
+  "answer": "A. was believing -> believed",
+  "explanation": "Believe là động từ chỉ trạng thái, thường dùng ở quá khứ đơn thay vì quá khứ tiếp diễn."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "Nam (A) was falling asleep (B) during the film (C) because he had worked (D) a long day at work.",
+  "options": [
+   "A. was falling asleep",
+   "B. during the film",
+   "C. because he had worked",
+   "D. a long day at work"
+  ],
+  "answer": "A. was falling asleep -> fell asleep",
+  "explanation": "Hành động ngủ thiếp đi là sự việc xảy ra trong quá khứ nên dùng quá khứ đơn."
+ }
+]

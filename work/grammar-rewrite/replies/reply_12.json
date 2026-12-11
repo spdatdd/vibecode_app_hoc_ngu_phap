@@ -1,0 +1,496 @@
+```
+{
+  "52": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "Let's order a large cake to share, _____?",
+      "answer": "shall we",
+      "explanation": "Câu bắt đầu bằng Let's dùng câu hỏi đuôi shall we."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "I'm still (A) on the list (B) for dinner (C) tonight, amn't I (D)?",
+      "options": ["A. on the list", "B. for dinner", "C. tonight", "D. amn't I"],
+      "answer": "D. amn't I -> aren't I",
+      "explanation": "Câu hỏi đuôi của I'm là aren't I."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "Let's (A) look at the pictures (B) one more time (C) before the man comes, will we (D)?",
+      "options": ["A. Let's", "B. look at the pictures", "C. one more time", "D. will we"],
+      "answer": "D. will we -> shall we",
+      "explanation": "Câu bắt đầu bằng Let's dùng câu hỏi đuôi shall we."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "Your brother works at the building company in the city, _____?",
+      "answer": "doesn't he",
+      "explanation": "Mệnh đề chính dùng hiện tại đơn với works nên câu hỏi đuôi dùng doesn't he."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Let's take the road by the sea instead of the main road, _____?",
+      "options": ["A. will we", "B. shall we", "C. don't we", "D. aren't we"],
+      "answer": "B. shall we",
+      "explanation": "Let's dùng câu hỏi đuôi shall we."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "I'm supposed to bring a cake to the family party, _____?",
+      "options": ["A. am not I", "B. aren't I", "C. don't I", "D. isn't I"],
+      "answer": "B. aren't I",
+      "explanation": "Câu hỏi đuôi của I'm là aren't I."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Everyone enjoyed the music at the coffee shop, _____?",
+      "options": ["A. didn't everyone", "B. didn't they", "C. did they", "D. wasn't it"],
+      "answer": "B. didn't they",
+      "explanation": "Everyone được thay bằng đại từ they trong câu hỏi đuôi."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "You'd rather stay in a quiet hotel than a big one, _____?",
+      "options": ["A. hadn't you", "B. wouldn't you", "C. didn't you", "D. won't you"],
+      "answer": "B. wouldn't you",
+      "explanation": "You'd rather tương đương you would rather, nên câu hỏi đuôi dùng wouldn't you."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "She's going to (A) study sea life (B) in Australia next year (C), isn't it (D)?",
+      "options": ["A. She's going to", "B. study sea life", "C. in Australia next year", "D. isn't it"],
+      "answer": "D. isn't it -> isn't she",
+      "explanation": "Chủ ngữ là she nên câu hỏi đuôi dùng isn't she."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Everything (A) in the new room (B) looks clean and neat (C), aren't they (D)?",
+      "options": ["A. Everything", "B. in the new room", "C. looks clean and neat", "D. aren't they"],
+      "answer": "D. aren't they -> doesn't it",
+      "explanation": "Everything là chủ ngữ số ít, được thay bằng it; động từ looks dùng trợ động từ doesn't."
+    }
+  ],
+  "53": [
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Sorry, I didn't mean to keep you _____ in the hall.",
+      "options": ["A. wait", "B. to wait", "C. waiting", "D. waited"],
+      "answer": "C. waiting",
+      "explanation": "Cấu trúc keep someone doing something."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "Have you finished (A) to write (B) your letter (C) for the new job yet (D)?",
+      "options": ["A. Have you finished", "B. to write", "C. your letter", "D. for the new job yet"],
+      "answer": "B. to write -> writing",
+      "explanation": "Sau finish dùng động từ thêm -ing."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "We had to put off (A) to clean (B) the garden wall (C) because of the heavy rain (D).",
+      "options": ["A. put off", "B. to clean", "C. the garden wall", "D. because of the heavy rain"],
+      "answer": "B. to clean -> cleaning",
+      "explanation": "Sau put off dùng động từ thêm -ing."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "The child admitted _____ (break) the house window with his ball.",
+      "answer": "breaking / having broken",
+      "explanation": "Sau admit dùng động từ thêm -ing; có thể dùng having + V3 để nhấn mạnh hành động đã xảy ra trước đó."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "If you keep _____ (talk) while the teacher speaks, we will never end the class on time.",
+      "answer": "talking",
+      "explanation": "Sau keep dùng động từ thêm -ing."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "Does your new job involve _____ (travel) to other towns every month?",
+      "answer": "travelling / traveling",
+      "explanation": "Sau involve dùng động từ thêm -ing."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "She admitted _____ (make) a mistake in the numbers.",
+      "answer": "making / having made",
+      "explanation": "Sau admit dùng động từ thêm -ing hoặc having + V3."
+    },
+    {
+      "id": 16,
+      "type": "fill_in_blank",
+      "question": "Do you fancy _____ (go) out for a bowl of soup after the film?",
+      "answer": "going",
+      "explanation": "Sau fancy dùng động từ thêm -ing."
+    },
+    {
+      "id": 17,
+      "type": "fill_in_blank",
+      "question": "You risk _____ (lose) all your work if you don't plug in your charger.",
+      "answer": "losing",
+      "explanation": "Sau risk dùng động từ thêm -ing."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Why don't we practise _____ the words together before the test?",
+      "options": ["A. speaking", "B. to speak", "C. speak", "D. spoke"],
+      "answer": "A. speaking",
+      "explanation": "Sau practise dùng động từ thêm -ing."
+    },
+    {
+      "id": 24,
+      "type": "find_error",
+      "question": "Would you mind (A) to close the door (B) because the wind (C) is bringing leaves inside (D)?",
+      "options": ["A. Would you mind", "B. to close the door", "C. because the wind", "D. is bringing leaves inside"],
+      "answer": "B. to close the door -> closing the door",
+      "explanation": "Sau would you mind dùng động từ thêm -ing."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "My brother (A) gave up (B) to collect old coins (C) when he started university (D).",
+      "options": ["A. My brother", "B. gave up", "C. to collect old coins", "D. when he started university"],
+      "answer": "C. to collect old coins -> collecting old coins",
+      "explanation": "Sau give up dùng động từ thêm -ing."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "I'm considering (A) to apply for (B) a summer job (C) in Nha Trang (D).",
+      "options": ["A. I'm considering", "B. to apply for", "C. a summer job", "D. in Nha Trang"],
+      "answer": "B. to apply for -> applying for",
+      "explanation": "Sau consider dùng động từ thêm -ing."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "The man (A) avoided to be (B) anywhere near (C) the big building that night (D).",
+      "options": ["A. The man", "B. avoided to be", "C. anywhere near", "D. the big building that night"],
+      "answer": "B. avoided to be -> avoided being",
+      "explanation": "Sau avoid dùng động từ thêm -ing."
+    }
+  ],
+  "54": [
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "They agreed _____ (not/tell) anyone about the new plan until Monday.",
+      "answer": "not to tell",
+      "explanation": "Sau agree dùng to + động từ nguyên mẫu; not đứng trước to."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "I don't know how _____ (use) this coffee machine properly.",
+      "answer": "to use",
+      "explanation": "Cấu trúc how to do something."
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The delivery driver agreed _____ the heavy boxes up to the fourth floor.",
+      "options": ["A. carrying", "B. to carry", "C. carry", "D. carried"],
+      "answer": "B. to carry",
+      "explanation": "Sau agree dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "She seemed _____ asleep when her roommate came home late.",
+      "options": ["A. be", "B. being", "C. to be", "D. been"],
+      "answer": "C. to be",
+      "explanation": "Sau seem dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "The people appear _____ their way in the thick fog earlier today.",
+      "options": ["A. to lose", "B. to have lost", "C. losing", "D. having lost"],
+      "answer": "B. to have lost",
+      "explanation": "Dùng to have + V3 để nói hành động xảy ra trước thời điểm hiện tại."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "I daren't _____ him that we lost his work by mistake.",
+      "options": ["A. to tell", "B. telling", "C. tell", "D. told"],
+      "answer": "C. tell",
+      "explanation": "Sau daren't dùng động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 8,
+      "type": "find_error",
+      "question": "We planned (A) taking (B) the early morning train (C) to miss the crowds (D).",
+      "options": ["A. We planned", "B. taking", "C. the early morning train", "D. to miss the crowds"],
+      "answer": "B. taking -> to take",
+      "explanation": "Sau plan dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "The firemen managed _____ (save) the cat from the small hole.",
+      "answer": "to save",
+      "explanation": "Sau manage dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "He promised _____ (not/be) late for the school play again.",
+      "answer": "not to be",
+      "explanation": "Sau promise dùng to + động từ nguyên mẫu; not đứng trước to."
+    },
+    {
+      "id": 13,
+      "type": "fill_in_blank",
+      "question": "My friends offered _____ (water) our plants while we were in Dalat.",
+      "answer": "to water",
+      "explanation": "Sau offer dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 14,
+      "type": "fill_in_blank",
+      "question": "After working hard all year, the team hopes _____ (take) a long holiday.",
+      "answer": "to take",
+      "explanation": "Sau hope dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 15,
+      "type": "fill_in_blank",
+      "question": "I haven't chosen whether _____ (accept) the job in Ho Chi Minh City.",
+      "answer": "to accept",
+      "explanation": "Sau whether có thể dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "The hotel staff arranged _____ a bus for the people coming to the meeting.",
+      "options": ["A. providing", "B. to provide", "C. provide", "D. provided"],
+      "answer": "B. to provide",
+      "explanation": "Sau arrange dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "He threatened _____ the police if the loud work went on late at night.",
+      "options": ["A. calling", "B. call", "C. to call", "D. called"],
+      "answer": "C. to call",
+      "explanation": "Sau threaten dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "I hope _____ all my tests before the end of June.",
+      "options": ["A. completing", "B. to complete", "C. complete", "D. completed"],
+      "answer": "B. to complete",
+      "explanation": "Sau hope dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "The player failed _____ a place in the final game by half a second.",
+      "options": ["A. getting", "B. get", "C. to get", "D. got"],
+      "answer": "C. to get",
+      "explanation": "Sau fail dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "We can't afford (A) eating out (B) at costly places (C) every weekend (D).",
+      "options": ["A. We can't afford", "B. eating out", "C. at costly places", "D. every weekend"],
+      "answer": "B. eating out -> to eat out",
+      "explanation": "Sau afford dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The customer refused (A) paying for (B) the cold soup (C) and asked to see the manager (D).",
+      "options": ["A. The customer refused", "B. paying for", "C. the cold soup", "D. and asked to see the manager"],
+      "answer": "B. paying for -> to pay for",
+      "explanation": "Sau refuse dùng to + động từ nguyên mẫu."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "Do you know (A) how operating (B) this coffee machine (C) safely (D)?",
+      "options": ["A. Do you know", "B. how operating", "C. this coffee machine", "D. safely"],
+      "answer": "B. how operating -> how to operate",
+      "explanation": "Cấu trúc how to do something."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "The children seemed (A) being kings (B) while playing (C) on the boat (D).",
+      "options": ["A. The children seemed", "B. being kings", "C. while playing", "D. on the boat"],
+      "answer": "B. being kings -> to be kings",
+      "explanation": "Sau seem dùng to + động từ nguyên mẫu."
+    }
+  ],
+  "55": [
+    {
+      "id": 1,
+      "type": "fill_in_blank",
+      "question": "The man at the door reminded everyone ______ (keep) their name cards easy to see at all times.",
+      "answer": "to keep",
+      "explanation": "Cấu trúc remind someone to do something."
+    },
+    {
+      "id": 2,
+      "type": "fill_in_blank",
+      "question": "Because of the sudden storm, the people were made ______ (wait) inside the house for three hours.",
+      "answer": "to wait",
+      "explanation": "Ở thể bị động, make someone do something chuyển thành be made to do something."
+    },
+    {
+      "id": 3,
+      "type": "fill_in_blank",
+      "question": "My aunt doesn't let anyone ______ (use) her old sewing machine without asking.",
+      "answer": "use",
+      "explanation": "Sau let someone dùng động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Would you like ______ you look at the pictures this afternoon?",
+      "options": ["A. that I help", "B. me helping", "C. me to help", "D. me help"],
+      "answer": "C. me to help",
+      "explanation": "Cấu trúc would like someone to do something."
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "The bright sun and cool wind made the whole afternoon ______ nice.",
+      "options": ["A. to feel", "B. feeling", "C. felt", "D. feel"],
+      "answer": "D. feel",
+      "explanation": "Sau make someone/something dùng động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 10,
+      "type": "find_error",
+      "question": "The new app (A) enables people (B) arrange their bills (C) in order (D).",
+      "options": ["A. The new app", "B. enables people", "C. arrange their bills", "D. in order"],
+      "answer": "C. arrange their bills -> to arrange their bills",
+      "explanation": "Cấu trúc enable someone to do something."
+    },
+    {
+      "id": 11,
+      "type": "fill_in_blank",
+      "question": "My parents encouraged me _____ (apply) for the school program in another country.",
+      "answer": "to apply",
+      "explanation": "Cấu trúc encourage someone to do something."
+    },
+    {
+      "id": 12,
+      "type": "fill_in_blank",
+      "question": "The long walk made every person _____ (sweat) a lot in the sun.",
+      "answer": "sweat",
+      "explanation": "Sau make someone dùng động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Who taught you _____ so well?",
+      "options": ["A. write", "B. writing", "C. to write", "D. wrote"],
+      "answer": "C. to write",
+      "explanation": "Cấu trúc teach someone to do something."
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "The loud thunder caused the dog _____ under the sofa.",
+      "options": ["A. hide", "B. hiding", "C. to hide", "D. hid"],
+      "answer": "C. to hide",
+      "explanation": "Cấu trúc cause someone to do something."
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "At the door, people are made _____ their bags for the police.",
+      "options": ["A. open", "B. opening", "C. to open", "D. opened"],
+      "answer": "C. to open",
+      "explanation": "Ở thể bị động, make someone do something chuyển thành be made to do something."
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "The teacher _____ that we wear comfortable shoes for the walk around the old town.",
+      "options": ["A. advised", "B. suggested", "C. persuaded", "D. reminded"],
+      "answer": "B. suggested",
+      "explanation": "Suggest that + chủ ngữ + động từ nguyên mẫu."
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "We invited the people next door _____ dinner with us on Saturday evening.",
+      "options": ["A. to have", "B. having", "C. have", "D. had"],
+      "answer": "A. to have",
+      "explanation": "Cấu trúc invite someone to do something."
+    },
+    {
+      "id": 25,
+      "type": "find_error",
+      "question": "The dentist (A) advised me (B) brushing my teeth (C) twice a day with toothpaste (D).",
+      "options": ["A. The dentist", "B. advised me", "C. brushing my teeth", "D. twice a day with toothpaste"],
+      "answer": "C. brushing my teeth -> to brush my teeth",
+      "explanation": "Cấu trúc advise someone to do something."
+    },
+    {
+      "id": 26,
+      "type": "find_error",
+      "question": "The museum doesn't allow (A) people taking (B) photos (C) inside the old building (D).",
+      "options": ["A. The museum doesn't allow", "B. people taking", "C. photos", "D. inside the old building"],
+      "answer": "B. people taking -> people to take",
+      "explanation": "Cấu trúc allow someone to do something."
+    },
+    {
+      "id": 27,
+      "type": "find_error",
+      "question": "The short film (A) made all the children (B) to laugh (C) loudly in the waiting room (D).",
+      "options": ["A. The short film", "B. made all the children", "C. to laugh", "D. loudly in the waiting room"],
+      "answer": "C. to laugh -> laugh",
+      "explanation": "Sau make someone dùng động từ nguyên mẫu không có to."
+    },
+    {
+      "id": 28,
+      "type": "find_error",
+      "question": "She persuaded (A) her sister (B) joining (C) the weekend music club (D).",
+      "options": ["A. She persuaded", "B. her sister", "C. joining", "D. the weekend music club"],
+      "answer": "C. joining -> to join",
+      "explanation": "Cấu trúc persuade someone to do something."
+    },
+    {
+      "id": 29,
+      "type": "find_error",
+      "question": "Our manager (A) got a man (B) fixing (C) the shared printer (D).",
+      "options": ["A. Our manager", "B. got a man", "C. fixing", "D. the shared printer"],
+      "answer": "C. fixing -> to fix",
+      "explanation": "Cấu trúc get someone to do something."
+    },
+    {
+      "id": 30,
+      "type": "find_error",
+      "question": "Because of the power cut, (A) the people were made (B) wait outside (C) until the lights came back (D).",
+      "options": ["A. Because of the power cut,", "B. the people were made", "C. wait outside", "D. until the lights came back"],
+      "answer": "C. wait outside -> to wait outside",
+      "explanation": "Ở thể bị động, make someone do something chuyển thành be made to do something."
+    }
+  ]
+}
+```

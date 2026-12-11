@@ -1,0 +1,179 @@
+[
+ {
+  "id": 4,
+  "type": "multiple_choice",
+  "question": "The distance was short, so we chose to go to the museum ___.",
+  "options": [
+   "A. by foot",
+   "B. on foot",
+   "C. with foot",
+   "D. in foot"
+  ],
+  "answer": "B. on foot",
+  "explanation": "Dùng on foot để diễn tả việc đi bộ."
+ },
+ {
+  "id": 6,
+  "type": "multiple_choice",
+  "question": "There is a quiet reading corner ___ the large window near the garden.",
+  "options": [
+   "A. by",
+   "B. on",
+   "C. to",
+   "D. in"
+  ],
+  "answer": "A. by",
+  "explanation": "Dùng by với nghĩa là ở bên cạnh."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "The box (A) was finally opened (B) by (C) a big tool (D) because the key was missing.",
+  "options": [
+   "A. The box",
+   "B. was finally opened",
+   "C. a big tool",
+   "D. because the key"
+  ],
+  "answer": "C. a big tool -> with a big tool",
+  "explanation": "Dùng with để chỉ công cụ được sử dụng để thực hiện hành động."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "They travelled (A) to the town (B) by the 7.15 morning train (C) so they could (D) take the boat.",
+  "options": [
+   "A. to the town",
+   "B. by the 7.15 morning train",
+   "C. so they could",
+   "D. take the boat"
+  ],
+  "answer": "B. by the 7.15 morning train -> on the 7.15 morning train",
+  "explanation": "Dùng on khi nói đi bằng một chuyến tàu cụ thể."
+ },
+ {
+  "id": 12,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: The price of food is expected to rise ___ 5% next month.",
+  "answer": "by",
+  "explanation": "Dùng by trước một con số để chỉ mức độ tăng."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: The new bridge was made ___ a French man in 1902.",
+  "answer": "by",
+  "explanation": "Dùng by trong câu bị động để chỉ người thực hiện hành động."
+ },
+ {
+  "id": 16,
+  "type": "fill_in_blank",
+  "question": "Điền giới từ thích hợp: You can send these papers ___ post or put them online.",
+  "answer": "by",
+  "explanation": "Dùng by post để diễn tả việc gửi bằng đường bưu điện."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The man drew this picture ___ a small pencil.'",
+  "options": [
+   "A. by",
+   "B. with",
+   "C. on",
+   "D. in"
+  ],
+  "answer": "B. with",
+  "explanation": "Dùng with để chỉ dụng cụ được sử dụng."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'People can pay ___ bank transfer or phone payment.'",
+  "options": [
+   "A. in",
+   "B. on",
+   "C. by",
+   "D. with"
+  ],
+  "answer": "C. by",
+  "explanation": "Dùng by để diễn tả phương thức thanh toán."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "Chọn đáp án đúng: 'The temperature went down ___ six degrees during the night.'",
+  "options": [
+   "A. by",
+   "B. at",
+   "C. in",
+   "D. with"
+  ],
+  "answer": "A. by",
+  "explanation": "Dùng by trước số đo để chỉ mức độ giảm."
+ },
+ {
+  "id": 24,
+  "type": "find_error",
+  "question": "Because the train (A) was late, (B) I chose to go (C) to the party (D) by my bike.",
+  "options": [
+   "A. was late",
+   "B. I chose to go",
+   "C. to the party",
+   "D. by my bike"
+  ],
+  "answer": "D. by my bike -> on my bike",
+  "explanation": "Dùng on my bike để diễn tả việc đi bằng xe đạp của mình."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "The box (A) was opened (B) by (C) a big tool (D) by the man who worked there.",
+  "options": [
+   "A. was opened",
+   "B. by",
+   "C. a big tool",
+   "D. by the man"
+  ],
+  "answer": "B. by -> with",
+  "explanation": "Dùng with để chỉ công cụ; by chỉ người thực hiện hành động."
+ },
+ {
+  "id": 26,
+  "type": "find_error",
+  "question": "Sorry, (A) I took your book (B) by a mistake (C) because our books look (D) almost the same.",
+  "options": [
+   "A. I took",
+   "B. by a mistake",
+   "C. because our books look",
+   "D. almost the same"
+  ],
+  "answer": "B. by a mistake -> by mistake",
+  "explanation": "By mistake là cụm cố định, không dùng mạo từ a."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "To save money (A) and stay healthy, (B) many students go (C) to school (D) by foot.",
+  "options": [
+   "A. To save money",
+   "B. stay healthy",
+   "C. to school",
+   "D. by foot"
+  ],
+  "answer": "D. by foot -> on foot",
+  "explanation": "Cụm đúng để diễn tả đi bộ là on foot."
+ },
+ {
+  "id": 30,
+  "type": "find_error",
+  "question": "They flew (A) to Tokyo (B) by (C) the night flight (D) last Tuesday.",
+  "options": [
+   "A. They flew",
+   "B. to Tokyo",
+   "C. by",
+   "D. the night flight"
+  ],
+  "answer": "C. by -> on",
+  "explanation": "Dùng on với một chuyến bay cụ thể."
+ }
+]

@@ -1,0 +1,186 @@
+[
+ {
+  "id": 1,
+  "type": "fill_in_blank",
+  "question": "People spend months getting ready before they travel into ______ (space / the space).",
+  "answer": "space",
+  "explanation": "Space mang nghĩa không gian ngoài Trái Đất, thường không dùng mạo từ the."
+ },
+ {
+  "id": 7,
+  "type": "multiple_choice",
+  "question": "After doing her homework, Linh sat down to watch ______ for half an hour.",
+  "options": [
+   "A. the TV",
+   "B. TV",
+   "C. a TV",
+   "D. the television programme"
+  ],
+  "answer": "B. TV",
+  "explanation": "Watch TV là cách nói thông dụng khi nói về hoạt động xem truyền hình."
+ },
+ {
+  "id": 8,
+  "type": "find_error",
+  "question": "Our town is (A) the second biggest in (B) the country, and it is roughly (C) same size as (D) the capital.",
+  "options": [
+   "A. the second biggest",
+   "B. the country",
+   "C. same size as",
+   "D. the capital"
+  ],
+  "answer": "C. same size as -> the same size as",
+  "explanation": "Cụm đúng là the same size as."
+ },
+ {
+  "id": 9,
+  "type": "find_error",
+  "question": "We are planning to (A) go to (B) the cinema tonight after (C) we eat (D) the dinner.",
+  "options": [
+   "A. go to",
+   "B. the cinema tonight",
+   "C. we eat",
+   "D. the dinner"
+  ],
+  "answer": "D. the dinner -> dinner",
+  "explanation": "Không dùng the trước tên bữa ăn (dinner)."
+ },
+ {
+  "id": 10,
+  "type": "find_error",
+  "question": "Many young people spend hours (A) on (B) internet instead of (C) playing games outside in (D) the fresh air.",
+  "options": [
+   "A. spend hours",
+   "B. internet",
+   "C. playing games outside",
+   "D. the fresh air"
+  ],
+  "answer": "B. internet -> the internet",
+  "explanation": "Internet thường đi với mạo từ the."
+ },
+ {
+  "id": 11,
+  "type": "fill_in_blank",
+  "question": "Before the sun sets, ______ (sky / the sky) often turns orange and red.",
+  "answer": "the sky",
+  "explanation": "Sky là vật duy nhất nên dùng the sky."
+ },
+ {
+  "id": 13,
+  "type": "fill_in_blank",
+  "question": "Our room had a window looking out over ______ (sea / the sea), so we heard the waves all night.",
+  "answer": "the sea",
+  "explanation": "Dùng the sea khi nói về biển."
+ },
+ {
+  "id": 14,
+  "type": "fill_in_blank",
+  "question": "What did you have for ______ (lunch / the lunch) at school today?",
+  "answer": "lunch",
+  "explanation": "Không dùng mạo từ trước tên các bữa ăn khi nói chung."
+ },
+ {
+  "id": 19,
+  "type": "multiple_choice",
+  "question": "Please open your books to ______ and read the first few lines.",
+  "options": [
+   "A. the page 42",
+   "B. page 42",
+   "C. a page 42",
+   "D. the 42 page"
+  ],
+  "answer": "B. page 42",
+  "explanation": "Không dùng mạo từ trước số trang: page 42."
+ },
+ {
+  "id": 20,
+  "type": "multiple_choice",
+  "question": "I heard a good song on ______ this morning.",
+  "options": [
+   "A. radio",
+   "B. the radio",
+   "C. a radio",
+   "D. radios"
+  ],
+  "answer": "B. the radio",
+  "explanation": "Dùng the trong cụm on the radio."
+ },
+ {
+  "id": 22,
+  "type": "multiple_choice",
+  "question": "After the party, everyone sat down to enjoy ______ at a restaurant by the lake.",
+  "options": [
+   "A. a nice dinner",
+   "B. the nice dinner",
+   "C. nice dinner",
+   "D. dinners"
+  ],
+  "answer": "A. a nice dinner",
+  "explanation": "Dùng a trước danh từ đếm được số ít dinner khi nói về một bữa ăn cụ thể."
+ },
+ {
+  "id": 23,
+  "type": "multiple_choice",
+  "question": "The big city, not our small town, is ______ of the country.",
+  "options": [
+   "A. capital",
+   "B. a capital",
+   "C. the capital",
+   "D. capitals"
+  ],
+  "answer": "C. the capital",
+  "explanation": "Chỉ có một thủ đô nên dùng the capital."
+ },
+ {
+  "id": 25,
+  "type": "find_error",
+  "question": "What time (A) do you usually (B) have the breakfast (C) before (D) going to school?",
+  "options": [
+   "A. do you usually",
+   "B. have the breakfast",
+   "C. before",
+   "D. going to school"
+  ],
+  "answer": "B. have the breakfast -> have breakfast",
+  "explanation": "Không dùng the trước tên bữa ăn khi nói chung."
+ },
+ {
+  "id": 27,
+  "type": "find_error",
+  "question": "The film (A) showed how (B) people can move easily (C) when they travel in (D) the space.",
+  "options": [
+   "A. showed how",
+   "B. people can move easily",
+   "C. when they travel in",
+   "D. the space"
+  ],
+  "answer": "D. the space -> space",
+  "explanation": "Space mang nghĩa không gian ngoài Trái Đất, thường không dùng the."
+ },
+ {
+  "id": 28,
+  "type": "find_error",
+  "question": "I prefer (A) watching the television (B) with my family (C) rather than using (D) my phone.",
+  "options": [
+   "A. watching the television",
+   "B. with my family",
+   "C. rather than using",
+   "D. my phone"
+  ],
+  "answer": "A. watching the television -> watching television",
+  "explanation": "Không dùng the trong cụm watch television khi nói về hoạt động xem truyền hình."
+ },
+ {
+  "id": 29,
+  "type": "find_error",
+  "question": "Mount Fansipan (A) is highest peak (B) in Vietnam and attracts (C) many people (D) every year.",
+  "options": [
+   "A. is highest peak",
+   "B. in Vietnam and attracts",
+   "C. many people",
+   "D. every year"
+  ],
+  "answer": "A. is highest peak -> is the highest peak",
+  "explanation": "Dùng the trước tính từ so sánh nhất: the highest peak."
+ }
+]
